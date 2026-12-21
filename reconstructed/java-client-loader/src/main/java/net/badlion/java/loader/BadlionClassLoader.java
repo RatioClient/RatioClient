@@ -18,27 +18,24 @@ import java.util.zip.*;
  * standard JVM execution without the native agent.
  *
  * <p>Class identity (case-sensitive names) is preserved by reading directly
- * from the zip archives, whose entry names are case-sensitive.
+ * from the zip archives, whose entry names are case-sensitive. Case-insensitive
+ * lookup fallback uses {@link String#endsWith} to match entries like
+ * {@code net/badlion/a/awX.class} against lookup {@code awx.class}.
  */
 public class BadlionClassLoader extends ClassLoader implements AutoCloseable {
 
     private final List<ZipFile> archives = new ArrayList<>();
     private final Map<String, byte[]> classCache = new HashMap<>();
-    // Package-private: allows pre-loading classes from external sources (e.g., log4j)
+    private final Map<String, String> classEntryNameCache = new HashMap<>();
+    private final Map<String, ZipFile> entryToArchive = new HashMap<>();
+
     void putInClassCache(String name, byte[] b) {
         classCache.put(name, b);
     }
 
-    /** Package-private: pre-loads all .class entries from the given jar file into the class cache.
-     * This is used for external libraries like log4j that are not in the client ZIP archives.
-     *
-     * @param jarPath path to the jar file to pre-load classes from
-     * @throws IOException if an I/O error occurs
-     */
     void preloadFromJar(String jarPath) throws IOException {
         File jarFile = new File(jarPath);
         if (!jarFile.exists()) {
-            System.out.println("DEBUG preloadFromJar: jar file not found at " + jarPath);
             return;
         }
         try (ZipFile zf = new ZipFile(jarFile)) {
@@ -49,12 +46,10 @@ public class BadlionClassLoader extends ClassLoader implements AutoCloseable {
                     continue;
                 }
                 String entryName = entry.getName();
-                // Only load .class files
                 if (entryName.endsWith(".class")) {
                     String className = entryName.replace('/', '.').replace(".class", "");
                     try (FileInputStream fis = new FileInputStream(jarFile)) {
                         byte[] b = new byte[(int) entry.getSize()];
-                        // Read the class bytes from the zip
                         try (ZipInputStream zis = new ZipInputStream(fis)) {
                             ZipEntry ze;
                             while ((ze = zis.getNextEntry()) != null) {
@@ -70,27 +65,17 @@ public class BadlionClassLoader extends ClassLoader implements AutoCloseable {
                                 }
                             }
                         }
-                        // Strip trailing padding bytes per JVM class file spec
                         int len = findClassFileEnd(b);
                         b = Arrays.copyOf(b, len);
                         classCache.put(className, b);
-                        System.out.println("DEBUG preloadFromJar: pre-loaded " + className + " from " + jarPath + " (" + b.length + " bytes)");
                     } catch (IOException ex) {
-                        System.out.println("DEBUG preloadFromJar: failed to load " + entryName + " from " + jarPath + ": " + ex.getMessage());
+                        // ignore
                     }
                 }
             }
         }
     }
-    private final Map<String, ZipFile> entryToArchive = new HashMap<>();
 
-    /**
-     * Create a classloader that loads from the given decrypted archive paths.
-     *
-     * @param archivePaths paths to decrypted .zip archives (e.g. BLClient-1.8.9.decrypted.zip)
-     * @param parent parent classloader (delegates JDK classes to it)
-     * @throws IOException if an archive cannot be opened
-     */
     public BadlionClassLoader(List<String> archivePaths, ClassLoader parent) throws IOException {
         super(parent);
         for (String path : archivePaths) {
@@ -107,42 +92,75 @@ public class BadlionClassLoader extends ClassLoader implements AutoCloseable {
     @Override
     protected Class<?> findClass(String name) throws ClassNotFoundException {
         byte[] b = classCache.get(name);
+        String entryName = classEntryNameCache.get(name);
         if (b == null) {
             b = findClassBytes(name);
+            entryName = classEntryNameCache.get(name);
             if (b == null) {
-                System.out.println(">>>>FALLBACK: b is null, getParent()=" + (getParent() != null ? getParent().getClass().getSimpleName() : "NULL") + " name=" + name);
-                // Try parent classloader first (for classes not in ZIPs, e.g., external libs like log4j)
                 if (getParent() != null) {
-                    System.out.println(">>>>FALLBACK: parent is not null, attempting loadClass");
                     try {
-                        System.out.println(">>>>FALLBACK: calling getParent().loadClass(" + name + ")");
                         return getParent().loadClass(name);
                     } catch (ClassNotFoundException e2) {
-                        System.out.println(">>>>FALLBACK: parent ClassNotFoundException");
-                        // Parent doesn't have it either; fall through to below
+                        // Parent doesn't have it either
                     } catch (Throwable t) {
-                        System.out.println(">>>>FALLBACK: parent threw " + t.getClass().getSimpleName());
-                        // Parent had some other error; fall through to below
+                        // Parent had some other error
                     }
-                } else {
-                    System.out.println(">>>>FALLBACK: getParent() is null");
                 }
-                // Last resort: try standard system classloader
-                System.out.println(">>>>FALLBACK: about to try ClassLoader.getSystemClassLoader().loadClass(" + name + ")");
                 try {
-                    System.out.println(">>>>FALLBACK: calling ClassLoader.getSystemClassLoader().loadClass(" + name + ")");
                     return ClassLoader.getSystemClassLoader().loadClass(name);
                 } catch (ClassNotFoundException e3) {
-                    System.out.println(">>>>FALLBACK: System ClassNotFoundException");
                     // System classloader also doesn't have it
                 }
-                System.out.println(">>>>FALLBACK: throwing ClassNotFoundException");
                 throw new ClassNotFoundException(name);
             }
-            // Strip trailing padding bytes per JVM class file spec.
+            int rawLen = b.length;
             int len = findClassFileEnd(b);
             b = Arrays.copyOf(b, len);
             classCache.put(name, b);
+            String defineName = name;
+            String resolvedName = null;
+            if (entryName != null) {
+                resolvedName = entryName.replace('/', '.').replace(".class", "");
+                classCache.put(resolvedName, b);
+                classEntryNameCache.put(resolvedName, entryName);
+                if (!resolvedName.equals(name)) {
+                    defineName = resolvedName;
+                }
+            }
+            if (defineName != name) {
+                Class<?> existing = findLoadedClass(defineName);
+                if (existing != null) {
+                    return existing;
+                }
+            }
+            try {
+                return defineClass(defineName, b, 0, b.length);
+            } catch (ClassFormatError e) {
+                int maxStrip = Math.min(b.length / 10, 256);
+                for (int strip = 1; strip <= maxStrip; strip++) {
+                    int len2 = b.length - strip;
+                    if (len2 < 10) break;
+                    byte[] stripped = Arrays.copyOf(b, len2);
+                    try {
+                        return defineClass(defineName, stripped, 0, stripped.length);
+                    } catch (ClassFormatError e2) {
+                        continue;
+                    } catch (LinkageError e2) {
+                        Class<?> existing = findLoadedClass(defineName);
+                        if (existing != null) {
+                            return existing;
+                        }
+                        throw e2;
+                    }
+                }
+                throw e;
+            } catch (LinkageError e) {
+                Class<?> existing = findLoadedClass(defineName);
+                if (existing != null) {
+                    return existing;
+                }
+                throw e;
+            }
         }
         return defineClass(name, b, 0, b.length);
     }
@@ -177,95 +195,125 @@ public class BadlionClassLoader extends ClassLoader implements AutoCloseable {
         return Collections.enumeration(urls);
     }
 
-    /**
-     * Read class bytes from the archives. Later archives (dat) override
-     * earlier ones (bin), matching the original client's insert-if-absent map.
-     */
     private byte[] findClassBytes(String name) {
-        String entry = name.replace('.', '/') + ".class";
+        String entryPath = name.replace('.', '/') + ".class";
+        String entryLower = entryPath.toLowerCase(Locale.ROOT);
         byte[] b = null;
+        String resolvedEntryName = null;
+
+        // Step 1: Exact case-sensitive match on full path
         for (int i = 0; i < archives.size(); i++) {
-            ZipEntry e = archives.get(i).getEntry(entry);
+            ZipEntry e = archives.get(i).getEntry(entryPath);
             if (e != null) {
                 try (InputStream is = archives.get(i).getInputStream(e)) {
                     b = readAll(is);
+                    resolvedEntryName = entryPath;
+                    break;
                 } catch (IOException ex) {
-                    // ignore, try next archive
+                    // ignore
                 }
             }
+        }
+
+        // Step 2: Case-insensitive full path match
+        if (b == null) {
+            for (int i = 0; i < archives.size(); i++) {
+                ZipFile zf = archives.get(i);
+                Enumeration<? extends ZipEntry> entries = zf.entries();
+                while (entries.hasMoreElements()) {
+                    ZipEntry e = entries.nextElement();
+                    String eName = e.getName();
+                    if (eName.endsWith(".class") && eName.toLowerCase(Locale.ROOT).equals(entryLower)) {
+                        try (InputStream is = zf.getInputStream(e)) {
+                            b = readAll(is);
+                            resolvedEntryName = eName;
+                            break;
+                        } catch (IOException ex) {
+                            // ignore
+                        }
+                    }
+                }
+                if (b != null) break;
+            }
+        }
+
+        // Step 3: Case-insensitive endsWith match on last segment
+        if (b == null && !name.contains(".")) {
+            for (int i = 0; i < archives.size(); i++) {
+                ZipFile zf = archives.get(i);
+                Enumeration<? extends ZipEntry> entries = zf.entries();
+                while (entries.hasMoreElements()) {
+                    ZipEntry e = entries.nextElement();
+                    String eName = e.getName();
+                    if (eName.endsWith(".class") && eName.toLowerCase(Locale.ROOT).endsWith(entryLower)) {
+                        try (InputStream is = zf.getInputStream(e)) {
+                            b = readAll(is);
+                            resolvedEntryName = eName;
+                            break;
+                        } catch (IOException ex) {
+                            // ignore
+                        }
+                    }
+                }
+                if (b != null) break;
+            }
+        }
+
+        if (resolvedEntryName != null) {
+            classEntryNameCache.put(name, resolvedEntryName);
         }
         return b;
     }
 
-    /**
-     * Parse the JVM class file format to find the exact end of the valid
-     * class file, stripping any trailing padding bytes that the standard JVM
-     * rejects with {@link ClassFormatError}.
-     *
-     * @return the index just past the last byte of the valid class file
-     */
     private int findClassFileEnd(byte[] data) {
         if (data.length < 10) {
             return data.length;
         }
-        // Verify magic number
         int magic = ((data[0] & 0xFF) << 24) | ((data[1] & 0xFF) << 16)
                 | ((data[2] & 0xFF) << 8) | (data[3] & 0xFF);
         if (magic != 0xCAFEBABE) {
             return data.length;
         }
-
-        int offset = 10; // skip magic, minor, major
+        int offset = 10;
         int cpCount = ((data[8] & 0xFF) << 8) | (data[9] & 0xFF);
-
-        // Parse constant pool (entries 1..cpCount-1)
         int i = 1;
         while (i < cpCount) {
             int tag = data[offset] & 0xFF;
             offset++;
             switch (tag) {
-                case 1: // Utf8
+                case 1:
                     int utfLen = ((data[offset] & 0xFF) << 8) | (data[offset + 1] & 0xFF);
                     offset += 2 + utfLen;
                     break;
-                case 7: // Class
-                case 8: // String
-                case 16: // MethodType
+                case 7: case 8: case 16:
                     offset += 2;
                     break;
-                case 15: // MethodHandle
+                case 15:
                     offset += 3;
                     break;
                 case 3: case 4: case 9: case 10: case 11: case 12: case 17: case 18:
                     offset += 4;
                     break;
-                case 5: case 6: // Long, Double - takes 2 cp slots
+                case 5: case 6:
                     offset += 8;
-                    i++; // skip extra index
+                    i++;
                     break;
                 default:
-                    // Unknown tag - stop parsing
                     return data.length;
             }
             i++;
         }
-
-        // access_flags(2), this_class(2), super_class(2)
         offset += 6;
-
-        // interfaces
         int ifaceCount = ((data[offset] & 0xFF) << 8) | (data[offset + 1] & 0xFF);
         offset += 2 + ifaceCount * 2;
-
-        // fields
         int fcount = ((data[offset] & 0xFF) << 8) | (data[offset + 1] & 0xFF);
         offset += 2;
         for (int f = 0; f < fcount; f++) {
-            offset += 6; // access_flags, name_index, descriptor_index
+            offset += 6;
             int acount = ((data[offset] & 0xFF) << 8) | (data[offset + 1] & 0xFF);
             offset += 2;
             for (int a = 0; a < acount; a++) {
-                offset += 2; // attribute_name_index
+                offset += 2;
                 int attrLen = ((data[offset] & 0xFF) << 24)
                         | ((data[offset + 1] & 0xFF) << 16)
                         | ((data[offset + 2] & 0xFF) << 8)
@@ -273,16 +321,14 @@ public class BadlionClassLoader extends ClassLoader implements AutoCloseable {
                 offset += 4 + attrLen;
             }
         }
-
-        // methods
         int mcount = ((data[offset] & 0xFF) << 8) | (data[offset + 1] & 0xFF);
         offset += 2;
         for (int m = 0; m < mcount; m++) {
-            offset += 6; // access_flags, name_index, descriptor_index
+            offset += 6;
             int acount = ((data[offset] & 0xFF) << 8) | (data[offset + 1] & 0xFF);
             offset += 2;
             for (int a = 0; a < acount; a++) {
-                offset += 2; // attribute_name_index
+                offset += 2;
                 int attrLen = ((data[offset] & 0xFF) << 24)
                         | ((data[offset + 1] & 0xFF) << 16)
                         | ((data[offset + 2] & 0xFF) << 8)
@@ -290,19 +336,16 @@ public class BadlionClassLoader extends ClassLoader implements AutoCloseable {
                 offset += 4 + attrLen;
             }
         }
-
-        // class attributes
         int acount = ((data[offset] & 0xFF) << 8) | (data[offset + 1] & 0xFF);
         offset += 2;
         for (int a = 0; a < acount; a++) {
-            offset += 2; // attribute_name_index
+            offset += 2;
             int attrLen = ((data[offset] & 0xFF) << 24)
                     | ((data[offset + 1] & 0xFF) << 16)
                     | ((data[offset + 2] & 0xFF) << 8)
                     | (data[offset + 3] & 0xFF);
             offset += 4 + attrLen;
         }
-
         return offset;
     }
 
@@ -323,9 +366,6 @@ public class BadlionClassLoader extends ClassLoader implements AutoCloseable {
         }
     }
 
-    /**
-     * URLStreamHandler that reads from a ZipFile entry.
-     */
     private static class BadlionURLStreamHandler extends URLStreamHandler {
         private final ZipFile zipFile;
         private final String entryName;
@@ -353,7 +393,6 @@ public class BadlionClassLoader extends ClassLoader implements AutoCloseable {
 
         @Override
         public void connect() throws IOException {
-            // no-op
         }
 
         @Override
