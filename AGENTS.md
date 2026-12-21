@@ -1,8 +1,8 @@
 AGENTS.md
 
 Document maintenance metadata (UTC dates, see section 19)
-- Last updated: 2026-12-20 (UTC)
-- Last reviewed: 2026-12-20 (UTC)
+- Last updated: 2026-12-21 (UTC)
+- Last reviewed: 2026-12-21 (UTC)
 
 Project
 

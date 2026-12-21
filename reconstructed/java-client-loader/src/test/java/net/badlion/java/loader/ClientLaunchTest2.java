@@ -26,7 +26,7 @@ public class ClientLaunchTest2 {
         "C:\\Users\\Zamin\\AppData\\Roaming\\.minecraft\\libraries\\org\\lwjgl\\lwjgl\\lwjgl\\2.9.4-nightly-20230316\\lwjgl-2.9.4-nightly-20230316.jar",
         "C:\\Users\\Zamin\\AppData\\Roaming\\.minecraft\\libraries\\org\\lwjgl\\lwjgl\\lwjgl_util\\2.9.4-nightly-20150209\\lwjgl_util-2.9.4-nightly-20150209.jar",
         "C:\\Users\\Zamin\\AppData\\Roaming\\.minecraft\\libraries\\net\\java\\jinput\\jinput\\2.0.5\\jinput-2.0.5.jar",
-        "C:\\Users\\Zamin\\AppData\\Roaming\\.minecraft\\libraries\\com\\mojang\\authlib\\1.5.25\\authlib-1.5.25.jar",
+        "C:\\Users\\Zamin\\AppData\\Roaming\\.minecraft\\libraries\\net\\java\\jopt\\jopt-simple\\4.6\\jopt-simple-4.6.jar",
     };
 
     public static void main(String[] args) throws Exception {
@@ -47,7 +47,7 @@ public class ClientLaunchTest2 {
                 System.out.println("  LOADED: net.badlion.clientcommon.main.Launch");
             } catch (Throwable t) {
                 System.out.println("  LOAD-FAIL: net.badlion.clientcommon.main.Launch -> " +
-                    t.getClass().getSimpleName() + ": " + t.getMessage());
+                        t.getClass().getSimpleName() + ": " + t.getMessage());
                 return;
             }
 
@@ -67,12 +67,48 @@ public class ClientLaunchTest2 {
             // Step 3: Pre-load awx class to ensure it's available for Main.main() fallback
             System.out.println();
             System.out.println("--- Step 3: Pre-load supporting classes ---");
-            System.out.println("  Pre-loading awx class (net.badlion.a.awX)...");
+            System.out.println("  Pre-loading awX class (net.badlion.a.awX)...");
             try {
                 cl.loadClass("net.badlion.a.awX");
+                System.out.println("  awX class pre-loaded successfully");
+            } catch (Throwable t) {
+                System.out.println("  awX pre-load warning: " + t.getClass().getSimpleName() + ": " + t.getMessage());
+            }
+            System.out.println("  Pre-loading awx class (net.badlion.a.awx)...");
+            try {
+                cl.loadClass("net.badlion.a.awx");
                 System.out.println("  awx class pre-loaded successfully");
             } catch (Throwable t) {
                 System.out.println("  awx pre-load warning: " + t.getClass().getSimpleName() + ": " + t.getMessage());
+            }
+            // Pre-load root axu.class which defines axu (unqualified) - many classes reference Laxu;
+            System.out.println("  Pre-loading axu class (root axu.class)...");
+            try {
+                java.io.File zipFile = new java.io.File("analysis/out/client/BLClient-1.8.9.decrypted.zip");
+                try (java.util.zip.ZipFile zf = new java.util.zip.ZipFile(zipFile)) {
+                    java.util.zip.ZipEntry e = zf.getEntry("axu.class");
+                    if (e != null) {
+                        try (java.io.InputStream is = zf.getInputStream(e)) {
+                            byte[] bytes = new byte[(int) e.getSize()];
+                            int total = 0;
+                            while (total < bytes.length) {
+                                int read = is.read(bytes, total, bytes.length - total);
+                                if (read < 0) break;
+                                total += read;
+                            }
+                            if (total == bytes.length) {
+                                cl.putInClassCache("axu", bytes, "axu.class");
+                                System.out.println("  root axu class pre-loaded successfully");
+                            } else {
+                                System.out.println("  root axu pre-load warning: incomplete read (" + total + "/" + bytes.length + ")");
+                            }
+                        }
+                    } else {
+                        System.out.println("  root axu pre-load warning: entry not found");
+                    }
+                }
+            } catch (Throwable t) {
+                System.out.println("  root axu pre-load warning: " + t.getClass().getSimpleName() + ": " + t.getMessage());
             }
 
             // Build mock args for both Launch.main() and Main.main()
@@ -99,14 +135,28 @@ public class ClientLaunchTest2 {
                 System.out.println();
                 System.out.println("=== Launch Test Complete ===");
                 return;
-            } catch (Exception e) {
-                Throwable cause = e.getCause();
-                System.out.println("  Launch.main() threw: " + (cause != null ? cause.getClass().getSimpleName() : "Unknown") + ": " + (cause != null ? cause.getMessage() : "Unknown"));
+            } catch (Throwable t) {
+                System.out.println("  Caught: " + t.getClass().getSimpleName() + ": " + t.getMessage());
+                Throwable cause = t.getCause();
+                String causeSimpleName = cause != null ? cause.getClass().getSimpleName() : "null";
+                String throwableSimpleName = t.getClass().getSimpleName();
+                System.out.println("  Cause: " + causeSimpleName + " (from " + throwableSimpleName + ")");
+                System.out.println("  Cause message: " + (cause != null ? cause.getMessage() : "null"));
                 if (cause != null) cause.printStackTrace();
 
                 // Fall through to Main.main() if Launch.main() fails with NoClassDefFoundError
-                if ("NoClassDefFoundError".equals(cause.getClass().getSimpleName())) {
+                // or ClassNotFoundException (which wraps it during class initialization)
+                if ("NoClassDefFoundError".equals(causeSimpleName)
+                        || "ClassNotFoundException".equals(causeSimpleName)) {
                     System.out.println("  Attempting fallback to net.minecraft.client.main.Main...");
+                    // Pre-load joptsimple classes needed by Main.main()
+                    System.out.println("  Pre-loading joptsimple classes...");
+                    try {
+                        cl.loadClass("joptsimple.OptionParser");
+                        System.out.println("  joptsimple.OptionParser loaded");
+                    } catch (Throwable jt) {
+                        System.out.println("  joptsimple pre-load warning: " + jt.getClass().getSimpleName());
+                    }
                     try {
                         Class<?> mainClass = cl.loadClass("net.minecraft.client.main.Main");
                         System.out.println("  Main class loaded successfully, invoking main()...");
@@ -116,6 +166,11 @@ public class ClientLaunchTest2 {
                         System.out.println("  Main.main() completed");
                     } catch (Throwable t2) {
                         System.out.println("  Main.main() fallback failed: " + t2.getClass().getSimpleName() + ": " + t2.getMessage());
+                        Throwable t2cause = t2.getCause();
+                        if (t2cause != null) {
+                            System.out.println("  Main.main() cause: " + t2cause.getClass().getSimpleName() + ": " + t2cause.getMessage());
+                            t2cause.printStackTrace();
+                        }
                     }
                 }
             }
