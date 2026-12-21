@@ -157,6 +157,17 @@ public class ClientLaunchTest2 {
                     } catch (Throwable jt) {
                         System.out.println("  joptsimple pre-load warning: " + jt.getClass().getSimpleName());
                     }
+                    // PRE-LOAD awx class using findClass to ensure it's registered under simple name
+                    System.out.println("  Pre-loading awx class via findClass()...");
+                    try {
+                        Class<?> axClass = cl.loadClass("net.badlion.a.awx");
+                        System.out.println("  awx class loaded: " + axClass.getName());
+                        // Also try loading by simple name
+                        Class<?> axSimple = cl.loadClass("awx");
+                        System.out.println("  awx simple name loaded: " + axSimple.getName());
+                    } catch (Throwable pt) {
+                        System.out.println("  awx pre-load warning: " + pt.getClass().getSimpleName() + ": " + pt.getMessage());
+                    }
                     try {
                         Class<?> mainClass = cl.loadClass("net.minecraft.client.main.Main");
                         System.out.println("  Main class loaded successfully, invoking main()...");

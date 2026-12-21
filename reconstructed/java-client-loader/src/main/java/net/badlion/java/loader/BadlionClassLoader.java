@@ -138,6 +138,14 @@ public class BadlionClassLoader extends ClassLoader implements AutoCloseable {
                 defineName = resolvedName;
             }
         }
+        // Also register under the simple name (last component after last dot)
+        // This allows classes like net.badlion.a.awX to be found as "awx"
+        int lastDot = name.lastIndexOf('.');
+        String simpleName = (lastDot >= 0) ? name.substring(lastDot + 1) : name;
+        if (!simpleName.equals(name) && !simpleName.equals(resolvedName)) {
+            classCache.put(simpleName, b);
+        }
+        classEntryNameCache.put(simpleName, entryName);
         // If already loaded under resolved name (e.g., from pre-loading), return it
         if (defineName != name) {
             Class<?> existing = findLoadedClass(defineName);
