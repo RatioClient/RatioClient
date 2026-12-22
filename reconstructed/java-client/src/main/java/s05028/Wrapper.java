@@ -97,7 +97,7 @@ public class Wrapper implements dh {
    private boolean edit;
    private bF editMod;
    public static String key;
-   private static String version = "v4.4.4-d239cc2-PRODUCTION4";
+   private static String version = "v4.5.12-PRODUCTION";
    private static int jsonVersion = 15;
    public boolean premium;
    private boolean connected;
