@@ -392,7 +392,7 @@ public class Wrapper implements dh {
             }
 
             LOGGER.info("Loading BLC END...............");
-            boolean var1 = this.Unlock(Launch.TOKEN);
+            boolean var1 = WingOfflineRuntime.unlock(this, Launch.TOKEN);
             if (!var1) {
                LOGGER.info("Unlock failed shutting down.");
                System.exit(-1);
