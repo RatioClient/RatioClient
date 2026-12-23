@@ -65,7 +65,7 @@ public class aqw extends aqh {
    }
 
    public aqx jq(String var1) {
-      Object var2 = this.bOA.get(this.aWh());
+      Map var2 = this.bOA.get(this.aWh());
       if (var2 == null) {
          var2 = new HashMap();
          this.bOA.put(this.aWh(), (Map<String, aqx>)var2);
@@ -76,7 +76,7 @@ public class aqw extends aqh {
 
    private aqx a(String var1, int var2, int var3, aqw var4) {
       this.bOC.add(var1);
-      Object var5 = this.bOA.get(this.aWh());
+      Map var5 = this.bOA.get(this.aWh());
       if (var5 == null) {
          var5 = new HashMap();
          this.bOA.put(this.aWh(), (Map<String, aqx>)var5);

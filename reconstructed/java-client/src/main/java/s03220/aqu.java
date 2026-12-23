@@ -154,7 +154,7 @@ public class aqu extends aqh {
    }
 
    private aqk V(String var1, String var2) {
-      Object var3 = this.bOw.get(this.aWh());
+      Map var3 = this.bOw.get(this.aWh());
       if (var3 == null) {
          var3 = new HashMap();
          this.bOw.put(this.aWh(), (Map<String, aqk>)var3);

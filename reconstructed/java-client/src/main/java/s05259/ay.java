@@ -224,7 +224,7 @@ public class ay extends ait {
          } else {
             UP var1 = db.minecraft.UP();
             Vector3d var2 = var1.WJ().normalize(bi.bBS()).mul(0.005);
-            Object var3 = asA.bbe();
+            List var3 = asA.bbe();
 
             for (double var4 = 0.0; var4 < 5.0; var4 += 0.005) {
                var3 = var3.add(var2, bi.bBS());

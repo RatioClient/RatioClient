@@ -7,6 +7,8 @@ import java.util.Map;
 import org.jetbrains.annotations.NotNull;
 
 class ZJ implements Vf {
+   package final net.badlion.a.ZG aSG;
+
    ZJ(ZG var1) {
       this.aSG = var1;
    }

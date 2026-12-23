@@ -45,7 +45,7 @@ public class aoS {
                   var14 = "item_id";
                }
 
-               Object var15 = (List)var10.get(var12.get(var13).getAsJsonObject().get(var14).getAsString());
+               List var15 = (List)var10.get(var12.get(var13).getAsJsonObject().get(var14).getAsString());
                if (var15 == null) {
                   var15 = new ArrayList();
                   if (var13 > 0) {

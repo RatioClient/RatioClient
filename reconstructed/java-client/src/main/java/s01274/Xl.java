@@ -347,7 +347,7 @@ public abstract class Xl implements Iterable<Xl.a> {
       } else {
          ArrayList var2 = new ArrayList();
          Xl var3 = this.r("\n", "");
-         Object var4 = var3.ajB();
+         List var4 = var3.ajB();
          String var5 = WY.getTextWithoutFormattingCodes(var3.ajq());
          Xl var6 = null;
          int var7 = 0;

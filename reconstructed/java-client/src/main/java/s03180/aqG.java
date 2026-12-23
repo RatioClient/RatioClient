@@ -1102,7 +1102,7 @@ public class aqG extends aqb {
                this.aXb();
             }
 
-            Object var2 = ais.bhq.aFe().storageGuiInventories.get(var1.WI() + " - " + this.blJ);
+            List var2 = ais.bhq.aFe().storageGuiInventories.get(var1.WI() + " - " + this.blJ);
             if (var2 == null) {
                var2 = new ArrayList();
 

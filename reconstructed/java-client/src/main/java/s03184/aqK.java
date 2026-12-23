@@ -148,7 +148,7 @@ public class aqK extends ait {
 
    private void aXi() {
       int var1 = 0;
-      Object var2 = new ArrayList();
+      List var2 = new ArrayList();
       UP var3 = db.minecraft.UP();
       if (var3 != null && var3.YV() != null) {
          var2 = var3.YV().agj();

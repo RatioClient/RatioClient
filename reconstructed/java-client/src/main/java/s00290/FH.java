@@ -78,7 +78,7 @@ public class FH extends zu<FH> {
       this.c(new String[]{"mod-option-parent", var10 + "-mod-option-parent"}).h(var1, 0.0F, var1, Float.MAX_VALUE);
       Kj var12 = var8.nk();
       var12.a(null, new Ki(var1), var8, Kj.a.WIDTH);
-      Object var13 = var6 == null ? ImmutableMap.of() : db.getInstance().getModProfileManager().aom().get(var6.getClass());
+      Map var13 = var6 == null ? ImmutableMap.of() : db.getInstance().getModProfileManager().aom().get(var6.getClass());
       this.agy = var13 != null && var13.containsKey(var7) && !db.getInstance().fu().a(var6, var7);
       this.agw = new Ah<Ah<Ah<?>>>(var2 + (this.agy ? acv.RED + "  NEW" : ""))
          .c(new String[]{"mod-option-text", var10 + "-mod-option-text"})

@@ -5,6 +5,8 @@ import mc.*;
 import java.io.File;
 
 class wX implements At.a {
+   package final net.badlion.a.wQ RF;
+
    wX(wQ var1) {
       this.RF = var1;
    }

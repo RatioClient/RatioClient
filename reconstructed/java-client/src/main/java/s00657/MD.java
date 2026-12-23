@@ -175,14 +175,14 @@ public class MD {
          } else {
             Mx.b var10 = var1.Oz();
             Class var11 = var10.axi;
-            Object var6 = this.ays.get(var11);
+            Map var6 = this.ays.get(var11);
             if (var6 == null) {
                var6 = new HashMap();
                this.ays.put(var11, (Map<String, List<MC>>)var6);
             }
 
             String var12 = var1.getTexture();
-            Object var8 = (List)var6.get(var12);
+            List var8 = (List)var6.get(var12);
             if (var8 == null) {
                var8 = new ArrayList();
                var6.put(var12, var8);

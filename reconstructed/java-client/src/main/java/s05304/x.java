@@ -163,7 +163,7 @@ public class x extends ait {
             var10 = new HashMap();
          }
 
-         Object var11 = (List)var10.get(var1);
+         List var11 = (List)var10.get(var1);
          if (var11 == null) {
             var11 = new ArrayList();
          }

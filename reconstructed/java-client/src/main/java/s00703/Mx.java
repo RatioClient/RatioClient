@@ -134,7 +134,7 @@ public final class Mx {
    public int a(ByteBuffer var1, Class<?> var2, String var3) {
       ((Buffer)var1).flip();
       net.badlion.clientcommon.manager.buffer.e var4 = this.awO.b(var1);
-      Object var5 = this.awP.get(var2);
+      Map var5 = this.awP.get(var2);
       if (var5 == null) {
          var5 = new HashMap();
          this.awP.put(var2, (Map<String, Mx.b>)var5);

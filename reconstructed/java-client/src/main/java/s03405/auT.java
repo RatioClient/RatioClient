@@ -5,6 +5,8 @@ import mc.*;
 import org.apache.commons.lang3.mutable.MutableBoolean;
 
 class auT implements net.badlion.clientcommon.util.cx<MutableBoolean> {
+   package final net.badlion.a.auG cie;
+
    auT(auG var1) {
       this.cie = var1;
    }

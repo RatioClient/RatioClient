@@ -416,12 +416,12 @@ public class ajI extends aiP {
          for (String var56 : var13.split(" ")) {
             var56 = WY.stripColorCodesIncludingInvalid(var56).toLowerCase(Locale.ROOT);
             if (var56.length() > 0) {
-               Object var63 = this.bpu.get(var56);
+               Map var63 = this.bpu.get(var56);
                if (var63 == null) {
                   this.bpu.put(var56, (Map<Integer, Set<String>>)(var63 = new HashMap()));
                }
 
-               Object var66 = (Set)var63.get(var37);
+               List var66 = (Set)var63.get(var37);
                if (var66 == null) {
                   var63.put(var37, var66 = new HashSet());
                }
