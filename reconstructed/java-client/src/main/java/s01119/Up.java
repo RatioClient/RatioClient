@@ -23,7 +23,7 @@ public abstract class Up {
    }
 
    public static Up dF(String var0) {
-      List var1 = db.minecraft.UO().l(var0, 170);
+      List<String> var1 = db.minecraft.UO().l(var0, 170);
       String[] var2 = var1.toArray(new String[0]);
       return new Ur(true, var2);
    }

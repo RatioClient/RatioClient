@@ -127,6 +127,10 @@ public class Qa {
          this.y = var2;
       }
 
+      a(int var1, int var2, Qb var3) {
+         this(var1, var2);
+      }
+
       @Override
       public int aL(int var1, int var2) {
          return this.x;

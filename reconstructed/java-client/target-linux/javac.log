@@ -26,9 +26,6 @@ public class bgg implements IVertexProducer {
           ^
   symbol:   class QuadBounds
   location: class bgg
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03012/amy.java:90: error: constructor b(boolean,amz) is already defined in class b
-      b( boolean v0,  net.badlion.a.amz v1) {
-      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05049/b.java:21: error: package me.friwi.jcefmaven does not exist
 import me.friwi.jcefmaven.CefAppBuilder;
                          ^
@@ -86,9 +83,6 @@ public class bhl extends bhd<alp> {
            ^
   symbol:   class TooltipManager
   location: class GuiOtherSettingsOF
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00128/CE.java:6: error: CA.a has private access in CA
-   CE(CA.a var1, CA var2, aCN var3, aCN var4) {
-        ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:15: error: package net.optifine.config does not exist
 import net.optifine.config.Matches;
                           ^
@@ -457,9 +451,6 @@ public class azj extends OdinEventCallback {
           ^
   symbol:   class OdinNative
   location: class azi
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03362/atd.java:6: error: asZ.a has private access in asZ
-   atd(asZ.a var1, asY var2, zJ var3, aeN var4) {
-          ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:37: error: cannot find symbol
 import net.optifine.DynamicLights;
                    ^
@@ -539,21 +530,6 @@ import net.optifine.util.TimedEvent;
                  ^
   symbol:   class GlVersion
   location: class Config
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02484/ad.java:34: error: type dd does not take parameters
-   public static void a(bot var0, Entry<bov, bgm.d> var1, dd<bov, boq> var2, CountDownLatch var3) {
-                                                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02484/ad.java:38: error: type dd does not take parameters
-   public static void b(bot var0, Entry<String, jy> var1, dd<bov, boq> var2, CountDownLatch var3) {
-                                                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03770/cN.java:50: error: type ff does not take parameters
-   private static class a extends SimpleChannelInboundHandler<ff<?>> {
-                                                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03770/cN.java:53: error: type ff does not take parameters
-      protected void b(ChannelHandlerContext var1, ff<?> var2) {
-                                                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03364/atf.java:8: error: asZ.a has private access in asZ
-   atf(asZ.a var1, zJ.b var2, asY var3) {
-          ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05607/Internals.java:9: warning: Unsafe is internal proprietary API and may be removed in a future release
 import sun.misc.Unsafe;
                ^
@@ -830,12 +806,6 @@ import net.optifine.util.LinkedList;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05024/zw.java:78: error: method does not override or implement a method from a supertype
    @Override
    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04937/yO.java:317: error: constructor a in class a cannot be applied to given types;
-            var4 = new yO.a(null);
-                   ^
-  required: no arguments
-  found:    <null>
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04980/zE.java:114: error: int cannot be dereferenced
       db.ja.a(4, Wf.a.POSITION);
                    ^
@@ -860,18 +830,6 @@ public class aND implements aNE<Float> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02551/aeN.java:8: error: aeN is not abstract and does not override abstract method compareTo(aeN) in Comparable
 public class aeN implements Comparable<aeN> {
        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05770/j.java:143: error: constructor b in class b cannot be applied to given types;
-         this.cCL.put(var1, new j.b(null));
-                            ^
-  required: no arguments
-  found:    <null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05770/j.java:340: error: constructor b in class b cannot be applied to given types;
-            this.cCL.put(var9.key, new j.b(null));
-                                   ^
-  required: no arguments
-  found:    <null>
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00702/Mw.java:41: error: incompatible types: Map<Class<?>,Map<String,List<MC>>> cannot be converted to Map<Object,Map>
       Map<Object, Map> var4 = var1.Pf();
                                      ^
@@ -887,9 +845,22 @@ class atu implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05393/bF.java:542: error: incompatible types: Object cannot be converted to cq
             for (net.badlion.clientcommon.util.cq var20 : (Collection)var8) {
                                                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01303/YO.java:55: error: wrong number of type arguments; required 1
-      ArrayList<String, Object> var3 = new ArrayList<>(this.aSc.entrySet());
-               ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01303/YO.java:56: error: no suitable method found for sort(ArrayList<Object>,YP)
+      Collections.sort(var3, new YP(this));
+                 ^
+    method Collections.<T#1>sort(List<T#1>) is not applicable
+      (cannot infer type-variable(s) T#1
+        (actual and formal argument lists differ in length))
+    method Collections.<T#2>sort(List<T#2>,Comparator<? super T#2>) is not applicable
+      (inference variable T#2 has incompatible bounds
+        equality constraints: Object
+        upper bounds: Entry<String,YQ>,Object)
+  where T#1,T#2 are type-variables:
+    T#1 extends Comparable<? super T#1> declared in method <T#1>sort(List<T#1>)
+    T#2 extends Object declared in method <T#2>sort(List<T#2>,Comparator<? super T#2>)
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01303/YO.java:58: error: incompatible types: Object cannot be converted to Entry
+      for (Entry var5 : var3) {
+                        ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01371/Ze.java:18: error: no suitable constructor found for Ze(String,V,V[],cx<V>,Zf)
       this(var1, (V)var2, (V[])var3, var4, new Zf());
       ^
@@ -944,12 +915,6 @@ public class ahs implements ahH {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05856/ama$1.java:4: error: ama$1 is not abstract and does not override abstract method apply(amo) in Function
 final class ama$1 implements Function<amo, String> {
       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02058/aMb.java:295: error: constructor a in class a cannot be applied to given types;
-      return new aMb.a(var0, var3, null);
-             ^
-  required: String,Map<String,String>
-  found:    String,HashMap,<null>
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01889/aJR.java:5: error: aJR is not abstract and does not override abstract method getType() in aKh
 public class aJR implements aKh<String, aJR.a> {
        ^
@@ -959,26 +924,11 @@ public class aJR implements aKh<String, aJR.a> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00089/BS.java:5: error: BS is not abstract and does not override abstract method accept(aCU) in adM
 final class BS extends Ch {
       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05336/aB.java:72: error: constructor a in class a cannot be applied to given types;
-      net.badlion.a.db.minecraft.Vl().a(new aB.a(null));
-                                        ^
-  required: no arguments
-  found:    <null>
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00836/PX.java:47: error: incompatible types: PY cannot be converted to T
             var2.accept(var4);
                         ^
   where T is a type-variable:
     T extends PY declared in method <T>a(Class<T>,ac<T>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00892/Qa.java:15: error: constructor a in class a cannot be applied to given types;
-      this(new Qa.a(var1, var2, null));
-           ^
-  required: int,int
-  found:    int,int,<null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01119/Up.java:27: error: incompatible types: Object[] cannot be converted to String[]
-      String[] var2 = var1.toArray(new String[0]);
-                                  ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04388/nw.java:7: error: nw is not abstract and does not override abstract method b(mR) in nt
 public class nw extends ns {
        ^
@@ -1003,12 +953,9 @@ public class nw extends ns {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04368/nc.java:600: error: incompatible types: Object cannot be converted to Entry
             for (Entry var22 : ((Map)var17.getValue()).entrySet()) {
                                                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04304/mR.java:26: error: incompatible types: Object[] cannot be converted to Yv[]
-      Yv[] var2 = var1.toArray(new Yv[0]);
-                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04997/zV.java:24: error: wrong number of type arguments; required 1
-         LinkedHashSet<Object, zu> var4 = new LinkedHashSet();
-                      ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04997/zV.java:84: error: incompatible types: LinkedHashSet<zu> cannot be converted to Collection<zu<?>>
+         this.m(var4);
+                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04997/zV.java:151: error: incompatible types: void cannot be converted to zV
       return this.n(Arrays.asList(var1));
                    ^
@@ -1087,6 +1034,6 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-259 errors
+244 errors
 5 warnings
-printing javac parameters to: /home/z/work/extract/WingClient/javac.20261223_102149.args
+printing javac parameters to: /home/z/work/extract/WingClient/javac.20261223_102855.args

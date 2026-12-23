@@ -130,7 +130,7 @@ public class asZ {
       }
    }
 
-   private class a extends mh {
+   class a extends mh {
       a() {
          super(asZ.this.bbZ());
       }

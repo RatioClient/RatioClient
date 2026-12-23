@@ -52,7 +52,7 @@ public class YO {
 
    public Map<String, Map<zu<?>, String>> r(Yq var1) {
       LinkedHashMap var2 = new LinkedHashMap();
-      ArrayList<String, Object> var3 = new ArrayList<>(this.aSc.entrySet());
+      ArrayList<Object> var3 = new ArrayList<>(this.aSc.entrySet());
       Collections.sort(var3, new YP(this));
 
       for (Entry var5 : var3) {

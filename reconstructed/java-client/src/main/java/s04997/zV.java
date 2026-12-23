@@ -21,7 +21,7 @@ public class zV extends zu<zV> {
          var1 = var1.toLowerCase(Locale.ROOT);
          ArrayList var2 = new ArrayList();
          HashSet var3 = new HashSet();
-         LinkedHashSet<Object, zu> var4 = new LinkedHashSet();
+         LinkedHashSet<zu> var4 = new LinkedHashSet<>();
 
          for (zV.a var6 : this.Xo) {
             if (var6.VI instanceof FZ) {

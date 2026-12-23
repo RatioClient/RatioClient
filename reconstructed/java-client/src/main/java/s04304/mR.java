@@ -14,7 +14,7 @@ public class mR extends yM {
    private Yv Gc = Yv.ALL;
 
    public mR() {
-      LinkedHashSet var1 = new LinkedHashSet();
+      LinkedHashSet<Yv> var1 = new LinkedHashSet<>();
       var1.add(Yv.ALL);
 
       for (Yq var4 : db.getInstance().getWrapper().getActiveModProfile().getAllMods()) {

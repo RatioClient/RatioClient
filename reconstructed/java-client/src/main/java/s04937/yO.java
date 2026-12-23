@@ -363,6 +363,10 @@ public class yO {
       private a() {
       }
 
+      a(yP var1) {
+         this();
+      }
+
       boolean a(Kd var1) {
          if (this.Uy.add(var1)) {
             if (!this.Uz.remove(var1)) {

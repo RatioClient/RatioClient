@@ -47,10 +47,10 @@ public class cN extends aKx {
    }
 
    @Sharable
-   private static class a extends SimpleChannelInboundHandler<ff<?>> {
+   private static class a extends SimpleChannelInboundHandler<ff> {
       private static final cN.a iy = new cN.a();
 
-      protected void b(ChannelHandlerContext var1, ff<?> var2) {
+      protected void b(ChannelHandlerContext var1, ff var2) {
          var1.fireChannelRead(var2);
          if (var2 instanceof gg) {
             gg var3 = (gg)var2;

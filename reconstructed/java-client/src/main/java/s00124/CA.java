@@ -81,7 +81,7 @@ class CA extends Ay<CA> {
       this.abg = var1;
    }
 
-   private class a extends Ae<CA.a> {
+   class a extends Ae<CA.a> {
       public a() {
          super(gP.vq);
          aCN var2 = new aCN(1.0F, 0.0F, 0.0F, 0.7F);

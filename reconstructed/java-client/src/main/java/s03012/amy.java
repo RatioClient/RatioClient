@@ -76,20 +76,16 @@ public class amy extends aiP {
       }
 
       @aBN
-      private static class b {
+      private class b {
          public String name = "";
          public boolean minister;
 
-         private b() {
+         private b(boolean var2) {
          }
 
-      b( boolean v0,  net.badlion.a.amz v1) {
-         this(v0);
-      }
-
-      b( boolean v0,  net.badlion.a.amz v1) {
-         this(v0);
-      }
+         b( boolean v0,  net.badlion.a.amz v1) {
+            this(v0);
+         }
       }
 
       @aBN

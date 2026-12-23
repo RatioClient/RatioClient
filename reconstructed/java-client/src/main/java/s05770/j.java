@@ -667,6 +667,10 @@ public abstract class j {
 
       private b() {
       }
+
+      b(k var1) {
+         this();
+      }
    }
 
    private static class c {

@@ -31,11 +31,11 @@ public class ad {
       db.jp.l(new ah(var0, var2, var1, var3));
    }
 
-   public static void a(bot var0, Entry<bov, bgm.d> var1, dd<bov, boq> var2, CountDownLatch var3) {
+   public static void a(bot var0, Entry<bov, bgm.d> var1, dd var2, CountDownLatch var3) {
       db.jp.l(new ai(var1, var0, var2, var3));
    }
 
-   public static void b(bot var0, Entry<String, jy> var1, dd<bov, boq> var2, CountDownLatch var3) {
+   public static void b(bot var0, Entry<String, jy> var1, dd var2, CountDownLatch var3) {
       db.jp.l(new aj(var1, var0, var2, var3));
    }
 

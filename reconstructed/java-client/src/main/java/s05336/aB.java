@@ -135,6 +135,10 @@ public class aB extends bF {
       private a() {
       }
 
+      a(aC var1) {
+         this();
+      }
+
       @Override
       public String getCommandName() {
          return "pet_emote";

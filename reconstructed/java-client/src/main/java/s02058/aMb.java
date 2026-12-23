@@ -393,6 +393,10 @@ public class aMb {
          this.properties = Collections.unmodifiableMap(var2);
       }
 
+      a(String var1, Map<String, String> var2, aMc var3) {
+         this(var1, var2);
+      }
+
       public static aMb.a mZ(String var0) {
          return new aMb.a(var0, new HashMap<>());
       }
