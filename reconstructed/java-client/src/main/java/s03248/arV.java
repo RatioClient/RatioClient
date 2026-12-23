@@ -410,7 +410,7 @@ public class arV extends ait {
    public void aZU() {
       if (this.bVu.containsKey(this.bVx)) {
          int var1 = this.bVF ? this.bKe.getX() : this.bKe.getZ();
-         ArrayList var2 = new ArrayList();
+         ArrayList<UX> var2 = new ArrayList();
          if (this.bVG) {
             for (int var3 = var1; var3 < var1 + 8; var3++) {
                this.c(var2, var3);
@@ -583,7 +583,7 @@ public class arV extends ait {
    }
 
    private void aZV() {
-      ArrayList var1 = new ArrayList();
+      ArrayList<String> var1 = new ArrayList();
       boolean var2 = db.getInstance().fD().isOpen();
       if (var2 || this.bVH != null) {
          if (var2) {

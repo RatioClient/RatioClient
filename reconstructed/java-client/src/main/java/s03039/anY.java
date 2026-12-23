@@ -53,7 +53,7 @@ public class anY extends aiP {
       if (var2 == null) {
          this.bCU.clear();
       } else {
-         ArrayList var3 = new ArrayList();
+         ArrayList<Xk> var3 = new ArrayList();
 
          for (Xk var5 : this.bCU) {
             if (!var2.k(var5).alW().akX()) {

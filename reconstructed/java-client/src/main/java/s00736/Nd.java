@@ -40,7 +40,7 @@ public class Nd {
    public void as(int var1, int var2) {
       if (this.width != var1 || this.height != var2) {
          db.jm.c(this);
-         ArrayList var3 = new ArrayList<>(this.attachments);
+         ArrayList<Nc> var3 = new ArrayList<>(this.attachments);
          this.Qd();
          this.id = db.jm.Qh();
          this.width = var1;

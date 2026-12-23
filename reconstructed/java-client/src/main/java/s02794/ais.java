@@ -3242,7 +3242,7 @@ public class ais extends Ys {
    }
 
    private void q(Map<Integer, Integer> var1) {
-      ArrayList var2 = new ArrayList();
+      ArrayList<String, Object> var2 = new ArrayList();
 
       for (Entry var4 : var1.entrySet()) {
          if (!var1.containsKey(var4.getValue())) {

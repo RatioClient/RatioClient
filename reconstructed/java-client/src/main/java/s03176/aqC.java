@@ -31,7 +31,7 @@ public class aqC extends yM {
          this.bOO.Bj().Bi();
          this.bOO.Bi();
          this.bOQ = 0;
-         ArrayList var2 = new ArrayList();
+         ArrayList<aqE> var2 = new ArrayList();
 
          for (alB var4 : var1.aKO()) {
             if (!var4.lb()) {

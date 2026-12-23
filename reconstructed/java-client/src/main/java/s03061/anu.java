@@ -66,7 +66,7 @@ public class anu extends Ys {
    }
 
    protected void KO() {
-      ArrayList var1 = new ArrayList();
+      ArrayList<Xk> var1 = new ArrayList();
 
       for (Xk var3 : this.bBn) {
          if (!this.z(var3)) {

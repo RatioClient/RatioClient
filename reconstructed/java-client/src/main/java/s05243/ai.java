@@ -53,7 +53,7 @@ public class ai {
                this.bKb = this.bKc;
                boolean var3 = false;
                ArrayList var4 = new ArrayList();
-               ArrayList var5 = new ArrayList();
+               ArrayList<UI> var5 = new ArrayList();
 
                for (UI var7 : var2.e(var1.lO() - 25.0, 67.0, var1.lQ() - 25.0, var1.lO() + 25.0, 68.0, var1.lQ() + 25.0)) {
                   if (var7.WV()) {

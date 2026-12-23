@@ -54,7 +54,7 @@ public class amf {
             a(var1.aMU(), (alH)var4.get(), var5.secretRoutesPathType, bxf, var2);
          }
 
-         ArrayList var16 = new ArrayList();
+         ArrayList<Pair> var16 = new ArrayList();
 
          for (Pair var22 : var1.aMV()) {
             if (var22.getA() == aml.PEARL) {

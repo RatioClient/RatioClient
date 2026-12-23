@@ -294,7 +294,7 @@ public class z extends aiP {
             }
 
             LinkedList var15 = new LinkedList();
-            HashSet var16 = new HashSet(var3.keySet());
+            HashSet<String> var16 = new HashSet(var3.keySet());
             var16.addAll(var4.keySet());
 
             for (String var21 : var16) {
@@ -663,7 +663,7 @@ public class z extends aiP {
                this.bng = false;
             } else {
                if (var2) {
-                  HashSet var9 = new HashSet();
+                  HashSet<amQ> var9 = new HashSet();
                   boolean var10 = var4;
                   this.a(
                      var4x -> {

@@ -347,8 +347,8 @@ public class aQU {
 
    private void b(aRn var1, aRp var2, aRh var3) {
       if (var2 != null && var1.cZU != null && var2.daf != null) {
-         ArrayList var4 = new ArrayList();
-         HashSet var5 = new HashSet();
+         ArrayList<aRu> var4 = new ArrayList();
+         HashSet<String> var5 = new HashSet();
          Set<String> var6 = var1.cZU.getKeys();
          List var7 = var1.cZU.ns("unlocked_slots");
          HashSet var8 = new HashSet();

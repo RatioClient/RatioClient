@@ -182,7 +182,7 @@ public class ann extends aiP {
          }
 
          if (var3.mythologicalRitualGiaShield.isTrue()) {
-            ArrayList var14 = new ArrayList();
+            ArrayList<UI> var14 = new ArrayList();
 
             for (Entry var19 : this.bAW.entrySet()) {
                if (XG.F(((Float)((Pair)var19.getValue()).getB()).floatValue(), 0.0, 0.1) && ((UI)var19.getKey()).Xs() > 100000.0F) {
@@ -311,7 +311,7 @@ public class ann extends aiP {
       }
 
       if (asw.isOnSkyblock() && asw.getCurrentLocation() != null && asw.getCurrentLocation().isInHub() && db.minecraft.kA() != null) {
-         ArrayList var2 = new ArrayList();
+         ArrayList<Xk> var2 = new ArrayList();
 
          for (Entry var4 : this.bAP.entrySet()) {
             if (((ann.b)var4.getValue()).aEk()) {
@@ -323,7 +323,7 @@ public class ann extends aiP {
             this.bAP.remove(var12);
          }
 
-         ArrayList var11 = new ArrayList();
+         ArrayList<UI> var11 = new ArrayList();
 
          for (UI var5 : this.bAW.keySet()) {
             boolean var6 = false;

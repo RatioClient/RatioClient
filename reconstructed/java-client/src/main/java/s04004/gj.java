@@ -259,7 +259,7 @@ public abstract class gj {
    }
 
    public void mb() {
-      ArrayList var1 = new ArrayList();
+      ArrayList<gn> var1 = new ArrayList();
       synchronized (this) {
          for (List var4 : this.rR.values()) {
             var1.addAll(var4);

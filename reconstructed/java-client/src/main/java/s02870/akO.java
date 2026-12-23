@@ -40,7 +40,7 @@ public class akO {
             }
 
             int var10 = akS.a(var4, var7);
-            ArrayList var11 = new ArrayList();
+            ArrayList<Vector2i> var11 = new ArrayList();
             Vector2i var12 = new Vector2i(var5, var6);
             var11.add(var12);
             var11.addAll(this.u(new XH(var7.x, var10, var7.y)));

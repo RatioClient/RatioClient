@@ -243,7 +243,7 @@ public class aro extends ait {
 
       private String aZf() {
          StringBuilder var1 = new StringBuilder();
-         ArrayList var2 = new ArrayList<>(this.bSR.cZe.keySet());
+         ArrayList<aRg> var2 = new ArrayList<>(this.bSR.cZe.keySet());
          EnumMap var3 = new EnumMap<>(aRg.class);
 
          for (aRg var5 : var2) {

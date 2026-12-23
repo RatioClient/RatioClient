@@ -175,7 +175,7 @@ public class F extends aiP {
                   return Collections.emptyList();
                } else {
                   ArrayList var7 = Lists.newArrayList(new Xk[]{var1});
-                  ArrayList var8 = Lists.newArrayList(new Xk[]{var1});
+                  ArrayList<Xk> var8 = Lists.newArrayList(new Xk[]{var1});
                   ArrayList var9 = Lists.newArrayList(new Xk[]{var1});
 
                   while (!var8.isEmpty()) {
@@ -291,7 +291,7 @@ public class F extends aiP {
                ArrayList var10 = new ArrayList();
                var8.add(var2);
                var7.add(var2);
-               ArrayList var11 = Lists.newArrayList(new Xk[]{var2});
+               ArrayList<Xk> var11 = Lists.newArrayList(new Xk[]{var2});
 
                while (var11 != null && !var11.isEmpty()) {
                   ArrayList var12 = new ArrayList();

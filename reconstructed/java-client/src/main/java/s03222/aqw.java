@@ -28,7 +28,7 @@ public class aqw extends aqh {
    public void end() {
       Map<Object, String> var1 = this.bOA.get(this.aWh());
       if (var1 != null) {
-         ArrayList var2 = new ArrayList();
+         ArrayList<String> var2 = new ArrayList();
 
          for (String var4 : var1.keySet()) {
             if (!this.bOC.contains(var4)) {

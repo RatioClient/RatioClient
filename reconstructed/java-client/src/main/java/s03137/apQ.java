@@ -246,7 +246,7 @@ public class apQ extends ait {
    }
 
    public static List<String> a(aiw.c var0) {
-      ArrayList var1 = new ArrayList();
+      ArrayList<String> var1 = new ArrayList();
       boolean var2 = var0.tiers != null && !var0.tiers.isEmpty();
       var1.add((var2 && !var0.unlocked ? WY.YELLOW : WY.GREEN) + var0.name);
       if (var2) {

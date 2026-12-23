@@ -52,7 +52,7 @@ public final class aDL {
          db.jp.l(() -> {
             try {
                var6.dirName = var3.bHI();
-               ArrayList var6x = new ArrayList();
+               ArrayList<aNZ> var6x = new ArrayList();
                var6x.add(var3);
                List var7 = var3.buq();
                if (var7 != null) {

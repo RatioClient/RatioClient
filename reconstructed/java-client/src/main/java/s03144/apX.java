@@ -127,7 +127,7 @@ public class apX extends ait {
    }
 
    public void aTj() {
-      ArrayList var1 = new ArrayList();
+      ArrayList<String> var1 = new ArrayList();
       var1.add(WY.GREEN + WY.BOLD.toString() + "Kuudra Splits:");
       if (db.getInstance().fD().isOpen()) {
          var1.add(WY.GRAY + "Supplies: " + WY.GREEN + "12:34:567");

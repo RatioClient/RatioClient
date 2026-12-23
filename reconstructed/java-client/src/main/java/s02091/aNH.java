@@ -69,7 +69,7 @@ public enum aNH {
    }
 
    public static aNH byDirName(String var0) {
-      ArrayList var1 = new ArrayList<>(Arrays.asList(values()));
+      ArrayList<aNH> var1 = new ArrayList<>(Arrays.asList(values()));
       Collections.sort(var1, new aNI());
 
       for (aNH var3 : var1) {

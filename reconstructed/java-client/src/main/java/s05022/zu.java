@@ -1107,7 +1107,7 @@ public abstract class zu<T extends zu<?>> extends gH<T> implements Kd {
                      100L
                   );
                LOGGER.catching(new RuntimeException("Menu Failed To Load"));
-               HashSet var4 = new HashSet();
+               HashSet<zu> var4 = new HashSet();
                var10.d(var4);
 
                for (zu var6 : var4) {

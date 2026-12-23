@@ -40,7 +40,7 @@ public class api {
             var36 -= 6;
             int var39 = var3 * 9;
             Wo var40 = db.minecraft.UT().afv();
-            ArrayList var7 = null;
+            ArrayList<String> var7 = null;
             if (!var2.arL()) {
                Xl var8 = var40.afA();
                if (var8 != null) {
@@ -58,7 +58,7 @@ public class api {
                }
             }
 
-            ArrayList var41 = null;
+            ArrayList<String> var41 = null;
             if (!var2.arM()) {
                Xl var42 = var40.afB();
                if (var42 != null) {

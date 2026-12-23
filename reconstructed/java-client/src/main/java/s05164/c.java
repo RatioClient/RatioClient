@@ -220,8 +220,8 @@ public class c extends aiP {
                if (var4 <= 250.0 && this.aOi() && var6 && Math.abs(var1.lo() - 0.01F) < 0.001F) {
                   double var7 = this.f(var1.ln(), -var1.lp());
                   double var9 = this.f(-var1.ln(), var1.lp());
-                  ArrayList var11 = new ArrayList();
-                  ArrayList var12 = new ArrayList();
+                  ArrayList<Integer> var11 = new ArrayList();
+                  ArrayList<Integer> var12 = new ArrayList();
 
                   for (UI var14 : this.byI.values()) {
                      if (!var14.isDead() && !var11.contains(var14.Wy()) && !var12.contains(var14.Wy())) {
@@ -246,7 +246,7 @@ public class c extends aiP {
                         net.badlion.clientcommon.mods.misc.skyblockaddons.manager.fishing.c.d var17;
                         net.badlion.clientcommon.mods.misc.skyblockaddons.manager.fishing.c.cR var18;
                         double var19;
-                        ArrayList var21;
+                        ArrayList<int> var21;
                         while (true) {
                            if (!var16.hasNext()) {
                               if (!var39) {

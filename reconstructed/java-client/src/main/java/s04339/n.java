@@ -32,7 +32,7 @@ public class n implements Ux {
       aug var4 = new aug(var2.minX, var2.minY, var2.minZ, var2.maxX, var2.maxY, var2.maxZ);
       cj var5 = new cj(var3.getX(), var3.getY(), var3.getZ());
       alz var6 = this.cf.o.p(var5);
-      ArrayList var7 = new ArrayList();
+      ArrayList<aug> var7 = new ArrayList();
       var6.c().a(this.cf.o, var5, var6, var4, var7, this.cf);
 
       for (aug var9 : var7) {

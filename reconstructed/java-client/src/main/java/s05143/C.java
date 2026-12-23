@@ -136,7 +136,7 @@ public class C extends aiP {
 
          try (BufferedReader var7 = net.badlion.clientcommon.util.x.j(var1)) {
             Map var6 = ((aoT)db.iR.fromJson(var7, aoT.class)).aHD();
-            ArrayList var9 = new ArrayList(Lists.partition(new ArrayList(var6.values()), var6.size() / Ly.arN));
+            ArrayList<Collection> var9 = new ArrayList(Lists.partition(new ArrayList(var6.values()), var6.size() / Ly.arN));
             CountDownLatch var10 = new CountDownLatch(var9.size());
 
             for (Collection var12 : var9) {

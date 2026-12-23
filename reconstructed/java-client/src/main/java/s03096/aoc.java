@@ -71,7 +71,7 @@ public class aoc extends aiP {
       if (!asw.isInTheRift()) {
          this.bDg.clear();
       } else {
-         ArrayList var2 = new ArrayList();
+         ArrayList<UI> var2 = new ArrayList();
 
          for (UI var4 : this.bDg.keySet()) {
             if (var4.isDead()) {

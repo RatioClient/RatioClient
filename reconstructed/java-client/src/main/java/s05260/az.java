@@ -164,7 +164,7 @@ public class az extends Ys {
    }
 
    private Xl a(Xl var1, Xl var2, WY var3) {
-      ArrayList var4 = new ArrayList<>(var2.ajr());
+      ArrayList<Xl> var4 = new ArrayList<>(var2.ajr());
       ListIterator var5 = var4.listIterator();
 
       while (var5.hasNext()) {

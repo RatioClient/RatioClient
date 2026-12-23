@@ -749,7 +749,7 @@ public class x extends ait {
                   ArrayList var5 = new ArrayList();
 
                   for (x.b var7 : this.bHg) {
-                     ArrayList var8 = new ArrayList();
+                     ArrayList<aHS> var8 = new ArrayList();
                      var8.addAll(this.bHq);
                      var8.addAll(this.bHr);
 
@@ -850,7 +850,7 @@ public class x extends ait {
       if (var3 == null) {
          return var2;
       } else {
-         ArrayList var4 = new ArrayList();
+         ArrayList<Vector2i> var4 = new ArrayList();
 
          for (net.badlion.a.ama var6 : var1.getComponents()) {
             var4.add(new Vector2i((int)var6.aMa(), (int)var6.aMb()));
@@ -1223,7 +1223,7 @@ public class x extends ait {
          double var14 = 1.0;
          if (var1 == x.c.SUPERBOOM && this.skyblockAddons.dungeonSecretDisplayHighlightWholeCrypt.isTrue()) {
             HashSet var16 = new HashSet();
-            ArrayList var17 = new ArrayList();
+            ArrayList<Xk> var17 = new ArrayList();
 
             try {
                this.a(var16, var17, var2);

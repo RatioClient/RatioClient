@@ -198,7 +198,7 @@ public class a extends ait {
       }
 
       if (!this.bQY.isEmpty()) {
-         ArrayList var8 = Lists.newArrayList((Object[])bQW.clone());
+         ArrayList<ast> var8 = Lists.newArrayList((Object[])bQW.clone());
          var8.removeAll(this.bQY);
 
          for (ast var11 : var8) {

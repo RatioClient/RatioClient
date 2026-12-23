@@ -45,7 +45,7 @@ public class EA<T extends EA<?>> extends Es<T> {
    }
 
    public void DJ() {
-      ArrayList var1 = new ArrayList();
+      ArrayList<aHj> var1 = new ArrayList();
       boolean var2 = db.minecraft.kA() != null;
       if (var2) {
          var1.addAll(Arrays.asList(aHj.MODS, aHj.SETTINGS, aHj.PROFILES, aHj.PREMIUM));

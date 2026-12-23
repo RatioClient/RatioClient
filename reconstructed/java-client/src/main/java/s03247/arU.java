@@ -94,7 +94,7 @@ public class arU extends Ys {
             }
 
             if (var5) {
-               HashSet var17 = new HashSet();
+               HashSet<Vector3i> var17 = new HashSet();
 
                for (Vector3i var20 : new ArrayList(var8)) {
                   this.a(var2, var17, var20);

@@ -38,7 +38,7 @@ public class ars extends Ys {
                this.aZi();
             }
 
-            ArrayList var2 = new ArrayList();
+            ArrayList<Integer> var2 = new ArrayList();
 
             for (Entry var4 : this.bSW.entrySet()) {
                if (((ars.a)var4.getValue()).a(this)) {

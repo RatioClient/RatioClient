@@ -1172,7 +1172,7 @@ public class akC extends aiP {
                            aIQ.a var12 = var8.data.currentArmor.size() < 3 ? null : var8.data.currentArmor.get(2);
                            aIQ.a var13 = var8.data.currentArmor.size() < 2 ? null : var8.data.currentArmor.get(1);
                            aIQ.a var14 = var8.data.currentArmor.isEmpty() ? null : var8.data.currentArmor.get(0);
-                           ArrayList var15 = new ArrayList();
+                           ArrayList<Xl> var15 = new ArrayList();
                            Xl var16 = net.badlion.clientcommon.util.ab.mp("------------------------------").a(WY.RED, 16);
                            var15.add(var16);
                            Xl var17 = WY.getComponentWithFormattingCodesFromParagraph(WY.AQUA + LC.b("Data For: {0}", var10 + var1));

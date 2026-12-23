@@ -32,7 +32,7 @@ public class ans extends anu {
       this.adj++;
       if (this.adj > 20) {
          this.adj = 0;
-         ArrayList var1 = new ArrayList();
+         ArrayList<Xk> var1 = new ArrayList();
 
          for (Entry var3 : this.bBm.entrySet()) {
             if ((Long)var3.getValue() < System.currentTimeMillis() - 2000L) {

@@ -127,7 +127,7 @@ public class V extends ait {
                this.iS("PHOENIX;4").fP(true);
             }
 
-            ArrayList var8 = new ArrayList();
+            ArrayList<Vg> var8 = new ArrayList();
             var8.addAll(var1.YF().getContents());
             var8.addAll(var1.YF().abk());
 

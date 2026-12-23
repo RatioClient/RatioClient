@@ -227,7 +227,7 @@ public class zw extends zu<net.badlion.a.zw> {
    }
 
    private void m(float var1, float var2, float var3, float var4) {
-      ArrayList var5 = new ArrayList();
+      ArrayList<Kf> var5 = new ArrayList();
       float var6 = 0.0F;
       float var7 = 0.0F;
       float var8 = 0.0F;
@@ -562,7 +562,7 @@ public class zw extends zu<net.badlion.a.zw> {
    }
 
    private void n(float var1, float var2, float var3, float var4) {
-      ArrayList var5 = new ArrayList();
+      ArrayList<Ke> var5 = new ArrayList();
       float var6 = 0.0F;
       float var7 = 0.0F;
       float var8 = 0.0F;

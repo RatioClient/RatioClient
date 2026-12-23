@@ -259,7 +259,7 @@ public class aqL extends ait {
    }
 
    public void aTj() {
-      ArrayList var1 = new ArrayList();
+      ArrayList<String> var1 = new ArrayList();
       if (db.getInstance().fD().isOpen()) {
          var1.add(WY.GREEN + WY.BOLD.toString() + "Example Floor");
 
