@@ -11,6 +11,7 @@ failure so the generator refuses to publish, instead of silently dropping it.
 import argparse
 import json
 import re
+import os
 import subprocess
 import sys
 import tempfile
