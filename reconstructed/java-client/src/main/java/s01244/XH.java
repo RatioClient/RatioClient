@@ -21,6 +21,11 @@ public class XH implements Xx {
    public Xx dQ(int var1) {
       return this.dY(var1);
    }
+
+   @Override
+   public Xx N(int var1, int var2, int var3) {
+      return this.Q(var1, var2, var3);
+   }
    private int x;
    private int y;
    private int z;

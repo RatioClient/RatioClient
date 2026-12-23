@@ -7,6 +7,21 @@ public class aND implements aNE<Float> {
    public void ab(Float var1) {
       this.h(var1);
    }
+
+   @Override
+   public void setTarget(Float var1) {
+      this.g(var1);
+   }
+
+   @Override
+   public Float get() {
+      return this.bHo();
+   }
+
+   @Override
+   public Float getTarget() {
+      return this.bHp();
+   }
    private float ale;
    private float afR;
    private float afQ;

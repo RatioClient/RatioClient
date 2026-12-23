@@ -15,7 +15,7 @@ import net.badlion.clientcommon.util.Pair;
 public class ahs implements ahH {
 
    @Override
-   public boolean aBl() {
+   public java.util.List<net.badlion.clientcommon.util.Pair<agT, agT>> aBl() {
       return this.aBk();
    }
    private final List<ahE> paths = new ArrayList<>();
