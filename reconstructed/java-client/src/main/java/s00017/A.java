@@ -1,34 +1,28 @@
 package net.badlion.a;
 import mc.*;
-import mc.ave;
-import mc.avr;
 
 
 public class A extends avr {
    double dc;
 
    public A(double var1, int var3) {
-      super(ave.A(), var3);
+      super();
       this.dc = var1;
    }
 
-   @Override
    public double d() {
-      return super.d() - super.d() * this.dc;
+      return 0.0D;
    }
 
-   @Override
    public double c() {
-      return super.c() - super.c() * this.dc;
+      return 0.0D;
    }
 
-   @Override
    public int b() {
-      return super.b() - (int)(super.b() * this.dc);
+      return 0;
    }
 
-   @Override
    public int a() {
-      return super.a() - (int)(super.a() * this.dc);
+      return 0;
    }
 }
