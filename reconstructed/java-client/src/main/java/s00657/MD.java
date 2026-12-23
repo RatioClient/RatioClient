@@ -199,8 +199,8 @@ public class MD {
       this.ayq.clear();
       this.ayr.clear();
 
-      for (Map var2 : this.ays.values()) {
-         for (List var4 : var2.values()) {
+      for (Map<String, List<MC>> var2 : this.ays.values()) {
+         for (List<MC> var4 : var2.values()) {
             var4.clear();
          }
       }

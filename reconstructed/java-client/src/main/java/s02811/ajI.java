@@ -213,8 +213,8 @@ public class ajI extends aiP {
    private void f(Set<String> var1) {
       this.bpm.keySet().removeAll(var1);
 
-      for (Map var3 : this.bpu.values()) {
-         for (Set var5 : var3.values()) {
+      for (Map<Integer, Set<String>> var3 : this.bpu.values()) {
+         for (Set<String> var5 : var3.values()) {
             var5.removeAll(var1);
          }
       }
@@ -257,8 +257,8 @@ public class ajI extends aiP {
          this.bpH = this.bpu.size();
          var1 = new HashSet();
 
-         for (Map var9 : this.bpu.values()) {
-            for (Set var5 : var9.values()) {
+         for (Map<Integer, Set<String>> var9 : this.bpu.values()) {
+            for (Set<String> var5 : var9.values()) {
                var1.addAll(var5);
             }
          }
