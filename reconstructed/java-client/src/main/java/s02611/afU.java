@@ -7,6 +7,8 @@ import java.util.Map;
 import org.apache.commons.codec.digest.DigestUtils;
 
 class afU implements Runnable {
+   final afR bcC;
+   byte[] bcD;
    afU(afR var1, byte[] var2, int var3) {
       this.bcC = var1;
       this.bcD = var2;

@@ -26,9 +26,6 @@ public class bgg implements IVertexProducer {
           ^
   symbol:   class QuadBounds
   location: class bgg
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06016/bec.java:14: error: package javax.annotation does not exist
-import javax.annotation.Nullable;
-                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03012/amy.java:90: error: constructor b(boolean,amz) is already defined in class b
       b( boolean v0,  net.badlion.a.amz v1) {
       ^
@@ -548,9 +545,6 @@ import net.optifine.util.TimedEvent;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02484/ad.java:38: error: type dd does not take parameters
    public static void b(bot var0, Entry<String, jy> var1, dd<bov, boq> var2, CountDownLatch var3) {
                                                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02140/aOD.java:7: error: package javax.annotation does not exist
-import javax.annotation.Nullable;
-                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03770/cN.java:50: error: type ff does not take parameters
    private static class a extends SimpleChannelInboundHandler<ff<?>> {
                                                                 ^
@@ -563,12 +557,6 @@ import javax.annotation.Nullable;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05607/Internals.java:9: warning: Unsafe is internal proprietary API and may be removed in a future release
 import sun.misc.Unsafe;
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02322/aX.java:9: error: package javax.annotation does not exist
-import javax.annotation.Nonnull;
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03764/cH.java:7: error: package javax.annotation does not exist
-import javax.annotation.Nullable;
-                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06270/aRy.java:12: error: package net.optifine.util does not exist
 import net.optifine.util.TextureUtils;
                         ^
@@ -581,9 +569,6 @@ import sun.misc.Unsafe;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06267/aRv.java:9: error: package net.optifine.shaders does not exist
 import net.optifine.shaders.Shaders;
                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02146/aOJ.java:7: error: package javax.annotation does not exist
-import javax.annotation.Nullable;
-                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06265/bms.java:4: error: package net.optifine.reflect does not exist
 import net.optifine.reflect.ReflectorClass;
                            ^
@@ -739,9 +724,6 @@ import net.optifine.util.StrUtils;
                                             ^
   symbol:   class CustomItemProperties
   location: class CustomItems
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02150/aON.java:7: error: package javax.annotation does not exist
-import javax.annotation.Nullable;
-                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06279/HttpPipelineSender.java:16: error: cannot find symbol
    private HttpPipelineConnection httpPipelineConnection = null;
            ^
@@ -762,12 +744,6 @@ import net.optifine.player.CapeImageBuffer;
                           ^
   symbol:   class CapeImageBuffer
   location: package net.optifine.player
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02250/aQH.java:7: error: package javax.annotation does not exist
-import javax.annotation.Nullable;
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02154/aOR.java:7: error: package javax.annotation does not exist
-import javax.annotation.Nullable;
-                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03509/awR.java:19: error: cannot inherit from final awQ
 extends awQ {
         ^
@@ -842,66 +818,6 @@ import net.optifine.util.LinkedList;
                                     ^
   symbol:   class VboRange
   location: class VboRegion
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06016/bec.java:392: error: cannot find symbol
-   @Nullable
-    ^
-  symbol:   class Nullable
-  location: class bec
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02140/aOD.java:14: error: cannot find symbol
-   public Vg n(@Nullable zx var1) {
-                ^
-  symbol:   class Nullable
-  location: class aOD
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02322/aX.java:25: error: cannot find symbol
-   public void a(@Nonnull bfd var1, @Nonnull pk var2, float var3, float var4, float var5, float var6, float var7, float var8) {
-                  ^
-  symbol:   class Nonnull
-  location: class aX
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02322/aX.java:25: error: cannot find symbol
-   public void a(@Nonnull bfd var1, @Nonnull pk var2, float var3, float var4, float var5, float var6, float var7, float var8) {
-                                     ^
-  symbol:   class Nonnull
-  location: class aX
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03764/cH.java:11: error: cannot find symbol
-   public Iterable<Comparable> c(@Nullable amo var1) {
-                                  ^
-  symbol:   class Nullable
-  location: class cH
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03764/cH.java:10: error: cannot find symbol
-   @Nullable
-    ^
-  symbol:   class Nullable
-  location: class cH
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02146/aOJ.java:11: error: cannot find symbol
-   public Xy e(@Nullable pf var1) {
-                ^
-  symbol:   class Nullable
-  location: class aOJ
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02146/aOJ.java:10: error: cannot find symbol
-   @Nullable
-    ^
-  symbol:   class Nullable
-  location: class aOJ
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02150/aON.java:14: error: cannot find symbol
-   public Ve d(@Nullable zw var1) {
-                ^
-  symbol:   class Nullable
-  location: class aON
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02250/aQH.java:11: error: cannot find symbol
-   public UI A(@Nullable pk var1) {
-                ^
-  symbol:   class Nullable
-  location: class aQH
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02250/aQH.java:10: error: cannot find symbol
-   @Nullable
-    ^
-  symbol:   class Nullable
-  location: class aQH
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02154/aOR.java:12: error: cannot find symbol
-   public Vg n(@Nullable zx var1) {
-                ^
-  symbol:   class Nullable
-  location: class aOR
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01592/aDm.java:98: error: incompatible types: Object cannot be converted to Map<String,b>
             this.emoteNameToAnimation = var2.stream().collect(Collectors.toMap(aNS::getDisplayName, var0 -> new aDL.b(var0.bHI() + ".md5anim")));
                                                              ^
@@ -968,24 +884,6 @@ public final class PM implements Comparable<PM> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03379/atu.java:7: error: atu is not abstract and does not override abstract method update(MutableBoolean) in cx
 class atu implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03379/atu.java:9: error: cannot find symbol
-      this.bZf = var1;
-          ^
-  symbol: variable bZf
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03379/atu.java:13: error: cannot find symbol
-      if (var1.booleanValue() && !atn.a(this.bZf).bcu()) {
-                                            ^
-  symbol: variable bZf
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03379/atu.java:13: error: non-static method a(gr) cannot be referenced from a static context
-      if (var1.booleanValue() && !atn.a(this.bZf).bcu()) {
-                                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03379/atu.java:14: error: cannot find symbol
-         atn.a(this.bZf).gh(true);
-                   ^
-  symbol: variable bZf
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03379/atu.java:14: error: non-static method a(gr) cannot be referenced from a static context
-         atn.a(this.bZf).gh(true);
-            ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05393/bF.java:542: error: incompatible types: Object cannot be converted to cq
             for (net.badlion.clientcommon.util.cq var20 : (Collection)var8) {
                                                           ^
@@ -1006,47 +904,19 @@ class atu implements net.badlion.clientcommon.util.cx<MutableBoolean> {
                                            ^
   where V is a type-variable:
     V extends Object declared in class Ze
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02611/afU.java:11: error: cannot find symbol
-      this.bcC = var1;
-          ^
-  symbol: variable bcC
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02611/afU.java:12: error: cannot find symbol
-      this.bcD = var2;
-          ^
-  symbol: variable bcD
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02611/afU.java:13: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02611/afU.java:15: error: cannot find symbol
       this.bcE = var3;
           ^
   symbol: variable bcE
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02611/afU.java:18: error: cannot find symbol
-      String var1 = DigestUtils.shaHex(this.bcD);
-                                           ^
-  symbol: variable bcD
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02611/afU.java:19: error: cannot find symbol
-      Object var2 = this.bcC.bcq;
-                        ^
-  symbol: variable bcC
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02611/afU.java:24: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02611/afU.java:26: error: cannot find symbol
       if (!var2.containsValue(var1)) {
                ^
   symbol:   method containsValue(String)
   location: variable var2 of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02611/afU.java:25: error: cannot find symbol
-         this.bcC.bcp.aAD().c(var1, this.bcD);
-                                        ^
-  symbol: variable bcD
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02611/afU.java:25: error: cannot find symbol
-         this.bcC.bcp.aAD().c(var1, this.bcD);
-             ^
-  symbol: variable bcC
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02611/afU.java:28: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02611/afU.java:30: error: cannot find symbol
       var2.put(this.bcE, var1);
                    ^
   symbol: variable bcE
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02611/afU.java:29: error: cannot find symbol
-      this.bcC.bcp.aAD().k((Map<Integer, String>)var2);
-          ^
-  symbol: variable bcC
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02608/afR.java:142: error: reference to a is ambiguous
          this.Nh.a(null);
                 ^
@@ -1112,18 +982,6 @@ public class aJR implements aKh<String, aJR.a> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00089/BS.java:5: error: BS is not abstract and does not override abstract method accept(aCU) in adM
 final class BS extends Ch {
       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00089/BS.java:7: error: cannot find symbol
-      this.BS = var1;
-          ^
-  symbol: variable BS
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00089/BS.java:11: error: cannot find symbol
-      db.getInstance().fI().a(new kh(this.BS), true);
-                                         ^
-  symbol: variable BS
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05339/aE.java:10: error: cannot find symbol
-      this.cby = var1;
-          ^
-  symbol: variable cby
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05336/aB.java:72: error: constructor a in class a cannot be applied to given types;
       net.badlion.a.db.minecraft.Vl().a(new aB.a(null));
                                         ^
@@ -1144,41 +1002,6 @@ final class BS extends Ch {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01119/Up.java:27: error: incompatible types: Object[] cannot be converted to String[]
       String[] var2 = var1.toArray(new String[0]);
                                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05020/zs.java:9: error: cannot find symbol
-         VS[net.badlion.clientcommon.mods.render.dq.TOP.ordinal()] = 1;
-         ^
-  symbol:   variable VS
-  location: class zs
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05020/zs.java:14: error: cannot find symbol
-         VS[net.badlion.clientcommon.mods.render.dq.MIDDLE.ordinal()] = 2;
-         ^
-  symbol:   variable VS
-  location: class zs
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05020/zs.java:19: error: cannot find symbol
-         VS[net.badlion.clientcommon.mods.render.dq.BOTTOM.ordinal()] = 3;
-         ^
-  symbol:   variable VS
-  location: class zs
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05020/zs.java:23: error: cannot find symbol
-      VR = new int[net.badlion.clientcommon.mods.render.aY.values().length];
-      ^
-  symbol:   variable VR
-  location: class zs
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05020/zs.java:26: error: cannot find symbol
-         VR[net.badlion.clientcommon.mods.render.aY.LEFT.ordinal()] = 1;
-         ^
-  symbol:   variable VR
-  location: class zs
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05020/zs.java:31: error: cannot find symbol
-         VR[net.badlion.clientcommon.mods.render.aY.CENTER.ordinal()] = 2;
-         ^
-  symbol:   variable VR
-  location: class zs
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05020/zs.java:36: error: cannot find symbol
-         VR[net.badlion.clientcommon.mods.render.aY.RIGHT.ordinal()] = 3;
-         ^
-  symbol:   variable VR
-  location: class zs
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04388/nw.java:7: error: nw is not abstract and does not override abstract method b(mR) in nt
 public class nw extends ns {
        ^
@@ -1230,10 +1053,6 @@ public class nw extends ns {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06234/vo$1.java:4: error: vo$1 is not abstract and does not override abstract method apply(vp) in Predicate
 class vo$1 implements Predicate<vp> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06234/vo$1.java:6: error: cannot find symbol
-      this.this$0 = var1;
-          ^
-  symbol: variable this$0
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:114: error: incompatible types: ao<net.badlion.a.eu> cannot be converted to ao<mc.eu>
    public final ao<eu> rewriteCache = cK.eP();
                                            ^
@@ -1303,6 +1122,6 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-313 errors
+270 errors
 5 warnings
-printing javac parameters to: /home/z/work/extract/WingClient/javac.20261223_100926.args
+printing javac parameters to: /home/z/work/extract/WingClient/javac.20261223_101616.args

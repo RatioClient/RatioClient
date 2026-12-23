@@ -4,6 +4,9 @@ import mc.*;
 
 // $VF: synthetic class
 class zs {
+   static final int[] VS = new int[net.badlion.clientcommon.mods.render.dq.values().length];
+   static final int[] VR;
+
    static {
       try {
          VS[net.badlion.clientcommon.mods.render.dq.TOP.ordinal()] = 1;
