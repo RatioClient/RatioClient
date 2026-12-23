@@ -21,8 +21,8 @@ Bytecode comparison (javap against decrypted BLClient-1.8.9.decrypted.zip) prove
 
 | Metric | Windows session (wrong cp) | This session (correct cp) |
 |---|---|---|
-| Clean sources | 3,267 | see build-report-linux.json (last full run) |
-| Failing sources | 3,014 | 243 -> shrinking |
+| Clean sources | 3,267 | 6,059 |
+| Failing sources | 3,014 | 223 |
 | Missing-package failures | ~2,300+ | 16 (odin private jar, jcefmaven natives-only, optifine subpkgs) |
 
 The 6039/243 split was achieved BEFORE the visibility fix batch; final numbers in
@@ -50,3 +50,30 @@ Its 103 errors came from `gameSettings.of*` fields: staged avh (s05894) was the 
 - javap-level structural comparison for A, AA, AB, AC, ave (ctors, method signatures, access flags, bridge bodies).
 - Recompiled fixed sources and diffed emitted bytecode against original (bridge pattern test).
 - Full javac run over all 6,282 sources with the corrected classpath; per-file report in target-linux/build-report-linux.json.
+
+
+## FINAL BUILD (after visibility fixes): 6,059 clean / 223 failing / 6,282 total
+
+Verified CLEAN in the full build: A.java (s00017), AA.java (s00018), AB.java (s00019),
+AC.java (s00020), ave.java (s03469), TM/Tt (Tr.a visibility), SZ/Ly/aAj/aBy/aLV/aas/abq/atn/o/rQ families.
+
+Still failing (223 files):
+- 16 files: genuinely missing external packages — net.badlion.odin (private odinwrapper-0.1.2, unpublished),
+  me.friwi.jcefmaven natives (api jar present), net.optifine.{config,util,reflect,shaders,model}
+  (OptiFine 1.8.9 HD U M5 jar is installer-only distribution, not on Maven; Config.java s06266 and
+  ConnectedTextures.java s06273 fail only on these), net.minecraftforge pipeline (forge-only, 1 file).
+- ~80 files: raw-generics decompiler artifacts ("Object cannot be converted to X") — fix by restoring
+  generic types at call sites per bytecode signatures.
+- ~31 files: ambiguous obfuscated-name references — resolve per bytecode getstatic/getfield targets.
+- ~19 files: constructor arity mismatches — bytecode gives exact descriptors.
+- 4 files: "cannot inherit from final" CFR artifacts.
+- remainder: assorted per-file artifacts; full mapping in reconstructed/java-client/target-linux/javac.log
+  and parsed summary in build-report-linux.json (failed_files map).
+
+## How to continue (next session)
+
+1. Workspace lives at /home/z/work/extract/WingClient (extracted from the v1 release zip, branch `integration`).
+2. Rebuild: python3 /home/z/my-project/scripts/build_full.py (javac 21 toolchain at /home/z/work/jdk-debs,
+   libs at /home/z/work/libs, dat-relocated jar committed at analysis/work/mc-relocated-dat/).
+3. The parsed failure map: reconstructed/java-client/target-linux/build-report-linux.json -> failed_files.
+4. Fix order by value: raw-generics (80) -> ambiguous (31) -> ctor (19) -> final (4) -> optifine/odin stubs (16).
