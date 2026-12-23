@@ -3,6 +3,10 @@ import mc.*;
 
 
 final class BS extends Ch {
+   @Override
+   public void accept(aCU var1) {
+      this.d(var1);
+   }
    final aCU BS;
    BS(aCU var1) {
       this.BS = var1;

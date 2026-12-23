@@ -3,6 +3,11 @@ import mc.*;
 
 
 public class aJR implements aKh<String, aJR.a> {
+
+   @Override
+   public String getType() {
+      return this.bDG();
+   }
    private static aKj<String> cKd = aKj.o("*", "/", "%").p("+", "-").p(">", "<", ">=", "<=").p("==", "!=").p("&&").p("||");
    private final String value;
    private final aJR.a cKe;

@@ -803,16 +803,13 @@ import net.optifine.util.LinkedList;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04935/yM.java:228: error: incompatible types: Object cannot be converted to String
                   for (String var11 : var9.oG()) {
                                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05024/zw.java:78: error: method does not override or implement a method from a supertype
-   @Override
-   ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04980/zE.java:114: error: int cannot be dereferenced
       db.ja.a(4, Wf.a.POSITION);
                    ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04980/zE.java:120: error: int cannot be dereferenced
       db.ja.a(4, Wf.a.POSITION);
                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01244/XH.java:8: error: XH is not abstract and does not override abstract method dQ(int) in Xx
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01244/XH.java:8: error: XH is not abstract and does not override abstract method N(int,int,int) in Xx
 public class XH implements Xx {
        ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04004/gj.java:95: error: incompatible types: Object cannot be converted to gn
@@ -821,14 +818,8 @@ public class XH implements Xx {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04004/gj.java:136: error: incompatible types: Object cannot be converted to gn
                for (gn var7 : var5) {
                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02087/aND.java:5: error: aND is not abstract and does not override abstract method ab(Float) in aNE
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02087/aND.java:5: error: aND is not abstract and does not override abstract method setTarget(Float) in aNE
 public class aND implements aNE<Float> {
-       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03294/asO.java:47: error: a is not abstract and does not override abstract method compareTo(a) in Comparable
-   public static class a implements Comparable<asO.a> {
-                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02551/aeN.java:8: error: aeN is not abstract and does not override abstract method compareTo(aeN) in Comparable
-public class aeN implements Comparable<aeN> {
        ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00702/Mw.java:41: error: incompatible types: Map<Class<?>,Map<String,List<MC>>> cannot be converted to Map<Object,Map>
       Map<Object, Map> var4 = var1.Pf();
@@ -836,12 +827,6 @@ public class aeN implements Comparable<aeN> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00702/Mw.java:44: error: incompatible types: Object cannot be converted to List
          for (List var8 : var6.values()) {
                                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00825/PM.java:5: error: PM is not abstract and does not override abstract method compareTo(PM) in Comparable
-public final class PM implements Comparable<PM> {
-             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03379/atu.java:7: error: atu is not abstract and does not override abstract method update(MutableBoolean) in cx
-class atu implements net.badlion.clientcommon.util.cx<MutableBoolean> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05393/bF.java:542: error: incompatible types: Object cannot be converted to cq
             for (net.badlion.clientcommon.util.cq var20 : (Collection)var8) {
                                                           ^
@@ -907,29 +892,49 @@ class atu implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02741/ahs.java:15: error: ahs is not abstract and does not override abstract method aBl() in ahH
 public class ahs implements ahH {
        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02741/ahs.java:60: error: incompatible types: Object cannot be converted to T
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02741/ahs.java:18: error: aBl() in ahs cannot implement aBl() in ahH
+   public boolean aBl() {
+                  ^
+  return type boolean is not compatible with Collection<Pair<agT,agT>>
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02741/ahs.java:17: error: method does not override or implement a method from a supertype
+   @Override
+   ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02741/ahs.java:19: error: incompatible types: List<Pair<agT,agT>> cannot be converted to boolean
+      return this.aBk();
+                     ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02741/ahs.java:65: error: incompatible types: Object cannot be converted to T
          var4.b(var5.get(), var3);
                         ^
   where T is a type-variable:
     T extends Object declared in method <T>a(long,Object,ahL<T>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05856/ama$1.java:4: error: ama$1 is not abstract and does not override abstract method apply(amo) in Function
-final class ama$1 implements Function<amo, String> {
-      ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02646/agC.java:8: error: aBl() in ahs cannot implement aBl() in ahH
+public class agC extends ahs {
+       ^
+  return type boolean is not compatible with Collection<Pair<agT,agT>>
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01889/aJR.java:5: error: aJR is not abstract and does not override abstract method getType() in aKh
 public class aJR implements aKh<String, aJR.a> {
        ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01889/aJR.java:8: error: getType() in aJR cannot implement getType() in aKh
+   public String getType() {
+                 ^
+  return type String is not compatible with a
+  where T is a type-variable:
+    T extends Object declared in interface aKh
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01889/aJR.java:7: error: method does not override or implement a method from a supertype
+   @Override
+   ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01889/aJR.java:9: error: incompatible types: a cannot be converted to String
+      return this.bDG();
+                     ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01951/aKa.java:84: error: incompatible types: Object cannot be converted to int
          for (int var8 : var15) {
                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00089/BS.java:5: error: BS is not abstract and does not override abstract method accept(aCU) in adM
-final class BS extends Ch {
-      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00836/PX.java:47: error: incompatible types: PY cannot be converted to T
             var2.accept(var4);
                         ^
   where T is a type-variable:
     T extends PY declared in method <T>a(Class<T>,ac<T>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04388/nw.java:7: error: nw is not abstract and does not override abstract method b(mR) in nt
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04388/nw.java:7: error: nw is not abstract and does not override abstract method b(nc) in nt
 public class nw extends ns {
        ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04368/nc.java:454: error: incompatible types: LinkedList<bo> cannot be converted to LinkedList<Yu>
@@ -965,6 +970,9 @@ public class nw extends ns {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06234/vo$1.java:4: error: vo$1 is not abstract and does not override abstract method apply(vp) in Predicate
 class vo$1 implements Predicate<vp> {
 ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06234/vo$1.java:5: error: method does not override or implement a method from a supertype
+   @Override
+   ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:114: error: incompatible types: ao<net.badlion.a.eu> cannot be converted to ao<mc.eu>
    public final ao<eu> rewriteCache = cK.eP();
                                            ^
@@ -1034,6 +1042,6 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-244 errors
+245 errors
 5 warnings
-printing javac parameters to: /home/z/work/extract/WingClient/javac.20261223_102855.args
+printing javac parameters to: /home/z/work/extract/WingClient/javac.20261223_103630.args

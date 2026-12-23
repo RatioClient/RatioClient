@@ -10,7 +10,8 @@ class atu implements net.badlion.clientcommon.util.cx<MutableBoolean> {
       this.bZf = var1;
    }
 
-   public void g(MutableBoolean var1) {
+   @Override
+   public void update(MutableBoolean var1) {
       if (var1.booleanValue() && !atn.a(this.bZf).bcu()) {
          atn.a(this.bZf).gh(true);
          qk var2 = new qk(

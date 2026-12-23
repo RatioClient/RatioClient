@@ -6,6 +6,21 @@ import org.joml.Vector3d;
 import org.joml.Vector3i;
 
 public class XH implements Xx {
+
+   @Override
+   public Xx dO(int var1) {
+      return this.dW(var1);
+   }
+
+   @Override
+   public Xx dP(int var1) {
+      return this.dX(var1);
+   }
+
+   @Override
+   public Xx dQ(int var1) {
+      return this.dY(var1);
+   }
    private int x;
    private int y;
    private int z;

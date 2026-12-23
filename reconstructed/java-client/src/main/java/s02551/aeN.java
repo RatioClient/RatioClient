@@ -6,6 +6,11 @@ import java.util.List;
 import java.util.Objects;
 
 public class aeN implements Comparable<aeN> {
+
+   @Override
+   public int compareTo(aeN var1) {
+      return this.e(var1);
+   }
    private Vg itemStack;
    private aeL baB;
    private List<aeN> baC;

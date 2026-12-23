@@ -45,6 +45,10 @@ public class asO {
    }
 
    public static class a implements Comparable<asO.a> {
+   @Override
+   public int compareTo(asO.a var1) {
+      return this.a(var1);
+   }
       private final Vb bXO;
       private final int level;
 

@@ -3,6 +3,11 @@ import mc.*;
 
 
 public final class PM implements Comparable<PM> {
+
+   @Override
+   public int compareTo(PM var1) {
+      return this.b(var1);
+   }
    private final int x;
    private final int y;
    private final int width;

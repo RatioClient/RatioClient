@@ -13,6 +13,11 @@ import java.util.Set;
 import net.badlion.clientcommon.util.Pair;
 
 public class ahs implements ahH {
+
+   @Override
+   public boolean aBl() {
+      return this.aBk();
+   }
    private final List<ahE> paths = new ArrayList<>();
    private Map<String, ahL> properties = new HashMap<>();
    private Deque<ahg> bfw = new ArrayDeque<>();

@@ -3,6 +3,10 @@ import mc.*;
 
 
 public class aND implements aNE<Float> {
+   @Override
+   public void ab(Float var1) {
+      this.h(var1);
+   }
    private float ale;
    private float afR;
    private float afQ;

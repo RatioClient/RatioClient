@@ -5,6 +5,10 @@ import mc.*;
 import java.util.Collection;
 
 public class nw extends ns {
+   @Override
+   public net.badlion.a.Fm b(mR var1) {
+      this.d(var1);
+   }
    private final Yq GR;
    private final net.badlion.clientcommon.util.bo GS;
    private final boolean GT;
