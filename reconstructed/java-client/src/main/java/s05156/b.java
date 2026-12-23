@@ -36,12 +36,12 @@ public class b extends aiP {
    private final ajZ.a bjy = new ajZ.a()
       .aHW()
       .a(ake.EQUALS, "A Vanquisher is spawning nearby!")
-      .a((var1, var2) -> this.b(net.badlion.clientcommon.mods.misc.skyblockaddons.manager.b.bR.VANQUISHER));
+      .a((java.util.function.BiConsumer<net.badlion.a.aka, java.util.regex.Matcher>)(var1, var2) -> this.b(net.badlion.clientcommon.mods.misc.skyblockaddons.manager.b.bR.VANQUISHER));
    @aiG
    private final ajZ.a bjz = new ajZ.a()
       .aHW()
       .a(ake.EQUALS, "RARE DROP! Nether Star")
-      .a((var1, var2) -> this.d(net.badlion.clientcommon.mods.misc.skyblockaddons.manager.b.bR.VANQUISHER));
+      .a((java.util.function.BiConsumer<net.badlion.a.aka, java.util.regex.Matcher>)(var1, var2) -> this.d(net.badlion.clientcommon.mods.misc.skyblockaddons.manager.b.bR.VANQUISHER));
 
    @aiG
    private void a(fY var1) {

@@ -37,7 +37,7 @@ public class art extends aiP {
       this.aQZ();
    });
    @aiG
-   private final transient ajZ.a bTk = new ajZ.a().aHW().hq("                               Fruit Digging").a((var1, var2) -> this.e(null));
+   private final transient ajZ.a bTk = new ajZ.a().aHW().hq("                               Fruit Digging").a((java.util.function.BiConsumer<net.badlion.a.aka, java.util.regex.Matcher>)(var1, var2) -> this.e((fX)null));
    @aiG
    private final transient ajZ.a bTl = new ajZ.a().aHW().b(Pattern.compile("MINES! There are (?<bombCount>\\d+) bombs hidden nearby.")).a((var1, var2) -> {
       if (this.bTe != null) {

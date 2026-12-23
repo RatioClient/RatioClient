@@ -124,7 +124,7 @@ public class akC extends aiP {
          }
       });
    @aiG
-   private final ajZ.a bti = new ajZ.a().aHW().a(ake.EQUALS, "That chest is locked!").a((var0, var1) -> amc.aMr());
+   private final ajZ.a bti = new ajZ.a().aHW().a(ake.EQUALS, "That chest is locked!").a((java.util.function.BiConsumer<net.badlion.a.aka, java.util.regex.Matcher>)(var0, var1) -> amc.aMr());
 
    @aiG
    private void f(eO var1) {

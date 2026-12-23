@@ -35,9 +35,9 @@ public class ako extends aiP {
       }
    });
    @aiG
-   private ajZ.a brm = new ajZ.a().aHZ().a(ake.EQUALS, "CHALLENGE COMPLETED").a((var1, var2) -> this.aIq());
+   private ajZ.a brm = new ajZ.a().aHZ().a(ake.EQUALS, "CHALLENGE COMPLETED").a((java.util.function.BiConsumer<net.badlion.a.aka, java.util.regex.Matcher>)(var1, var2) -> this.aIq());
    @aiG
-   private ajZ.a brn = new ajZ.a().aHZ().a(ake.EQUALS, "CHALLENGE FAILED").a((var1, var2) -> this.aIq());
+   private ajZ.a brn = new ajZ.a().aHZ().a(ake.EQUALS, "CHALLENGE FAILED").a((java.util.function.BiConsumer<net.badlion.a.aka, java.util.regex.Matcher>)(var1, var2) -> this.aIq());
 
    public ako() {
       this.brj.add(new akr());

@@ -61,7 +61,7 @@ public class w extends aiP {
             String var5 = var3.group("item");
             if (var5.equals(var4.getProduct()) && var3.group("amount").equals(String.valueOf(var4.aVk()))) {
                aiP.getSkyblockAddons().aCz().aVi().add(var4);
-               ais.bhE.a(null);
+               ais.bhE.a((apL.a)null);
             }
          }
       });

@@ -51,7 +51,7 @@ public class x extends aiP {
       aiP.getSkyblockAddons().aCP().c(var3);
    });
    @aiG
-   private final ajZ.a bmM = new ajZ.a().aHW().a(ake.STARTS_WITH, "HEART OF THE MOUNTAIN TIER ").a((var0, var1) -> aoE.aRT().aRR().fE(false));
+   private final ajZ.a bmM = new ajZ.a().aHW().a(ake.STARTS_WITH, "HEART OF THE MOUNTAIN TIER ").a((java.util.function.BiConsumer<net.badlion.a.aka, java.util.regex.Matcher>)(var0, var1) -> aoE.aRT().aRR().fE(false));
    @aiG
    private final ajZ.a bmN = new ajZ.a()
       .aHW()
@@ -122,7 +122,7 @@ public class x extends aiP {
    private final ajZ.a bmP = new ajZ.a()
       .aHW()
       .b(Pattern.compile("\\[NPC] Wizard: Oh my lovely crystal ball, mi so happy"))
-      .a((var0, var1) -> aiP.getSkyblockAddons().aCL().aTu());
+      .a((java.util.function.BiConsumer<net.badlion.a.aka, java.util.regex.Matcher>)(var0, var1) -> aiP.getSkyblockAddons().aCL().aTu());
    @aiG
    private final ajZ.a bmQ = new ajZ.a().aHV().b(Pattern.compile("^(?:§r)?§eYou added a minute of rain!")).a((var0, var1) -> {
       net.badlion.clientcommon.mods.misc.skyblockaddons.mods.f var2 = aiP.getSkyblockAddons().aCH();

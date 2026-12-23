@@ -12,7 +12,7 @@ public class arn extends aiP {
    private final transient ajZ.a bMQ = new ajZ.a()
       .aHW()
       .hq("> Your bottle of thunder has fully charged!")
-      .a((var0, var1) -> ais.bha.a(net.badlion.clientcommon.mods.misc.skyblockaddons.manager.u.a.THUNDER_BOTTLE_FULL, System.currentTimeMillis()));
+      .a((java.util.function.BiConsumer<net.badlion.a.aka, java.util.regex.Matcher>)(var0, var1) -> ais.bha.a(net.badlion.clientcommon.mods.misc.skyblockaddons.manager.u.a.THUNDER_BOTTLE_FULL, System.currentTimeMillis()));
 
    public arn() {
       super(aiO.FISHING_OTHER);

@@ -22,9 +22,9 @@ public class anW extends aiP {
    private final Set<Vector3i> bCP = new HashSet<>();
    private boolean bCQ = false;
    @aiG
-   private final ajZ.a bCR = new ajZ.a().aHW().b(Pattern.compile("You have hit \\d{1,2}/56 of the wooden buttons!")).a((var1x, var2x) -> this.aQU());
+   private final ajZ.a bCR = new ajZ.a().aHW().b(Pattern.compile("You have hit \\d{1,2}/56 of the wooden buttons!")).a((java.util.function.BiConsumer<net.badlion.a.aka, java.util.regex.Matcher>)(var1x, var2x) -> this.aQU());
    @aiG
-   private final ajZ.a bCS = new ajZ.a().aHW().a(ake.EQUALS, "You've hit all 56 wooden buttons!").a((var1x, var2x) -> this.aQU());
+   private final ajZ.a bCS = new ajZ.a().aHW().a(ake.EQUALS, "You've hit all 56 wooden buttons!").a((java.util.function.BiConsumer<net.badlion.a.aka, java.util.regex.Matcher>)(var1x, var2x) -> this.aQU());
 
    public anW() {
       InputStream var1 = net.badlion.clientcommon.util.x.getResourceAsStream("blc/skyblock/rift/buttonlocations.json");

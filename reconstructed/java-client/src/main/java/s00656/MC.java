@@ -58,7 +58,7 @@ public class MC {
       this.axE = var1;
       this.qw = var2;
       this.texture = var3;
-      this.a(null);
+      this.a((Mx.b)null);
    }
 
    public void a(Mx.b var1, String var2) {

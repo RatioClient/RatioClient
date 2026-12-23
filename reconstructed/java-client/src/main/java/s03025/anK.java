@@ -133,9 +133,9 @@ public class anK extends aiP {
             "(?:§r)?§cAutopet §eequipped your §7\\[Lvl (?<petLevel>([0-9]*))\\] (?<petRarity>(§[0-9a-z]))(?<petName>([a-zA-z -_]*))(?:(§[0-9a-z])? ✦)?§e! §a§lVIEW RULE"
          )
       )
-      .a((var1, var2) -> this.a(Integer.parseInt(var2.group("petLevel")), var2.group("petRarity"), var2.group("petName")));
+      .a((java.util.function.BiConsumer<net.badlion.a.aka, java.util.regex.Matcher>)(var1, var2) -> this.a(Integer.parseInt(var2.group("petLevel")), var2.group("petRarity"), var2.group("petName")));
    @aiG
-   private final ajZ.a bCb = new ajZ.a().aHW().a(ake.STARTS_WITH, "You despawned your").a(() -> ais.bhJ.aQf().isPresent()).a((var1, var2) -> this.c(null));
+   private final ajZ.a bCb = new ajZ.a().aHW().a(ake.STARTS_WITH, "You despawned your").a(() -> ais.bhJ.aQf().isPresent()).a((var1, var2) -> this.c((anO)null));
    @aiG
    private final ajZ.a bCc = new ajZ.a()
       .aHW()
@@ -407,7 +407,7 @@ public class anK extends aiP {
 
                         if (var9 != null) {
                            if (var9.active) {
-                              this.b(null);
+                              this.b((anO)null);
                            }
                         }
                      }
@@ -468,7 +468,7 @@ public class anK extends aiP {
          for (String var3 : var1.aSL()) {
             String var4 = WY.getTextWithoutFormattingCodes(var3);
             if (var4.contains("No pet selected")) {
-               this.b(null);
+               this.b((anO)null);
             } else if (var4.startsWith(" [Lvl ")) {
                try {
                   String[] var17 = var3.split("] ");
@@ -582,7 +582,7 @@ public class anK extends aiP {
 
          if (var2) {
             if (var3.active) {
-               this.c(null);
+               this.c((anO)null);
             } else {
                this.c(var5);
             }

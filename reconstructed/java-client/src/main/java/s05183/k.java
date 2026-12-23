@@ -17,7 +17,7 @@ import net.badlion.clientcommon.mods.misc.skyblockaddons.manager.u;
 public class k extends aiP {
    private long bAo = 0L;
    @aiG
-   private ajZ.a bAp = new ajZ.a().a(ake.EQUALS, "You hear the sound of something approaching...").a((var1, var2) -> this.aPl());
+   private ajZ.a bAp = new ajZ.a().a(ake.EQUALS, "You hear the sound of something approaching...").a((java.util.function.BiConsumer<net.badlion.a.aka, java.util.regex.Matcher>)(var1, var2) -> this.aPl());
 
    private void aPl() {
       ais var1 = db.getInstance().getActiveModProfile().getSkyblockAddons();

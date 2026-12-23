@@ -15,9 +15,9 @@ public class akx {
    private transient int brO = 0;
    private transient Map<Long, List<amR>> brP = new HashMap<>();
    @aiG
-   private final ajZ.a brQ = new ajZ.a().aHW().b(Pattern.compile(". You placed a Summoning Eye! \\(\\d/8\\)")).a((var1, var2) -> this.brO++);
+   private final ajZ.a brQ = new ajZ.a().aHW().b(Pattern.compile(". You placed a Summoning Eye! \\(\\d/8\\)")).a((java.util.function.BiConsumer<net.badlion.a.aka, java.util.regex.Matcher>)(var1, var2) -> this.brO++);
    @aiG
-   private final ajZ.a brR = new ajZ.a().aHW().b(Pattern.compile("You recovered a Summoning Eye!")).a((var1, var2) -> this.brO--);
+   private final ajZ.a brR = new ajZ.a().aHW().b(Pattern.compile("You recovered a Summoning Eye!")).a((java.util.function.BiConsumer<net.badlion.a.aka, java.util.regex.Matcher>)(var1, var2) -> this.brO--);
    @aiG
    private final ajZ.a brS = new ajZ.a().aHW().b(Pattern.compile("☬ The (?<dragonType>[A-Za-z ]+) Dragon has spawned!")).a((var1, var2) -> {
       if (this.brO > 0) {

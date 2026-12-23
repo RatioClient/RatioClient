@@ -118,7 +118,7 @@ public class m extends aiP {
                   .a(ake.EQUALS, "BEWARE - An Endstone Protector has risen!")
                   .aHU()
                   .a(() -> !((m)var0.get()).bkL && ((m)var0.get()).bkM != null)
-                  .a((var1, var2) -> ((m)var0.get()).bkM = m.a.GOLEM_ALIVE)
+                  .a((java.util.function.BiConsumer<net.badlion.a.aka, java.util.regex.Matcher>)(var1, var2) -> ((m)var0.get()).bkM = m.a.GOLEM_ALIVE)
                   .aIa()
             )
          );

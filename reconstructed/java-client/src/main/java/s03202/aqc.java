@@ -14,7 +14,7 @@ public class aqc extends aiP {
    private amM bNn = null;
    private amK bNo = null;
    @aiG
-   private final ajZ.a bNp = new ajZ.a().aHU().a(akb.bqC).b(Pattern.compile("(\\w+) opened a (?:WITHER|BLOOD) door!")).a((var0, var1) -> bNk.js(var1.group(1)));
+   private final ajZ.a bNp = new ajZ.a().aHU().a(akb.bqC).b(Pattern.compile("(\\w+) opened a (?:WITHER|BLOOD) door!")).a((java.util.function.BiConsumer<net.badlion.a.aka, java.util.regex.Matcher>)(var0, var1) -> bNk.js(var1.group(1)));
 
    public aqc() {
       this.bNl.add(bNj);

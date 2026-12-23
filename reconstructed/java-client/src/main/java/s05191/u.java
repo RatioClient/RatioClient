@@ -597,7 +597,7 @@ public class u extends aiP {
    }
 
    public void a(u.a var1, long var2) {
-      this.E(null);
+      this.E((aCN)null);
       this.blX = var1;
       this.blY = var2;
    }

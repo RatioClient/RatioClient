@@ -76,9 +76,9 @@ public class s extends aiP {
    private final ajZ.a blM = new ajZ.a()
       .aHW()
       .a(ake.STARTS_WITH, "[NPC] King Yolkar: Well done, ")
-      .a((var1, var2) -> this.a("§6King's Scent", 24000L, 1, true));
+      .a((java.util.function.BiConsumer<net.badlion.a.aka, java.util.regex.Matcher>)(var1, var2) -> this.a("§6King's Scent", 24000L, 1, true));
    @aiG
-   private final ajZ.a blN = new ajZ.a().aHW().hq("The Goblin King's foul stench has dissipated!").a((var1, var2) -> this.a("§6King's Scent", -1L, 1, true));
+   private final ajZ.a blN = new ajZ.a().aHW().hq("The Goblin King's foul stench has dissipated!").a((java.util.function.BiConsumer<net.badlion.a.aka, java.util.regex.Matcher>)(var1, var2) -> this.a("§6King's Scent", -1L, 1, true));
 
    public void aFi() {
       this.c(this.aFq());

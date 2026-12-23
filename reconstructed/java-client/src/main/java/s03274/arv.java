@@ -54,9 +54,9 @@ public class arv extends aiP {
    @aiM
    private MutableBoolean makeZombiesInvis = new MutableBoolean(false);
    @aiG
-   private final transient ajZ.a bTj = new ajZ.a().aHW().hq("[NPC] Carnival Cowboy: Good luck, pal!").a((var1, var2) -> this.bTd = true);
+   private final transient ajZ.a bTj = new ajZ.a().aHW().hq("[NPC] Carnival Cowboy: Good luck, pal!").a((java.util.function.BiConsumer<net.badlion.a.aka, java.util.regex.Matcher>)(var1, var2) -> this.bTd = true);
    @aiG
-   private final transient ajZ.a bTk = new ajZ.a().aHW().hq("                             Zombie Shootout").a((var1, var2) -> this.e(null));
+   private final transient ajZ.a bTk = new ajZ.a().aHW().hq("                             Zombie Shootout").a((java.util.function.BiConsumer<net.badlion.a.aka, java.util.regex.Matcher>)(var1, var2) -> this.e(null));
 
    public arv() {
       super(aiO.EVENTS);

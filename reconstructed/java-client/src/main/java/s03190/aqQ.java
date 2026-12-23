@@ -44,7 +44,7 @@ public class aqQ extends aiP {
    private String customDragPrioClasses = "AT";
    private transient String bQB = null;
    @aiG
-   private final transient ajZ.a bQC = new ajZ.a().aHW().a(ake.STARTS_WITH, "[BOSS] Necron: All this, for nothing").a((var1, var2) -> this.bQy = true);
+   private final transient ajZ.a bQC = new ajZ.a().aHW().a(ake.STARTS_WITH, "[BOSS] Necron: All this, for nothing").a((java.util.function.BiConsumer<net.badlion.a.aka, java.util.regex.Matcher>)(var1, var2) -> this.bQy = true);
    @aiG
    private final transient ajZ.a bQD = new ajZ.a().aHW().a(ake.ENDS_WITH, "I no longer wish to fight, but I know that will not stop you.").a((var1, var2) -> {
       if (var1.bqz.startsWith("[BOSS] ")) {

@@ -96,7 +96,7 @@ public class C extends aiP {
    private int bnD = 0;
 
    public void aFY() {
-      this.f(null);
+      this.f((fq)null);
    }
 
    @aiG

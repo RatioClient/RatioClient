@@ -28,7 +28,7 @@ public class g extends aiP {
    private g.b bkf = null;
    private g.a bkg = null;
    @aiG
-   private final ajZ.a bkh = new ajZ.a().aHW().a(ake.CONTAINS, "You placed a crystal!").aHU().a((var1, var2) -> db.jp.a(this::aEF, 300L));
+   private final ajZ.a bkh = new ajZ.a().aHW().a(ake.CONTAINS, "You placed a crystal!").aHU().a((java.util.function.BiConsumer<net.badlion.a.aka, java.util.regex.Matcher>)(var1, var2) -> db.jp.a(this::aEF, 300L));
 
    public void aEE() {
       UP var1 = db.minecraft.UP();

@@ -19,7 +19,7 @@ public abstract class Aq<T extends Aq<?>> extends zu<T> implements At {
          this.onClick();
          if (this.dd != null && this.dd.Ii()) {
             db.getInstance().fu().S(this.Bp());
-            this.a(null);
+            this.a((Jc)null);
          }
 
          return true;

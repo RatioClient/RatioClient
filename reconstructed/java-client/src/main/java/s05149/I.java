@@ -91,19 +91,19 @@ public class I extends aiP {
    private boolean boq = false;
    private long bor = 0L;
    @aiG
-   private final ajZ.a bos = new ajZ.a().aHW().aHZ().hq("SLAYER QUEST STARTED!").a((var1, var2) -> this.boc = System.currentTimeMillis());
+   private final ajZ.a bos = new ajZ.a().aHW().aHZ().hq("SLAYER QUEST STARTED!").a((java.util.function.BiConsumer<net.badlion.a.aka, java.util.regex.Matcher>)(var1, var2) -> this.boc = System.currentTimeMillis());
    @aiG
    private final ajZ.a bot = new ajZ.a()
       .aHW()
       .aHZ()
       .ab(Arrays.asList("SLAYER QUEST COMPLETE!", "NICE! SLAYER BOSS SLAIN!"))
-      .a((var0, var1) -> ais.bhX.d(net.badlion.clientcommon.mods.misc.skyblockaddons.manager.b.bR.SLAYER_BOSS));
+      .a((java.util.function.BiConsumer<net.badlion.a.aka, java.util.regex.Matcher>)(var0, var1) -> ais.bhX.d(net.badlion.clientcommon.mods.misc.skyblockaddons.manager.b.bR.SLAYER_BOSS));
    @aiG
    private final ajZ.a bou = new ajZ.a()
       .aHW()
       .aHZ()
       .hq("Your Slayer Quest has been cancelled!")
-      .a((var0, var1) -> ais.bhX.d(net.badlion.clientcommon.mods.misc.skyblockaddons.manager.b.bR.SLAYER_BOSS));
+      .a((java.util.function.BiConsumer<net.badlion.a.aka, java.util.regex.Matcher>)(var0, var1) -> ais.bhX.d(net.badlion.clientcommon.mods.misc.skyblockaddons.manager.b.bR.SLAYER_BOSS));
    @aiG
    private final ajZ.a bov = new ajZ.a().aHW().aHZ().hq("SLAYER QUEST FAILED!").a((var1, var2) -> {
       ais.bhX.d(net.badlion.clientcommon.mods.misc.skyblockaddons.manager.b.bR.SLAYER_BOSS);

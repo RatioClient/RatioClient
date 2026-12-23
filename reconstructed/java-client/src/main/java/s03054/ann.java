@@ -58,9 +58,9 @@ public class ann extends aiP {
    private transient long bAZ = 0L;
    private transient float bBa;
    @aiG
-   private final ajZ.a bBb = new ajZ.a().aHW().ab(Arrays.asList("You died", "You were killed")).a(ake.STARTS_WITH).a((var1, var2) -> this.fG(true));
+   private final ajZ.a bBb = new ajZ.a().aHW().ab(Arrays.asList("You died", "You were killed")).a(ake.STARTS_WITH).a((java.util.function.BiConsumer<net.badlion.a.aka, java.util.regex.Matcher>)(var1, var2) -> this.fG(true));
    @aiG
-   private final ajZ.a bBc = new ajZ.a().aHW().a(ake.STARTS_WITH, "You dug out a Griffin Burrow! (").a((var1, var2) -> this.fG(false));
+   private final ajZ.a bBc = new ajZ.a().aHW().a(ake.STARTS_WITH, "You dug out a Griffin Burrow! (").a((java.util.function.BiConsumer<net.badlion.a.aka, java.util.regex.Matcher>)(var1, var2) -> this.fG(false));
    @aiG
    private final ajZ.a bBd = new ajZ.a().aHW().a(ake.CONTAINS, "You dug out ").a((var1, var2) -> {
       if (!var1.bqz.contains("Griffin")) {
@@ -68,7 +68,7 @@ public class ann extends aiP {
       }
    });
    @aiG
-   private final ajZ.a bBe = new ajZ.a().aHW().a(ake.EQUALS, "You finished the Griffin burrow chain! (4/4)").a((var1, var2) -> this.fG(false));
+   private final ajZ.a bBe = new ajZ.a().aHW().a(ake.EQUALS, "You finished the Griffin burrow chain! (4/4)").a((java.util.function.BiConsumer<net.badlion.a.aka, java.util.regex.Matcher>)(var1, var2) -> this.fG(false));
 
    private void M(double var1, double var3, double var5) {
       ais var7 = db.getInstance().getWrapper().getActiveModProfile().getSkyblockAddons();

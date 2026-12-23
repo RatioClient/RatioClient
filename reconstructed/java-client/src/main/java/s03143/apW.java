@@ -20,7 +20,7 @@ public class apW extends aiP {
    private final ajZ.a bNc = new ajZ.a()
       .aHW()
       .hq("You completed your rescue quest! Visit the Town Board to claim the rewards.")
-      .a((var1, var2) -> this.bNb = null);
+      .a((java.util.function.BiConsumer<net.badlion.a.aka, java.util.regex.Matcher>)(var1, var2) -> this.bNb = null);
 
    @aiG
    private void e(fT var1) {
