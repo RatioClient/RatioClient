@@ -1728,6 +1728,10 @@ public class EC extends Ah<EC> {
          this.aeN = var2;
       }
 
+      e( int v0,  net.badlion.a.ED v1) {
+         this(v0);
+      }
+
       @Override
       protected boolean a(Xv.a var1, boolean var2, boolean var3) {
          int var4 = this.aeO;

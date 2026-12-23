@@ -82,6 +82,10 @@ public class amy extends aiP {
 
          private b() {
          }
+
+      b( boolean v0,  net.badlion.a.amz v1) {
+         this(v0);
+      }
       }
 
       @aBN

@@ -35,6 +35,10 @@ public class aen {
          this.aXz = var2;
       }
 
+      a( net.badlion.a.adV v0,  net.badlion.a.aeo v1) {
+         this(v0);
+      }
+
       public List<aen.a> eB(int var1) {
          ArrayList var2 = new ArrayList();
 
