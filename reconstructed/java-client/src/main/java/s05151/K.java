@@ -881,7 +881,7 @@ public class K {
    }
 
    public void a(List<String> var1, Vg var2, VN var3) {
-      HashMap var4 = new HashMap();
+      HashMap<String, Object> var4 = new HashMap();
 
       for (String var6 : var3.ady()) {
          for (apq var10 : apq.values()) {

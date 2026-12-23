@@ -219,7 +219,7 @@ public class x extends ait {
          LOGGER.warn("Tried saving a dungeon room when dungeon room is null");
       } else if (var2.aKV() != null && var2.aKV().aLk() != null) {
          alH var4 = var2.aKV().aLk();
-         HashMap var5 = this.i(var4);
+         HashMap<String, Object> var5 = this.i(var4);
          ArrayList var6 = new ArrayList();
          ArrayList var7 = new ArrayList();
 

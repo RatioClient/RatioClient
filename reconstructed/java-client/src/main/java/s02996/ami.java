@@ -33,7 +33,7 @@ public class ami {
 
       try {
          for (Path var4 : this.aMZ()) {
-            List var5 = var1.computeIfAbsent(var4.getParent().getFileName().toString(), var0 -> new ArrayList());
+            List<List> var5 = var1.computeIfAbsent(var4.getParent().getFileName().toString(), var0 -> new ArrayList());
             String var6 = var4.getFileName().toString().replaceFirst("\\.blcroute$", "");
 
             try (InputStream var7 = net.badlion.clientcommon.util.x.getResourceAsStream(

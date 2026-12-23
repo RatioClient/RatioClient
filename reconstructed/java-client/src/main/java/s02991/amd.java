@@ -87,7 +87,7 @@ public class amd {
             .filter(var1x -> this.bwX.h(var1x))
             .collect(Collectors.toList());
          amg var2 = var1.stream().map(amb::aMl).reduce(amg.bxj, amg::a);
-         List var3 = var1.stream().filter(var1x -> var1x.aMl().equals(var2)).collect(Collectors.toList());
+         List<List> var3 = var1.stream().filter(var1x -> var1x.aMl().equals(var2)).collect(Collectors.toList());
          return var1.stream().filter(var1x -> var1x.aMl().d(var2)).filter(var2x -> var2x.aMl().equals(var2) || !var3.stream().anyMatch(var1xx -> {
             if (var1xx.aMf() != null && !var1xx.aMf().aMU().isEmpty() && var2x.aMf() != null && !var2x.aMf().aMU().isEmpty()) {
                int[] var2xx = var1xx.aMf().aMU().get(0);

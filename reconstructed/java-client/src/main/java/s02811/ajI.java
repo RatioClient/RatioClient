@@ -842,7 +842,7 @@ public class ajI extends aiP {
                var15.e(var7);
             }
 
-            HashMap var17 = new HashMap();
+            HashMap<String, Object> var17 = new HashMap();
             if (var3) {
                var17 = this.a(var15.aaN(), -1);
                String var19 = var1.get("displayname").getAsString();

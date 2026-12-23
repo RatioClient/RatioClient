@@ -103,7 +103,7 @@ public class auG extends net.badlion.clientcommon.mods.render.aO<auV> {
       if (!this.isEnabled()) {
          return null;
       } else {
-         List var1 = this.biH();
+         List<bF> var1 = this.biH();
          ArrayList var2 = new ArrayList();
          float var3 = 1.0F / var1.size();
          float var4 = 0.0F;

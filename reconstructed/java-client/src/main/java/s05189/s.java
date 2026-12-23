@@ -447,7 +447,7 @@ public class s extends aiP {
       long var4 = 0L;
       int var6 = 0;
       ais var7 = db.getInstance().getActiveModProfile().getSkyblockAddons();
-      ArrayList var8 = this.aFq();
+      ArrayList<a> var8 = this.aFq();
       if (var1) {
          var8 = blA;
       }

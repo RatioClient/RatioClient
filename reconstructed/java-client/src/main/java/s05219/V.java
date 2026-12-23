@@ -164,7 +164,7 @@ public class V extends ait {
 
    @Override
    public void eF(boolean var1) {
-      List var2;
+      List<b> var2;
       if (var1) {
          var2 = this.bIP.stream().filter(V.b::asf).collect(Collectors.toList());
       } else {

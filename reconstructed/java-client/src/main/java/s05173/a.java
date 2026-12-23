@@ -130,7 +130,7 @@ public class a extends ait {
    }
 
    private void m(UP var1) {
-      HashMap var2 = new HashMap();
+      HashMap<String, Object> var2 = new HashMap();
 
       for (Vg var4 : var1.YF().getContents()) {
          String var5 = asA.ad(var4);

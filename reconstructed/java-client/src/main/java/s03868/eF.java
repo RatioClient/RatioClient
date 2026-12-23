@@ -152,7 +152,7 @@ public class eF {
 
       for (eF.b var3 : var0.oZ) {
          net.badlion.clientcommon.util.aL var4 = new net.badlion.clientcommon.util.aL();
-         List var5 = var3.qc;
+         List<d> var5 = var3.qc;
          int[] var6 = new int[var5.size() * 3 * 4];
          float[] var7 = new float[var5.size() * 3 * 4];
          float[] var8 = new float[var5.size() * 3 * 4];
