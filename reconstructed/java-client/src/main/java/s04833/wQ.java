@@ -12,6 +12,15 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class wQ extends yM {
+
+   static EI c(wQ var0) {
+      return var0.RB;
+   }
+
+   static DJ a(wQ var0) {
+      return var0.NQ;
+   }
+
    private static final Logger LOGGER = LogManager.getLogger(wQ.class);
    @aBV
    public static final String Rz = LC.b("HD Skins");

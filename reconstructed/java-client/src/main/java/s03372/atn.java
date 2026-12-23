@@ -9,6 +9,11 @@ import org.apache.commons.lang3.mutable.MutableDouble;
 import org.apache.commons.lang3.mutable.MutableInt;
 
 public class atn extends net.badlion.clientcommon.mods.render.bF {
+
+   static atm a(atn var0) {
+      return var0.getToggleSneak();
+   }
+
    @aBP
    private final transient net.badlion.clientcommon.util.az flySpeed = new net.badlion.clientcommon.util.az(true);
    @aBP

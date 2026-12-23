@@ -14,6 +14,11 @@ import org.jetbrains.annotations.Nullable;
 
 @Deprecated
 public class ZG implements Us {
+
+   static Vg a(ZG var0) {
+      return var0.aSF;
+   }
+
    public int width;
    public int height;
    public File aSE;

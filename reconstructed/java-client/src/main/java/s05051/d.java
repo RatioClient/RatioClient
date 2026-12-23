@@ -6,7 +6,7 @@ import me.friwi.jcefmaven.MavenCefAppHandlerAdapter;
 import net.badlion.a.aBP;
 
 class d extends MavenCefAppHandlerAdapter {
-   package final net.badlion.clientcommon.cef.b nd;
+   final net.badlion.clientcommon.cef.b nd;
 
    d(net.badlion.clientcommon.cef.b var1) {
       this.nd = var1;
