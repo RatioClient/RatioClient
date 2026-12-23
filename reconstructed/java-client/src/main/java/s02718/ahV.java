@@ -32,7 +32,7 @@ public abstract class ahV {
    public void a(ahX var1) {
       this.bgc = var1;
       if (var1 == null) {
-         this.a(null);
+         this.a((ahU)null);
          db.getInstance().fI().o(sA.class);
          dh var2 = db.getInstance().getWrapper();
          var2.getActiveModProfile().getReplay().azr();
@@ -45,7 +45,7 @@ public abstract class ahV {
       if (this.bgc != null) {
          this.a(new ahW(this.bgc));
       } else {
-         this.a(null);
+         this.a((ahU)null);
       }
    }
 

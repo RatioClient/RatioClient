@@ -80,7 +80,7 @@ public abstract class aKa<T extends aKh<?, ?>> {
          }
       }
 
-      for (List var15 : var3.values()) {
+      for (List<Integer> var15 : var3.values()) {
          for (int var8 : var15) {
             int var9 = 0;
             int var10 = var4.size() - 1;

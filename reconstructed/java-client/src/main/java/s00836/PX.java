@@ -44,7 +44,7 @@ public class PX implements Iterable<PY> {
    public <T extends PY> void a(Class<T> var1, net.badlion.clientcommon.util.ac<T> var2) {
       for (PY var4 : this) {
          if (var1.isInstance(var4)) {
-            var2.accept(var4);
+            var2.accept(var1.cast(var4));
          }
       }
    }

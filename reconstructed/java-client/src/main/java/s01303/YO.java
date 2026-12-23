@@ -52,10 +52,10 @@ public class YO {
 
    public Map<String, Map<zu<?>, String>> r(Yq var1) {
       LinkedHashMap var2 = new LinkedHashMap();
-      ArrayList<Object> var3 = new ArrayList<>(this.aSc.entrySet());
+      ArrayList<Entry<String, YQ>> var3 = new ArrayList<>(this.aSc.entrySet());
       Collections.sort(var3, new YP(this));
 
-      for (Entry var5 : var3) {
+      for (Entry<String, YQ> var5 : var3) {
          if (!((YQ)var5.getValue()).isEmpty()) {
             var2.put(var5.getKey(), ((YQ)var5.getValue()).r(var1));
          }

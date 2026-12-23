@@ -260,7 +260,7 @@ public class aga {
 
       if (var2) {
          if (db.getInstance().fr().is1_19AndUp()) {
-            db.minecraft.q(() -> db.minecraft.k(null));
+            db.minecraft.q(() -> db.minecraft.k((Wr)null));
          }
 
          return this.ayP();

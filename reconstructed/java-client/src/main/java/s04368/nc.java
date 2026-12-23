@@ -451,7 +451,7 @@ public abstract class nc extends yM {
             this.GH = true;
          }
       } else if (!var2.equals(var4)) {
-         LinkedList<Yu> var5 = db.getInstance().getWrapper().getActiveModProfile().getModCategories().bCi();
+         LinkedList<bo> var5 = db.getInstance().getWrapper().getActiveModProfile().getModCategories().bCi();
          var5.remove(var2);
          if (var4 != null) {
             var5.add(var5.indexOf(var4) + 1, var2);

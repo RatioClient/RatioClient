@@ -139,7 +139,7 @@ public abstract class afR {
          this.bcv = null;
          this.bcm.ayI();
          this.Nh.dR();
-         this.Nh.a(null);
+         this.Nh.a((ahX)null);
          this.bcA = null;
          if (this.bcp != null) {
             this.bcp.a(this.bcx.azi());

@@ -66,7 +66,7 @@ public class FN extends zt implements zV.b {
             .h(var4, 1.0F, var4, Float.MAX_VALUE)
             .d(
                new zu[]{
-                  var5 != null ? new Ae(var5).bT("mod-options-category-icon") : null, this.CG = new Ah(var3).e(new FP(this)).bT("mod-options-category-label")
+                  var5 != null ? new Ae(var5).bT("mod-options-category-icon") : null, this.CG = new Ah<>(var3).e(new FP(this)).bT("mod-options-category-label")
                }
             );
       } else {

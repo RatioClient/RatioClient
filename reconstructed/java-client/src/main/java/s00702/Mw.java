@@ -38,9 +38,9 @@ public class Mw {
       List var3 = var1.Pe();
       this.z(var3);
       this.y(var3);
-      Map<Object, Map> var4 = var1.Pf();
+      Map<Class<?>, Map<String, List<MC>>> var4 = var1.Pf();
 
-      for (Map var6 : var4.values()) {
+      for (Map<String, List<MC>> var6 : var4.values()) {
          for (List var8 : var6.values()) {
             this.z(var8);
             this.y(var8);

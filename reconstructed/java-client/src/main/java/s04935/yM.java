@@ -225,7 +225,7 @@ public abstract class yM {
                   db.customFontManager.a(MT.OPEN_SANS_BOLD, (float)(var3 + 10), (float)(var4 + var5), 12.0F, " - " + var8, 255, 255, 255, 255);
                   var5 += 15;
 
-                  for (String var11 : var9.oG()) {
+                  for (String var11 : (List<String>)var9.oG()) {
                      db.customFontManager.a(MT.OPEN_SANS_BOLD, (float)(var3 + 40), (float)(var4 + var5), 12.0F, var11, 163, 155, 132, 255);
                      var5 += 15;
                   }

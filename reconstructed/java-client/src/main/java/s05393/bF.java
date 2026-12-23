@@ -539,7 +539,7 @@ public abstract class bF extends Ys implements aiJ {
          if (var8 instanceof net.badlion.clientcommon.util.cq) {
             var14[var15++] = (net.badlion.clientcommon.util.cq)var8;
          } else if (var8 instanceof Collection) {
-            for (net.badlion.clientcommon.util.cq var20 : (Collection)var8) {
+            for (net.badlion.clientcommon.util.cq var20 : (Collection<net.badlion.clientcommon.util.cq>)var8) {
                var14[var15++] = var20;
             }
          } else if (var8 instanceof net.badlion.clientcommon.util.cq[]) {

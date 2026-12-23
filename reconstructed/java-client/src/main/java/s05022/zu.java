@@ -1113,7 +1113,7 @@ public abstract class zu<T extends zu<?>> extends gH<T> implements Kd {
                for (zu var6 : var4) {
                   StringBuilder var7 = new StringBuilder();
 
-                  for (String var9 : var6.getClasses()) {
+                  for (String var9 : (List<String>)var6.getClasses()) {
                      var7.append(var9).append(" ");
                   }
 
