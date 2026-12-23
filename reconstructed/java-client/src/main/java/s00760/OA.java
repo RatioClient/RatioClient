@@ -174,7 +174,7 @@ public class OA {
       }
 
       if (var3) {
-         this.kq.a(null);
+         this.kq.a((aHT)null);
       } else {
          this.kq.Ru().P(var1.bzj());
          db.getInstance().getWrapper().getActiveModProfile().getTacticalMarkers().u(var1.bzj());
@@ -212,7 +212,7 @@ public class OA {
    public void c(aBY var1) {
       if (var1.isSuccess() && this.kq.Ru() != null) {
          db.getInstance().fJ().a(new aHI().lM(LC.b("Parties")).lN(LC.b("You left the party!")).a(aHH.a.SUCCESS).byS());
-         this.kq.a(null);
+         this.kq.a((aHT)null);
          this.kq.Rz();
       } else {
          String var2;
@@ -319,7 +319,7 @@ public class OA {
       }
 
       db.getInstance().fJ().a(new aHI().lM(LC.b("Parties")).lN(var2).a(aHH.a.WARNING).byS());
-      this.kq.a(null);
+      this.kq.a((aHT)null);
       this.kq.Rz();
    }
 

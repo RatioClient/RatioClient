@@ -250,7 +250,7 @@ public class as {
          }
       }
 
-      return var1.isEmpty() ? 0 : Collections.max(var1.entrySet(), new at(this)).getKey();
+      return var1.isEmpty() ? 0 : ((Map.Entry<Integer, Integer>)Collections.max(var1.entrySet(), new at(this))).getKey();
    }
 
    private boolean a(char[][] var1) {

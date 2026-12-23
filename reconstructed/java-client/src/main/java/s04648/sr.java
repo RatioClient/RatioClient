@@ -80,7 +80,7 @@ public class sr extends qH {
       }
 
       db.getInstance().getModProfileManager().aoe();
-      db.minecraft.k(null);
+      db.minecraft.k((Wr)null);
    }
 
    private void wp() {

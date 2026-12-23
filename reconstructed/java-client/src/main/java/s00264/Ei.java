@@ -35,7 +35,7 @@ public class Ei<T extends Ei<?>> extends Ay<T> {
    @Override
    public void onClick() {
       if (this.Hv instanceof hL) {
-         db.minecraft.k(null);
+         db.minecraft.k((Wr)null);
       }
 
       super.onClick();

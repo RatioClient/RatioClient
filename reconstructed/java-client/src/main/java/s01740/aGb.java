@@ -61,6 +61,10 @@ public class aGb {
          this.extraData = var2;
       }
 
+      a(int var1, String var2, aGc var3) {
+         this(var1, var2);
+      }
+
       public int getId() {
          return this.id;
       }

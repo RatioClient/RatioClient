@@ -363,6 +363,10 @@ public class ag extends ait {
       public int sinceLastPetCount;
 
       private b() {
+
+      private b(ah var1) {
+         this();
+      }
       }
    }
 }

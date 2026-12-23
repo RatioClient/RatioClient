@@ -311,6 +311,10 @@ public abstract class aox {
       private b() {
       }
 
+      b(aoy var1) {
+         this();
+      }
+
       public aow.a io(String var1) {
          return this.waypointStatus.get(var1);
       }

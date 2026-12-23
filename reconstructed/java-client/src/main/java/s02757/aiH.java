@@ -65,6 +65,10 @@ public class aiH {
       private b() {
       }
 
+      private b(aiI var1) {
+         this();
+      }
+
       public <T extends Event> void a(Class<T> var1, Consumer<T> var2) {
          this.A(var1).e(var2);
       }

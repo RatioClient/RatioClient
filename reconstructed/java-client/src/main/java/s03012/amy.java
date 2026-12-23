@@ -104,6 +104,10 @@ public class amy extends aiP {
          this.bxJ = var2;
       }
 
+      b(boolean var2, amz var3) {
+         this(var2);
+      }
+
       @Override
       public void run() {
          HttpURLConnection var1 = null;

@@ -345,6 +345,10 @@ public enum ayv {
       private g() {
       }
 
+      private g(ayw var1) {
+         this();
+      }
+
       @Override
       public zu<?> a(axP var1, Object var2, net.badlion.clientcommon.util.cx<Object> var3) {
          EI var4 = new EI("", (String)var2);
