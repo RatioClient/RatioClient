@@ -1,4 +1,4 @@
-package net.optifine;
+package net.optifine.player;
 
 public class PlayerConfiguration {
    public PlayerConfiguration() {}

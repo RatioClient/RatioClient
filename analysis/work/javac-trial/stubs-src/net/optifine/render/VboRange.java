@@ -1,4 +1,4 @@
-package net.optifine;
+package net.optifine.render;
 
 public class VboRange {
    private int position;

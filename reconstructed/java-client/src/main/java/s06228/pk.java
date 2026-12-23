@@ -621,7 +621,7 @@ public abstract class pk implements m {
             try {
                this.Q();
             } catch (Throwable var53) {
-               b var70 = mc.b.a(var53, "Checking entity block collision");
+               mc.b b = mc.b.a(var53, "Checking entity block collision");
                c var72 = var70.a("Entity being checked for collision");
                this.a(var72);
                throw new e(var70);
@@ -687,7 +687,7 @@ public abstract class pk implements m {
                   try {
                      var12.c().a(this.o, var8, var12, this);
                   } catch (Throwable var16) {
-                     b var14 = mc.b.a(var16, "Colliding entity with block");
+                     mc.b b = mc.b.a(var16, "Colliding entity with block");
                      c var15 = var14.a("Block being collided with");
                      c.a(var15, var8, var12);
                      throw new e(var14);
@@ -1181,7 +1181,7 @@ public abstract class pk implements m {
             }
          }
       } catch (Throwable var5) {
-         b var3 = mc.b.a(var5, "Saving entity NBT");
+         mc.b b = mc.b.a(var5, "Saving entity NBT");
          c var4 = var3.a("Entity being saved");
          this.a(var4);
          throw new e(var3);

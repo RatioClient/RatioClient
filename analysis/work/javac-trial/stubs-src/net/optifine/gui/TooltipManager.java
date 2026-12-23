@@ -1,4 +1,4 @@
-package net.optifine;
+package net.optifine.gui;
 
 public class TooltipManager {
    private Object gui;

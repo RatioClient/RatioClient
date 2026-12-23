@@ -7,11 +7,6 @@ extends awQ {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05052/e.java:7: warning: FwDispatcher is internal proprietary API and may be removed in a future release
 import sun.awt.FwDispatcher;
               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:26: error: cannot find symbol
-   private TooltipManager tooltipManager = new TooltipManager(this, new TooltipProviderOptions());
-           ^
-  symbol:   class TooltipManager
-  location: class GuiOtherSettingsOF
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05607/Internals.java:9: warning: Unsafe is internal proprietary API and may be removed in a future release
 import sun.misc.Unsafe;
                ^
@@ -21,128 +16,87 @@ extends awQ {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05674/av.java:9: warning: Unsafe is internal proprietary API and may be removed in a future release
 import sun.misc.Unsafe;
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06276/RandomEntities.java:27: error: cannot find symbol
-   private static RandomTileEntity randomTileEntity = new RandomTileEntity();
-                  ^
-  symbol:   class RandomTileEntity
-  location: class RandomEntities
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06276/RandomEntities.java:137: error: cannot find symbol
-   private static IRandomEntity getRandomEntityRendered() {
-                  ^
-  symbol:   class IRandomEntity
-  location: class RandomEntities
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03509/awR.java:19: error: cannot inherit from final awQ
 extends awQ {
         ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05120/Launch.java:37: warning: Unsafe is internal proprietary API and may be removed in a future release
 import sun.misc.Unsafe;
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06281/PlayerConfigurations.java:23: error: cannot find symbol
-   public static synchronized PlayerConfiguration getPlayerConfiguration(bet var0) {
-                              ^
-  symbol:   class PlayerConfiguration
-  location: class PlayerConfigurations
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06281/PlayerConfigurations.java:49: error: cannot find symbol
-   public static synchronized void setPlayerConfiguration(String var0, PlayerConfiguration var1) {
-                                                                       ^
-  symbol:   class PlayerConfiguration
-  location: class PlayerConfigurations
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05560/c.java:20: error: cannot inherit from final Types
 extends MessageAttachment.Types {
                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:16: error: cannot find symbol
-   private LinkedList<VboRange> rangeList = new LinkedList();
-                      ^
-  symbol:   class VboRange
-  location: class VboRegion
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:17: error: cannot find symbol
-   private VboRange compactRangeLast = null;
-           ^
-  symbol:   class VboRange
-  location: class VboRegion
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:36: error: cannot find symbol
-   public void bufferData(ByteBuffer var1, VboRange var2) {
-                                           ^
-  symbol:   class VboRange
-  location: class VboRegion
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:200: error: cannot find symbol
-   public void drawArrays(int var1, VboRange var2) {
-                                    ^
-  symbol:   class VboRange
-  location: class VboRegion
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04368/nc.java:577: error: incompatible types: Entry<String,Map<zu<?>,String>> cannot be converted to Entry<zu<?>,String>
-      for (Entry<zu<?>, String> var17 : var6.entrySet()) {
-                                                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04368/nc.java:578: error: incompatible types: zu<CAP#1> cannot be converted to String
-         if (!((String)var17.getKey()).equals(YJ.NONE.getName())) {
-                                   ^
-  where CAP#1 is a fresh type-variable:
-    CAP#1 extends zu<?> from capture of ?
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04368/nc.java:580: error: incompatible types: zu<CAP#1> cannot be converted to String
-            if (((String)var17.getKey()).equals(LC.b("Advanced Settings"))) {
-                                     ^
-  where CAP#1 is a fresh type-variable:
-    CAP#1 extends zu<?> from capture of ?
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04368/nc.java:581: error: incompatible types: zu<CAP#1> cannot be converted to String
-               var20 = new FN((Ys)var1, this, (String)var17.getKey(), var5);
-                                                                  ^
-  where CAP#1 is a fresh type-variable:
-    CAP#1 extends zu<?> from capture of ?
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04368/nc.java:583: error: incompatible types: zu<CAP#1> cannot be converted to String
-               var20 = new FN((Ys)var1, this, (String)var17.getKey(), var5, (String)null, db.eX());
-                                                                  ^
-  where CAP#1 is a fresh type-variable:
-    CAP#1 extends zu<?> from capture of ?
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04368/nc.java:586: error: incompatible types: String cannot be converted to Map
-            for (Entry var26 : ((Map)var17.getValue()).entrySet()) {
-                                                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04368/nc.java:590: error: incompatible types: zu<CAP#1> cannot be converted to String
-            if (((String)var17.getKey()).equals(YJ.ADVANCED.getName())) {
-                                     ^
-  where CAP#1 is a fresh type-variable:
-    CAP#1 extends zu<?> from capture of ?
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04368/nc.java:591: error: incompatible types: String cannot be converted to Map<zu<?>,String>
-               boolean var24 = FN.a(var1, (Map<zu<?>, String>)var17.getValue());
-                                                                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04368/nc.java:598: error: incompatible types: zu<CAP#1> cannot be converted to String
-            this.GF.put((String)var17.getKey(), var20);
-                                            ^
-  where CAP#1 is a fresh type-variable:
-    CAP#1 extends zu<?> from capture of ?
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04368/nc.java:600: error: incompatible types: String cannot be converted to Map
-            for (Entry var22 : ((Map)var17.getValue()).entrySet()) {
-                                                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:260: error: cannot access od
-            if (var1.C()) {
-                    ^
-  class file for od not found
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:624: error: non-static variable b cannot be referenced from a static context
-               b var70 = mc.b.a(var53, "Checking entity block collision");
-                           ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:624: error: cannot find symbol
-               b var70 = mc.b.a(var53, "Checking entity block collision");
-                             ^
+               mc.b b = mc.b.a(var53, "Checking entity block collision");
+                 ^
+  symbol:   class b
+  location: class mc
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:624: error: non-static variable b cannot be referenced from a static context
+               mc.b b = mc.b.a(var53, "Checking entity block collision");
+                          ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:624: error: cannot find symbol
+               mc.b b = mc.b.a(var53, "Checking entity block collision");
+                            ^
   symbol:   method a(Throwable,String)
   location: variable b of type Gson
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:690: error: non-static variable b cannot be referenced from a static context
-                     b var14 = mc.b.a(var16, "Colliding entity with block");
-                                 ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:625: error: cannot find symbol
+               c var72 = var70.a("Entity being checked for collision");
+                         ^
+  symbol:   variable var70
+  location: class pk
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:627: error: cannot find symbol
+               throw new e(var70);
+                           ^
+  symbol:   variable var70
+  location: class pk
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:690: error: cannot find symbol
-                     b var14 = mc.b.a(var16, "Colliding entity with block");
-                                   ^
+                     mc.b b = mc.b.a(var16, "Colliding entity with block");
+                       ^
+  symbol:   class b
+  location: class mc
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:690: error: non-static variable b cannot be referenced from a static context
+                     mc.b b = mc.b.a(var16, "Colliding entity with block");
+                                ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:690: error: cannot find symbol
+                     mc.b b = mc.b.a(var16, "Colliding entity with block");
+                                  ^
   symbol:   method a(Throwable,String)
   location: variable b of type Gson
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:691: error: cannot find symbol
+                     c var15 = var14.a("Block being collided with");
+                               ^
+  symbol:   variable var14
+  location: class pk
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:692: error: int cannot be dereferenced
                      c.a(var15, var8, var12);
                       ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:693: error: cannot find symbol
+                     throw new e(var14);
+                                 ^
+  symbol:   variable var14
+  location: class pk
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1184: error: cannot find symbol
+         mc.b b = mc.b.a(var5, "Saving entity NBT");
+           ^
+  symbol:   class b
+  location: class mc
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1184: error: non-static variable b cannot be referenced from a static context
-         b var3 = mc.b.a(var5, "Saving entity NBT");
+         mc.b b = mc.b.a(var5, "Saving entity NBT");
                     ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1184: error: cannot find symbol
-         b var3 = mc.b.a(var5, "Saving entity NBT");
+         mc.b b = mc.b.a(var5, "Saving entity NBT");
                       ^
   symbol:   method a(Throwable,String)
   location: variable b of type Gson
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1185: error: cannot find symbol
+         c var4 = var3.a("Entity being saved");
+                  ^
+  symbol:   variable var3
+  location: class pk
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1187: error: cannot find symbol
+         throw new e(var3);
+                     ^
+  symbol:   variable var3
+  location: class pk
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1246: error: non-static variable b cannot be referenced from a static context
          b var3 = mc.b.a(var5, "Loading entity NBT");
                     ^
@@ -164,10 +118,6 @@ extends MessageAttachment.Types {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1477: error: incomparable types: b and cq
             var5 = Math.abs(ns.c(var5 - (var2.b().e().c() == cq.b.b ? 1 : 0), var3, var3 - var2.d()));
                                                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1738: error: cannot access os
-         MinecraftServer var2 = MinecraftServer.N();
-                                               ^
-  class file for os not found
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1740: error: cannot access adp
          le var4 = var2.a(var3);
                        ^
@@ -193,6 +143,6 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-42 errors
+30 errors
 5 warnings
-printing javac parameters to: /home/z/work/extract/WingClient/javac.20261223_115253.args
+printing javac parameters to: /home/z/work/extract/WingClient/javac.20261223_115753.args

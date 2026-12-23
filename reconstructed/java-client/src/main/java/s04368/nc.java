@@ -574,7 +574,7 @@ public abstract class nc extends yM {
          }
       }
 
-      for (Entry<zu<?>, String> var17 : var6.entrySet()) {
+      for (Entry<String, Map<zu<?>, String>> var17 : var6.entrySet()) {
          if (!((String)var17.getKey()).equals(YJ.NONE.getName())) {
             FN var20;
             if (((String)var17.getKey()).equals(LC.b("Advanced Settings"))) {
@@ -583,7 +583,7 @@ public abstract class nc extends yM {
                var20 = new FN((Ys)var1, this, (String)var17.getKey(), var5, (String)null, db.eX());
             }
 
-            for (Entry var26 : ((Map)var17.getValue()).entrySet()) {
+            for (Entry<zu<?>, String> var26 : (var17.getValue()).entrySet()) {
                var20.a((String)var26.getValue(), (zu<?>)var26.getKey());
             }
 
@@ -597,7 +597,7 @@ public abstract class nc extends yM {
             this.GC.a(new zV.a(var20.BS(), var20));
             this.GF.put((String)var17.getKey(), var20);
          } else {
-            for (Entry var22 : ((Map)var17.getValue()).entrySet()) {
+            for (Entry<zu<?>, String> var22 : (var17.getValue()).entrySet()) {
                if (var22.getKey() instanceof zV.b) {
                   if (!var4) {
                      this.GC.a(new zV.a(((zV.b)var22.getKey()).BS(), (zu<?>)var22.getKey()));
