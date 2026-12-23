@@ -162,7 +162,7 @@ public class aMb {
    public static void reload() {
       if (aKC.bEy()) {
          HashMap var0 = new HashMap();
-         List var1 = db.minecraft.UZ().acC();
+         List<WK> var1 = db.minecraft.UZ().acC();
 
          for (aMb.a var3 : hH(!var1.isEmpty())) {
             var0.put(mX(var3.bGp() + var3.getFileName()) + ".properties", var3);
@@ -191,7 +191,7 @@ public class aMb {
    }
 
    private static List<aMb.a> hH(boolean var0) {
-      ArrayList var1 = new ArrayList();
+      ArrayList<String> var1 = new ArrayList();
       var1.add("bettergrass.properties");
       var1.add("natural.properties");
       if (!var0) {

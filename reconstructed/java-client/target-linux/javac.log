@@ -941,24 +941,9 @@ public class ahs implements ahH {
                         ^
   where T is a type-variable:
     T extends Object declared in method <T>a(long,Object,ahL<T>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02646/agC.java:173: error: incompatible types: Object cannot be converted to ahy
-                     for (ahy var9 : var3) {
-                                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02646/agC.java:191: error: incompatible types: Object cannot be converted to ahy
-            for (ahy var10 : var3) {
-                             ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05856/ama$1.java:4: error: ama$1 is not abstract and does not override abstract method apply(amo) in Function
 final class ama$1 implements Function<amo, String> {
       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02047/aMQ.java:169: error: incompatible types: Object cannot be converted to aMR
-         for (aMR var20 : var18) {
-                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02058/aMb.java:171: error: incompatible types: Object cannot be converted to WK
-         for (WK var9 : var1) {
-                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02058/aMb.java:214: error: incompatible types: Object cannot be converted to String
-      for (String var23 : var1) {
-                          ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02058/aMb.java:295: error: constructor a in class a cannot be applied to given types;
       return new aMb.a(var0, var3, null);
              ^
@@ -968,14 +953,6 @@ final class ama$1 implements Function<amo, String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01889/aJR.java:5: error: aJR is not abstract and does not override abstract method getType() in aKh
 public class aJR implements aKh<String, aJR.a> {
        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01951/aKa.java:78: error: cannot find symbol
-               var3.computeIfAbsent(var7, var0 -> new ArrayList<>()).add(var5);
-                                                                    ^
-  symbol:   method add(int)
-  location: class Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01951/aKa.java:83: error: incompatible types: Object cannot be converted to List
-      for (List var15 : var3.values()) {
-                                   ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01951/aKa.java:84: error: incompatible types: Object cannot be converted to int
          for (int var8 : var15) {
                          ^
@@ -1005,30 +982,21 @@ final class BS extends Ch {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04388/nw.java:7: error: nw is not abstract and does not override abstract method b(mR) in nt
 public class nw extends ns {
        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04368/nc.java:161: error: incompatible types: Object cannot be converted to String
-            for (String var6 : var4) {
-                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04368/nc.java:183: error: incompatible types: Object cannot be converted to Yq
-      for (Yq var4 : var1) {
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04368/nc.java:500: error: incompatible types: Object cannot be converted to Yu
-         for (Yu var9 : var5) {
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04368/nc.java:454: error: incompatible types: LinkedList<bo> cannot be converted to LinkedList<Yu>
+         LinkedList<Yu> var5 = db.getInstance().getWrapper().getActiveModProfile().getModCategories().bCi();
+                                                                                                         ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04368/nc.java:457: error: incompatible types: bo cannot be converted to Yu
+            var5.add(var5.indexOf(var4) + 1, var2);
+                                             ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04368/nc.java:460: error: incompatible types: bo cannot be converted to Yu
+            var5.add(0, var2);
                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04368/nc.java:504: error: incompatible types: Object cannot be converted to Yu
-         for (Yu var13 : var5) {
-                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04368/nc.java:540: error: incompatible types: Object cannot be converted to Entry
-            for (Entry var10 : var8.entrySet()) {
-                                            ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04368/nc.java:535: error: incompatible types: Map<String,Map<zu<?>,String>> cannot be converted to Map<String,Object>
+      Map<String, Object> var6 = var1.getSettings(this.TW, var5);
+                                                 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04368/nc.java:541: error: incompatible types: Object cannot be converted to String
                if ((Boolean)var2.apply(var10.getValue())) {
                                                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04368/nc.java:560: error: incompatible types: Object cannot be converted to Entry
-            for (Entry var21 : var8.entrySet()) {
-                                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04368/nc.java:577: error: incompatible types: Object cannot be converted to Entry
-      for (Entry var17 : var6.entrySet()) {
-                                      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04368/nc.java:586: error: incompatible types: Object cannot be converted to Entry
             for (Entry var26 : ((Map)var17.getValue()).entrySet()) {
                                                                ^
@@ -1038,12 +1006,9 @@ public class nw extends ns {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04304/mR.java:26: error: incompatible types: Object[] cannot be converted to Yv[]
       Yv[] var2 = var1.toArray(new Yv[0]);
                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04304/mR.java:81: error: incompatible types: Object cannot be converted to nt
-      for (net.badlion.a.nt var9 : var2) {
-                                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04997/zV.java:78: error: incompatible types: Object cannot be converted to zu
-         for (zu var17 : var4) {
-                         ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04997/zV.java:24: error: wrong number of type arguments; required 1
+         LinkedHashSet<Object, zu> var4 = new LinkedHashSet();
+                      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04997/zV.java:151: error: incompatible types: void cannot be converted to zV
       return this.n(Arrays.asList(var1));
                    ^
@@ -1122,6 +1087,6 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-270 errors
+259 errors
 5 warnings
-printing javac parameters to: /home/z/work/extract/WingClient/javac.20261223_101616.args
+printing javac parameters to: /home/z/work/extract/WingClient/javac.20261223_102149.args

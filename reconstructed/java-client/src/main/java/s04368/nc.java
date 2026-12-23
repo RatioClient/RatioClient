@@ -150,7 +150,7 @@ public abstract class nc extends yM {
       } else {
          if (!var2.isEmpty()) {
             boolean var3 = false;
-            ArrayList var4 = new ArrayList<>(var1.getNames());
+            ArrayList<String> var4 = new ArrayList<>(var1.getNames());
             if (db.eX()) {
                ayS var5 = var1.getSection();
                if (var5 != null) {
@@ -176,7 +176,7 @@ public abstract class nc extends yM {
    }
 
    public void sd() {
-      List var1 = db.getInstance().getWrapper().getActiveModProfile().getAllMods();
+      List<Yq> var1 = db.getInstance().getWrapper().getActiveModProfile().getAllMods();
       this.Go.clear();
       String var2 = this.sg();
 
@@ -451,7 +451,7 @@ public abstract class nc extends yM {
             this.GH = true;
          }
       } else if (!var2.equals(var4)) {
-         LinkedList var5 = db.getInstance().getWrapper().getActiveModProfile().getModCategories().bCi();
+         LinkedList<Yu> var5 = db.getInstance().getWrapper().getActiveModProfile().getModCategories().bCi();
          var5.remove(var2);
          if (var4 != null) {
             var5.add(var5.indexOf(var4) + 1, var2);
@@ -485,7 +485,7 @@ public abstract class nc extends yM {
    protected zu<?> f(Yq var1, String var2) {
       String var3 = (var2.isEmpty() ? "" : var2 + "-") + "mod-options-info-container";
       zt var4 = new zt().bT(var3);
-      List var5 = var1.getModCredits();
+      List<Yu> var5 = var1.getModCredits();
       if (!var5.isEmpty()) {
          IJ var6 = new IJ();
          AC var7 = (AC)new AC("mod-options-info-mod-credits", gP.wD)
@@ -532,10 +532,10 @@ public abstract class nc extends yM {
       boolean var4 = var3.isShouldUseSettingsCategorySquares();
       float var5 = this.Gw.width - 20.0F;
       var5 /= db.getInstance().fu().hy().getScaleFactor();
-      Map var6 = var1.getSettings(this.TW, var5);
+      Map<String, Object> var6 = var1.getSettings(this.TW, var5);
       if (var4) {
          String var7 = var3.getCurrentCategoryShown();
-         Map var8 = (Map)var6.get(YJ.NONE.getName());
+         Map<String, Object> var8 = (Map)var6.get(YJ.NONE.getName());
          if (var7.isEmpty()) {
             for (Entry var10 : var8.entrySet()) {
                if ((Boolean)var2.apply(var10.getValue())) {

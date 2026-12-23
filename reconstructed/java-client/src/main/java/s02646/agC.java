@@ -149,7 +149,7 @@ public class agC extends ahs {
    public void a(ahE var1) {
       if (var1 == this.aAo()) {
          ahG var2 = null;
-         ArrayList var3 = new ArrayList();
+         ArrayList<ahy> var3 = new ArrayList();
 
          for (ahG var5 : var1.aAY()) {
             boolean var6 = this.a(var5.aBb());

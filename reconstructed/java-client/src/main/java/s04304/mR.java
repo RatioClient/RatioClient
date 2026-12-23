@@ -61,7 +61,7 @@ public class mR extends yM {
 
    private void rV() {
       HashSet var1 = new HashSet();
-      ArrayList var2 = new ArrayList();
+      ArrayList<nt> var2 = new ArrayList();
 
       for (Yq var4 : db.getInstance().getWrapper().getActiveModProfile().getAllMods()) {
          if (var4.isShowInModslist()) {

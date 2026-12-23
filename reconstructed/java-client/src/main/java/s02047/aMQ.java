@@ -163,7 +163,7 @@ public class aMQ {
             }
          }
 
-         Set var18 = var2.getOptions();
+         Set<aMR> var18 = var2.getOptions();
          this.cRD = new LinkedHashMap<>();
 
          for (aMR var20 : var18) {

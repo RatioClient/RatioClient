@@ -63,7 +63,7 @@ public abstract class aKa<T extends aKh<?, ?>> {
    }
 
    private void a(aJZ<T> var1, aKc<T> var2) {
-      TreeMap var3 = new TreeMap(Comparator.reverseOrder());
+      TreeMap<Object, List> var3 = new TreeMap(Comparator.reverseOrder());
       List var4 = var2.bDM();
 
       for (int var5 = 0; var5 < var4.size(); var5++) {
