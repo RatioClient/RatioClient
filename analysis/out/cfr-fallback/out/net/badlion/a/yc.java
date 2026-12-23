@@ -16,7 +16,6 @@
  *  net.badlion.a.YE
  *  net.badlion.a.YG
  *  net.badlion.a.YH
- *  net.badlion.a.YI
  *  net.badlion.a.Yq
  *  net.badlion.a.Yt
  *  net.badlion.a.ZR
@@ -255,7 +254,7 @@ public class YC {
         gsonBuilder.registerTypeAdapter(c.class, type -> yI.dn());
         gsonBuilder.registerTypeAdapter(aag.class, type -> yI.cfr_renamed_0());
         gsonBuilder.registerTypeAdapter(Yl.class, type -> new Yl(yI));
-        Supplier supplier = yI.dp();
+        Supplier<atV> supplier = yI.dp();
         if (supplier != null) {
             gsonBuilder.registerTypeAdapter(atV.class, type -> (atV)supplier.get());
         }

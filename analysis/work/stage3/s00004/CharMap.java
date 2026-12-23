@@ -1,6 +1,7 @@
 package com.mlomb.freetypejni;
 import mc.*;
 
+
 public class CharMap extends Utils.Pointer {
    public CharMap(long var1) {
       super(var1);

@@ -13,7 +13,8 @@
     "test": "npm run build && node --test dist/test/*.test.js"
   },
   "dependencies": {
-    "protobufjs": "7.6.6"
+    "protobufjs": "7.6.6",
+    "wing-native-core": "file:../native-core"
   },
   "devDependencies": {
     "@types/node": "20.12.7",

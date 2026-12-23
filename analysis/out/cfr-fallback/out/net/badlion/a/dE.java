@@ -16,7 +16,6 @@
  *  net.badlion.a.gm
  *  net.badlion.a.nd
  *  net.badlion.a.uT$a
- *  net.badlion.a.yn
  *  net.badlion.clientcommon.type.cosmetics.response.b
  *  net.badlion.clientcommon.util.x
  *  org.apache.commons.lang3.StringUtils
@@ -239,7 +238,7 @@ public class dE {
     }
 
     public boolean c(Yq yq) {
-        Map map = (Map)db.getInstance().getModProfileManager().aom().get(yq.getClass());
+        Map<String, String> map = db.getInstance().getModProfileManager().aom().get(yq.getClass());
         if (map == null) {
             return true;
         }

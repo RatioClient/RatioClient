@@ -31,7 +31,6 @@
  *  net.badlion.a.zu
  *  net.badlion.clientcommon.event.Event
  *  net.badlion.clientcommon.event.a
- *  net.badlion.clientcommon.mods.render.do
  *  net.badlion.clientcommon.mods.render.bF
  *  net.badlion.clientcommon.mods.render.dm$a
  *  net.badlion.clientcommon.mods.render.dn

@@ -2,7 +2,6 @@
  * Decompiled with CFR 0.152.
  * 
  * Could not load the following classes:
- *  net.badlion.a.do
  *  net.badlion.a.aBN
  *  net.badlion.a.dm
  *  net.badlion.a.dp

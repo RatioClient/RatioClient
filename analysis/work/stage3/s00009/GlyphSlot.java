@@ -1,6 +1,7 @@
 package com.mlomb.freetypejni;
 import mc.*;
 
+
 public class GlyphSlot extends Utils.Pointer {
    public GlyphSlot(long var1) {
       super(var1);

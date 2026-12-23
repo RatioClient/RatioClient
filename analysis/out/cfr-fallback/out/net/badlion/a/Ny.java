@@ -18,7 +18,6 @@
  *  net.badlion.a.WF
  *  net.badlion.a.WY
  *  net.badlion.a.Xl
- *  net.badlion.a.Yl
  *  net.badlion.a.aCL
  *  net.badlion.a.aCN
  *  net.badlion.a.aCN$a
@@ -233,7 +232,7 @@ public class Ny {
         this.a(uUID, nv, xl, d, d2, d3, bl, n, n2, bl2, bl3, n3);
     }
 
-    public void a(UUID uUID, Nv nv, Xl xl, double d, double d2, double d3, boolean bl, int n, int n2, boolean bl2, boolean bl3, int n3) {
+    public void a(UUID uUID, Nv nv, Xl xl, double d2, double d3, double d4, boolean bl, int n, int n2, boolean bl2, boolean bl3, int n3) {
         int n4;
         boolean bl4;
         boolean bl5;
@@ -247,10 +246,10 @@ public class Ny {
         }
         this.aqj.add(nv);
         Vw vw = db.minecraft.getRenderManager();
-        d += vw.acs();
-        d2 += vw.act();
-        d3 += vw.acu();
-        d2 += (double)aAY;
+        d2 += vw.acs();
+        d3 += vw.act();
+        d4 += vw.acu();
+        d3 += (double)aAY;
         NB nB = (NB)nv.cIE;
         int n6 = db.minecraft.UR().akd();
         afa afa2 = db.getInstance().getWrapper().getActiveModProfile().getNameTags();
@@ -277,10 +276,10 @@ public class Ny {
             bl4 = false;
         }
         if (nB == null) {
-            nB = new NB(xl, 0, 0, n, n2, bl6, bl2, d, d2, d3, n6, bl ? this.k(uUID) : null, n5, bl5, aEH.b((UUID)uUID, (boolean)bl3), n3, bl4);
+            nB = new NB(xl, 0, 0, n, n2, bl6, bl2, d2, d3, d4, n6, bl ? this.k(uUID) : null, n5, bl5, aEH.b((UUID)uUID, (boolean)bl3), n3, bl4);
             nv.cIE = nB;
         } else {
-            n4 = nB.a(xl, 0, 0, n, n2, false, bl6, bl2, d, d2, d3, n6, bl ? this.k(uUID) : null, n5, bl5, aEH.b((UUID)uUID, (boolean)bl3), n3, bl4);
+            n4 = nB.a(xl, 0, 0, n, n2, false, bl6, bl2, d2, d3, d4, n6, bl ? this.k(uUID) : null, n5, bl5, aEH.b((UUID)uUID, (boolean)bl3), n3, bl4);
             if (n4 != 0) {
                 this.aql = true;
             }
@@ -457,11 +456,11 @@ public class Ny {
         float f2 = (float)Math.toRadians(-db.minecraft.getRenderManager().acy());
         float f3 = (float)Math.toRadians(db.minecraft.getRenderManager().getPlayerViewX());
         Vw vw = db.minecraft.getRenderManager();
-        double d = (double)(this.aBp.x * 16) - vw.acs();
-        double d2 = -vw.act();
-        double d3 = (double)(this.aBp.y * 16) - vw.acu();
+        double d2 = (double)(this.aBp.x * 16) - vw.acs();
+        double d3 = -vw.act();
+        double d4 = (double)(this.aBp.y * 16) - vw.acu();
         aBn.identity();
-        aBn.translate((float)d, (float)d2, (float)d3);
+        aBn.translate((float)d2, (float)d3, (float)d4);
         aBn.rotate(f2, 0.0f, 1.0f, 0.0f);
         aBn.rotate(f3, 1.0f, 0.0f, 0.0f);
         this.aBo.position(0);

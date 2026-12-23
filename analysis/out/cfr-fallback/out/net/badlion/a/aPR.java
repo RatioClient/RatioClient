@@ -4,7 +4,6 @@
  * Could not load the following classes:
  *  aln
  *  aze
- *  net.badlion.a.Wq
  *  net.badlion.a.Xl
  *  net.badlion.a.aQu
  */
@@ -23,6 +22,7 @@ implements Wq {
         this.cWa = aze2;
     }
 
+    @Override
     public Xl[] afH() {
         ArrayList<aQu> arrayList = new ArrayList<aQu>();
         for (int i = 0; i < this.cWa.a.a.length; ++i) {
@@ -31,6 +31,7 @@ implements Wq {
         return arrayList.toArray(new Xl[0]);
     }
 
+    @Override
     public void a(Xl[] xlArray) {
         int n;
         aln aln2 = this.cWa.a;
@@ -43,14 +44,17 @@ implements Wq {
         }
     }
 
+    @Override
     public void cfr_renamed_0(int n) {
         this.cWa.a.f = n;
     }
 
+    @Override
     public int afI() {
         return this.cWa.a.f;
     }
 
+    @Override
     public void close() {
         this.cWa.m();
     }

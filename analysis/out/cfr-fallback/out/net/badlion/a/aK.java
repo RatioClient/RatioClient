@@ -3,7 +3,6 @@
  * 
  * Could not load the following classes:
  *  com.google.common.base.Supplier
- *  net.badlion.a.YI
  *  net.badlion.a.aL
  *  net.badlion.a.aag
  *  net.badlion.a.aah
@@ -48,38 +47,47 @@ import net.badlion.clientcommon.mods.render.d;
 
 public final class aK
 implements YI {
+    @Override
     public b dh() {
         return new Hitboxes();
     }
 
+    @Override
     public aak di() {
         return new EnchantGlint();
     }
 
+    @Override
     public aah dj() {
         return new BlockOverlay();
     }
 
+    @Override
     public a dk() {
         return new ClearWater();
     }
 
+    @Override
     public aar dl() {
         return new Perspective();
     }
 
+    @Override
     public d dm() {
         return new Particles();
     }
 
+    @Override
     public c dn() {
         return new ItemPhysic();
     }
 
+    @Override
     public aag cfr_renamed_0() {
         return new AntiXray();
     }
 
+    @Override
     public Supplier<atV> dp() {
         return new aL(this);
     }

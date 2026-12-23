@@ -1,6 +1,7 @@
 package com.mlomb.freetypejni;
 import mc.*;
 
+
 public class GlyphMetrics extends Utils.Pointer {
    public GlyphMetrics(long var1) {
       super(var1);

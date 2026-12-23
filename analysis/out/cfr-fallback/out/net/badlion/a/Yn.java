@@ -3,7 +3,6 @@
  * 
  * Could not load the following classes:
  *  com.google.common.base.Supplier
- *  net.badlion.a.YI
  *  net.badlion.a.Yo
  *  net.badlion.a.ZD
  *  net.badlion.a.ZE
@@ -48,38 +47,47 @@ import net.badlion.clientcommon.mods.render.d;
 
 public final class Yn
 implements YI {
+    @Override
     public b dh() {
         return new ZD();
     }
 
+    @Override
     public aak di() {
         return new Zz();
     }
 
+    @Override
     public aah dj() {
         return new Zx();
     }
 
+    @Override
     public a dk() {
         return new Zy();
     }
 
+    @Override
     public aar dl() {
         return new ZP();
     }
 
+    @Override
     public d dm() {
         return new ZO();
     }
 
+    @Override
     public c dn() {
         return new ZE();
     }
 
+    @Override
     public aag cfr_renamed_0() {
         return new Zu();
     }
 
+    @Override
     public Supplier<atV> dp() {
         return new Yo(this);
     }

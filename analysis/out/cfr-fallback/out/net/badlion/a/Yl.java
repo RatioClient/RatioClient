@@ -6,7 +6,6 @@
  *  net.badlion.a.KE
  *  net.badlion.a.Xv$a
  *  net.badlion.a.YB
- *  net.badlion.a.YI
  *  net.badlion.a.YK
  *  net.badlion.a.Ym
  *  net.badlion.a.Yq
@@ -136,10 +135,8 @@
  *  net.badlion.clientcommon.mods.render.aK
  *  net.badlion.clientcommon.mods.render.aL
  *  net.badlion.clientcommon.mods.render.aO
- *  net.badlion.clientcommon.mods.render.aQ
  *  net.badlion.clientcommon.mods.render.aX
  *  net.badlion.clientcommon.mods.render.aZ
- *  net.badlion.clientcommon.mods.render.aq
  *  net.badlion.clientcommon.mods.render.as
  *  net.badlion.clientcommon.mods.render.aw
  *  net.badlion.clientcommon.mods.render.b
@@ -169,7 +166,6 @@
  *  net.badlion.clientcommon.mods.render.dg
  *  net.badlion.clientcommon.mods.render.dh
  *  net.badlion.clientcommon.mods.render.dj
- *  net.badlion.clientcommon.mods.render.dm
  *  net.badlion.clientcommon.mods.render.e
  *  net.badlion.clientcommon.mods.render.f
  *  net.badlion.clientcommon.mods.render.g
@@ -1617,7 +1613,7 @@ public class Yl {
     }
 
     protected void createMods() {
-        Supplier supplier;
+        Supplier<atV> supplier;
         if (this.armorStatus == null) {
             this.armorStatus = new atE();
         }

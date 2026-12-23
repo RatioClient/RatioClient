@@ -13,7 +13,6 @@
  *  net.badlion.a.JB
  *  net.badlion.a.LC
  *  net.badlion.a.YB
- *  net.badlion.a.if
  *  net.badlion.a.aCN
  *  net.badlion.a.db
  *  net.badlion.a.hX$a
@@ -57,6 +56,7 @@ import net.badlion.a.IR;
 import net.badlion.a.JB;
 import net.badlion.a.LC;
 import net.badlion.a.YB;
+import net.badlion.a.Yl;
 import net.badlion.a._if;
 import net.badlion.a.aCN;
 import net.badlion.a.db;
@@ -180,7 +180,7 @@ extends yM {
     }
 
     private zu<?> pf() {
-        return ((zt)new zt().bT("tutorial-menu-step-container")).d(new zu[]{new Ah(LC.b((String)"Menu Style", (Object[])new Object[0])).bT("tutorial-menu-step-text"), new Ah(LC.b((String)"Choose your theme!", (Object[])new Object[0])).bT("tutorial-menu-step-description-text"), ((zt)new zt().bT("tutorial-menu-step-content-container")).d(new zu[]{((DO)new DO(new aCN(-855051), LC.b((String)"Transparent Theme", (Object[])new Object[0]), Ay).f((At.a)new ig(this))).j((co)new _if(this)), ((DO)new DO(new aCN(-14737633), LC.b((String)"Dark Theme", (Object[])new Object[0]), Az).f((At.a)new ii(this))).j((co)new ih(this))})});
+        return ((zt)new zt().bT("tutorial-menu-step-container")).d(new zu[]{new Ah(LC.b((String)"Menu Style", (Object[])new Object[0])).bT("tutorial-menu-step-text"), new Ah(LC.b((String)"Choose your theme!", (Object[])new Object[0])).bT("tutorial-menu-step-description-text"), ((zt)new zt().bT("tutorial-menu-step-content-container")).d(new zu[]{((DO)new DO(new aCN(-855051), LC.b((String)"Transparent Theme", (Object[])new Object[0]), Ay).f((At.a)new ig(this))).j(new _if(this)), ((DO)new DO(new aCN(-14737633), LC.b((String)"Dark Theme", (Object[])new Object[0]), Az).f((At.a)new ii(this))).j((co)new ih(this))})});
     }
 
     private zu<?> pg() {
@@ -234,11 +234,11 @@ extends yM {
                 break;
             }
             case 3: {
-                List list;
+                List<YB> list;
                 if (bl) {
                     db.getInstance().fu().a(this.AI);
                 }
-                if ((list = db.getInstance().getModProfileManager().wa()).size() > 1 || !((YB)list.get(0)).getName().equals("Vanilla")) {
+                if ((list = db.getInstance().getModProfileManager().wa()).size() > 1 || !list.get(0).getName().equals("Vanilla")) {
                     this.AK = a.FINISH;
                     break;
                 }
@@ -247,7 +247,7 @@ extends yM {
             }
             case 4: {
                 if (bl && this.AJ != null) {
-                    db.getInstance().getModProfileManager().b(this.AJ, null);
+                    db.getInstance().getModProfileManager().b(this.AJ, (Yl)null);
                 }
                 this.AK = a.FINISH;
                 break;

@@ -73,7 +73,6 @@
  *  net.badlion.clientcommon.mods.render.crosshair.a
  *  net.badlion.clientcommon.mods.render.crosshair.b
  *  net.badlion.clientcommon.util.F
- *  net.badlion.clientcommon.util.U
  *  net.badlion.clientcommon.util.W
  *  net.badlion.clientcommon.util.aF
  *  net.badlion.clientcommon.util.aU
@@ -751,9 +750,9 @@ extends Ys {
                     f4 = (float)cb2.bCP() / 2.0f;
                 }
                 if (this.dot.getValue().booleanValue() && this.selected != b.DOT && this.selected != b.CIRCLE_DOT) {
-                    U u = this.dotColor.Ay();
+                    U u2 = this.dotColor.Ay();
                     if (this.vanillaBlendering.isTrue()) {
-                        u = W.ij((int)-1);
+                        u2 = W.ij((int)-1);
                         db.iW.adZ();
                         db.iW.o(775, 769, 1, 0);
                     }
@@ -766,7 +765,7 @@ extends Ys {
                         if (this.dotOutline.booleanValue()) {
                             ap.e((float)(f9 - this.outlineThickness.floatValue()), (float)(f10 - this.outlineThickness.floatValue()), (float)(f11 + this.outlineThickness.floatValue()), (float)(f12 + this.outlineThickness.floatValue()), (U)this.outlineColor.Ay(), (boolean)this.vanillaBlendering.isTrue());
                         }
-                        ap.e((float)f9, (float)f10, (float)f11, (float)f12, (U)u, (boolean)this.vanillaBlendering.isTrue());
+                        ap.e((float)f9, (float)f10, (float)f11, (float)f12, (U)u2, (boolean)this.vanillaBlendering.isTrue());
                     } else {
                         db.iW.adZ();
                         if (bl) {
@@ -794,11 +793,11 @@ extends Ys {
                                 db.ja.RH();
                             }
                             db.ja.a(6, Wf.a.POSITION_COLOR);
-                            db.ja.A((double)f15, (double)f4, 0.0).p(u.getRed(), u.getGreen(), u.getBlue(), u.getAlpha()).endVertex();
+                            db.ja.A((double)f15, (double)f4, 0.0).p(u2.getRed(), u2.getGreen(), u2.getBlue(), u2.getAlpha()).endVertex();
                             for (n = 0; n <= n2; ++n) {
                                 f14 = (float)((double)f15 + (double)(f5 / 2.0f) * XG.sin((double)((double)(n * 2) * Math.PI / (double)n2)));
                                 f13 = (float)((double)f16 + (double)(f5 / 2.0f) * XG.cos((double)((double)(n * 2) * Math.PI / (double)n2)));
-                                db.ja.A((double)f14, (double)f13, 0.0).p(u.getRed(), u.getGreen(), u.getBlue(), u.getAlpha()).endVertex();
+                                db.ja.A((double)f14, (double)f13, 0.0).p(u2.getRed(), u2.getGreen(), u2.getBlue(), u2.getAlpha()).endVertex();
                             }
                             db.ja.RH();
                         } else {
@@ -810,7 +809,7 @@ extends Ys {
                             if (this.dotOutline.booleanValue()) {
                                 ap.b((float[])fArray, (float)(f5 + this.outlineThickness.floatValue() * 3.14f), (U)this.outlineColor.Ay(), (boolean)false, (boolean)this.vanillaBlendering.isTrue());
                             }
-                            ap.b((float[])fArray, (float)f5, (U)u, (boolean)false, (boolean)this.vanillaBlendering.isTrue());
+                            ap.b((float[])fArray, (float)f5, (U)u2, (boolean)false, (boolean)this.vanillaBlendering.isTrue());
                         }
                     }
                 }
@@ -858,11 +857,11 @@ extends Ys {
         db.iW.aet();
     }
 
-    private void a(float f2, float f3, float f4, float f5, U u, boolean bl) {
-        U u2 = this.outlineColor.Ay();
+    private void a(float f2, float f3, float f4, float f5, U u2, boolean bl) {
+        U u3 = this.outlineColor.Ay();
         if (this.vanillaBlendering.booleanValue()) {
-            u = W.ij((int)-1);
             u2 = W.ij((int)-1);
+            u3 = W.ij((int)-1);
         }
         FloatBuffer floatBuffer = db.je.createDirectFloatBuffer(16);
         db.iW.g(2850, floatBuffer);
@@ -883,31 +882,31 @@ extends Ys {
         if (this.bee()) {
             ap.b((float[])fArray, (float)f8, (aCN)this.caB);
         } else {
-            ap.a((float[])fArray, (float)f8, (U)u, (boolean)true, (boolean)bl);
+            ap.a((float[])fArray, (float)f8, (U)u2, (boolean)true, (boolean)bl);
         }
         if (f8 - 1.0f > 0.0f && !this.bee()) {
-            ap.b((float[])new float[]{f2, f3 - f5 - f7 / 2.0f, f2 - f5 - f6 / 2.0f, f3 + f5 + f7 / 2.0f, f2 + f5 + f6 / 2.0f, f3 + f5 + f7 / 2.0f}, (float)(f8 - 1.0f), (U)u, (boolean)true, (boolean)bl);
+            ap.b((float[])new float[]{f2, f3 - f5 - f7 / 2.0f, f2 - f5 - f6 / 2.0f, f3 + f5 + f7 / 2.0f, f2 + f5 + f6 / 2.0f, f3 + f5 + f7 / 2.0f}, (float)(f8 - 1.0f), (U)u2, (boolean)true, (boolean)bl);
         }
         if (this.outline.getValue().booleanValue()) {
-            ap.a((float[])new float[]{f2 - f5 - f6 / 2.0f - f15, f3 + f5 + f7 / 2.0f + f17, f2 + f5 + f6 / 2.0f + f15, f3 + f5 + f7 / 2.0f + f17, f2 + f5 + f6 / 2.0f + f15, f3 + f5 + f7 / 2.0f + f17, f2, f3 - f5 - f7 / 2.0f - f16, f2 - f5 - f6 / 2.0f - f15, f3 + f5 + f7 / 2.0f + f17, f2, f3 - f5 - f7 / 2.0f - f16}, (float)f9, (U)u2, (boolean)true, (boolean)bl);
-            ap.a((float[])new float[]{f2 - f5 - f6 / 2.0f + f15, f3 + f5 + f7 / 2.0f - f17, f2 + f5 + f6 / 2.0f - f15, f3 + f5 + f7 / 2.0f - f17, f2 + f5 + f6 / 2.0f - f15, f3 + f5 + f7 / 2.0f - f17, f2, f3 - f5 - f7 / 2.0f + f16, f2 - f5 - f6 / 2.0f + f15, f3 + f5 + f7 / 2.0f - f17, f2, f3 - f5 - f7 / 2.0f + f16}, (float)f9, (U)u2, (boolean)true, (boolean)bl);
+            ap.a((float[])new float[]{f2 - f5 - f6 / 2.0f - f15, f3 + f5 + f7 / 2.0f + f17, f2 + f5 + f6 / 2.0f + f15, f3 + f5 + f7 / 2.0f + f17, f2 + f5 + f6 / 2.0f + f15, f3 + f5 + f7 / 2.0f + f17, f2, f3 - f5 - f7 / 2.0f - f16, f2 - f5 - f6 / 2.0f - f15, f3 + f5 + f7 / 2.0f + f17, f2, f3 - f5 - f7 / 2.0f - f16}, (float)f9, (U)u3, (boolean)true, (boolean)bl);
+            ap.a((float[])new float[]{f2 - f5 - f6 / 2.0f + f15, f3 + f5 + f7 / 2.0f - f17, f2 + f5 + f6 / 2.0f - f15, f3 + f5 + f7 / 2.0f - f17, f2 + f5 + f6 / 2.0f - f15, f3 + f5 + f7 / 2.0f - f17, f2, f3 - f5 - f7 / 2.0f + f16, f2 - f5 - f6 / 2.0f + f15, f3 + f5 + f7 / 2.0f - f17, f2, f3 - f5 - f7 / 2.0f + f16}, (float)f9, (U)u3, (boolean)true, (boolean)bl);
             if (f9 - 1.0f > 0.0f) {
-                ap.b((float[])new float[]{f2 - f5 - f6 / 2.0f - f15, f3 + f5 + f7 / 2.0f + f17, f2 + f5 + f6 / 2.0f + f15, f3 + f5 + f7 / 2.0f + f17, f2, f3 - f5 - f7 / 2.0f - f16}, (float)(f9 - 1.0f), (U)u2, (boolean)true, (boolean)bl);
-                ap.b((float[])new float[]{f2 - f5 - f6 / 2.0f + f15, f3 + f5 + f7 / 2.0f - f17, f2 + f5 + f6 / 2.0f - f15, f3 + f5 + f7 / 2.0f - f17, f2, f3 - f5 - f7 / 2.0f + f16}, (float)(f9 - 1.0f), (U)u2, (boolean)true, (boolean)bl);
+                ap.b((float[])new float[]{f2 - f5 - f6 / 2.0f - f15, f3 + f5 + f7 / 2.0f + f17, f2 + f5 + f6 / 2.0f + f15, f3 + f5 + f7 / 2.0f + f17, f2, f3 - f5 - f7 / 2.0f - f16}, (float)(f9 - 1.0f), (U)u3, (boolean)true, (boolean)bl);
+                ap.b((float[])new float[]{f2 - f5 - f6 / 2.0f + f15, f3 + f5 + f7 / 2.0f - f17, f2 + f5 + f6 / 2.0f - f15, f3 + f5 + f7 / 2.0f - f17, f2, f3 - f5 - f7 / 2.0f + f16}, (float)(f9 - 1.0f), (U)u3, (boolean)true, (boolean)bl);
             }
         }
     }
 
-    private void a(float f2, float f3, float f4, U u, boolean bl, boolean bl2) {
-        U u2 = this.outlineColor.Ay();
+    private void a(float f2, float f3, float f4, U u2, boolean bl, boolean bl2) {
+        U u3 = this.outlineColor.Ay();
         if (this.vanillaBlendering.booleanValue()) {
-            u = W.ij((int)-1);
             u2 = W.ij((int)-1);
+            u3 = W.ij((int)-1);
         }
         if (bl2) {
             float f5 = 4.0f + 3.0f * this.multiplier.floatValue() + (this.width + this.height) / 2.0f;
             if (this.outline.booleanValue()) {
-                ap.b((float[])new float[]{f2, f3}, (float)(f5 + this.outlineThickness.floatValue()), (U)u2, (boolean)true, (boolean)bl);
+                ap.b((float[])new float[]{f2, f3}, (float)(f5 + this.outlineThickness.floatValue()), (U)u3, (boolean)true, (boolean)bl);
             }
             if (this.bee()) {
                 float f6 = 1.0f;
@@ -920,7 +919,7 @@ extends Ys {
                 float f8 = f5 / 2.0f / (float)cb.bCT();
                 gI.b((float)(f2 - f8), (float)(f3 - f8), (float)(f8 * 2.0f), (float)(f8 * 2.0f), (float)f8, (aCN)this.caB);
             } else {
-                ap.b((float[])new float[]{f2, f3}, (float)f5, (U)u, (boolean)true, (boolean)bl);
+                ap.b((float[])new float[]{f2, f3}, (float)f5, (U)u2, (boolean)true, (boolean)bl);
             }
         } else {
             float f9 = this.width / 2.0f * f4;
@@ -928,19 +927,19 @@ extends Ys {
             if (this.bee()) {
                 ap.d((float)(f2 - f9), (float)(f3 - f10), (float)(f2 + f9 + 1.0f), (float)(f3 + f10 + 1.0f), (aCN)this.caB);
             } else {
-                ap.e((float)(f2 - f9), (float)(f3 - f10), (float)(f2 + f9 + 1.0f), (float)(f3 + f10 + 1.0f), (U)u, (boolean)bl);
+                ap.e((float)(f2 - f9), (float)(f3 - f10), (float)(f2 + f9 + 1.0f), (float)(f3 + f10 + 1.0f), (U)u2, (boolean)bl);
             }
             if (this.outline.booleanValue()) {
-                ap.b((float)(f2 - f9 - 1.0f), (float)(f3 - f10 - 1.0f), (float)(f2 + f9 + 1.0f), (float)(f3 + f10 + 1.0f), (U)u2, (float)(this.outlineThickness.floatValue() * f4), (boolean)bl);
+                ap.b((float)(f2 - f9 - 1.0f), (float)(f3 - f10 - 1.0f), (float)(f2 + f9 + 1.0f), (float)(f3 + f10 + 1.0f), (U)u3, (float)(this.outlineThickness.floatValue() * f4), (boolean)bl);
             }
         }
     }
 
-    private void a(float f2, float f3, float f4, float f5, U u, boolean bl, boolean bl2) {
-        U u2 = this.outlineColor.Ay();
+    private void a(float f2, float f3, float f4, float f5, U u2, boolean bl, boolean bl2) {
+        U u3 = this.outlineColor.Ay();
         if (this.vanillaBlendering.booleanValue()) {
-            u = W.ij((int)-1);
             u2 = W.ij((int)-1);
+            u3 = W.ij((int)-1);
         }
         if (bl) {
             db.iW.aes();
@@ -954,37 +953,37 @@ extends Ys {
         float f8 = f5 * f4 + f6 + f7;
         float f9 = this.width * f4;
         float f10 = this.height * f4;
-        this.a(f8 + f2, -f6 + f3, f8 + f9 + f2, f6 + f3, u, bl2, f7, u2);
-        this.a(-f8 - f9 + f2, -f6 + f3, -f8 + f2, f6 + f3, u, bl2, f7, u2);
-        this.a(-f6 + f2, f8 + f3, f6 + f2, f8 + f10 + f3, u, bl2, f7, u2);
-        this.a(-f6 + f2, -f8 - f10 + f3, f6 + f2, -f8 + f3, u, bl2, f7, u2);
+        this.a(f8 + f2, -f6 + f3, f8 + f9 + f2, f6 + f3, u2, bl2, f7, u3);
+        this.a(-f8 - f9 + f2, -f6 + f3, -f8 + f2, f6 + f3, u2, bl2, f7, u3);
+        this.a(-f6 + f2, f8 + f3, f6 + f2, f8 + f10 + f3, u2, bl2, f7, u3);
+        this.a(-f6 + f2, -f8 - f10 + f3, f6 + f2, -f8 + f3, u2, bl2, f7, u3);
         if (bl) {
             db.iW.aet();
         }
     }
 
-    private void a(float f2, float f3, float f4, float f5, U u, boolean bl, float f6, U u2) {
+    private void a(float f2, float f3, float f4, float f5, U u2, boolean bl, float f6, U u3) {
         if (this.bee()) {
             ap.d((float)f2, (float)f3, (float)f4, (float)f5, (aCN)this.caB);
         } else {
-            ap.e((float)f2, (float)f3, (float)f4, (float)f5, (U)u, (boolean)bl);
+            ap.e((float)f2, (float)f3, (float)f4, (float)f5, (U)u2, (boolean)bl);
         }
         if (f6 > 0.0f) {
-            ap.e((float)(f2 - f6), (float)(f3 - f6), (float)f2, (float)(f5 + f6), (U)u2, (boolean)bl);
-            ap.e((float)(f4 + f6), (float)(f3 - f6), (float)f4, (float)(f5 + f6), (U)u2, (boolean)bl);
-            ap.e((float)f2, (float)(f5 + f6), (float)f4, (float)f5, (U)u2, (boolean)bl);
-            ap.e((float)f2, (float)(f3 - f6), (float)f4, (float)f3, (U)u2, (boolean)bl);
+            ap.e((float)(f2 - f6), (float)(f3 - f6), (float)f2, (float)(f5 + f6), (U)u3, (boolean)bl);
+            ap.e((float)(f4 + f6), (float)(f3 - f6), (float)f4, (float)(f5 + f6), (U)u3, (boolean)bl);
+            ap.e((float)f2, (float)(f5 + f6), (float)f4, (float)f5, (U)u3, (boolean)bl);
+            ap.e((float)f2, (float)(f3 - f6), (float)f4, (float)f3, (U)u3, (boolean)bl);
         }
     }
 
-    private void b(float f2, float f3, float f4, float f5, U u, boolean bl) {
+    private void b(float f2, float f3, float f4, float f5, U u2, boolean bl) {
         float f6 = this.thickness * f4;
         float f7 = this.outlineThickness.floatValue() * f4;
         f5 *= f4;
-        U u2 = this.outlineColor.Ay();
+        U u3 = this.outlineColor.Ay();
         if (this.vanillaBlendering.booleanValue()) {
-            u = W.ij((int)-1);
             u2 = W.ij((int)-1);
+            u3 = W.ij((int)-1);
         }
         FloatBuffer floatBuffer = db.je.createDirectFloatBuffer(16);
         db.iW.g(2850, floatBuffer);
@@ -999,29 +998,29 @@ extends Ys {
             f6 = this.thickness * f4;
             ap.e((float)f2, (float)f3, (float)f5, (float)f6, (aCN)this.caB);
         } else {
-            ap.b((float)f2, (float)f3, (float)f5, (float)f6, (U)u, (boolean)true, (boolean)bl);
+            ap.b((float)f2, (float)f3, (float)f5, (float)f6, (U)u2, (boolean)true, (boolean)bl);
         }
         if (this.outline.getValue().booleanValue()) {
             float f8 = (f6 + f7) / 3.0f;
-            ap.b((float)f2, (float)f3, (float)(f5 + f8), (float)f7, (U)u2, (boolean)true, (boolean)bl);
-            ap.b((float)f2, (float)f3, (float)(f5 - f8), (float)f7, (U)u2, (boolean)true, (boolean)bl);
+            ap.b((float)f2, (float)f3, (float)(f5 + f8), (float)f7, (U)u3, (boolean)true, (boolean)bl);
+            ap.b((float)f2, (float)f3, (float)(f5 - f8), (float)f7, (U)u3, (boolean)true, (boolean)bl);
         }
     }
 
-    private void c(float f2, float f3, float f4, float f5, U u, boolean bl) {
-        U u2 = this.outlineColor.Ay();
+    private void c(float f2, float f3, float f4, float f5, U u2, boolean bl) {
+        U u3 = this.outlineColor.Ay();
         f2 -= 0.5f;
         f3 -= 0.5f;
         float f6 = f4 * this.thickness;
         float f7 = f4 * this.outlineThickness.floatValue();
         f5 *= f4;
         if (this.vanillaBlendering.booleanValue()) {
-            u = W.ij((int)-1);
             u2 = W.ij((int)-1);
+            u3 = W.ij((int)-1);
         }
         if (this.outline.getValue().booleanValue()) {
-            ap.a((float)(f2 - f5 + 1.0f), (float)(f3 - f5 + 1.0f), (float)(f2 + f5 - 1.0f), (float)(f3 + f5 - 1.0f), (U)u2, (float)f7, (boolean)bl);
-            ap.b((float)(f2 - f5 - f6), (float)(f3 - f5 - f6), (float)(f2 + f5 + f6), (float)(f3 + f5 + f6), (U)u2, (float)f7, (boolean)bl);
+            ap.a((float)(f2 - f5 + 1.0f), (float)(f3 - f5 + 1.0f), (float)(f2 + f5 - 1.0f), (float)(f3 + f5 - 1.0f), (U)u3, (float)f7, (boolean)bl);
+            ap.b((float)(f2 - f5 - f6), (float)(f3 - f5 - f6), (float)(f2 + f5 + f6), (float)(f3 + f5 + f6), (U)u3, (float)f7, (boolean)bl);
         }
         if (this.bee()) {
             ap.d((float)(f2 - f5 - f6 + 1.0f), (float)(f3 - f5 - f6 + 1.0f), (float)(f2 + f5 + f6), (float)(f3 - f5 + 1.0f), (aCN)this.caB);
@@ -1029,39 +1028,39 @@ extends Ys {
             ap.d((float)(f2 - f5 - f6 + 1.0f), (float)(f3 - f5 + 1.0f), (float)(f2 - f5 + 1.0f), (float)(f3 + f5), (aCN)this.caB);
             ap.d((float)(f2 + f5), (float)(f3 - f5 + 1.0f), (float)(f2 + f5 + f6), (float)(f3 + f5), (aCN)this.caB);
         } else {
-            ap.e((float)(f2 - f5 - f6 + 1.0f), (float)(f3 - f5 - f6 + 1.0f), (float)(f2 + f5 + f6), (float)(f3 - f5 + 1.0f), (U)u, (boolean)bl);
-            ap.e((float)(f2 - f5 - f6 + 1.0f), (float)(f3 + f5), (float)(f2 + f5 + f6), (float)(f3 + f5 + f6), (U)u, (boolean)bl);
-            ap.e((float)(f2 - f5 - f6 + 1.0f), (float)(f3 - f5 + 1.0f), (float)(f2 - f5 + 1.0f), (float)(f3 + f5), (U)u, (boolean)bl);
-            ap.e((float)(f2 + f5), (float)(f3 - f5 + 1.0f), (float)(f2 + f5 + f6), (float)(f3 + f5), (U)u, (boolean)bl);
+            ap.e((float)(f2 - f5 - f6 + 1.0f), (float)(f3 - f5 - f6 + 1.0f), (float)(f2 + f5 + f6), (float)(f3 - f5 + 1.0f), (U)u2, (boolean)bl);
+            ap.e((float)(f2 - f5 - f6 + 1.0f), (float)(f3 + f5), (float)(f2 + f5 + f6), (float)(f3 + f5 + f6), (U)u2, (boolean)bl);
+            ap.e((float)(f2 - f5 - f6 + 1.0f), (float)(f3 - f5 + 1.0f), (float)(f2 - f5 + 1.0f), (float)(f3 + f5), (U)u2, (boolean)bl);
+            ap.e((float)(f2 + f5), (float)(f3 - f5 + 1.0f), (float)(f2 + f5 + f6), (float)(f3 + f5), (U)u2, (boolean)bl);
         }
         db.iW.ci(2.0f);
     }
 
-    private void d(float f2, float f3, float f4, float f5, U u, boolean bl) {
+    private void d(float f2, float f3, float f4, float f5, U u2, boolean bl) {
         f5 = Math.max(1.0f, f5);
         int n = (int)(this.width * f4);
         int n2 = (int)(this.height * 2.0f * f4);
-        U u2 = this.outlineColor.Ay();
+        U u3 = this.outlineColor.Ay();
         if (this.vanillaBlendering.booleanValue()) {
-            u = W.ij((int)-1);
             u2 = W.ij((int)-1);
+            u3 = W.ij((int)-1);
         }
         float f6 = this.thickness * f4 * 2.0f;
         float f7 = this.outlineThickness.floatValue() * f4 * 2.0f;
         float f8 = f6 / 2.0f;
         float f9 = f7 / 2.0f;
         if (this.outline.getValue().booleanValue()) {
-            ap.a((float)(f2 - (float)n - f5), (float)(f3 + (float)n2 + f9), (float)f2, (float)(f3 + f9), (U)u2, (boolean)bl, (float)f7);
-            ap.a((float)f2, (float)(f3 + f9), (float)(f2 + (float)n + f5), (float)(f3 + (float)n2 + f9), (U)u2, (boolean)bl, (float)f7);
-            ap.a((float)(f2 - (float)n - f5), (float)((f3 += f7 + f6) + (float)n2 + f9), (float)f2, (float)(f3 + f9), (U)u2, (boolean)bl, (float)f7);
-            ap.a((float)f2, (float)(f3 + f9), (float)(f2 + (float)n + f5), (float)(f3 + (float)n2 + f9), (U)u2, (boolean)bl, (float)f7);
+            ap.a((float)(f2 - (float)n - f5), (float)(f3 + (float)n2 + f9), (float)f2, (float)(f3 + f9), (U)u3, (boolean)bl, (float)f7);
+            ap.a((float)f2, (float)(f3 + f9), (float)(f2 + (float)n + f5), (float)(f3 + (float)n2 + f9), (U)u3, (boolean)bl, (float)f7);
+            ap.a((float)(f2 - (float)n - f5), (float)((f3 += f7 + f6) + (float)n2 + f9), (float)f2, (float)(f3 + f9), (U)u3, (boolean)bl, (float)f7);
+            ap.a((float)f2, (float)(f3 + f9), (float)(f2 + (float)n + f5), (float)(f3 + (float)n2 + f9), (U)u3, (boolean)bl, (float)f7);
             float f10 = (float)Math.atan2((f3 -= f6) + f9 - (f3 + (float)n2 + f9), f2 - (f2 - (float)n - f5));
             float f11 = (float)((double)f9 * Math.tan(f10));
-            ap.a((float)(f2 - (float)n - f5 - f9), (float)(f3 + (float)n2 + f8 - f11), (float)(f2 - (float)n - f5), (float)(f3 + (float)n2 + f8), (U)u2, (boolean)bl, (float)(f7 * 2.0f + f6));
-            ap.a((float)(f2 + (float)n + f5), (float)(f3 + (float)n2 + f8), (float)(f2 + (float)n + f5 + f9), (float)(f3 + (float)n2 + f8 - f11), (U)u2, (boolean)bl, (float)(f7 * 2.0f + f6));
+            ap.a((float)(f2 - (float)n - f5 - f9), (float)(f3 + (float)n2 + f8 - f11), (float)(f2 - (float)n - f5), (float)(f3 + (float)n2 + f8), (U)u3, (boolean)bl, (float)(f7 * 2.0f + f6));
+            ap.a((float)(f2 + (float)n + f5), (float)(f3 + (float)n2 + f8), (float)(f2 + (float)n + f5 + f9), (float)(f3 + (float)n2 + f8 - f11), (U)u3, (boolean)bl, (float)(f7 * 2.0f + f6));
         }
-        ap.a((float)(f2 - (float)n - f5), (float)(f3 + (float)n2 + f8), (float)f2, (float)(f3 + f8), (U)u, (boolean)bl, (float)f6);
-        ap.a((float)f2, (float)(f3 + f8), (float)(f2 + (float)n + f5), (float)(f3 + (float)n2 + f8), (U)u, (boolean)bl, (float)f6);
+        ap.a((float)(f2 - (float)n - f5), (float)(f3 + (float)n2 + f8), (float)f2, (float)(f3 + f8), (U)u2, (boolean)bl, (float)f6);
+        ap.a((float)f2, (float)(f3 + f8), (float)(f2 + (float)n + f5), (float)(f3 + (float)n2 + f8), (U)u2, (boolean)bl, (float)f6);
     }
 
     @aBP
@@ -1166,13 +1165,13 @@ extends Ys {
             d6 = d3 / 2.0 - 8.0 * d4;
         }
         boolean bl2 = this.presetVanillaBlending.booleanValue();
-        U u = this.presetColor.Ay();
+        U u2 = this.presetColor.Ay();
         db.iW.aem();
         db.minecraft.UM().q(this.preset.getTexture());
         db.iW.adT();
         db.iW.adZ();
         if (bl2) {
-            u = U.cEf;
+            u2 = U.cEf;
             db.iW.o(775, 769, 1, 0);
         }
         if (this.presetColor.brj() && !bl2) {
@@ -1182,7 +1181,7 @@ extends Ys {
             gI.a((float)0.0f, (float)0.0f, (float)0.0f, (float)0.0f, (float)16.0f, (float)16.0f, (float)16.0f, (float)16.0f, (aCN)this.presetColor);
             db.iW.dg(7424);
         } else {
-            W.a((U)u);
+            W.a((U)u2);
             db.iW.z(d5, d6, 0.0);
             db.iW.y(d4, d4, 1.0);
             db.iY.c(0, 0, 0.0f, 0.0f, 16, 16, 16.0f, 16.0f);

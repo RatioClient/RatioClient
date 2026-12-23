@@ -99,26 +99,26 @@ extends bjl<bet> {
         return (bbr)super.b();
     }
 
-    public void a(bet bet2, double d, double d2, double d3, float f, float f2) {
+    public void a(bet bet2, double d2, double d3, double d4, float f2, float f3) {
         boolean bl = aF.cFR;
-        if (!bl && bet2.controller.a(bet2, this, d, d2, d3, f2, this.canRenderName(bet2))) {
+        if (!bl && bet2.controller.a(bet2, this, d2, d3, d4, f3, this.canRenderName(bet2))) {
             return;
         }
         if (!bl) {
-            Wrapper.getInstance().getActiveModProfile().passEvent((Event)new fF(bet2.getBadlionEntity(), d, d2, d3));
-            ap.d((wn)bet2, (float)f2);
+            Wrapper.getInstance().getActiveModProfile().passEvent((Event)new fF(bet2.getBadlionEntity(), d2, d3, d4));
+            ap.d((wn)bet2, (float)f3);
             if (!this.i) {
-                db.getInstance().getWrapper().getActiveModProfile().getLevelHead().a(bet2.getBadlionEntity(), f2);
+                db.getInstance().getWrapper().getActiveModProfile().getLevelHead().a(bet2.getBadlionEntity(), f3);
             }
         }
-        double d4 = bet2.P + (bet2.s - bet2.P) * (double)f2;
-        double d5 = bet2.Q + (bet2.t - bet2.Q) * (double)f2;
-        double d6 = bet2.R + (bet2.u - bet2.R) * (double)f2;
-        db.getInstance().getWrapper().getActiveModProfile().getTeamMarker().a(bet2.aK(), d4, d5, d6);
+        double d5 = bet2.P + (bet2.s - bet2.P) * (double)f3;
+        double d6 = bet2.Q + (bet2.t - bet2.Q) * (double)f3;
+        double d7 = bet2.R + (bet2.u - bet2.R) * (double)f3;
+        db.getInstance().getWrapper().getActiveModProfile().getTeamMarker().a(bet2.aK(), d5, d6, d7);
         if (!bet2.cc() || this.b.c == bet2) {
-            double d7 = d2;
+            double d8 = d3;
             if (bet2.av() && !(bet2 instanceof bew)) {
-                d7 = d2 - 0.125;
+                d8 = d3 - 0.125;
             }
             this.d(bet2);
             if (!aF.cFR) {
@@ -127,7 +127,7 @@ extends bjl<bet> {
             }
             int n = aF.cFW.cBs;
             LH.f((UUID)bet2.aK());
-            super.a((pr)bet2, d, d7, d3, f, f2);
+            super.a((pr)bet2, d2, d8, d4, f2, f3);
             this.preventStackPositionCrash(n);
             if (!aF.cFR) {
                 bfl.k();
@@ -206,30 +206,30 @@ extends bjl<bet> {
         bfl.b((float)0.0f, (float)0.1875f, (float)0.0f);
     }
 
-    protected void a(bet bet2, float f) {
-        float f2 = 0.9375f;
-        bfl.a((float)f2, (float)f2, (float)f2);
+    protected void a(bet bet2, float f2) {
+        float f3 = 0.9375f;
+        bfl.a((float)f3, (float)f3, (float)f3);
     }
 
-    protected void a(bet bet2, double d, double d2, double d3, String string, float f, double d4) {
+    protected void a(bet bet2, double d2, double d3, double d4, String string, float f2, double d5) {
         auo auo2;
         auk auk2;
         if (!agf.shouldRenderNameTags()) {
             return;
         }
-        if (d4 < 100.0 && (auk2 = (auo2 = bet2.cp()).a(2)) != null) {
+        if (d5 < 100.0 && (auk2 = (auo2 = bet2.cp()).a(2)) != null) {
             aum aum2 = auo2.c(bet2.e_(), auk2);
             db.kG.cfr_renamed_0(true);
-            this.a((pk)bet2, aum2.c() + " " + auk2.d(), d, d2, d3, 64);
+            this.a((pk)bet2, aum2.c() + " " + auk2.d(), d2, d3, d4, 64);
             db.kG.cfr_renamed_0(false);
-            d2 += (double)((float)this.c().a * 1.15f * f);
+            d3 += (double)((float)this.c().a * 1.15f * f2);
         }
-        super.a((pk)bet2, d, d2, d3, string, f, d4);
+        super.a((pk)bet2, d2, d3, d4, string, f2, d5);
     }
 
     public void b(bet bet2) {
-        float f = 1.0f;
-        bfl.c((float)f, (float)f, (float)f);
+        float f2 = 1.0f;
+        bfl.c((float)f2, (float)f2, (float)f2);
         bbr bbr2 = this.g();
         this.d(bet2);
         if (!aF.cFR) {
@@ -249,8 +249,8 @@ extends bjl<bet> {
     }
 
     public void c(bet bet2) {
-        float f = 1.0f;
-        bfl.c((float)f, (float)f, (float)f);
+        float f2 = 1.0f;
+        bfl.c((float)f2, (float)f2, (float)f2);
         bbr bbr2 = this.g();
         this.d(bet2);
         if (!aF.cFR) {
@@ -268,30 +268,30 @@ extends bjl<bet> {
         net.badlion.clientcommon.hooks.a.a((UP)bet2.getBadlionEntity(), (aDh.a)aDh.a.LEFT);
     }
 
-    protected void a(bet bet2, double d, double d2, double d3) {
+    protected void a(bet bet2, double d2, double d3, double d4) {
         if (bet2.ai() && bet2.bJ()) {
-            super.a((pr)bet2, d + (double)bet2.by, d2 + (double)bet2.bZ, d3 + (double)bet2.bz);
+            super.a((pr)bet2, d2 + (double)bet2.by, d3 + (double)bet2.bZ, d4 + (double)bet2.bz);
         } else {
-            super.a((pr)bet2, d, d2, d3);
+            super.a((pr)bet2, d2, d3, d4);
         }
     }
 
-    protected void a(bet bet2, float f, float f2, float f3) {
+    protected void a(bet bet2, float f2, float f3, float f4) {
         if (bet2.ai() && bet2.bJ()) {
             bfl.b((float)bet2.ce(), (float)0.0f, (float)1.0f, (float)0.0f);
             bfl.b((float)this.b((pr)bet2), (float)0.0f, (float)0.0f, (float)1.0f);
             bfl.b((float)270.0f, (float)0.0f, (float)1.0f, (float)0.0f);
         } else {
-            super.a((pr)bet2, f, f2, f3);
+            super.a((pr)bet2, f2, f3, f4);
         }
     }
 
-    public boolean shouldRender(bet bet2, bia bia2, double d, double d2, double d3) {
+    public boolean shouldRender(bet bet2, bia bia2, double d2, double d3, double d4) {
         afR afR2 = db.getInstance().fC();
         if (afR2.ayv() && afR2.wr().w(bet2.aK())) {
             return false;
         }
-        return super.a((pk)bet2, bia2, d, d2, d3);
+        return super.a((pk)bet2, bia2, d2, d3, d4);
     }
 
     public /* synthetic */ boolean a(pr pr2) {

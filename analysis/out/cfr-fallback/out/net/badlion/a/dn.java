@@ -3,7 +3,6 @@
  * 
  * Could not load the following classes:
  *  com.google.common.util.concurrent.ThreadFactoryBuilder
- *  net.badlion.a.do
  *  net.badlion.a.aBu
  *  net.badlion.a.db
  *  net.badlion.a.dm

@@ -1,6 +1,7 @@
 package com.mlomb.freetypejni;
 import mc.*;
 
+
 public class FreeTypeConstants {
    public static final int FT_LOAD_DEFAULT = 0;
    public static final int FT_LOAD_NO_SCALE = 1;
