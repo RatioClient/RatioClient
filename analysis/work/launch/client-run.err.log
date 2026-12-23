@@ -1,0 +1,10 @@
+[Wing] Offline development profile active: skipping Badlion launcher unlock
+[LWJGL] Found 7 OpenAL paths
+[LWJGL] Failed to load D:\Projects\WingClient\analysis\work\launch\native-patch\OpenAL64.dll: Could not load OpenAL library (126)
+java.lang.NoSuchFieldException: modifiers
+	at java.base/java.lang.Class.getDeclaredField(Class.java:2610)
+	at net.badlion.a.cS.p(SourceFile:57)
+	at net.badlion.a.cS.<init>(SourceFile:25)
+	at ave.am(SourceFile:603)
+	at ave.a(SourceFile:463)
+	at net.minecraft.client.main.Main.main(SourceFile:110)

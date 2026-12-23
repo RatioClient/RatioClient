@@ -1,0 +1,958 @@
+Running: C:\Progra~1\Java\jdk1.8.0_202\bin\java.exe -Djava.library.path=C:\Users\Zamin\AppData\Roaming\.minecraft\versions\BLClient\PRODUCTION4\1.8.9\natives -cp C:\Temp\classes;C:\Users\Zamin\AppData\Roaming\.minecraft\libraries\com\google\code\gson\gson\2.2.4\gson-2.2.4.jar;C:\Users\Zamin\AppData\Roaming\.minecraft\libraries\org\apache\logging\log4j\log4j-api\2.17.0\log4j-api-2.17.0.jar;C:\Users\Zamin\AppData\Roaming\.minecraft\libraries\org\apache\logging\log4j\log4j-core\2.17.0\log4j-core-2.17.0.jar;C:\Users\Zamin\AppData\Roaming\.minecraft\libraries\org\apache\commons\commons-lang3\3.3.2\commons-lang3-3.3.2.jar;C:\Users\Zamin\AppData\Roaming\.minecraft\libraries\org\ow2\asm\asm-all\5.0.3\asm-all-5.0.3.jar;C:\Users\Zamin\AppData\Roaming\.minecraft\libraries\io\netty\netty-all\4.0.23.Final\netty-all-4.0.23.Final.jar;C:\Users\Zamin\AppData\Roaming\.minecraft\libraries\org\lwjgl\lwjgl\lwjgl\2.9.4-nightly-20230316\lwjgl-2.9.4-nightly-20230316.jar;C:\Users\Zamin\AppData\Roaming\.minecraft\libraries\org\lwjgl\lwjgl\lwjgl_util\2.9.4-nightly-20150209\lwjgl_util-2.9.4-nightly-20150209.jar;C:\Users\Zamin\AppData\Roaming\.minecraft\libraries\net\java\jinput\jinput\2.0.5\jinput-2.0.5.jar;C:\Users\Zamin\AppData\Roaming\.minecraft\libraries\com\mojang\authlib\1.5.25\authlib-1.5.25.jar;C:\Users\Zamin\AppData\Roaming\.minecraft\libraries\net\sf\jopt-simple\jopt-simple\4.6\jopt-simple-4.6.jar net.badlion.java.loader.ClientLaunchTest2
+=== Phase 18 - Full Client Launch Test ===
+Classloader: net.badlion.java.loader.BadlionClassLoader
+
+--- Step 1: Load Launch class ---
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.clientcommon.main.Launch? false classEntryNameCache has name=net.badlion.clientcommon.main.Launch? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.clientcommon.main.Launch
+DEBUG FINDCLASS: findClassBytes returned b=11776
+DEBUG FINDCLASS: entryName AFTER findClassBytes=net/badlion/clientcommon/main/Launch.class
+DEBUG DEFINE: defineName=net.badlion.clientcommon.main.Launch lookupName=net.badlion.clientcommon.main.Launch bytes=11776 (raw)
+DEBUG STRIP: net.badlion.clientcommon.main.Launch raw=11776 stripped=11775 removed=1
+DEBUG DEFINE: defineName=net.badlion.clientcommon.main.Launch lookupName=net.badlion.clientcommon.main.Launch bytes=11775 (stripped-1)
+DEBUG STRIP: net.badlion.clientcommon.main.Launch raw=11776 stripped=11774 removed=2
+DEBUG DEFINE: defineName=net.badlion.clientcommon.main.Launch lookupName=net.badlion.clientcommon.main.Launch bytes=11774 (stripped-2)
+DEBUG STRIP: net.badlion.clientcommon.main.Launch raw=11776 stripped=11773 removed=3
+DEBUG DEFINE: defineName=net.badlion.clientcommon.main.Launch lookupName=net.badlion.clientcommon.main.Launch bytes=11773 (stripped-3)
+DEBUG STRIP: net.badlion.clientcommon.main.Launch raw=11776 stripped=11772 removed=4
+DEBUG DEFINE: defineName=net.badlion.clientcommon.main.Launch lookupName=net.badlion.clientcommon.main.Launch bytes=11772 (stripped-4)
+DEBUG STRIP: net.badlion.clientcommon.main.Launch raw=11776 stripped=11771 removed=5
+DEBUG DEFINE: defineName=net.badlion.clientcommon.main.Launch lookupName=net.badlion.clientcommon.main.Launch bytes=11771 (stripped-5)
+DEBUG STRIP: net.badlion.clientcommon.main.Launch raw=11776 stripped=11770 removed=6
+DEBUG DEFINE: defineName=net.badlion.clientcommon.main.Launch lookupName=net.badlion.clientcommon.main.Launch bytes=11770 (stripped-6)
+  LOADED: net.badlion.clientcommon.main.Launch
+
+--- Step 2: Find main method ---
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.Us? false classEntryNameCache has name=net.badlion.a.Us? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.Us
+DEBUG FINDCLASS: findClassBytes returned b=4608
+DEBUG FINDCLASS: entryName AFTER findClassBytes=net/badlion/a/Us.class
+DEBUG DEFINE: defineName=net.badlion.a.Us lookupName=net.badlion.a.Us bytes=4608 (raw)
+DEBUG STRIP: net.badlion.a.Us raw=4608 stripped=4607 removed=1
+DEBUG DEFINE: defineName=net.badlion.a.Us lookupName=net.badlion.a.Us bytes=4607 (stripped-1)
+DEBUG STRIP: net.badlion.a.Us raw=4608 stripped=4606 removed=2
+DEBUG DEFINE: defineName=net.badlion.a.Us lookupName=net.badlion.a.Us bytes=4606 (stripped-2)
+DEBUG STRIP: net.badlion.a.Us raw=4608 stripped=4605 removed=3
+DEBUG DEFINE: defineName=net.badlion.a.Us lookupName=net.badlion.a.Us bytes=4605 (stripped-3)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.Vs? false classEntryNameCache has name=net.badlion.a.Vs? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.Vs
+DEBUG FINDCLASS: findClassBytes returned b=1680
+DEBUG FINDCLASS: entryName AFTER findClassBytes=net/badlion/a/Vs.class
+DEBUG DEFINE: defineName=net.badlion.a.Vs lookupName=net.badlion.a.Vs bytes=1680 (raw)
+DEBUG STRIP: net.badlion.a.Vs raw=1680 stripped=1679 removed=1
+DEBUG DEFINE: defineName=net.badlion.a.Vs lookupName=net.badlion.a.Vs bytes=1679 (stripped-1)
+DEBUG STRIP: net.badlion.a.Vs raw=1680 stripped=1678 removed=2
+DEBUG DEFINE: defineName=net.badlion.a.Vs lookupName=net.badlion.a.Vs bytes=1678 (stripped-2)
+DEBUG STRIP: net.badlion.a.Vs raw=1680 stripped=1677 removed=3
+DEBUG DEFINE: defineName=net.badlion.a.Vs lookupName=net.badlion.a.Vs bytes=1677 (stripped-3)
+DEBUG STRIP: net.badlion.a.Vs raw=1680 stripped=1676 removed=4
+DEBUG DEFINE: defineName=net.badlion.a.Vs lookupName=net.badlion.a.Vs bytes=1676 (stripped-4)
+DEBUG STRIP: net.badlion.a.Vs raw=1680 stripped=1675 removed=5
+DEBUG DEFINE: defineName=net.badlion.a.Vs lookupName=net.badlion.a.Vs bytes=1675 (stripped-5)
+DEBUG STRIP: net.badlion.a.Vs raw=1680 stripped=1674 removed=6
+DEBUG DEFINE: defineName=net.badlion.a.Vs lookupName=net.badlion.a.Vs bytes=1674 (stripped-6)
+DEBUG STRIP: net.badlion.a.Vs raw=1680 stripped=1673 removed=7
+DEBUG DEFINE: defineName=net.badlion.a.Vs lookupName=net.badlion.a.Vs bytes=1673 (stripped-7)
+DEBUG STRIP: net.badlion.a.Vs raw=1680 stripped=1672 removed=8
+DEBUG DEFINE: defineName=net.badlion.a.Vs lookupName=net.badlion.a.Vs bytes=1672 (stripped-8)
+DEBUG STRIP: net.badlion.a.Vs raw=1680 stripped=1671 removed=9
+DEBUG DEFINE: defineName=net.badlion.a.Vs lookupName=net.badlion.a.Vs bytes=1671 (stripped-9)
+DEBUG STRIP: net.badlion.a.Vs raw=1680 stripped=1670 removed=10
+DEBUG DEFINE: defineName=net.badlion.a.Vs lookupName=net.badlion.a.Vs bytes=1670 (stripped-10)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.gj? false classEntryNameCache has name=net.badlion.a.gj? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.gj
+DEBUG FINDCLASS: findClassBytes returned b=9008
+DEBUG FINDCLASS: entryName AFTER findClassBytes=net/badlion/a/gj.class
+DEBUG DEFINE: defineName=net.badlion.a.gj lookupName=net.badlion.a.gj bytes=9008 (raw)
+DEBUG STRIP: net.badlion.a.gj raw=9008 stripped=9007 removed=1
+DEBUG DEFINE: defineName=net.badlion.a.gj lookupName=net.badlion.a.gj bytes=9007 (stripped-1)
+DEBUG STRIP: net.badlion.a.gj raw=9008 stripped=9006 removed=2
+DEBUG DEFINE: defineName=net.badlion.a.gj lookupName=net.badlion.a.gj bytes=9006 (stripped-2)
+DEBUG STRIP: net.badlion.a.gj raw=9008 stripped=9005 removed=3
+DEBUG DEFINE: defineName=net.badlion.a.gj lookupName=net.badlion.a.gj bytes=9005 (stripped-3)
+DEBUG STRIP: net.badlion.a.gj raw=9008 stripped=9004 removed=4
+DEBUG DEFINE: defineName=net.badlion.a.gj lookupName=net.badlion.a.gj bytes=9004 (stripped-4)
+DEBUG STRIP: net.badlion.a.gj raw=9008 stripped=9003 removed=5
+DEBUG DEFINE: defineName=net.badlion.a.gj lookupName=net.badlion.a.gj bytes=9003 (stripped-5)
+DEBUG STRIP: net.badlion.a.gj raw=9008 stripped=9002 removed=6
+DEBUG DEFINE: defineName=net.badlion.a.gj lookupName=net.badlion.a.gj bytes=9002 (stripped-6)
+DEBUG STRIP: net.badlion.a.gj raw=9008 stripped=9001 removed=7
+DEBUG DEFINE: defineName=net.badlion.a.gj lookupName=net.badlion.a.gj bytes=9001 (stripped-7)
+DEBUG STRIP: net.badlion.a.gj raw=9008 stripped=9000 removed=8
+DEBUG DEFINE: defineName=net.badlion.a.gj lookupName=net.badlion.a.gj bytes=9000 (stripped-8)
+DEBUG STRIP: net.badlion.a.gj raw=9008 stripped=8999 removed=9
+DEBUG DEFINE: defineName=net.badlion.a.gj lookupName=net.badlion.a.gj bytes=8999 (stripped-9)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.ZF? false classEntryNameCache has name=net.badlion.a.ZF? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.ZF
+DEBUG FINDCLASS: findClassBytes returned b=688
+DEBUG FINDCLASS: entryName AFTER findClassBytes=net/badlion/a/ZF.class
+DEBUG DEFINE: defineName=net.badlion.a.ZF lookupName=net.badlion.a.ZF bytes=688 (raw)
+DEBUG STRIP: net.badlion.a.ZF raw=688 stripped=687 removed=1
+DEBUG DEFINE: defineName=net.badlion.a.ZF lookupName=net.badlion.a.ZF bytes=687 (stripped-1)
+DEBUG STRIP: net.badlion.a.ZF raw=688 stripped=686 removed=2
+DEBUG DEFINE: defineName=net.badlion.a.ZF lookupName=net.badlion.a.ZF bytes=686 (stripped-2)
+DEBUG STRIP: net.badlion.a.ZF raw=688 stripped=685 removed=3
+DEBUG DEFINE: defineName=net.badlion.a.ZF lookupName=net.badlion.a.ZF bytes=685 (stripped-3)
+DEBUG STRIP: net.badlion.a.ZF raw=688 stripped=684 removed=4
+DEBUG DEFINE: defineName=net.badlion.a.ZF lookupName=net.badlion.a.ZF bytes=684 (stripped-4)
+DEBUG STRIP: net.badlion.a.ZF raw=688 stripped=683 removed=5
+DEBUG DEFINE: defineName=net.badlion.a.ZF lookupName=net.badlion.a.ZF bytes=683 (stripped-5)
+DEBUG STRIP: net.badlion.a.ZF raw=688 stripped=682 removed=6
+DEBUG DEFINE: defineName=net.badlion.a.ZF lookupName=net.badlion.a.ZF bytes=682 (stripped-6)
+DEBUG STRIP: net.badlion.a.ZF raw=688 stripped=681 removed=7
+DEBUG DEFINE: defineName=net.badlion.a.ZF lookupName=net.badlion.a.ZF bytes=681 (stripped-7)
+DEBUG STRIP: net.badlion.a.ZF raw=688 stripped=680 removed=8
+DEBUG DEFINE: defineName=net.badlion.a.ZF lookupName=net.badlion.a.ZF bytes=680 (stripped-8)
+DEBUG STRIP: net.badlion.a.ZF raw=688 stripped=679 removed=9
+DEBUG DEFINE: defineName=net.badlion.a.ZF lookupName=net.badlion.a.ZF bytes=679 (stripped-9)
+DEBUG STRIP: net.badlion.a.ZF raw=688 stripped=678 removed=10
+DEBUG DEFINE: defineName=net.badlion.a.ZF lookupName=net.badlion.a.ZF bytes=678 (stripped-10)
+DEBUG STRIP: net.badlion.a.ZF raw=688 stripped=677 removed=11
+DEBUG DEFINE: defineName=net.badlion.a.ZF lookupName=net.badlion.a.ZF bytes=677 (stripped-11)
+DEBUG STRIP: net.badlion.a.ZF raw=688 stripped=676 removed=12
+DEBUG DEFINE: defineName=net.badlion.a.ZF lookupName=net.badlion.a.ZF bytes=676 (stripped-12)
+DEBUG STRIP: net.badlion.a.ZF raw=688 stripped=675 removed=13
+DEBUG DEFINE: defineName=net.badlion.a.ZF lookupName=net.badlion.a.ZF bytes=675 (stripped-13)
+DEBUG STRIP: net.badlion.a.ZF raw=688 stripped=674 removed=14
+DEBUG DEFINE: defineName=net.badlion.a.ZF lookupName=net.badlion.a.ZF bytes=674 (stripped-14)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.YI? false classEntryNameCache has name=net.badlion.a.YI? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.YI
+DEBUG FINDCLASS: findClassBytes returned b=608
+DEBUG FINDCLASS: entryName AFTER findClassBytes=net/badlion/a/YI.class
+DEBUG DEFINE: defineName=net.badlion.a.YI lookupName=net.badlion.a.YI bytes=608 (raw)
+DEBUG STRIP: net.badlion.a.YI raw=608 stripped=607 removed=1
+DEBUG DEFINE: defineName=net.badlion.a.YI lookupName=net.badlion.a.YI bytes=607 (stripped-1)
+DEBUG STRIP: net.badlion.a.YI raw=608 stripped=606 removed=2
+DEBUG DEFINE: defineName=net.badlion.a.YI lookupName=net.badlion.a.YI bytes=606 (stripped-2)
+DEBUG STRIP: net.badlion.a.YI raw=608 stripped=605 removed=3
+DEBUG DEFINE: defineName=net.badlion.a.YI lookupName=net.badlion.a.YI bytes=605 (stripped-3)
+DEBUG STRIP: net.badlion.a.YI raw=608 stripped=604 removed=4
+DEBUG DEFINE: defineName=net.badlion.a.YI lookupName=net.badlion.a.YI bytes=604 (stripped-4)
+DEBUG STRIP: net.badlion.a.YI raw=608 stripped=603 removed=5
+DEBUG DEFINE: defineName=net.badlion.a.YI lookupName=net.badlion.a.YI bytes=603 (stripped-5)
+DEBUG STRIP: net.badlion.a.YI raw=608 stripped=602 removed=6
+DEBUG DEFINE: defineName=net.badlion.a.YI lookupName=net.badlion.a.YI bytes=602 (stripped-6)
+DEBUG STRIP: net.badlion.a.YI raw=608 stripped=601 removed=7
+DEBUG DEFINE: defineName=net.badlion.a.YI lookupName=net.badlion.a.YI bytes=601 (stripped-7)
+DEBUG STRIP: net.badlion.a.YI raw=608 stripped=600 removed=8
+DEBUG DEFINE: defineName=net.badlion.a.YI lookupName=net.badlion.a.YI bytes=600 (stripped-8)
+DEBUG STRIP: net.badlion.a.YI raw=608 stripped=599 removed=9
+DEBUG DEFINE: defineName=net.badlion.a.YI lookupName=net.badlion.a.YI bytes=599 (stripped-9)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.Yl? false classEntryNameCache has name=net.badlion.a.Yl? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.Yl
+DEBUG FINDCLASS: findClassBytes returned b=50208
+DEBUG FINDCLASS: entryName AFTER findClassBytes=net/badlion/a/Yl.class
+DEBUG DEFINE: defineName=net.badlion.a.Yl lookupName=net.badlion.a.Yl bytes=50208 (raw)
+DEBUG STRIP: net.badlion.a.Yl raw=50208 stripped=50207 removed=1
+DEBUG DEFINE: defineName=net.badlion.a.Yl lookupName=net.badlion.a.Yl bytes=50207 (stripped-1)
+DEBUG STRIP: net.badlion.a.Yl raw=50208 stripped=50206 removed=2
+DEBUG DEFINE: defineName=net.badlion.a.Yl lookupName=net.badlion.a.Yl bytes=50206 (stripped-2)
+DEBUG STRIP: net.badlion.a.Yl raw=50208 stripped=50205 removed=3
+DEBUG DEFINE: defineName=net.badlion.a.Yl lookupName=net.badlion.a.Yl bytes=50205 (stripped-3)
+DEBUG STRIP: net.badlion.a.Yl raw=50208 stripped=50204 removed=4
+DEBUG DEFINE: defineName=net.badlion.a.Yl lookupName=net.badlion.a.Yl bytes=50204 (stripped-4)
+DEBUG STRIP: net.badlion.a.Yl raw=50208 stripped=50203 removed=5
+DEBUG DEFINE: defineName=net.badlion.a.Yl lookupName=net.badlion.a.Yl bytes=50203 (stripped-5)
+DEBUG STRIP: net.badlion.a.Yl raw=50208 stripped=50202 removed=6
+DEBUG DEFINE: defineName=net.badlion.a.Yl lookupName=net.badlion.a.Yl bytes=50202 (stripped-6)
+DEBUG STRIP: net.badlion.a.Yl raw=50208 stripped=50201 removed=7
+DEBUG DEFINE: defineName=net.badlion.a.Yl lookupName=net.badlion.a.Yl bytes=50201 (stripped-7)
+DEBUG STRIP: net.badlion.a.Yl raw=50208 stripped=50200 removed=8
+DEBUG DEFINE: defineName=net.badlion.a.Yl lookupName=net.badlion.a.Yl bytes=50200 (stripped-8)
+DEBUG STRIP: net.badlion.a.Yl raw=50208 stripped=50199 removed=9
+DEBUG DEFINE: defineName=net.badlion.a.Yl lookupName=net.badlion.a.Yl bytes=50199 (stripped-9)
+DEBUG STRIP: net.badlion.a.Yl raw=50208 stripped=50198 removed=10
+DEBUG DEFINE: defineName=net.badlion.a.Yl lookupName=net.badlion.a.Yl bytes=50198 (stripped-10)
+DEBUG STRIP: net.badlion.a.Yl raw=50208 stripped=50197 removed=11
+DEBUG DEFINE: defineName=net.badlion.a.Yl lookupName=net.badlion.a.Yl bytes=50197 (stripped-11)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.ZN? false classEntryNameCache has name=net.badlion.a.ZN? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.ZN
+DEBUG FINDCLASS: findClassBytes returned b=352
+DEBUG FINDCLASS: entryName AFTER findClassBytes=net/badlion/a/ZN.class
+DEBUG DEFINE: defineName=net.badlion.a.ZN lookupName=net.badlion.a.ZN bytes=352 (raw)
+DEBUG STRIP: net.badlion.a.ZN raw=352 stripped=351 removed=1
+DEBUG DEFINE: defineName=net.badlion.a.ZN lookupName=net.badlion.a.ZN bytes=351 (stripped-1)
+DEBUG STRIP: net.badlion.a.ZN raw=352 stripped=350 removed=2
+DEBUG DEFINE: defineName=net.badlion.a.ZN lookupName=net.badlion.a.ZN bytes=350 (stripped-2)
+DEBUG STRIP: net.badlion.a.ZN raw=352 stripped=349 removed=3
+DEBUG DEFINE: defineName=net.badlion.a.ZN lookupName=net.badlion.a.ZN bytes=349 (stripped-3)
+DEBUG STRIP: net.badlion.a.ZN raw=352 stripped=348 removed=4
+DEBUG DEFINE: defineName=net.badlion.a.ZN lookupName=net.badlion.a.ZN bytes=348 (stripped-4)
+DEBUG STRIP: net.badlion.a.ZN raw=352 stripped=347 removed=5
+DEBUG DEFINE: defineName=net.badlion.a.ZN lookupName=net.badlion.a.ZN bytes=347 (stripped-5)
+DEBUG STRIP: net.badlion.a.ZN raw=352 stripped=346 removed=6
+DEBUG DEFINE: defineName=net.badlion.a.ZN lookupName=net.badlion.a.ZN bytes=346 (stripped-6)
+  main(String[]) found and accessible
+
+--- Step 3: Pre-load supporting classes ---
+  Pre-loading awx class (net.badlion.a.awX)...
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.awX? false classEntryNameCache has name=net.badlion.a.awX? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.awX
+DEBUG FINDCLASS: findClassBytes returned b=4304
+DEBUG FINDCLASS: entryName AFTER findClassBytes=net/badlion/a/awX.class
+DEBUG DEFINE: defineName=net.badlion.a.awX lookupName=net.badlion.a.awX bytes=4304 (raw)
+DEBUG STRIP: net.badlion.a.awX raw=4304 stripped=4303 removed=1
+DEBUG DEFINE: defineName=net.badlion.a.awX lookupName=net.badlion.a.awX bytes=4303 (stripped-1)
+DEBUG STRIP: net.badlion.a.awX raw=4304 stripped=4302 removed=2
+DEBUG DEFINE: defineName=net.badlion.a.awX lookupName=net.badlion.a.awX bytes=4302 (stripped-2)
+DEBUG STRIP: net.badlion.a.awX raw=4304 stripped=4301 removed=3
+DEBUG DEFINE: defineName=net.badlion.a.awX lookupName=net.badlion.a.awX bytes=4301 (stripped-3)
+DEBUG STRIP: net.badlion.a.awX raw=4304 stripped=4300 removed=4
+DEBUG DEFINE: defineName=net.badlion.a.awX lookupName=net.badlion.a.awX bytes=4300 (stripped-4)
+DEBUG STRIP: net.badlion.a.awX raw=4304 stripped=4299 removed=5
+DEBUG DEFINE: defineName=net.badlion.a.awX lookupName=net.badlion.a.awX bytes=4299 (stripped-5)
+DEBUG STRIP: net.badlion.a.awX raw=4304 stripped=4298 removed=6
+DEBUG DEFINE: defineName=net.badlion.a.awX lookupName=net.badlion.a.awX bytes=4298 (stripped-6)
+DEBUG STRIP: net.badlion.a.awX raw=4304 stripped=4297 removed=7
+DEBUG DEFINE: defineName=net.badlion.a.awX lookupName=net.badlion.a.awX bytes=4297 (stripped-7)
+DEBUG STRIP: net.badlion.a.awX raw=4304 stripped=4296 removed=8
+DEBUG DEFINE: defineName=net.badlion.a.awX lookupName=net.badlion.a.awX bytes=4296 (stripped-8)
+DEBUG STRIP: net.badlion.a.awX raw=4304 stripped=4295 removed=9
+DEBUG DEFINE: defineName=net.badlion.a.awX lookupName=net.badlion.a.awX bytes=4295 (stripped-9)
+DEBUG STRIP: net.badlion.a.awX raw=4304 stripped=4294 removed=10
+DEBUG DEFINE: defineName=net.badlion.a.awX lookupName=net.badlion.a.awX bytes=4294 (stripped-10)
+DEBUG STRIP: net.badlion.a.awX raw=4304 stripped=4293 removed=11
+DEBUG DEFINE: defineName=net.badlion.a.awX lookupName=net.badlion.a.awX bytes=4293 (stripped-11)
+DEBUG STRIP: net.badlion.a.awX raw=4304 stripped=4292 removed=12
+DEBUG DEFINE: defineName=net.badlion.a.awX lookupName=net.badlion.a.awX bytes=4292 (stripped-12)
+DEBUG STRIP: net.badlion.a.awX raw=4304 stripped=4291 removed=13
+DEBUG DEFINE: defineName=net.badlion.a.awX lookupName=net.badlion.a.awX bytes=4291 (stripped-13)
+DEBUG STRIP: net.badlion.a.awX raw=4304 stripped=4290 removed=14
+DEBUG DEFINE: defineName=net.badlion.a.awX lookupName=net.badlion.a.awX bytes=4290 (stripped-14)
+DEBUG STRIP: net.badlion.a.awX raw=4304 stripped=4289 removed=15
+DEBUG DEFINE: defineName=net.badlion.a.awX lookupName=net.badlion.a.awX bytes=4289 (stripped-15)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.awW? false classEntryNameCache has name=net.badlion.a.awW? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.awW
+DEBUG FINDCLASS: findClassBytes returned b=4944
+DEBUG FINDCLASS: entryName AFTER findClassBytes=net/badlion/a/awW.class
+DEBUG DEFINE: defineName=net.badlion.a.awW lookupName=net.badlion.a.awW bytes=4944 (raw)
+DEBUG STRIP: net.badlion.a.awW raw=4944 stripped=4943 removed=1
+DEBUG DEFINE: defineName=net.badlion.a.awW lookupName=net.badlion.a.awW bytes=4943 (stripped-1)
+DEBUG STRIP: net.badlion.a.awW raw=4944 stripped=4942 removed=2
+DEBUG DEFINE: defineName=net.badlion.a.awW lookupName=net.badlion.a.awW bytes=4942 (stripped-2)
+DEBUG STRIP: net.badlion.a.awW raw=4944 stripped=4941 removed=3
+DEBUG DEFINE: defineName=net.badlion.a.awW lookupName=net.badlion.a.awW bytes=4941 (stripped-3)
+DEBUG STRIP: net.badlion.a.awW raw=4944 stripped=4940 removed=4
+DEBUG DEFINE: defineName=net.badlion.a.awW lookupName=net.badlion.a.awW bytes=4940 (stripped-4)
+DEBUG STRIP: net.badlion.a.awW raw=4944 stripped=4939 removed=5
+DEBUG DEFINE: defineName=net.badlion.a.awW lookupName=net.badlion.a.awW bytes=4939 (stripped-5)
+DEBUG STRIP: net.badlion.a.awW raw=4944 stripped=4938 removed=6
+DEBUG DEFINE: defineName=net.badlion.a.awW lookupName=net.badlion.a.awW bytes=4938 (stripped-6)
+DEBUG STRIP: net.badlion.a.awW raw=4944 stripped=4937 removed=7
+DEBUG DEFINE: defineName=net.badlion.a.awW lookupName=net.badlion.a.awW bytes=4937 (stripped-7)
+DEBUG STRIP: net.badlion.a.awW raw=4944 stripped=4936 removed=8
+DEBUG DEFINE: defineName=net.badlion.a.awW lookupName=net.badlion.a.awW bytes=4936 (stripped-8)
+DEBUG STRIP: net.badlion.a.awW raw=4944 stripped=4935 removed=9
+DEBUG DEFINE: defineName=net.badlion.a.awW lookupName=net.badlion.a.awW bytes=4935 (stripped-9)
+DEBUG STRIP: net.badlion.a.awW raw=4944 stripped=4934 removed=10
+DEBUG DEFINE: defineName=net.badlion.a.awW lookupName=net.badlion.a.awW bytes=4934 (stripped-10)
+DEBUG STRIP: net.badlion.a.awW raw=4944 stripped=4933 removed=11
+DEBUG DEFINE: defineName=net.badlion.a.awW lookupName=net.badlion.a.awW bytes=4933 (stripped-11)
+DEBUG STRIP: net.badlion.a.awW raw=4944 stripped=4932 removed=12
+DEBUG DEFINE: defineName=net.badlion.a.awW lookupName=net.badlion.a.awW bytes=4932 (stripped-12)
+DEBUG STRIP: net.badlion.a.awW raw=4944 stripped=4931 removed=13
+DEBUG DEFINE: defineName=net.badlion.a.awW lookupName=net.badlion.a.awW bytes=4931 (stripped-13)
+DEBUG STRIP: net.badlion.a.awW raw=4944 stripped=4930 removed=14
+DEBUG DEFINE: defineName=net.badlion.a.awW lookupName=net.badlion.a.awW bytes=4930 (stripped-14)
+DEBUG STRIP: net.badlion.a.awW raw=4944 stripped=4929 removed=15
+DEBUG DEFINE: defineName=net.badlion.a.awW lookupName=net.badlion.a.awW bytes=4929 (stripped-15)
+  awx class pre-loaded successfully
+
+--- Step 4: Invoke Launch.main() ---
+  Invoking with dummy auth arguments...
+DEBUG FINDCLASS: entering, classCache has name=java.lang.Module? false classEntryNameCache has name=java.lang.Module? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=java.lang.Module
+DEBUG FINDCLASS: findClassBytes returned b=null
+DEBUG FINDCLASS: entryName AFTER findClassBytes=null
+>>>>FALLBACK: b is null, getParent()=AppClassLoader name=java.lang.Module
+>>>>FALLBACK: parent is not null, attempting loadClass
+>>>>FALLBACK: calling getParent().loadClass(java.lang.Module)
+>>>>FALLBACK: parent ClassNotFoundException
+>>>>FALLBACK: about to try ClassLoader.getSystemClassLoader().loadClass(java.lang.Module)
+>>>>FALLBACK: calling ClassLoader.getSystemClassLoader().loadClass(java.lang.Module)
+>>>>FALLBACK: System ClassNotFoundException
+>>>>FALLBACK: throwing ClassNotFoundException
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.clientcommon.hooks.EncryptionHooks? false classEntryNameCache has name=net.badlion.clientcommon.hooks.EncryptionHooks? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.clientcommon.hooks.EncryptionHooks
+DEBUG FINDCLASS: findClassBytes returned b=816
+DEBUG FINDCLASS: entryName AFTER findClassBytes=net/badlion/clientcommon/hooks/EncryptionHooks.class
+DEBUG DEFINE: defineName=net.badlion.clientcommon.hooks.EncryptionHooks lookupName=net.badlion.clientcommon.hooks.EncryptionHooks bytes=816 (raw)
+DEBUG STRIP: net.badlion.clientcommon.hooks.EncryptionHooks raw=816 stripped=815 removed=1
+DEBUG DEFINE: defineName=net.badlion.clientcommon.hooks.EncryptionHooks lookupName=net.badlion.clientcommon.hooks.EncryptionHooks bytes=815 (stripped-1)
+DEBUG STRIP: net.badlion.clientcommon.hooks.EncryptionHooks raw=816 stripped=814 removed=2
+DEBUG DEFINE: defineName=net.badlion.clientcommon.hooks.EncryptionHooks lookupName=net.badlion.clientcommon.hooks.EncryptionHooks bytes=814 (stripped-2)
+DEBUG STRIP: net.badlion.clientcommon.hooks.EncryptionHooks raw=816 stripped=813 removed=3
+DEBUG DEFINE: defineName=net.badlion.clientcommon.hooks.EncryptionHooks lookupName=net.badlion.clientcommon.hooks.EncryptionHooks bytes=813 (stripped-3)
+DEBUG STRIP: net.badlion.clientcommon.hooks.EncryptionHooks raw=816 stripped=812 removed=4
+DEBUG DEFINE: defineName=net.badlion.clientcommon.hooks.EncryptionHooks lookupName=net.badlion.clientcommon.hooks.EncryptionHooks bytes=812 (stripped-4)
+DEBUG STRIP: net.badlion.clientcommon.hooks.EncryptionHooks raw=816 stripped=811 removed=5
+DEBUG DEFINE: defineName=net.badlion.clientcommon.hooks.EncryptionHooks lookupName=net.badlion.clientcommon.hooks.EncryptionHooks bytes=811 (stripped-5)
+DEBUG STRIP: net.badlion.clientcommon.hooks.EncryptionHooks raw=816 stripped=810 removed=6
+DEBUG DEFINE: defineName=net.badlion.clientcommon.hooks.EncryptionHooks lookupName=net.badlion.clientcommon.hooks.EncryptionHooks bytes=810 (stripped-6)
+DEBUG STRIP: net.badlion.clientcommon.hooks.EncryptionHooks raw=816 stripped=809 removed=7
+DEBUG DEFINE: defineName=net.badlion.clientcommon.hooks.EncryptionHooks lookupName=net.badlion.clientcommon.hooks.EncryptionHooks bytes=809 (stripped-7)
+DEBUG STRIP: net.badlion.clientcommon.hooks.EncryptionHooks raw=816 stripped=808 removed=8
+DEBUG DEFINE: defineName=net.badlion.clientcommon.hooks.EncryptionHooks lookupName=net.badlion.clientcommon.hooks.EncryptionHooks bytes=808 (stripped-8)
+DEBUG STRIP: net.badlion.clientcommon.hooks.EncryptionHooks raw=816 stripped=807 removed=9
+DEBUG DEFINE: defineName=net.badlion.clientcommon.hooks.EncryptionHooks lookupName=net.badlion.clientcommon.hooks.EncryptionHooks bytes=807 (stripped-9)
+DEBUG STRIP: net.badlion.clientcommon.hooks.EncryptionHooks raw=816 stripped=806 removed=10
+DEBUG DEFINE: defineName=net.badlion.clientcommon.hooks.EncryptionHooks lookupName=net.badlion.clientcommon.hooks.EncryptionHooks bytes=806 (stripped-10)
+DEBUG STRIP: net.badlion.clientcommon.hooks.EncryptionHooks raw=816 stripped=805 removed=11
+DEBUG DEFINE: defineName=net.badlion.clientcommon.hooks.EncryptionHooks lookupName=net.badlion.clientcommon.hooks.EncryptionHooks bytes=805 (stripped-11)
+DEBUG STRIP: net.badlion.clientcommon.hooks.EncryptionHooks raw=816 stripped=804 removed=12
+DEBUG DEFINE: defineName=net.badlion.clientcommon.hooks.EncryptionHooks lookupName=net.badlion.clientcommon.hooks.EncryptionHooks bytes=804 (stripped-12)
+DEBUG FINDCLASS: entering, classCache has name=net.minecraft.client.main.Main? false classEntryNameCache has name=net.minecraft.client.main.Main? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.minecraft.client.main.Main
+DEBUG FINDCLASS: findClassBytes returned b=6480
+DEBUG FINDCLASS: entryName AFTER findClassBytes=net/minecraft/client/main/Main.class
+DEBUG DEFINE: defineName=net.minecraft.client.main.Main lookupName=net.minecraft.client.main.Main bytes=6480 (raw)
+DEBUG STRIP: net.minecraft.client.main.Main raw=6480 stripped=6479 removed=1
+DEBUG DEFINE: defineName=net.minecraft.client.main.Main lookupName=net.minecraft.client.main.Main bytes=6479 (stripped-1)
+DEBUG STRIP: net.minecraft.client.main.Main raw=6480 stripped=6478 removed=2
+DEBUG DEFINE: defineName=net.minecraft.client.main.Main lookupName=net.minecraft.client.main.Main bytes=6478 (stripped-2)
+DEBUG STRIP: net.minecraft.client.main.Main raw=6480 stripped=6477 removed=3
+DEBUG DEFINE: defineName=net.minecraft.client.main.Main lookupName=net.minecraft.client.main.Main bytes=6477 (stripped-3)
+DEBUG STRIP: net.minecraft.client.main.Main raw=6480 stripped=6476 removed=4
+DEBUG DEFINE: defineName=net.minecraft.client.main.Main lookupName=net.minecraft.client.main.Main bytes=6476 (stripped-4)
+DEBUG STRIP: net.minecraft.client.main.Main raw=6480 stripped=6475 removed=5
+DEBUG DEFINE: defineName=net.minecraft.client.main.Main lookupName=net.minecraft.client.main.Main bytes=6475 (stripped-5)
+DEBUG STRIP: net.minecraft.client.main.Main raw=6480 stripped=6474 removed=6
+DEBUG DEFINE: defineName=net.minecraft.client.main.Main lookupName=net.minecraft.client.main.Main bytes=6474 (stripped-6)
+DEBUG STRIP: net.minecraft.client.main.Main raw=6480 stripped=6473 removed=7
+DEBUG DEFINE: defineName=net.minecraft.client.main.Main lookupName=net.minecraft.client.main.Main bytes=6473 (stripped-7)
+DEBUG STRIP: net.minecraft.client.main.Main raw=6480 stripped=6472 removed=8
+DEBUG DEFINE: defineName=net.minecraft.client.main.Main lookupName=net.minecraft.client.main.Main bytes=6472 (stripped-8)
+DEBUG STRIP: net.minecraft.client.main.Main raw=6480 stripped=6471 removed=9
+DEBUG DEFINE: defineName=net.minecraft.client.main.Main lookupName=net.minecraft.client.main.Main bytes=6471 (stripped-9)
+DEBUG STRIP: net.minecraft.client.main.Main raw=6480 stripped=6470 removed=10
+DEBUG DEFINE: defineName=net.minecraft.client.main.Main lookupName=net.minecraft.client.main.Main bytes=6470 (stripped-10)
+DEBUG STRIP: net.minecraft.client.main.Main raw=6480 stripped=6469 removed=11
+DEBUG DEFINE: defineName=net.minecraft.client.main.Main lookupName=net.minecraft.client.main.Main bytes=6469 (stripped-11)
+DEBUG STRIP: net.minecraft.client.main.Main raw=6480 stripped=6468 removed=12
+DEBUG DEFINE: defineName=net.minecraft.client.main.Main lookupName=net.minecraft.client.main.Main bytes=6468 (stripped-12)
+DEBUG STRIP: net.minecraft.client.main.Main raw=6480 stripped=6467 removed=13
+DEBUG DEFINE: defineName=net.minecraft.client.main.Main lookupName=net.minecraft.client.main.Main bytes=6467 (stripped-13)
+DEBUG STRIP: net.minecraft.client.main.Main raw=6480 stripped=6466 removed=14
+DEBUG DEFINE: defineName=net.minecraft.client.main.Main lookupName=net.minecraft.client.main.Main bytes=6466 (stripped-14)
+DEBUG FINDCLASS: entering, classCache has name=net.minecraft.client.main.Main$1? false classEntryNameCache has name=net.minecraft.client.main.Main$1? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.minecraft.client.main.Main$1
+DEBUG FINDCLASS: findClassBytes returned b=624
+DEBUG FINDCLASS: entryName AFTER findClassBytes=net/minecraft/client/main/Main$1.class
+DEBUG DEFINE: defineName=net.minecraft.client.main.Main$1 lookupName=net.minecraft.client.main.Main$1 bytes=624 (raw)
+DEBUG STRIP: net.minecraft.client.main.Main$1 raw=624 stripped=623 removed=1
+DEBUG DEFINE: defineName=net.minecraft.client.main.Main$1 lookupName=net.minecraft.client.main.Main$1 bytes=623 (stripped-1)
+DEBUG STRIP: net.minecraft.client.main.Main$1 raw=624 stripped=622 removed=2
+DEBUG DEFINE: defineName=net.minecraft.client.main.Main$1 lookupName=net.minecraft.client.main.Main$1 bytes=622 (stripped-2)
+DEBUG STRIP: net.minecraft.client.main.Main$1 raw=624 stripped=621 removed=3
+DEBUG DEFINE: defineName=net.minecraft.client.main.Main$1 lookupName=net.minecraft.client.main.Main$1 bytes=621 (stripped-3)
+DEBUG STRIP: net.minecraft.client.main.Main$1 raw=624 stripped=620 removed=4
+DEBUG DEFINE: defineName=net.minecraft.client.main.Main$1 lookupName=net.minecraft.client.main.Main$1 bytes=620 (stripped-4)
+DEBUG STRIP: net.minecraft.client.main.Main$1 raw=624 stripped=619 removed=5
+DEBUG DEFINE: defineName=net.minecraft.client.main.Main$1 lookupName=net.minecraft.client.main.Main$1 bytes=619 (stripped-5)
+DEBUG STRIP: net.minecraft.client.main.Main$1 raw=624 stripped=618 removed=6
+DEBUG DEFINE: defineName=net.minecraft.client.main.Main$1 lookupName=net.minecraft.client.main.Main$1 bytes=618 (stripped-6)
+DEBUG STRIP: net.minecraft.client.main.Main$1 raw=624 stripped=617 removed=7
+DEBUG DEFINE: defineName=net.minecraft.client.main.Main$1 lookupName=net.minecraft.client.main.Main$1 bytes=617 (stripped-7)
+DEBUG STRIP: net.minecraft.client.main.Main$1 raw=624 stripped=616 removed=8
+DEBUG DEFINE: defineName=net.minecraft.client.main.Main$1 lookupName=net.minecraft.client.main.Main$1 bytes=616 (stripped-8)
+DEBUG STRIP: net.minecraft.client.main.Main$1 raw=624 stripped=615 removed=9
+DEBUG DEFINE: defineName=net.minecraft.client.main.Main$1 lookupName=net.minecraft.client.main.Main$1 bytes=615 (stripped-9)
+DEBUG STRIP: net.minecraft.client.main.Main$1 raw=624 stripped=614 removed=10
+DEBUG DEFINE: defineName=net.minecraft.client.main.Main$1 lookupName=net.minecraft.client.main.Main$1 bytes=614 (stripped-10)
+DEBUG STRIP: net.minecraft.client.main.Main$1 raw=624 stripped=613 removed=11
+DEBUG DEFINE: defineName=net.minecraft.client.main.Main$1 lookupName=net.minecraft.client.main.Main$1 bytes=613 (stripped-11)
+DEBUG STRIP: net.minecraft.client.main.Main$1 raw=624 stripped=612 removed=12
+DEBUG DEFINE: defineName=net.minecraft.client.main.Main$1 lookupName=net.minecraft.client.main.Main$1 bytes=612 (stripped-12)
+DEBUG STRIP: net.minecraft.client.main.Main$1 raw=624 stripped=611 removed=13
+DEBUG DEFINE: defineName=net.minecraft.client.main.Main$1 lookupName=net.minecraft.client.main.Main$1 bytes=611 (stripped-13)
+DEBUG FINDCLASS: entering, classCache has name=net.minecraft.client.main.Main$2? false classEntryNameCache has name=net.minecraft.client.main.Main$2? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.minecraft.client.main.Main$2
+DEBUG FINDCLASS: findClassBytes returned b=336
+DEBUG FINDCLASS: entryName AFTER findClassBytes=net/minecraft/client/main/Main$2.class
+DEBUG DEFINE: defineName=net.minecraft.client.main.Main$2 lookupName=net.minecraft.client.main.Main$2 bytes=336 (raw)
+DEBUG STRIP: net.minecraft.client.main.Main$2 raw=336 stripped=335 removed=1
+DEBUG DEFINE: defineName=net.minecraft.client.main.Main$2 lookupName=net.minecraft.client.main.Main$2 bytes=335 (stripped-1)
+DEBUG STRIP: net.minecraft.client.main.Main$2 raw=336 stripped=334 removed=2
+DEBUG DEFINE: defineName=net.minecraft.client.main.Main$2 lookupName=net.minecraft.client.main.Main$2 bytes=334 (stripped-2)
+DEBUG STRIP: net.minecraft.client.main.Main$2 raw=336 stripped=333 removed=3
+DEBUG DEFINE: defineName=net.minecraft.client.main.Main$2 lookupName=net.minecraft.client.main.Main$2 bytes=333 (stripped-3)
+DEBUG STRIP: net.minecraft.client.main.Main$2 raw=336 stripped=332 removed=4
+DEBUG DEFINE: defineName=net.minecraft.client.main.Main$2 lookupName=net.minecraft.client.main.Main$2 bytes=332 (stripped-4)
+DEBUG STRIP: net.minecraft.client.main.Main$2 raw=336 stripped=331 removed=5
+DEBUG DEFINE: defineName=net.minecraft.client.main.Main$2 lookupName=net.minecraft.client.main.Main$2 bytes=331 (stripped-5)
+DEBUG STRIP: net.minecraft.client.main.Main$2 raw=336 stripped=330 removed=6
+DEBUG DEFINE: defineName=net.minecraft.client.main.Main$2 lookupName=net.minecraft.client.main.Main$2 bytes=330 (stripped-6)
+DEBUG STRIP: net.minecraft.client.main.Main$2 raw=336 stripped=329 removed=7
+DEBUG DEFINE: defineName=net.minecraft.client.main.Main$2 lookupName=net.minecraft.client.main.Main$2 bytes=329 (stripped-7)
+10:57:01.661 [main] ERROR net.badlion.clientcommon.main.Launch - Launch failed to set UUID
+DEBUG FINDCLASS: entering, classCache has name=Config? false classEntryNameCache has name=Config? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=Config
+DEBUG FINDCLASS: findClassBytes returned b=44688
+DEBUG FINDCLASS: entryName AFTER findClassBytes=Config.class
+DEBUG DEFINE: defineName=Config lookupName=Config bytes=44688 (raw)
+DEBUG STRIP: Config raw=44688 stripped=44687 removed=1
+DEBUG DEFINE: defineName=Config lookupName=Config bytes=44687 (stripped-1)
+DEBUG STRIP: Config raw=44688 stripped=44686 removed=2
+DEBUG DEFINE: defineName=Config lookupName=Config bytes=44686 (stripped-2)
+DEBUG STRIP: Config raw=44688 stripped=44685 removed=3
+DEBUG DEFINE: defineName=Config lookupName=Config bytes=44685 (stripped-3)
+DEBUG STRIP: Config raw=44688 stripped=44684 removed=4
+DEBUG DEFINE: defineName=Config lookupName=Config bytes=44684 (stripped-4)
+DEBUG STRIP: Config raw=44688 stripped=44683 removed=5
+DEBUG DEFINE: defineName=Config lookupName=Config bytes=44683 (stripped-5)
+DEBUG STRIP: Config raw=44688 stripped=44682 removed=6
+DEBUG DEFINE: defineName=Config lookupName=Config bytes=44682 (stripped-6)
+DEBUG STRIP: Config raw=44688 stripped=44681 removed=7
+DEBUG DEFINE: defineName=Config lookupName=Config bytes=44681 (stripped-7)
+DEBUG STRIP: Config raw=44688 stripped=44680 removed=8
+DEBUG DEFINE: defineName=Config lookupName=Config bytes=44680 (stripped-8)
+DEBUG STRIP: Config raw=44688 stripped=44679 removed=9
+DEBUG DEFINE: defineName=Config lookupName=Config bytes=44679 (stripped-9)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.client.Wrapper? false classEntryNameCache has name=net.badlion.client.Wrapper? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.client.Wrapper
+DEBUG FINDCLASS: findClassBytes returned b=29008
+DEBUG FINDCLASS: entryName AFTER findClassBytes=net/badlion/client/Wrapper.class
+DEBUG DEFINE: defineName=net.badlion.client.Wrapper lookupName=net.badlion.client.Wrapper bytes=29008 (raw)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.dh? false classEntryNameCache has name=net.badlion.a.dh? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.dh
+DEBUG FINDCLASS: findClassBytes returned b=4400
+DEBUG FINDCLASS: entryName AFTER findClassBytes=net/badlion/a/dh.class
+DEBUG DEFINE: defineName=net.badlion.a.dh lookupName=net.badlion.a.dh bytes=4400 (raw)
+DEBUG STRIP: net.badlion.a.dh raw=4400 stripped=4399 removed=1
+DEBUG DEFINE: defineName=net.badlion.a.dh lookupName=net.badlion.a.dh bytes=4399 (stripped-1)
+DEBUG STRIP: net.badlion.a.dh raw=4400 stripped=4398 removed=2
+DEBUG DEFINE: defineName=net.badlion.a.dh lookupName=net.badlion.a.dh bytes=4398 (stripped-2)
+DEBUG STRIP: net.badlion.a.dh raw=4400 stripped=4397 removed=3
+DEBUG DEFINE: defineName=net.badlion.a.dh lookupName=net.badlion.a.dh bytes=4397 (stripped-3)
+DEBUG STRIP: net.badlion.a.dh raw=4400 stripped=4396 removed=4
+DEBUG DEFINE: defineName=net.badlion.a.dh lookupName=net.badlion.a.dh bytes=4396 (stripped-4)
+DEBUG STRIP: net.badlion.a.dh raw=4400 stripped=4395 removed=5
+DEBUG DEFINE: defineName=net.badlion.a.dh lookupName=net.badlion.a.dh bytes=4395 (stripped-5)
+DEBUG STRIP: net.badlion.client.Wrapper raw=29008 stripped=29007 removed=1
+DEBUG DEFINE: defineName=net.badlion.client.Wrapper lookupName=net.badlion.client.Wrapper bytes=29007 (stripped-1)
+DEBUG STRIP: net.badlion.client.Wrapper raw=29008 stripped=29006 removed=2
+DEBUG DEFINE: defineName=net.badlion.client.Wrapper lookupName=net.badlion.client.Wrapper bytes=29006 (stripped-2)
+DEBUG STRIP: net.badlion.client.Wrapper raw=29008 stripped=29005 removed=3
+DEBUG DEFINE: defineName=net.badlion.client.Wrapper lookupName=net.badlion.client.Wrapper bytes=29005 (stripped-3)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.VY? false classEntryNameCache has name=net.badlion.a.VY? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.VY
+DEBUG FINDCLASS: findClassBytes returned b=1792
+DEBUG FINDCLASS: entryName AFTER findClassBytes=net/badlion/a/VY.class
+DEBUG DEFINE: defineName=net.badlion.a.VY lookupName=net.badlion.a.VY bytes=1792 (raw)
+DEBUG STRIP: net.badlion.a.VY raw=1792 stripped=1791 removed=1
+DEBUG DEFINE: defineName=net.badlion.a.VY lookupName=net.badlion.a.VY bytes=1791 (stripped-1)
+DEBUG STRIP: net.badlion.a.VY raw=1792 stripped=1790 removed=2
+DEBUG DEFINE: defineName=net.badlion.a.VY lookupName=net.badlion.a.VY bytes=1790 (stripped-2)
+DEBUG STRIP: net.badlion.a.VY raw=1792 stripped=1789 removed=3
+DEBUG DEFINE: defineName=net.badlion.a.VY lookupName=net.badlion.a.VY bytes=1789 (stripped-3)
+DEBUG STRIP: net.badlion.a.VY raw=1792 stripped=1788 removed=4
+DEBUG DEFINE: defineName=net.badlion.a.VY lookupName=net.badlion.a.VY bytes=1788 (stripped-4)
+DEBUG STRIP: net.badlion.a.VY raw=1792 stripped=1787 removed=5
+DEBUG DEFINE: defineName=net.badlion.a.VY lookupName=net.badlion.a.VY bytes=1787 (stripped-5)
+DEBUG STRIP: net.badlion.a.VY raw=1792 stripped=1786 removed=6
+DEBUG DEFINE: defineName=net.badlion.a.VY lookupName=net.badlion.a.VY bytes=1786 (stripped-6)
+DEBUG STRIP: net.badlion.a.VY raw=1792 stripped=1785 removed=7
+DEBUG DEFINE: defineName=net.badlion.a.VY lookupName=net.badlion.a.VY bytes=1785 (stripped-7)
+DEBUG STRIP: net.badlion.a.VY raw=1792 stripped=1784 removed=8
+DEBUG DEFINE: defineName=net.badlion.a.VY lookupName=net.badlion.a.VY bytes=1784 (stripped-8)
+DEBUG STRIP: net.badlion.a.VY raw=1792 stripped=1783 removed=9
+DEBUG DEFINE: defineName=net.badlion.a.VY lookupName=net.badlion.a.VY bytes=1783 (stripped-9)
+DEBUG STRIP: net.badlion.a.VY raw=1792 stripped=1782 removed=10
+DEBUG DEFINE: defineName=net.badlion.a.VY lookupName=net.badlion.a.VY bytes=1782 (stripped-10)
+DEBUG STRIP: net.badlion.a.VY raw=1792 stripped=1781 removed=11
+DEBUG DEFINE: defineName=net.badlion.a.VY lookupName=net.badlion.a.VY bytes=1781 (stripped-11)
+DEBUG STRIP: net.badlion.a.VY raw=1792 stripped=1780 removed=12
+DEBUG DEFINE: defineName=net.badlion.a.VY lookupName=net.badlion.a.VY bytes=1780 (stripped-12)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.Wl? false classEntryNameCache has name=net.badlion.a.Wl? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.Wl
+DEBUG FINDCLASS: findClassBytes returned b=8176
+DEBUG FINDCLASS: entryName AFTER findClassBytes=net/badlion/a/Wl.class
+DEBUG DEFINE: defineName=net.badlion.a.Wl lookupName=net.badlion.a.Wl bytes=8176 (raw)
+DEBUG STRIP: net.badlion.a.Wl raw=8176 stripped=8175 removed=1
+DEBUG DEFINE: defineName=net.badlion.a.Wl lookupName=net.badlion.a.Wl bytes=8175 (stripped-1)
+DEBUG STRIP: net.badlion.a.Wl raw=8176 stripped=8174 removed=2
+DEBUG DEFINE: defineName=net.badlion.a.Wl lookupName=net.badlion.a.Wl bytes=8174 (stripped-2)
+DEBUG STRIP: net.badlion.a.Wl raw=8176 stripped=8173 removed=3
+DEBUG DEFINE: defineName=net.badlion.a.Wl lookupName=net.badlion.a.Wl bytes=8173 (stripped-3)
+DEBUG STRIP: net.badlion.a.Wl raw=8176 stripped=8172 removed=4
+DEBUG DEFINE: defineName=net.badlion.a.Wl lookupName=net.badlion.a.Wl bytes=8172 (stripped-4)
+DEBUG STRIP: net.badlion.a.Wl raw=8176 stripped=8171 removed=5
+DEBUG DEFINE: defineName=net.badlion.a.Wl lookupName=net.badlion.a.Wl bytes=8171 (stripped-5)
+DEBUG STRIP: net.badlion.a.Wl raw=8176 stripped=8170 removed=6
+DEBUG DEFINE: defineName=net.badlion.a.Wl lookupName=net.badlion.a.Wl bytes=8170 (stripped-6)
+DEBUG STRIP: net.badlion.a.Wl raw=8176 stripped=8169 removed=7
+DEBUG DEFINE: defineName=net.badlion.a.Wl lookupName=net.badlion.a.Wl bytes=8169 (stripped-7)
+DEBUG STRIP: net.badlion.a.Wl raw=8176 stripped=8168 removed=8
+DEBUG DEFINE: defineName=net.badlion.a.Wl lookupName=net.badlion.a.Wl bytes=8168 (stripped-8)
+DEBUG STRIP: net.badlion.a.Wl raw=8176 stripped=8167 removed=9
+DEBUG DEFINE: defineName=net.badlion.a.Wl lookupName=net.badlion.a.Wl bytes=8167 (stripped-9)
+DEBUG STRIP: net.badlion.a.Wl raw=8176 stripped=8166 removed=10
+DEBUG DEFINE: defineName=net.badlion.a.Wl lookupName=net.badlion.a.Wl bytes=8166 (stripped-10)
+DEBUG STRIP: net.badlion.a.Wl raw=8176 stripped=8165 removed=11
+DEBUG DEFINE: defineName=net.badlion.a.Wl lookupName=net.badlion.a.Wl bytes=8165 (stripped-11)
+DEBUG STRIP: net.badlion.a.Wl raw=8176 stripped=8164 removed=12
+DEBUG DEFINE: defineName=net.badlion.a.Wl lookupName=net.badlion.a.Wl bytes=8164 (stripped-12)
+DEBUG STRIP: net.badlion.a.Wl raw=8176 stripped=8163 removed=13
+DEBUG DEFINE: defineName=net.badlion.a.Wl lookupName=net.badlion.a.Wl bytes=8163 (stripped-13)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.aPM? false classEntryNameCache has name=net.badlion.a.aPM? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.aPM
+DEBUG FINDCLASS: findClassBytes returned b=2208
+DEBUG FINDCLASS: entryName AFTER findClassBytes=net/badlion/a/aPM.class
+DEBUG DEFINE: defineName=net.badlion.a.aPM lookupName=net.badlion.a.aPM bytes=2208 (raw)
+DEBUG STRIP: net.badlion.a.aPM raw=2208 stripped=2207 removed=1
+DEBUG DEFINE: defineName=net.badlion.a.aPM lookupName=net.badlion.a.aPM bytes=2207 (stripped-1)
+DEBUG STRIP: net.badlion.a.aPM raw=2208 stripped=2206 removed=2
+DEBUG DEFINE: defineName=net.badlion.a.aPM lookupName=net.badlion.a.aPM bytes=2206 (stripped-2)
+DEBUG STRIP: net.badlion.a.aPM raw=2208 stripped=2205 removed=3
+DEBUG DEFINE: defineName=net.badlion.a.aPM lookupName=net.badlion.a.aPM bytes=2205 (stripped-3)
+DEBUG STRIP: net.badlion.a.aPM raw=2208 stripped=2204 removed=4
+DEBUG DEFINE: defineName=net.badlion.a.aPM lookupName=net.badlion.a.aPM bytes=2204 (stripped-4)
+DEBUG STRIP: net.badlion.a.aPM raw=2208 stripped=2203 removed=5
+DEBUG DEFINE: defineName=net.badlion.a.aPM lookupName=net.badlion.a.aPM bytes=2203 (stripped-5)
+DEBUG STRIP: net.badlion.a.aPM raw=2208 stripped=2202 removed=6
+DEBUG DEFINE: defineName=net.badlion.a.aPM lookupName=net.badlion.a.aPM bytes=2202 (stripped-6)
+DEBUG STRIP: net.badlion.a.aPM raw=2208 stripped=2201 removed=7
+DEBUG DEFINE: defineName=net.badlion.a.aPM lookupName=net.badlion.a.aPM bytes=2201 (stripped-7)
+DEBUG STRIP: net.badlion.a.aPM raw=2208 stripped=2200 removed=8
+DEBUG DEFINE: defineName=net.badlion.a.aPM lookupName=net.badlion.a.aPM bytes=2200 (stripped-8)
+DEBUG STRIP: net.badlion.a.aPM raw=2208 stripped=2199 removed=9
+DEBUG DEFINE: defineName=net.badlion.a.aPM lookupName=net.badlion.a.aPM bytes=2199 (stripped-9)
+DEBUG STRIP: net.badlion.a.aPM raw=2208 stripped=2198 removed=10
+DEBUG DEFINE: defineName=net.badlion.a.aPM lookupName=net.badlion.a.aPM bytes=2198 (stripped-10)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.Yd? false classEntryNameCache has name=net.badlion.a.Yd? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.Yd
+DEBUG FINDCLASS: findClassBytes returned b=192
+DEBUG FINDCLASS: entryName AFTER findClassBytes=net/badlion/a/Yd.class
+DEBUG DEFINE: defineName=net.badlion.a.Yd lookupName=net.badlion.a.Yd bytes=192 (raw)
+DEBUG STRIP: net.badlion.a.Yd raw=192 stripped=191 removed=1
+DEBUG DEFINE: defineName=net.badlion.a.Yd lookupName=net.badlion.a.Yd bytes=191 (stripped-1)
+DEBUG STRIP: net.badlion.a.Yd raw=192 stripped=190 removed=2
+DEBUG DEFINE: defineName=net.badlion.a.Yd lookupName=net.badlion.a.Yd bytes=190 (stripped-2)
+DEBUG STRIP: net.badlion.a.Yd raw=192 stripped=189 removed=3
+DEBUG DEFINE: defineName=net.badlion.a.Yd lookupName=net.badlion.a.Yd bytes=189 (stripped-3)
+DEBUG STRIP: net.badlion.a.Yd raw=192 stripped=188 removed=4
+DEBUG DEFINE: defineName=net.badlion.a.Yd lookupName=net.badlion.a.Yd bytes=188 (stripped-4)
+DEBUG STRIP: net.badlion.a.Yd raw=192 stripped=187 removed=5
+DEBUG DEFINE: defineName=net.badlion.a.Yd lookupName=net.badlion.a.Yd bytes=187 (stripped-5)
+DEBUG STRIP: net.badlion.a.Yd raw=192 stripped=186 removed=6
+DEBUG DEFINE: defineName=net.badlion.a.Yd lookupName=net.badlion.a.Yd bytes=186 (stripped-6)
+DEBUG STRIP: net.badlion.a.Yd raw=192 stripped=185 removed=7
+DEBUG DEFINE: defineName=net.badlion.a.Yd lookupName=net.badlion.a.Yd bytes=185 (stripped-7)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.Wf? false classEntryNameCache has name=net.badlion.a.Wf? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.Wf
+DEBUG FINDCLASS: findClassBytes returned b=720
+DEBUG FINDCLASS: entryName AFTER findClassBytes=net/badlion/a/Wf.class
+DEBUG DEFINE: defineName=net.badlion.a.Wf lookupName=net.badlion.a.Wf bytes=720 (raw)
+DEBUG STRIP: net.badlion.a.Wf raw=720 stripped=719 removed=1
+DEBUG DEFINE: defineName=net.badlion.a.Wf lookupName=net.badlion.a.Wf bytes=719 (stripped-1)
+DEBUG STRIP: net.badlion.a.Wf raw=720 stripped=718 removed=2
+DEBUG DEFINE: defineName=net.badlion.a.Wf lookupName=net.badlion.a.Wf bytes=718 (stripped-2)
+DEBUG STRIP: net.badlion.a.Wf raw=720 stripped=717 removed=3
+DEBUG DEFINE: defineName=net.badlion.a.Wf lookupName=net.badlion.a.Wf bytes=717 (stripped-3)
+DEBUG STRIP: net.badlion.a.Wf raw=720 stripped=716 removed=4
+DEBUG DEFINE: defineName=net.badlion.a.Wf lookupName=net.badlion.a.Wf bytes=716 (stripped-4)
+DEBUG STRIP: net.badlion.a.Wf raw=720 stripped=715 removed=5
+DEBUG DEFINE: defineName=net.badlion.a.Wf lookupName=net.badlion.a.Wf bytes=715 (stripped-5)
+DEBUG STRIP: net.badlion.a.Wf raw=720 stripped=714 removed=6
+DEBUG DEFINE: defineName=net.badlion.a.Wf lookupName=net.badlion.a.Wf bytes=714 (stripped-6)
+DEBUG STRIP: net.badlion.a.Wf raw=720 stripped=713 removed=7
+DEBUG DEFINE: defineName=net.badlion.a.Wf lookupName=net.badlion.a.Wf bytes=713 (stripped-7)
+DEBUG STRIP: net.badlion.a.Wf raw=720 stripped=712 removed=8
+DEBUG DEFINE: defineName=net.badlion.a.Wf lookupName=net.badlion.a.Wf bytes=712 (stripped-8)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.VZ? false classEntryNameCache has name=net.badlion.a.VZ? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.VZ
+DEBUG FINDCLASS: findClassBytes returned b=272
+DEBUG FINDCLASS: entryName AFTER findClassBytes=net/badlion/a/VZ.class
+DEBUG DEFINE: defineName=net.badlion.a.VZ lookupName=net.badlion.a.VZ bytes=272 (raw)
+DEBUG STRIP: net.badlion.a.VZ raw=272 stripped=271 removed=1
+DEBUG DEFINE: defineName=net.badlion.a.VZ lookupName=net.badlion.a.VZ bytes=271 (stripped-1)
+DEBUG STRIP: net.badlion.a.VZ raw=272 stripped=270 removed=2
+DEBUG DEFINE: defineName=net.badlion.a.VZ lookupName=net.badlion.a.VZ bytes=270 (stripped-2)
+DEBUG STRIP: net.badlion.a.VZ raw=272 stripped=269 removed=3
+DEBUG DEFINE: defineName=net.badlion.a.VZ lookupName=net.badlion.a.VZ bytes=269 (stripped-3)
+DEBUG STRIP: net.badlion.a.VZ raw=272 stripped=268 removed=4
+DEBUG DEFINE: defineName=net.badlion.a.VZ lookupName=net.badlion.a.VZ bytes=268 (stripped-4)
+DEBUG STRIP: net.badlion.a.VZ raw=272 stripped=267 removed=5
+DEBUG DEFINE: defineName=net.badlion.a.VZ lookupName=net.badlion.a.VZ bytes=267 (stripped-5)
+DEBUG STRIP: net.badlion.a.VZ raw=272 stripped=266 removed=6
+DEBUG DEFINE: defineName=net.badlion.a.VZ lookupName=net.badlion.a.VZ bytes=266 (stripped-6)
+DEBUG STRIP: net.badlion.a.VZ raw=272 stripped=265 removed=7
+DEBUG DEFINE: defineName=net.badlion.a.VZ lookupName=net.badlion.a.VZ bytes=265 (stripped-7)
+DEBUG STRIP: net.badlion.a.VZ raw=272 stripped=264 removed=8
+DEBUG DEFINE: defineName=net.badlion.a.VZ lookupName=net.badlion.a.VZ bytes=264 (stripped-8)
+DEBUG STRIP: net.badlion.a.VZ raw=272 stripped=263 removed=9
+DEBUG DEFINE: defineName=net.badlion.a.VZ lookupName=net.badlion.a.VZ bytes=263 (stripped-9)
+DEBUG STRIP: net.badlion.a.VZ raw=272 stripped=262 removed=10
+DEBUG DEFINE: defineName=net.badlion.a.VZ lookupName=net.badlion.a.VZ bytes=262 (stripped-10)
+DEBUG STRIP: net.badlion.a.VZ raw=272 stripped=261 removed=11
+DEBUG DEFINE: defineName=net.badlion.a.VZ lookupName=net.badlion.a.VZ bytes=261 (stripped-11)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.VW? false classEntryNameCache has name=net.badlion.a.VW? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.VW
+DEBUG FINDCLASS: findClassBytes returned b=192
+DEBUG FINDCLASS: entryName AFTER findClassBytes=net/badlion/a/VW.class
+DEBUG DEFINE: defineName=net.badlion.a.VW lookupName=net.badlion.a.VW bytes=192 (raw)
+DEBUG STRIP: net.badlion.a.VW raw=192 stripped=191 removed=1
+DEBUG DEFINE: defineName=net.badlion.a.VW lookupName=net.badlion.a.VW bytes=191 (stripped-1)
+DEBUG STRIP: net.badlion.a.VW raw=192 stripped=190 removed=2
+DEBUG DEFINE: defineName=net.badlion.a.VW lookupName=net.badlion.a.VW bytes=190 (stripped-2)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.E? false classEntryNameCache has name=net.badlion.a.E? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.E
+DEBUG FINDCLASS: findClassBytes returned b=1408
+DEBUG FINDCLASS: entryName AFTER findClassBytes=net/badlion/a/E.class
+DEBUG DEFINE: defineName=net.badlion.a.E lookupName=net.badlion.a.E bytes=1408 (raw)
+DEBUG STRIP: net.badlion.a.E raw=1408 stripped=1407 removed=1
+DEBUG DEFINE: defineName=net.badlion.a.E lookupName=net.badlion.a.E bytes=1407 (stripped-1)
+DEBUG STRIP: net.badlion.a.E raw=1408 stripped=1406 removed=2
+DEBUG DEFINE: defineName=net.badlion.a.E lookupName=net.badlion.a.E bytes=1406 (stripped-2)
+DEBUG STRIP: net.badlion.a.E raw=1408 stripped=1405 removed=3
+DEBUG DEFINE: defineName=net.badlion.a.E lookupName=net.badlion.a.E bytes=1405 (stripped-3)
+DEBUG STRIP: net.badlion.a.E raw=1408 stripped=1404 removed=4
+DEBUG DEFINE: defineName=net.badlion.a.E lookupName=net.badlion.a.E bytes=1404 (stripped-4)
+DEBUG STRIP: net.badlion.a.E raw=1408 stripped=1403 removed=5
+DEBUG DEFINE: defineName=net.badlion.a.E lookupName=net.badlion.a.E bytes=1403 (stripped-5)
+DEBUG STRIP: net.badlion.a.E raw=1408 stripped=1402 removed=6
+DEBUG DEFINE: defineName=net.badlion.a.E lookupName=net.badlion.a.E bytes=1402 (stripped-6)
+DEBUG STRIP: net.badlion.a.E raw=1408 stripped=1401 removed=7
+DEBUG DEFINE: defineName=net.badlion.a.E lookupName=net.badlion.a.E bytes=1401 (stripped-7)
+DEBUG STRIP: net.badlion.a.E raw=1408 stripped=1400 removed=8
+DEBUG DEFINE: defineName=net.badlion.a.E lookupName=net.badlion.a.E bytes=1400 (stripped-8)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.VK? false classEntryNameCache has name=net.badlion.a.VK? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.VK
+DEBUG FINDCLASS: findClassBytes returned b=752
+DEBUG FINDCLASS: entryName AFTER findClassBytes=net/badlion/a/VK.class
+DEBUG DEFINE: defineName=net.badlion.a.VK lookupName=net.badlion.a.VK bytes=752 (raw)
+DEBUG STRIP: net.badlion.a.VK raw=752 stripped=751 removed=1
+DEBUG DEFINE: defineName=net.badlion.a.VK lookupName=net.badlion.a.VK bytes=751 (stripped-1)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.Vr? false classEntryNameCache has name=net.badlion.a.Vr? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.Vr
+DEBUG FINDCLASS: findClassBytes returned b=528
+DEBUG FINDCLASS: entryName AFTER findClassBytes=net/badlion/a/Vr.class
+DEBUG DEFINE: defineName=net.badlion.a.Vr lookupName=net.badlion.a.Vr bytes=528 (raw)
+DEBUG STRIP: net.badlion.a.Vr raw=528 stripped=527 removed=1
+DEBUG DEFINE: defineName=net.badlion.a.Vr lookupName=net.badlion.a.Vr bytes=527 (stripped-1)
+DEBUG STRIP: net.badlion.a.Vr raw=528 stripped=526 removed=2
+DEBUG DEFINE: defineName=net.badlion.a.Vr lookupName=net.badlion.a.Vr bytes=526 (stripped-2)
+DEBUG STRIP: net.badlion.a.Vr raw=528 stripped=525 removed=3
+DEBUG DEFINE: defineName=net.badlion.a.Vr lookupName=net.badlion.a.Vr bytes=525 (stripped-3)
+DEBUG STRIP: net.badlion.a.Vr raw=528 stripped=524 removed=4
+DEBUG DEFINE: defineName=net.badlion.a.Vr lookupName=net.badlion.a.Vr bytes=524 (stripped-4)
+DEBUG STRIP: net.badlion.a.Vr raw=528 stripped=523 removed=5
+DEBUG DEFINE: defineName=net.badlion.a.Vr lookupName=net.badlion.a.Vr bytes=523 (stripped-5)
+DEBUG STRIP: net.badlion.a.Vr raw=528 stripped=522 removed=6
+DEBUG DEFINE: defineName=net.badlion.a.Vr lookupName=net.badlion.a.Vr bytes=522 (stripped-6)
+DEBUG STRIP: net.badlion.a.Vr raw=528 stripped=521 removed=7
+DEBUG DEFINE: defineName=net.badlion.a.Vr lookupName=net.badlion.a.Vr bytes=521 (stripped-7)
+DEBUG STRIP: net.badlion.a.Vr raw=528 stripped=520 removed=8
+DEBUG DEFINE: defineName=net.badlion.a.Vr lookupName=net.badlion.a.Vr bytes=520 (stripped-8)
+DEBUG STRIP: net.badlion.a.Vr raw=528 stripped=519 removed=9
+DEBUG DEFINE: defineName=net.badlion.a.Vr lookupName=net.badlion.a.Vr bytes=519 (stripped-9)
+DEBUG STRIP: net.badlion.a.Vr raw=528 stripped=518 removed=10
+DEBUG DEFINE: defineName=net.badlion.a.Vr lookupName=net.badlion.a.Vr bytes=518 (stripped-10)
+DEBUG STRIP: net.badlion.a.Vr raw=528 stripped=517 removed=11
+DEBUG DEFINE: defineName=net.badlion.a.Vr lookupName=net.badlion.a.Vr bytes=517 (stripped-11)
+DEBUG STRIP: net.badlion.a.Vr raw=528 stripped=516 removed=12
+DEBUG DEFINE: defineName=net.badlion.a.Vr lookupName=net.badlion.a.Vr bytes=516 (stripped-12)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.VX? false classEntryNameCache has name=net.badlion.a.VX? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.VX
+DEBUG FINDCLASS: findClassBytes returned b=960
+DEBUG FINDCLASS: entryName AFTER findClassBytes=net/badlion/a/VX.class
+DEBUG DEFINE: defineName=net.badlion.a.VX lookupName=net.badlion.a.VX bytes=960 (raw)
+DEBUG STRIP: net.badlion.a.VX raw=960 stripped=959 removed=1
+DEBUG DEFINE: defineName=net.badlion.a.VX lookupName=net.badlion.a.VX bytes=959 (stripped-1)
+DEBUG STRIP: net.badlion.a.VX raw=960 stripped=958 removed=2
+DEBUG DEFINE: defineName=net.badlion.a.VX lookupName=net.badlion.a.VX bytes=958 (stripped-2)
+DEBUG STRIP: net.badlion.a.VX raw=960 stripped=957 removed=3
+DEBUG DEFINE: defineName=net.badlion.a.VX lookupName=net.badlion.a.VX bytes=957 (stripped-3)
+DEBUG STRIP: net.badlion.a.VX raw=960 stripped=956 removed=4
+DEBUG DEFINE: defineName=net.badlion.a.VX lookupName=net.badlion.a.VX bytes=956 (stripped-4)
+DEBUG STRIP: net.badlion.a.VX raw=960 stripped=955 removed=5
+DEBUG DEFINE: defineName=net.badlion.a.VX lookupName=net.badlion.a.VX bytes=955 (stripped-5)
+DEBUG STRIP: net.badlion.a.VX raw=960 stripped=954 removed=6
+DEBUG DEFINE: defineName=net.badlion.a.VX lookupName=net.badlion.a.VX bytes=954 (stripped-6)
+DEBUG STRIP: net.badlion.a.VX raw=960 stripped=953 removed=7
+DEBUG DEFINE: defineName=net.badlion.a.VX lookupName=net.badlion.a.VX bytes=953 (stripped-7)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.aFZ? false classEntryNameCache has name=net.badlion.a.aFZ? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.aFZ
+DEBUG FINDCLASS: findClassBytes returned b=128
+DEBUG FINDCLASS: entryName AFTER findClassBytes=net/badlion/a/aFZ.class
+DEBUG DEFINE: defineName=net.badlion.a.aFZ lookupName=net.badlion.a.aFZ bytes=128 (raw)
+DEBUG STRIP: net.badlion.a.aFZ raw=128 stripped=127 removed=1
+DEBUG DEFINE: defineName=net.badlion.a.aFZ lookupName=net.badlion.a.aFZ bytes=127 (stripped-1)
+DEBUG STRIP: net.badlion.a.aFZ raw=128 stripped=126 removed=2
+DEBUG DEFINE: defineName=net.badlion.a.aFZ lookupName=net.badlion.a.aFZ bytes=126 (stripped-2)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.aBq? false classEntryNameCache has name=net.badlion.a.aBq? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.aBq
+DEBUG FINDCLASS: findClassBytes returned b=160
+DEBUG FINDCLASS: entryName AFTER findClassBytes=net/badlion/a/aBq.class
+DEBUG DEFINE: defineName=net.badlion.a.aBq lookupName=net.badlion.a.aBq bytes=160 (raw)
+DEBUG STRIP: net.badlion.a.aBq raw=160 stripped=159 removed=1
+DEBUG DEFINE: defineName=net.badlion.a.aBq lookupName=net.badlion.a.aBq bytes=159 (stripped-1)
+DEBUG STRIP: net.badlion.a.aBq raw=160 stripped=158 removed=2
+DEBUG DEFINE: defineName=net.badlion.a.aBq lookupName=net.badlion.a.aBq bytes=158 (stripped-2)
+DEBUG STRIP: net.badlion.a.aBq raw=160 stripped=157 removed=3
+DEBUG DEFINE: defineName=net.badlion.a.aBq lookupName=net.badlion.a.aBq bytes=157 (stripped-3)
+DEBUG STRIP: net.badlion.a.aBq raw=160 stripped=156 removed=4
+DEBUG DEFINE: defineName=net.badlion.a.aBq lookupName=net.badlion.a.aBq bytes=156 (stripped-4)
+DEBUG STRIP: net.badlion.a.aBq raw=160 stripped=155 removed=5
+DEBUG DEFINE: defineName=net.badlion.a.aBq lookupName=net.badlion.a.aBq bytes=155 (stripped-5)
+DEBUG STRIP: net.badlion.a.aBq raw=160 stripped=154 removed=6
+DEBUG DEFINE: defineName=net.badlion.a.aBq lookupName=net.badlion.a.aBq bytes=154 (stripped-6)
+DEBUG STRIP: net.badlion.a.aBq raw=160 stripped=153 removed=7
+DEBUG DEFINE: defineName=net.badlion.a.aBq lookupName=net.badlion.a.aBq bytes=153 (stripped-7)
+DEBUG STRIP: net.badlion.a.aBq raw=160 stripped=152 removed=8
+DEBUG DEFINE: defineName=net.badlion.a.aBq lookupName=net.badlion.a.aBq bytes=152 (stripped-8)
+DEBUG STRIP: net.badlion.a.aBq raw=160 stripped=151 removed=9
+DEBUG DEFINE: defineName=net.badlion.a.aBq lookupName=net.badlion.a.aBq bytes=151 (stripped-9)
+DEBUG STRIP: net.badlion.a.aBq raw=160 stripped=150 removed=10
+DEBUG DEFINE: defineName=net.badlion.a.aBq lookupName=net.badlion.a.aBq bytes=150 (stripped-10)
+DEBUG STRIP: net.badlion.a.aBq raw=160 stripped=149 removed=11
+DEBUG DEFINE: defineName=net.badlion.a.aBq lookupName=net.badlion.a.aBq bytes=149 (stripped-11)
+DEBUG STRIP: net.badlion.a.aBq raw=160 stripped=148 removed=12
+DEBUG DEFINE: defineName=net.badlion.a.aBq lookupName=net.badlion.a.aBq bytes=148 (stripped-12)
+DEBUG STRIP: net.badlion.a.aBq raw=160 stripped=147 removed=13
+DEBUG DEFINE: defineName=net.badlion.a.aBq lookupName=net.badlion.a.aBq bytes=147 (stripped-13)
+DEBUG STRIP: net.badlion.a.aBq raw=160 stripped=146 removed=14
+DEBUG DEFINE: defineName=net.badlion.a.aBq lookupName=net.badlion.a.aBq bytes=146 (stripped-14)
+DEBUG STRIP: net.badlion.a.aBq raw=160 stripped=145 removed=15
+DEBUG DEFINE: defineName=net.badlion.a.aBq lookupName=net.badlion.a.aBq bytes=145 (stripped-15)
+DEBUG STRIP: net.badlion.a.aBq raw=160 stripped=144 removed=16
+DEBUG DEFINE: defineName=net.badlion.a.aBq lookupName=net.badlion.a.aBq bytes=144 (stripped-16)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.clientcommon.util.b? false classEntryNameCache has name=net.badlion.clientcommon.util.b? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.clientcommon.util.b
+DEBUG FINDCLASS: findClassBytes returned b=14160
+DEBUG FINDCLASS: entryName AFTER findClassBytes=net/badlion/clientcommon/util/b.class
+DEBUG DEFINE: defineName=net.badlion.clientcommon.util.b lookupName=net.badlion.clientcommon.util.b bytes=14160 (raw)
+DEBUG STRIP: net.badlion.clientcommon.util.b raw=14160 stripped=14159 removed=1
+DEBUG DEFINE: defineName=net.badlion.clientcommon.util.b lookupName=net.badlion.clientcommon.util.b bytes=14159 (stripped-1)
+DEBUG STRIP: net.badlion.clientcommon.util.b raw=14160 stripped=14158 removed=2
+DEBUG DEFINE: defineName=net.badlion.clientcommon.util.b lookupName=net.badlion.clientcommon.util.b bytes=14158 (stripped-2)
+DEBUG STRIP: net.badlion.clientcommon.util.b raw=14160 stripped=14157 removed=3
+DEBUG DEFINE: defineName=net.badlion.clientcommon.util.b lookupName=net.badlion.clientcommon.util.b bytes=14157 (stripped-3)
+DEBUG STRIP: net.badlion.clientcommon.util.b raw=14160 stripped=14156 removed=4
+DEBUG DEFINE: defineName=net.badlion.clientcommon.util.b lookupName=net.badlion.clientcommon.util.b bytes=14156 (stripped-4)
+DEBUG STRIP: net.badlion.clientcommon.util.b raw=14160 stripped=14155 removed=5
+DEBUG DEFINE: defineName=net.badlion.clientcommon.util.b lookupName=net.badlion.clientcommon.util.b bytes=14155 (stripped-5)
+DEBUG STRIP: net.badlion.clientcommon.util.b raw=14160 stripped=14154 removed=6
+DEBUG DEFINE: defineName=net.badlion.clientcommon.util.b lookupName=net.badlion.clientcommon.util.b bytes=14154 (stripped-6)
+DEBUG STRIP: net.badlion.clientcommon.util.b raw=14160 stripped=14153 removed=7
+DEBUG DEFINE: defineName=net.badlion.clientcommon.util.b lookupName=net.badlion.clientcommon.util.b bytes=14153 (stripped-7)
+DEBUG STRIP: net.badlion.clientcommon.util.b raw=14160 stripped=14152 removed=8
+DEBUG DEFINE: defineName=net.badlion.clientcommon.util.b lookupName=net.badlion.clientcommon.util.b bytes=14152 (stripped-8)
+DEBUG STRIP: net.badlion.clientcommon.util.b raw=14160 stripped=14151 removed=9
+DEBUG DEFINE: defineName=net.badlion.clientcommon.util.b lookupName=net.badlion.clientcommon.util.b bytes=14151 (stripped-9)
+DEBUG STRIP: net.badlion.clientcommon.util.b raw=14160 stripped=14150 removed=10
+DEBUG DEFINE: defineName=net.badlion.clientcommon.util.b lookupName=net.badlion.clientcommon.util.b bytes=14150 (stripped-10)
+DEBUG STRIP: net.badlion.clientcommon.util.b raw=14160 stripped=14149 removed=11
+DEBUG DEFINE: defineName=net.badlion.clientcommon.util.b lookupName=net.badlion.clientcommon.util.b bytes=14149 (stripped-11)
+DEBUG STRIP: net.badlion.clientcommon.util.b raw=14160 stripped=14148 removed=12
+DEBUG DEFINE: defineName=net.badlion.clientcommon.util.b lookupName=net.badlion.clientcommon.util.b bytes=14148 (stripped-12)
+DEBUG STRIP: net.badlion.clientcommon.util.b raw=14160 stripped=14147 removed=13
+DEBUG DEFINE: defineName=net.badlion.clientcommon.util.b lookupName=net.badlion.clientcommon.util.b bytes=14147 (stripped-13)
+DEBUG STRIP: net.badlion.clientcommon.util.b raw=14160 stripped=14146 removed=14
+DEBUG DEFINE: defineName=net.badlion.clientcommon.util.b lookupName=net.badlion.clientcommon.util.b bytes=14146 (stripped-14)
+DEBUG STRIP: net.badlion.clientcommon.util.b raw=14160 stripped=14145 removed=15
+DEBUG DEFINE: defineName=net.badlion.clientcommon.util.b lookupName=net.badlion.clientcommon.util.b bytes=14145 (stripped-15)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.an? false classEntryNameCache has name=net.badlion.a.an? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.an
+DEBUG FINDCLASS: findClassBytes returned b=1408
+DEBUG FINDCLASS: entryName AFTER findClassBytes=net/badlion/a/an.class
+DEBUG DEFINE: defineName=net.badlion.a.an lookupName=net.badlion.a.an bytes=1408 (raw)
+DEBUG STRIP: net.badlion.a.an raw=1408 stripped=1407 removed=1
+DEBUG DEFINE: defineName=net.badlion.a.an lookupName=net.badlion.a.an bytes=1407 (stripped-1)
+DEBUG STRIP: net.badlion.a.an raw=1408 stripped=1406 removed=2
+DEBUG DEFINE: defineName=net.badlion.a.an lookupName=net.badlion.a.an bytes=1406 (stripped-2)
+DEBUG STRIP: net.badlion.a.an raw=1408 stripped=1405 removed=3
+DEBUG DEFINE: defineName=net.badlion.a.an lookupName=net.badlion.a.an bytes=1405 (stripped-3)
+DEBUG STRIP: net.badlion.a.an raw=1408 stripped=1404 removed=4
+DEBUG DEFINE: defineName=net.badlion.a.an lookupName=net.badlion.a.an bytes=1404 (stripped-4)
+DEBUG STRIP: net.badlion.a.an raw=1408 stripped=1403 removed=5
+DEBUG DEFINE: defineName=net.badlion.a.an lookupName=net.badlion.a.an bytes=1403 (stripped-5)
+DEBUG STRIP: net.badlion.a.an raw=1408 stripped=1402 removed=6
+DEBUG DEFINE: defineName=net.badlion.a.an lookupName=net.badlion.a.an bytes=1402 (stripped-6)
+DEBUG STRIP: net.badlion.a.an raw=1408 stripped=1401 removed=7
+DEBUG DEFINE: defineName=net.badlion.a.an lookupName=net.badlion.a.an bytes=1401 (stripped-7)
+DEBUG STRIP: net.badlion.a.an raw=1408 stripped=1400 removed=8
+DEBUG DEFINE: defineName=net.badlion.a.an lookupName=net.badlion.a.an bytes=1400 (stripped-8)
+DEBUG STRIP: net.badlion.a.an raw=1408 stripped=1399 removed=9
+DEBUG DEFINE: defineName=net.badlion.a.an lookupName=net.badlion.a.an bytes=1399 (stripped-9)
+DEBUG STRIP: net.badlion.a.an raw=1408 stripped=1398 removed=10
+DEBUG DEFINE: defineName=net.badlion.a.an lookupName=net.badlion.a.an bytes=1398 (stripped-10)
+DEBUG STRIP: net.badlion.a.an raw=1408 stripped=1397 removed=11
+DEBUG DEFINE: defineName=net.badlion.a.an lookupName=net.badlion.a.an bytes=1397 (stripped-11)
+DEBUG STRIP: net.badlion.a.an raw=1408 stripped=1396 removed=12
+DEBUG DEFINE: defineName=net.badlion.a.an lookupName=net.badlion.a.an bytes=1396 (stripped-12)
+DEBUG STRIP: net.badlion.a.an raw=1408 stripped=1395 removed=13
+DEBUG DEFINE: defineName=net.badlion.a.an lookupName=net.badlion.a.an bytes=1395 (stripped-13)
+DEBUG STRIP: net.badlion.a.an raw=1408 stripped=1394 removed=14
+DEBUG DEFINE: defineName=net.badlion.a.an lookupName=net.badlion.a.an bytes=1394 (stripped-14)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.aaj? false classEntryNameCache has name=net.badlion.a.aaj? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.aaj
+DEBUG FINDCLASS: findClassBytes returned b=336
+DEBUG FINDCLASS: entryName AFTER findClassBytes=net/badlion/a/aaj.class
+DEBUG DEFINE: defineName=net.badlion.a.aaj lookupName=net.badlion.a.aaj bytes=336 (raw)
+DEBUG STRIP: net.badlion.a.aaj raw=336 stripped=335 removed=1
+DEBUG DEFINE: defineName=net.badlion.a.aaj lookupName=net.badlion.a.aaj bytes=335 (stripped-1)
+DEBUG STRIP: net.badlion.a.aaj raw=336 stripped=334 removed=2
+DEBUG DEFINE: defineName=net.badlion.a.aaj lookupName=net.badlion.a.aaj bytes=334 (stripped-2)
+DEBUG STRIP: net.badlion.a.aaj raw=336 stripped=333 removed=3
+DEBUG DEFINE: defineName=net.badlion.a.aaj lookupName=net.badlion.a.aaj bytes=333 (stripped-3)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.client.mods.misc.a? false classEntryNameCache has name=net.badlion.client.mods.misc.a? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.client.mods.misc.a
+DEBUG FINDCLASS: findClassBytes returned b=944
+DEBUG FINDCLASS: entryName AFTER findClassBytes=net/badlion/client/mods/misc/a.class
+DEBUG DEFINE: defineName=net.badlion.client.mods.misc.a lookupName=net.badlion.client.mods.misc.a bytes=944 (raw)
+DEBUG STRIP: net.badlion.client.mods.misc.a raw=944 stripped=943 removed=1
+DEBUG DEFINE: defineName=net.badlion.client.mods.misc.a lookupName=net.badlion.client.mods.misc.a bytes=943 (stripped-1)
+DEBUG STRIP: net.badlion.client.mods.misc.a raw=944 stripped=942 removed=2
+DEBUG DEFINE: defineName=net.badlion.client.mods.misc.a lookupName=net.badlion.client.mods.misc.a bytes=942 (stripped-2)
+DEBUG STRIP: net.badlion.client.mods.misc.a raw=944 stripped=941 removed=3
+DEBUG DEFINE: defineName=net.badlion.client.mods.misc.a lookupName=net.badlion.client.mods.misc.a bytes=941 (stripped-3)
+DEBUG STRIP: net.badlion.client.mods.misc.a raw=944 stripped=940 removed=4
+DEBUG DEFINE: defineName=net.badlion.client.mods.misc.a lookupName=net.badlion.client.mods.misc.a bytes=940 (stripped-4)
+DEBUG STRIP: net.badlion.client.mods.misc.a raw=944 stripped=939 removed=5
+DEBUG DEFINE: defineName=net.badlion.client.mods.misc.a lookupName=net.badlion.client.mods.misc.a bytes=939 (stripped-5)
+DEBUG STRIP: net.badlion.client.mods.misc.a raw=944 stripped=938 removed=6
+DEBUG DEFINE: defineName=net.badlion.client.mods.misc.a lookupName=net.badlion.client.mods.misc.a bytes=938 (stripped-6)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.di? false classEntryNameCache has name=net.badlion.a.di? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.di
+DEBUG FINDCLASS: findClassBytes returned b=352
+DEBUG FINDCLASS: entryName AFTER findClassBytes=net/badlion/a/di.class
+DEBUG DEFINE: defineName=net.badlion.a.di lookupName=net.badlion.a.di bytes=352 (raw)
+DEBUG STRIP: net.badlion.a.di raw=352 stripped=351 removed=1
+DEBUG DEFINE: defineName=net.badlion.a.di lookupName=net.badlion.a.di bytes=351 (stripped-1)
+DEBUG STRIP: net.badlion.a.di raw=352 stripped=350 removed=2
+DEBUG DEFINE: defineName=net.badlion.a.di lookupName=net.badlion.a.di bytes=350 (stripped-2)
+DEBUG STRIP: net.badlion.a.di raw=352 stripped=349 removed=3
+DEBUG DEFINE: defineName=net.badlion.a.di lookupName=net.badlion.a.di bytes=349 (stripped-3)
+DEBUG STRIP: net.badlion.a.di raw=352 stripped=348 removed=4
+DEBUG DEFINE: defineName=net.badlion.a.di lookupName=net.badlion.a.di bytes=348 (stripped-4)
+DEBUG STRIP: net.badlion.a.di raw=352 stripped=347 removed=5
+DEBUG DEFINE: defineName=net.badlion.a.di lookupName=net.badlion.a.di bytes=347 (stripped-5)
+DEBUG STRIP: net.badlion.a.di raw=352 stripped=346 removed=6
+DEBUG DEFINE: defineName=net.badlion.a.di lookupName=net.badlion.a.di bytes=346 (stripped-6)
+DEBUG STRIP: net.badlion.a.di raw=352 stripped=345 removed=7
+DEBUG DEFINE: defineName=net.badlion.a.di lookupName=net.badlion.a.di bytes=345 (stripped-7)
+DEBUG STRIP: net.badlion.a.di raw=352 stripped=344 removed=8
+DEBUG DEFINE: defineName=net.badlion.a.di lookupName=net.badlion.a.di bytes=344 (stripped-8)
+DEBUG STRIP: net.badlion.a.di raw=352 stripped=343 removed=9
+DEBUG DEFINE: defineName=net.badlion.a.di lookupName=net.badlion.a.di bytes=343 (stripped-9)
+DEBUG STRIP: net.badlion.a.di raw=352 stripped=342 removed=10
+DEBUG DEFINE: defineName=net.badlion.a.di lookupName=net.badlion.a.di bytes=342 (stripped-10)
+DEBUG STRIP: net.badlion.a.di raw=352 stripped=341 removed=11
+DEBUG DEFINE: defineName=net.badlion.a.di lookupName=net.badlion.a.di bytes=341 (stripped-11)
+DEBUG STRIP: net.badlion.a.di raw=352 stripped=340 removed=12
+DEBUG DEFINE: defineName=net.badlion.a.di lookupName=net.badlion.a.di bytes=340 (stripped-12)
+DEBUG STRIP: net.badlion.a.di raw=352 stripped=339 removed=13
+DEBUG DEFINE: defineName=net.badlion.a.di lookupName=net.badlion.a.di bytes=339 (stripped-13)
+DEBUG STRIP: net.badlion.a.di raw=352 stripped=338 removed=14
+DEBUG DEFINE: defineName=net.badlion.a.di lookupName=net.badlion.a.di bytes=338 (stripped-14)
+DEBUG STRIP: net.badlion.a.di raw=352 stripped=337 removed=15
+DEBUG DEFINE: defineName=net.badlion.a.di lookupName=net.badlion.a.di bytes=337 (stripped-15)
+DEBUG FINDCLASS: entering, classCache has name=eu? false classEntryNameCache has name=eu? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=eu
+DEBUG FINDCLASS: findClassBytes returned b=576
+DEBUG FINDCLASS: entryName AFTER findClassBytes=eu.class
+DEBUG DEFINE: defineName=eu lookupName=eu bytes=576 (raw)
+DEBUG STRIP: eu raw=576 stripped=575 removed=1
+DEBUG DEFINE: defineName=eu lookupName=eu bytes=575 (stripped-1)
+DEBUG STRIP: eu raw=576 stripped=574 removed=2
+DEBUG DEFINE: defineName=eu lookupName=eu bytes=574 (stripped-2)
+DEBUG STRIP: eu raw=576 stripped=573 removed=3
+DEBUG DEFINE: defineName=eu lookupName=eu bytes=573 (stripped-3)
+DEBUG STRIP: eu raw=576 stripped=572 removed=4
+DEBUG DEFINE: defineName=eu lookupName=eu bytes=572 (stripped-4)
+DEBUG STRIP: eu raw=576 stripped=571 removed=5
+DEBUG DEFINE: defineName=eu lookupName=eu bytes=571 (stripped-5)
+DEBUG STRIP: eu raw=576 stripped=570 removed=6
+DEBUG DEFINE: defineName=eu lookupName=eu bytes=570 (stripped-6)
+DEBUG STRIP: eu raw=576 stripped=569 removed=7
+DEBUG DEFINE: defineName=eu lookupName=eu bytes=569 (stripped-7)
+DEBUG STRIP: eu raw=576 stripped=568 removed=8
+DEBUG DEFINE: defineName=eu lookupName=eu bytes=568 (stripped-8)
+DEBUG STRIP: eu raw=576 stripped=567 removed=9
+DEBUG DEFINE: defineName=eu lookupName=eu bytes=567 (stripped-9)
+DEBUG STRIP: eu raw=576 stripped=566 removed=10
+DEBUG DEFINE: defineName=eu lookupName=eu bytes=566 (stripped-10)
+DEBUG STRIP: eu raw=576 stripped=565 removed=11
+DEBUG DEFINE: defineName=eu lookupName=eu bytes=565 (stripped-11)
+DEBUG STRIP: eu raw=576 stripped=564 removed=12
+DEBUG DEFINE: defineName=eu lookupName=eu bytes=564 (stripped-12)
+DEBUG STRIP: eu raw=576 stripped=563 removed=13
+DEBUG DEFINE: defineName=eu lookupName=eu bytes=563 (stripped-13)
+DEBUG STRIP: eu raw=576 stripped=562 removed=14
+DEBUG DEFINE: defineName=eu lookupName=eu bytes=562 (stripped-14)
+DEBUG FINDCLASS: entering, classCache has name=axu? false classEntryNameCache has name=axu? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=axu
+DEBUG FINDCLASS: findClassBytes returned b=20128
+DEBUG FINDCLASS: entryName AFTER findClassBytes=axu.class
+DEBUG DEFINE: defineName=axu lookupName=axu bytes=20128 (raw)
+DEBUG FINDCLASS: entering, classCache has name=awx? false classEntryNameCache has name=awx? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=awx
+DEBUG FINDCLASS: findClassBytes returned b=4304
+DEBUG FINDCLASS: entryName AFTER findClassBytes=net/badlion/a/awX.class
+DEBUG FINDLOADED: findLoadedClass(net.badlion.a.awX) = net.badlion.a.awX
+java.lang.reflect.InvocationTargetException
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at net.badlion.clientcommon.main.Launch.main(SourceFile:115)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at net.badlion.java.loader.ClientLaunchTest2.main(ClientLaunchTest2.java:97)
+Caused by: java.lang.NoClassDefFoundError: awx
+	at java.lang.ClassLoader.defineClass1(Native Method)
+	at java.lang.ClassLoader.defineClass(ClassLoader.java:763)
+	at java.lang.ClassLoader.defineClass(ClassLoader.java:642)
+	at net.badlion.java.loader.BadlionClassLoader.findClass(BadlionClassLoader.java:181)
+	at java.lang.ClassLoader.loadClass(ClassLoader.java:424)
+	at java.lang.ClassLoader.loadClass(ClassLoader.java:357)
+	at net.minecraft.client.main.Main.main(SourceFile:32)
+	... 10 more
+  Launch.main() completed
+
+=== Launch Test Complete ===
+
+
+EXIT CODE: 0

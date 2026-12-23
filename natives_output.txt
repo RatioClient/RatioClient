@@ -1,0 +1,19 @@
+amd64 natives:
+  odin.dll
+  odinwrapper.dll
+
+root natives:
+  OpenAL32.dll
+  OpenAL64.dll
+  avutil-ttv-51.dll
+  jinput-dx8.dll
+  jinput-dx8_64.dll
+  jinput-raw.dll
+  jinput-raw_64.dll
+  jinput-wintab.dll
+  libmfxsw64.dll
+  libmp3lame-ttv.dll
+  lwjgl.dll
+  lwjgl64.dll
+  swresample-ttv-0.dll
+  twitchsdk.dll

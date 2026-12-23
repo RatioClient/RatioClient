@@ -1,0 +1,1 @@
+cat D:\Projects\WingClient\reconstructed\java-client\pom.xml

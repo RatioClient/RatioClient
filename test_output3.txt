@@ -1,0 +1,258 @@
+=== Phase 18 - Full Client Launch Test ===
+Classloader: net.badlion.java.loader.BadlionClassLoader
+
+--- Step 1: Load Launch class ---
+DEBUG FINDCLASS: entering findClass name=net.badlion.clientcommon.main.Launch classCache.size=0
+DEBUG FINDCLASS: not in cache, calling findClassBytes
+DEBUG FINDCLASS: findClassBytes returned b=11776
+DEBUG FINDCLASS: resolvedName=net.badlion.clientcommon.main.Launch (from entryName=null, fallback=net.badlion.clientcommon.main.Launch)
+DEBUG FINDCLASS: about to defineClass name=net.badlion.clientcommon.main.Launch b.length=11770
+  LOADED: net.badlion.clientcommon.main.Launch
+
+--- Step 2: Find main method ---
+DEBUG FINDCLASS: entering findClass name=net.badlion.a.Us classCache.size=1
+DEBUG FINDCLASS: not in cache, calling findClassBytes
+DEBUG FINDCLASS: findClassBytes returned b=4608
+DEBUG FINDCLASS: resolvedName=net.badlion.a.Us (from entryName=null, fallback=net.badlion.a.Us)
+DEBUG FINDCLASS: about to defineClass name=net.badlion.a.Us b.length=4605
+DEBUG FINDCLASS: entering findClass name=net.badlion.a.Vs classCache.size=2
+DEBUG FINDCLASS: not in cache, calling findClassBytes
+DEBUG FINDCLASS: findClassBytes returned b=1680
+DEBUG FINDCLASS: resolvedName=net.badlion.a.Vs (from entryName=null, fallback=net.badlion.a.Vs)
+DEBUG FINDCLASS: about to defineClass name=net.badlion.a.Vs b.length=1670
+DEBUG FINDCLASS: entering findClass name=net.badlion.a.gj classCache.size=3
+DEBUG FINDCLASS: not in cache, calling findClassBytes
+DEBUG FINDCLASS: findClassBytes returned b=9008
+DEBUG FINDCLASS: resolvedName=net.badlion.a.gj (from entryName=null, fallback=net.badlion.a.gj)
+DEBUG FINDCLASS: about to defineClass name=net.badlion.a.gj b.length=8999
+DEBUG FINDCLASS: entering findClass name=net.badlion.a.ZF classCache.size=4
+DEBUG FINDCLASS: not in cache, calling findClassBytes
+DEBUG FINDCLASS: findClassBytes returned b=688
+DEBUG FINDCLASS: resolvedName=net.badlion.a.ZF (from entryName=null, fallback=net.badlion.a.ZF)
+DEBUG FINDCLASS: about to defineClass name=net.badlion.a.ZF b.length=674
+DEBUG FINDCLASS: entering findClass name=net.badlion.a.YI classCache.size=5
+DEBUG FINDCLASS: not in cache, calling findClassBytes
+DEBUG FINDCLASS: findClassBytes returned b=608
+DEBUG FINDCLASS: resolvedName=net.badlion.a.YI (from entryName=null, fallback=net.badlion.a.YI)
+DEBUG FINDCLASS: about to defineClass name=net.badlion.a.YI b.length=599
+DEBUG FINDCLASS: entering findClass name=net.badlion.a.Yl classCache.size=6
+DEBUG FINDCLASS: not in cache, calling findClassBytes
+DEBUG FINDCLASS: findClassBytes returned b=50208
+DEBUG FINDCLASS: resolvedName=net.badlion.a.Yl (from entryName=null, fallback=net.badlion.a.Yl)
+DEBUG FINDCLASS: about to defineClass name=net.badlion.a.Yl b.length=50197
+DEBUG FINDCLASS: entering findClass name=net.badlion.a.ZN classCache.size=7
+DEBUG FINDCLASS: not in cache, calling findClassBytes
+DEBUG FINDCLASS: findClassBytes returned b=352
+DEBUG FINDCLASS: resolvedName=net.badlion.a.ZN (from entryName=null, fallback=net.badlion.a.ZN)
+DEBUG FINDCLASS: about to defineClass name=net.badlion.a.ZN b.length=346
+  main(String[]) found and accessible
+
+--- Step 3: Invoke Launch.main() ---
+  Invoking with dummy auth arguments...
+DEBUG FINDCLASS: entering findClass name=java.lang.Module classCache.size=8
+DEBUG FINDCLASS: not in cache, calling findClassBytes
+DEBUG CASE-INSENSITIVE: looking for java/lang/module.class
+DEBUG CASE-INSENSITIVE: entry parameter = java/lang/Module.class
+DEBUG CASE-INSENSITIVE: entryLower = java/lang/module.class
+DEBUG CASE-INSENSITIVE: archive 0 name = analysis\out\client\BLClient-1.8.9-bin.decrypted.zip
+DEBUG CASE-INSENSITIVE: archive 1 name = analysis\out\client\BLClient-1.8.9.decrypted.zip
+DEBUG CASE-INSENSITIVE: result b=null, checked=7437 entries
+DEBUG FINDCLASS: findClassBytes returned b=null
+DEBUG FINDCLASS: entering findClass name=net.badlion.clientcommon.hooks.EncryptionHooks classCache.size=8
+DEBUG FINDCLASS: not in cache, calling findClassBytes
+DEBUG FINDCLASS: findClassBytes returned b=816
+DEBUG FINDCLASS: resolvedName=net.badlion.clientcommon.hooks.EncryptionHooks (from entryName=null, fallback=net.badlion.clientcommon.hooks.EncryptionHooks)
+DEBUG FINDCLASS: about to defineClass name=net.badlion.clientcommon.hooks.EncryptionHooks b.length=804
+DEBUG FINDCLASS: entering findClass name=net.minecraft.client.main.Main classCache.size=9
+DEBUG FINDCLASS: not in cache, calling findClassBytes
+DEBUG FINDCLASS: findClassBytes returned b=6480
+DEBUG FINDCLASS: resolvedName=net.minecraft.client.main.Main (from entryName=null, fallback=net.minecraft.client.main.Main)
+DEBUG FINDCLASS: about to defineClass name=net.minecraft.client.main.Main b.length=6466
+DEBUG FINDCLASS: entering findClass name=net.minecraft.client.main.Main$1 classCache.size=10
+DEBUG FINDCLASS: not in cache, calling findClassBytes
+DEBUG FINDCLASS: findClassBytes returned b=624
+DEBUG FINDCLASS: resolvedName=net.minecraft.client.main.Main$1 (from entryName=null, fallback=net.minecraft.client.main.Main$1)
+DEBUG FINDCLASS: about to defineClass name=net.minecraft.client.main.Main$1 b.length=611
+DEBUG FINDCLASS: entering findClass name=net.minecraft.client.main.Main$2 classCache.size=11
+DEBUG FINDCLASS: not in cache, calling findClassBytes
+DEBUG FINDCLASS: findClassBytes returned b=336
+DEBUG FINDCLASS: resolvedName=net.minecraft.client.main.Main$2 (from entryName=null, fallback=net.minecraft.client.main.Main$2)
+DEBUG FINDCLASS: about to defineClass name=net.minecraft.client.main.Main$2 b.length=329
+02:49:45.299 [main] ERROR net.badlion.clientcommon.main.Launch - Launch failed to set UUID
+DEBUG FINDCLASS: entering findClass name=Config classCache.size=12
+DEBUG FINDCLASS: not in cache, calling findClassBytes
+DEBUG FINDCLASS: findClassBytes returned b=44688
+DEBUG FINDCLASS: resolvedName=Config (from entryName=null, fallback=Config)
+DEBUG FINDCLASS: about to defineClass name=Config b.length=44679
+DEBUG FINDCLASS: entering findClass name=net.badlion.client.Wrapper classCache.size=13
+DEBUG FINDCLASS: not in cache, calling findClassBytes
+DEBUG FINDCLASS: findClassBytes returned b=29008
+DEBUG FINDCLASS: resolvedName=net.badlion.client.Wrapper (from entryName=null, fallback=net.badlion.client.Wrapper)
+DEBUG FINDCLASS: about to defineClass name=net.badlion.client.Wrapper b.length=29005
+DEBUG FINDCLASS: entering findClass name=net.badlion.a.dh classCache.size=14
+DEBUG FINDCLASS: not in cache, calling findClassBytes
+DEBUG FINDCLASS: findClassBytes returned b=4400
+DEBUG FINDCLASS: resolvedName=net.badlion.a.dh (from entryName=null, fallback=net.badlion.a.dh)
+DEBUG FINDCLASS: about to defineClass name=net.badlion.a.dh b.length=4395
+DEBUG FINDCLASS: entering findClass name=net.badlion.a.VY classCache.size=15
+DEBUG FINDCLASS: not in cache, calling findClassBytes
+DEBUG FINDCLASS: findClassBytes returned b=1792
+DEBUG FINDCLASS: resolvedName=net.badlion.a.VY (from entryName=null, fallback=net.badlion.a.VY)
+DEBUG FINDCLASS: about to defineClass name=net.badlion.a.VY b.length=1780
+DEBUG FINDCLASS: entering findClass name=net.badlion.a.Wl classCache.size=16
+DEBUG FINDCLASS: not in cache, calling findClassBytes
+DEBUG FINDCLASS: findClassBytes returned b=8176
+DEBUG FINDCLASS: resolvedName=net.badlion.a.Wl (from entryName=null, fallback=net.badlion.a.Wl)
+DEBUG FINDCLASS: about to defineClass name=net.badlion.a.Wl b.length=8163
+DEBUG FINDCLASS: entering findClass name=net.badlion.a.aPM classCache.size=17
+DEBUG FINDCLASS: not in cache, calling findClassBytes
+DEBUG FINDCLASS: findClassBytes returned b=2208
+DEBUG FINDCLASS: resolvedName=net.badlion.a.aPM (from entryName=null, fallback=net.badlion.a.aPM)
+DEBUG FINDCLASS: about to defineClass name=net.badlion.a.aPM b.length=2198
+DEBUG FINDCLASS: entering findClass name=net.badlion.a.Yd classCache.size=18
+DEBUG FINDCLASS: not in cache, calling findClassBytes
+DEBUG FINDCLASS: findClassBytes returned b=192
+DEBUG FINDCLASS: resolvedName=net.badlion.a.Yd (from entryName=null, fallback=net.badlion.a.Yd)
+DEBUG FINDCLASS: about to defineClass name=net.badlion.a.Yd b.length=185
+DEBUG FINDCLASS: entering findClass name=net.badlion.a.Wf classCache.size=19
+DEBUG FINDCLASS: not in cache, calling findClassBytes
+DEBUG FINDCLASS: findClassBytes returned b=720
+DEBUG FINDCLASS: resolvedName=net.badlion.a.Wf (from entryName=null, fallback=net.badlion.a.Wf)
+DEBUG FINDCLASS: about to defineClass name=net.badlion.a.Wf b.length=712
+DEBUG FINDCLASS: entering findClass name=net.badlion.a.VZ classCache.size=20
+DEBUG FINDCLASS: not in cache, calling findClassBytes
+DEBUG FINDCLASS: findClassBytes returned b=272
+DEBUG FINDCLASS: resolvedName=net.badlion.a.VZ (from entryName=null, fallback=net.badlion.a.VZ)
+DEBUG FINDCLASS: about to defineClass name=net.badlion.a.VZ b.length=261
+DEBUG FINDCLASS: entering findClass name=net.badlion.a.VW classCache.size=21
+DEBUG FINDCLASS: not in cache, calling findClassBytes
+DEBUG FINDCLASS: findClassBytes returned b=192
+DEBUG FINDCLASS: resolvedName=net.badlion.a.VW (from entryName=null, fallback=net.badlion.a.VW)
+DEBUG FINDCLASS: about to defineClass name=net.badlion.a.VW b.length=190
+DEBUG FINDCLASS: entering findClass name=net.badlion.a.E classCache.size=22
+DEBUG FINDCLASS: not in cache, calling findClassBytes
+DEBUG FINDCLASS: findClassBytes returned b=1408
+DEBUG FINDCLASS: resolvedName=net.badlion.a.E (from entryName=null, fallback=net.badlion.a.E)
+DEBUG FINDCLASS: about to defineClass name=net.badlion.a.E b.length=1400
+DEBUG FINDCLASS: entering findClass name=net.badlion.a.VK classCache.size=23
+DEBUG FINDCLASS: not in cache, calling findClassBytes
+DEBUG FINDCLASS: findClassBytes returned b=752
+DEBUG FINDCLASS: resolvedName=net.badlion.a.VK (from entryName=null, fallback=net.badlion.a.VK)
+DEBUG FINDCLASS: about to defineClass name=net.badlion.a.VK b.length=751
+DEBUG FINDCLASS: entering findClass name=net.badlion.a.Vr classCache.size=24
+DEBUG FINDCLASS: not in cache, calling findClassBytes
+DEBUG FINDCLASS: findClassBytes returned b=528
+DEBUG FINDCLASS: resolvedName=net.badlion.a.Vr (from entryName=null, fallback=net.badlion.a.Vr)
+DEBUG FINDCLASS: about to defineClass name=net.badlion.a.Vr b.length=516
+DEBUG FINDCLASS: entering findClass name=net.badlion.a.VX classCache.size=25
+DEBUG FINDCLASS: not in cache, calling findClassBytes
+DEBUG FINDCLASS: findClassBytes returned b=960
+DEBUG FINDCLASS: resolvedName=net.badlion.a.VX (from entryName=null, fallback=net.badlion.a.VX)
+DEBUG FINDCLASS: about to defineClass name=net.badlion.a.VX b.length=953
+DEBUG FINDCLASS: entering findClass name=net.badlion.a.aFZ classCache.size=26
+DEBUG FINDCLASS: not in cache, calling findClassBytes
+DEBUG FINDCLASS: findClassBytes returned b=128
+DEBUG FINDCLASS: resolvedName=net.badlion.a.aFZ (from entryName=null, fallback=net.badlion.a.aFZ)
+DEBUG FINDCLASS: about to defineClass name=net.badlion.a.aFZ b.length=126
+DEBUG FINDCLASS: entering findClass name=net.badlion.a.aBq classCache.size=27
+DEBUG FINDCLASS: not in cache, calling findClassBytes
+DEBUG FINDCLASS: findClassBytes returned b=160
+DEBUG FINDCLASS: resolvedName=net.badlion.a.aBq (from entryName=null, fallback=net.badlion.a.aBq)
+DEBUG FINDCLASS: about to defineClass name=net.badlion.a.aBq b.length=144
+DEBUG FINDCLASS: entering findClass name=net.badlion.clientcommon.util.b classCache.size=28
+DEBUG FINDCLASS: not in cache, calling findClassBytes
+DEBUG FINDCLASS: findClassBytes returned b=14160
+DEBUG FINDCLASS: resolvedName=net.badlion.clientcommon.util.b (from entryName=null, fallback=net.badlion.clientcommon.util.b)
+DEBUG FINDCLASS: about to defineClass name=net.badlion.clientcommon.util.b b.length=14145
+DEBUG FINDCLASS: entering findClass name=net.badlion.a.an classCache.size=29
+DEBUG FINDCLASS: not in cache, calling findClassBytes
+DEBUG FINDCLASS: findClassBytes returned b=1408
+DEBUG FINDCLASS: resolvedName=net.badlion.a.an (from entryName=null, fallback=net.badlion.a.an)
+DEBUG FINDCLASS: about to defineClass name=net.badlion.a.an b.length=1394
+DEBUG FINDCLASS: entering findClass name=net.badlion.a.aaj classCache.size=30
+DEBUG FINDCLASS: not in cache, calling findClassBytes
+DEBUG FINDCLASS: findClassBytes returned b=336
+DEBUG FINDCLASS: resolvedName=net.badlion.a.aaj (from entryName=null, fallback=net.badlion.a.aaj)
+DEBUG FINDCLASS: about to defineClass name=net.badlion.a.aaj b.length=333
+DEBUG FINDCLASS: entering findClass name=net.badlion.client.mods.misc.a classCache.size=31
+DEBUG FINDCLASS: not in cache, calling findClassBytes
+DEBUG FINDCLASS: findClassBytes returned b=944
+DEBUG FINDCLASS: resolvedName=net.badlion.client.mods.misc.a (from entryName=null, fallback=net.badlion.client.mods.misc.a)
+DEBUG FINDCLASS: about to defineClass name=net.badlion.client.mods.misc.a b.length=938
+DEBUG FINDCLASS: entering findClass name=net.badlion.a.di classCache.size=32
+DEBUG FINDCLASS: not in cache, calling findClassBytes
+DEBUG FINDCLASS: findClassBytes returned b=352
+DEBUG FINDCLASS: resolvedName=net.badlion.a.di (from entryName=null, fallback=net.badlion.a.di)
+DEBUG FINDCLASS: about to defineClass name=net.badlion.a.di b.length=337
+DEBUG FINDCLASS: entering findClass name=net.badlion.a.aKx classCache.size=33
+DEBUG FINDCLASS: not in cache, calling findClassBytes
+DEBUG FINDCLASS: findClassBytes returned b=1056
+DEBUG FINDCLASS: resolvedName=net.badlion.a.aKx (from entryName=null, fallback=net.badlion.a.aKx)
+DEBUG FINDCLASS: about to defineClass name=net.badlion.a.aKx b.length=1050
+DEBUG FINDCLASS: entering findClass name=net.badlion.a.cN classCache.size=34
+DEBUG FINDCLASS: not in cache, calling findClassBytes
+DEBUG FINDCLASS: findClassBytes returned b=2368
+DEBUG FINDCLASS: resolvedName=net.badlion.a.cN (from entryName=null, fallback=net.badlion.a.cN)
+DEBUG FINDCLASS: about to defineClass name=net.badlion.a.cN b.length=2352
+DEBUG FINDCLASS: entering findClass name=net.badlion.a.Xl classCache.size=35
+DEBUG FINDCLASS: not in cache, calling findClassBytes
+DEBUG FINDCLASS: findClassBytes returned b=13312
+DEBUG FINDCLASS: resolvedName=net.badlion.a.Xl (from entryName=null, fallback=net.badlion.a.Xl)
+DEBUG FINDCLASS: about to defineClass name=net.badlion.a.Xl b.length=13296
+DEBUG FINDCLASS: entering findClass name=net.badlion.a.aQu classCache.size=36
+DEBUG FINDCLASS: not in cache, calling findClassBytes
+DEBUG FINDCLASS: findClassBytes returned b=4816
+DEBUG FINDCLASS: resolvedName=net.badlion.a.aQu (from entryName=null, fallback=net.badlion.a.aQu)
+DEBUG FINDCLASS: about to defineClass name=net.badlion.a.aQu b.length=4814
+DEBUG FINDCLASS: entering findClass name=eu classCache.size=37
+DEBUG FINDCLASS: not in cache, calling findClassBytes
+DEBUG FINDCLASS: findClassBytes returned b=576
+DEBUG FINDCLASS: resolvedName=eu (from entryName=null, fallback=eu)
+DEBUG FINDCLASS: about to defineClass name=eu b.length=562
+DEBUG FINDCLASS: entering findClass name=axu classCache.size=38
+DEBUG FINDCLASS: not in cache, calling findClassBytes
+DEBUG FINDCLASS: findClassBytes returned b=20128
+DEBUG FINDCLASS: resolvedName=axu (from entryName=null, fallback=axu)
+DEBUG FINDCLASS: about to defineClass name=axu b.length=20112
+DEBUG FINDCLASS: entering findClass name=awx classCache.size=39
+DEBUG FINDCLASS: not in cache, calling findClassBytes
+DEBUG CASE-INSENSITIVE: looking for awx.class
+DEBUG CASE-INSENSITIVE: entry parameter = awx.class
+DEBUG CASE-INSENSITIVE: entryLower = awx.class
+DEBUG CASE-INSENSITIVE: archive 0 name = analysis\out\client\BLClient-1.8.9-bin.decrypted.zip
+DEBUG CASE-INSENSITIVE: archive 1 name = analysis\out\client\BLClient-1.8.9.decrypted.zip
+DEBUG CASE-INSENSITIVE: MATCH FOUND by endsWith - eName=net/badlion/a/awX.class entryLower=awx.class archive=analysis\out\client\BLClient-1.8.9.decrypted.zip
+DEBUG CASE-INSENSITIVE: read 4304 bytes
+DEBUG CASE-INSENSITIVE: result b=4304, checked=4277 entries
+DEBUG FINDCLASS: findClassBytes returned b=4304
+DEBUG FINDCLASS: resolvedName=awx (from entryName=null, fallback=awx)
+DEBUG FINDCLASS: about to defineClass name=awx b.length=4289
+java.lang.reflect.InvocationTargetException
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at net.badlion.clientcommon.main.Launch.main(SourceFile:115)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at net.badlion.java.loader.ClientLaunchTest2.main(ClientLaunchTest2.java:84)
+Caused by: java.lang.NoClassDefFoundError: awx (wrong name: net/badlion/a/awX)
+	at java.lang.ClassLoader.defineClass1(Native Method)
+	at java.lang.ClassLoader.defineClass(ClassLoader.java:763)
+	at java.lang.ClassLoader.defineClass(ClassLoader.java:642)
+	at net.badlion.java.loader.BadlionClassLoader.findClass(BadlionClassLoader.java:73)
+	at java.lang.ClassLoader.loadClass(ClassLoader.java:424)
+	at java.lang.ClassLoader.loadClass(ClassLoader.java:357)
+	at java.lang.ClassLoader.defineClass1(Native Method)
+	at java.lang.ClassLoader.defineClass(ClassLoader.java:763)
+	at java.lang.ClassLoader.defineClass(ClassLoader.java:642)
+	at net.badlion.java.loader.BadlionClassLoader.findClass(BadlionClassLoader.java:73)
+	at java.lang.ClassLoader.loadClass(ClassLoader.java:424)
+	at java.lang.ClassLoader.loadClass(ClassLoader.java:357)
+	at net.minecraft.client.main.Main.main(SourceFile:32)
+	... 10 more
+  Launch.main() completed
+
+=== Launch Test Complete ===

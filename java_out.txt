@@ -1,0 +1,2 @@
+Error: Could not find or load main class net.badlion.java.loader.BadlionClassLoader
+Caused by: java.lang.ClassNotFoundException: net.badlion.java.loader.BadlionClassLoader

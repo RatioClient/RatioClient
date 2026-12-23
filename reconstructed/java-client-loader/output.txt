@@ -1,0 +1,8 @@
+﻿javac : Note: src\main\java\net\badlion\java\loader\BadlionClassLoader.java uses or overrides a deprecated API.
+At line:1 char:1
++ javac -cp 'C:\Users\Zamin\AppData\Roaming\.minecraft\gson-2.2.4.jar:C ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Note: src\main\...deprecated API.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Note: Recompile with -Xlint:deprecation for details.

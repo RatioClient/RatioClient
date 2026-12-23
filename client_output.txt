@@ -1,0 +1,4 @@
+  File "D:\Projects\WingClient\run_client_script.py", line 10
+    + ';C:\Users\Zamin\AppData\Roaming\.microsoft\gson\gson\2.2.4\gson-2.2.4.jar'
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: (unicode error) 'unicodeescape' codec can't decode bytes in position 3-4: truncated \UXXXXXXXX escape

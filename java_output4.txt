@@ -1,0 +1,4 @@
+  File "D:\Projects\WingClient\run_java3.py", line 23
+    java_cmd = [java_exe, '-Djava.library.path=C:\Users\Zamin\AppData\Roaming\.minecraft\versions\BLClient\PRODUCTION4\1.8.9\natives'] + ['-cp'] + classpath + ['net.badlion.java.loader.ClientLaunchTest2']
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: (unicode error) 'unicodeescape' codec can't decode bytes in position 22-23: truncated \UXXXXXXXX escape

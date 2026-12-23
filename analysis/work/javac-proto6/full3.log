@@ -1,0 +1,9 @@
+progress 100/1570 ok=41 fail=59 elapsed=26s
+progress 200/1570 ok=100 fail=100 elapsed=43s
+progress 300/1570 ok=141 fail=159 elapsed=61s
+progress 400/1570 ok=206 fail=194 elapsed=84s
+progress 500/1570 ok=275 fail=225 elapsed=101s
+progress 600/1570 ok=334 fail=266 elapsed=123s
+progress 700/1570 ok=391 fail=309 elapsed=135s
+progress 800/1570 ok=459 fail=341 elapsed=149s
+progress 900/1570 ok=515 fail=385 elapsed=172s

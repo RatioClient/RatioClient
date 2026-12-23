@@ -1,0 +1,8 @@
+Error: Could not find or load main class C:\Users\Zamin\AppData\Roaming\.minecraft\versions\BLClient\PRODUCTION4\1.8.9\natives
+
+
+Key indicators:
+  LOADED: False
+  MAIN_MENU: False
+  AWX: False
+  LOGMANAGER_ERROR: False

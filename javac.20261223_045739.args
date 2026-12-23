@@ -1,0 +1,16 @@
+-encoding
+UTF-8
+-source
+8
+-target
+8
+-nowarn
+-Xmaxerrs
+1000000
+-proc:none
+-implicit:none
+-d
+/home/z/work/extract/WingClient/reconstructed/java-client/target-linux/classes
+-cp
+/home/z/work/extract/WingClient/analysis/work/mc-relocated-dat/mc-1.8.9-dat-relocated.jar:/home/z/work/extract/WingClient/analysis/out/client/BLClient-1.8.9.decrypted.zip:/home/z/work/extract/WingClient/analysis/out/client/BLClient-1.8.9-bin.decrypted.zip:/home/z/work/extract/WingClient/analysis/work/stage3-extra-classes:/home/z/work/extract/WingClient/analysis/work/javac-trial/stub-classes:/home/z/work/libs/authlib-1.5.21.jar:/home/z/work/libs/commons-io-2.4.jar:/home/z/work/libs/commons-lang3-3.3.2.jar:/home/z/work/libs/gson-2.2.4.jar:/home/z/work/libs/guava-17.0.jar:/home/z/work/libs/httpclient-4.4.1.jar:/home/z/work/libs/httpcore-4.4.1.jar:/home/z/work/libs/icu4j-core-mojang-51.2.jar:/home/z/work/libs/jopt-simple-4.9.jar:/home/z/work/libs/log4j-api-2.0-beta9.jar:/home/z/work/libs/log4j-core-2.0-beta9.jar:/home/z/work/libs/lwjgl-2.9.4-nightly-20150209.jar:/home/z/work/libs/lwjgl_util-2.9.4-nightly-20150209.jar:/home/z/work/libs/netty-all-4.0.23-final.jar:/home/z/work/libs/realms-1.7.39.jar:/home/z/work/libs/trove4j-3.0.3.jar
+@/home/z/work/extract/WingClient/reconstructed/java-client/target-linux/sources.args

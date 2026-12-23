@@ -1,0 +1,27 @@
+09:56:40 start asset download
+09:56:40 downloading data1.jar from https://client-jars-cdn77.badlion.net/common-assets-v2/assets/chunks/16779dab6db57ce995d5cd8cfe1f5c0d0f157e4b-1.zip
+09:56:40 downloading data5.jar from https://client-jars-cdn77.badlion.net/common-assets-v2/assets/chunks/514204528d14d896e286ec9a02e17b80b24eacde-5.zip
+09:56:40 downloading data4.jar from https://client-jars-cdn77.badlion.net/common-assets-v2/assets/chunks/0f7c65090ca0c9970c21c6434c119e617b7688ae-4.zip
+09:56:40 downloading data7.jar from https://client-jars-cdn77.badlion.net/common-assets-v2/assets/chunks/41f7e4e0a42c660f6c26d565aac2e5d54f5bf186-7.zip
+10:02:08 start asset download 0,9,1,2,3,4,5,6,7,8
+10:02:09 starting data0.jar (50765718 bytes, 25 ranges)
+10:03:36 data0.jar OK (50765718 bytes, sha1 80e32050c4679c20c27c51a01fcf61603390333d)
+10:03:36 starting data9.jar (2765417 bytes, 2 ranges)
+10:03:40 data9.jar OK (2765417 bytes, sha1 8cf8040fb10e481146ea47ba92df92c169b3f877)
+10:03:40 starting data1.jar (50578455 bytes, 25 ranges)
+10:04:57 data1.jar OK (50578455 bytes, sha1 16779dab6db57ce995d5cd8cfe1f5c0d0f157e4b)
+10:04:58 starting data2.jar (50040964 bytes, 24 ranges)
+10:06:13 data2.jar OK (50040964 bytes, sha1 52a251919e4f8f64bf23cb9800fde5b32de5e8c7)
+10:06:14 starting data3.jar (50018438 bytes, 24 ranges)
+10:07:50 data3.jar OK (50018438 bytes, sha1 3f9194ba2b250c647ededdbd737097cb6aa3962a)
+10:07:50 starting data4.jar (50410522 bytes, 25 ranges)
+10:09:57 data4.jar OK (50410522 bytes, sha1 0f7c65090ca0c9970c21c6434c119e617b7688ae)
+10:09:57 starting data5.jar (57099665 bytes, 28 ranges)
+10:12:18 data5.jar OK (57099665 bytes, sha1 514204528d14d896e286ec9a02e17b80b24eacde)
+10:12:19 starting data6.jar (50240576 bytes, 24 ranges)
+10:14:10 data6.jar OK (50240576 bytes, sha1 db8b0825b9b360d8147a2aa7b0bf0dfa78e99e59)
+10:14:11 starting data7.jar (50081946 bytes, 24 ranges)
+10:16:08 data7.jar OK (50081946 bytes, sha1 41f7e4e0a42c660f6c26d565aac2e5d54f5bf186)
+10:16:10 starting data8.jar (50149269 bytes, 24 ranges)
+10:17:56 data8.jar OK (50149269 bytes, sha1 9f73965478d71f49883fd4a00b086a7a064cb2dc)
+10:17:56 DONE all_ok=True

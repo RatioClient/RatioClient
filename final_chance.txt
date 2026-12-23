@@ -1,0 +1,107 @@
+=== Phase 18 - Full Client Launch Test ===
+Classloader: net.badlion.java.loader.BadlionClassLoader
+
+--- Step 1: Load Launch class ---
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.clientcommon.main.Launch? false classEntryNameCache has name=net.badlion.clientcommon.main.Launch? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.clientcommon.main.Launch
+DEBUG FINDCLASS: findClassBytes returned b=11776
+DEBUG FINDCLASS: entryName AFTER findClassBytes=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/clientcommon/main/Launch.class
+DEBUG FINDCLASS: resolvedName=net.badlion.clientcommon.main.Launch (entryName=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/clientcommon/main/Launch.class, fallback=net.badlion.clientcommon.main.Launch)
+  LOADED: net.badlion.clientcommon.main.Launch
+
+--- Step 2: Find main method ---
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.Us? false classEntryNameCache has name=net.badlion.a.Us? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.Us
+DEBUG FINDCLASS: findClassBytes returned b=4608
+DEBUG FINDCLASS: entryName AFTER findClassBytes=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/Us.class
+DEBUG FINDCLASS: resolvedName=net.badlion.a.Us (entryName=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/Us.class, fallback=net.badlion.a.Us)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.Vs? false classEntryNameCache has name=net.badlion.a.Vs? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.Vs
+DEBUG FINDCLASS: findClassBytes returned b=1680
+DEBUG FINDCLASS: entryName AFTER findClassBytes=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/Vs.class
+DEBUG FINDCLASS: resolvedName=net.badlion.a.Vs (entryName=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/Vs.class, fallback=net.badlion.a.Vs)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.gj? false classEntryNameCache has name=net.badlion.a.gj? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.gj
+DEBUG FINDCLASS: findClassBytes returned b=9008
+DEBUG FINDCLASS: entryName AFTER findClassBytes=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/gj.class
+DEBUG FINDCLASS: resolvedName=net.badlion.a.gj (entryName=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/gj.class, fallback=net.badlion.a.gj)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.ZF? false classEntryNameCache has name=net.badlion.a.ZF? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.ZF
+DEBUG FINDCLASS: findClassBytes returned b=688
+DEBUG FINDCLASS: entryName AFTER findClassBytes=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/ZF.class
+DEBUG FINDCLASS: resolvedName=net.badlion.a.ZF (entryName=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/ZF.class, fallback=net.badlion.a.ZF)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.YI? false classEntryNameCache has name=net.badlion.a.YI? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.YI
+DEBUG FINDCLASS: findClassBytes returned b=608
+DEBUG FINDCLASS: entryName AFTER findClassBytes=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/YI.class
+DEBUG FINDCLASS: resolvedName=net.badlion.a.YI (entryName=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/YI.class, fallback=net.badlion.a.YI)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.Yl? false classEntryNameCache has name=net.badlion.a.Yl? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.Yl
+DEBUG FINDCLASS: findClassBytes returned b=50208
+DEBUG FINDCLASS: entryName AFTER findClassBytes=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/Yl.class
+DEBUG FINDCLASS: resolvedName=net.badlion.a.Yl (entryName=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/Yl.class, fallback=net.badlion.a.Yl)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.ZN? false classEntryNameCache has name=net.badlion.a.ZN? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.ZN
+DEBUG FINDCLASS: findClassBytes returned b=352
+DEBUG FINDCLASS: entryName AFTER findClassBytes=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/ZN.class
+DEBUG FINDCLASS: resolvedName=net.badlion.a.ZN (entryName=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/ZN.class, fallback=net.badlion.a.ZN)
+  main(String[]) found and accessible
+
+--- Step 3: Invoke Launch.main() ---
+  Invoking with dummy auth arguments...
+  Pre-loading awx class...
+DEBUG FINDCLASS: entering, classCache has name=awx? false classEntryNameCache has name=awx? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=awx
+DEBUG CASE-INSENSITIVE: looking for awx.class
+DEBUG CASE-INSENSITIVE: entry parameter = awx.class
+DEBUG CASE-INSENSITIVE: entryLower = awx.class
+DEBUG CASE-INSENSITIVE: archive 0 name = analysis\out\client\BLClient-1.8.9-bin.decrypted.zip
+DEBUG CASE-INSENSITIVE: archive 1 name = analysis\out\client\BLClient-1.8.9.decrypted.zip
+DEBUG CASE-INSENSITIVE: MATCH FOUND by endsWith - eName=net/badlion/a/awX.class entryLower=awx.class archive=analysis\out\client\BLClient-1.8.9.decrypted.zip
+DEBUG CASE-INSENSITIVE: storing entryName=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/awX.class
+DEBUG CASE-INSENSITIVE: result b=4304, checked=4277 entries
+DEBUG FINDCLASS: findClassBytes returned b=4304
+DEBUG FINDCLASS: entryName AFTER findClassBytes=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/awX.class
+DEBUG FINDCLASS: resolvedName=net.badlion.a.awX (entryName=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/awX.class, fallback=awx)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.awW? false classEntryNameCache has name=net.badlion.a.awW? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.awW
+DEBUG FINDCLASS: findClassBytes returned b=4944
+DEBUG FINDCLASS: entryName AFTER findClassBytes=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/awW.class
+DEBUG FINDCLASS: resolvedName=net.badlion.a.awW (entryName=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/awW.class, fallback=net.badlion.a.awW)
+  awx class pre-loaded successfully
+DEBUG FINDCLASS: entering, classCache has name=org.apache.logging.log4j.LogManager? false classEntryNameCache has name=org.apache.logging.log4j.LogManager? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=org.apache.logging.log4j.LogManager
+DEBUG CASE-INSENSITIVE: looking for org/apache/logging/log4j/logmanager.class
+DEBUG CASE-INSENSITIVE: entry parameter = org/apache/logging/log4j/LogManager.class
+DEBUG CASE-INSENSITIVE: entryLower = org/apache/logging/log4j/logmanager.class
+DEBUG CASE-INSENSITIVE: archive 0 name = analysis\out\client\BLClient-1.8.9-bin.decrypted.zip
+DEBUG CASE-INSENSITIVE: archive 1 name = analysis\out\client\BLClient-1.8.9.decrypted.zip
+DEBUG CASE-INSENSITIVE: result b=null, checked=7437 entries
+DEBUG FINDCLASS: findClassBytes returned b=null
+DEBUG FINDCLASS: entryName AFTER findClassBytes=null
+  Launch.main() failed: NoClassDefFoundError: org/apache/logging/log4j/LogManager
+java.lang.NoClassDefFoundError: org/apache/logging/log4j/LogManager
+	at net.badlion.clientcommon.main.Launch.<clinit>(SourceFile:41)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at net.badlion.java.loader.ClientLaunchTest2.main(ClientLaunchTest2.java:94)
+Caused by: java.lang.ClassNotFoundException: org.apache.logging.log4j.LogManager
+	at net.badlion.java.loader.BadlionClassLoader.findClass(BadlionClassLoader.java:65)
+	at java.lang.ClassLoader.loadClass(ClassLoader.java:424)
+	at java.lang.ClassLoader.loadClass(ClassLoader.java:357)
+	... 6 more
+
+=== Launch Test Complete ===

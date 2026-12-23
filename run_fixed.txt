@@ -1,0 +1,311 @@
+=== Phase 18 - Full Client Launch Test ===
+Classloader: net.badlion.java.loader.BadlionClassLoader
+
+--- Step 1: Load Launch class ---
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.clientcommon.main.Launch? false classEntryNameCache has name=net.badlion.clientcommon.main.Launch? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.clientcommon.main.Launch
+DEBUG FINDCLASS: findClassBytes returned b=11776
+DEBUG FINDCLASS: entryName AFTER findClassBytes=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/clientcommon/main/Launch.class
+DEBUG FINDCLASS: resolvedName=net.badlion.clientcommon.main.Launch (entryName=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/clientcommon/main/Launch.class, fallback=net.badlion.clientcommon.main.Launch)
+  LOADED: net.badlion.clientcommon.main.Launch
+
+--- Step 2: Find main method ---
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.Us? false classEntryNameCache has name=net.badlion.a.Us? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.Us
+DEBUG FINDCLASS: findClassBytes returned b=4608
+DEBUG FINDCLASS: entryName AFTER findClassBytes=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/Us.class
+DEBUG FINDCLASS: resolvedName=net.badlion.a.Us (entryName=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/Us.class, fallback=net.badlion.a.Us)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.Vs? false classEntryNameCache has name=net.badlion.a.Vs? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.Vs
+DEBUG FINDCLASS: findClassBytes returned b=1680
+DEBUG FINDCLASS: entryName AFTER findClassBytes=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/Vs.class
+DEBUG FINDCLASS: resolvedName=net.badlion.a.Vs (entryName=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/Vs.class, fallback=net.badlion.a.Vs)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.gj? false classEntryNameCache has name=net.badlion.a.gj? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.gj
+DEBUG FINDCLASS: findClassBytes returned b=9008
+DEBUG FINDCLASS: entryName AFTER findClassBytes=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/gj.class
+DEBUG FINDCLASS: resolvedName=net.badlion.a.gj (entryName=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/gj.class, fallback=net.badlion.a.gj)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.ZF? false classEntryNameCache has name=net.badlion.a.ZF? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.ZF
+DEBUG FINDCLASS: findClassBytes returned b=688
+DEBUG FINDCLASS: entryName AFTER findClassBytes=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/ZF.class
+DEBUG FINDCLASS: resolvedName=net.badlion.a.ZF (entryName=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/ZF.class, fallback=net.badlion.a.ZF)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.YI? false classEntryNameCache has name=net.badlion.a.YI? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.YI
+DEBUG FINDCLASS: findClassBytes returned b=608
+DEBUG FINDCLASS: entryName AFTER findClassBytes=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/YI.class
+DEBUG FINDCLASS: resolvedName=net.badlion.a.YI (entryName=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/YI.class, fallback=net.badlion.a.YI)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.Yl? false classEntryNameCache has name=net.badlion.a.Yl? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.Yl
+DEBUG FINDCLASS: findClassBytes returned b=50208
+DEBUG FINDCLASS: entryName AFTER findClassBytes=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/Yl.class
+DEBUG FINDCLASS: resolvedName=net.badlion.a.Yl (entryName=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/Yl.class, fallback=net.badlion.a.Yl)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.ZN? false classEntryNameCache has name=net.badlion.a.ZN? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.ZN
+DEBUG FINDCLASS: findClassBytes returned b=352
+DEBUG FINDCLASS: entryName AFTER findClassBytes=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/ZN.class
+DEBUG FINDCLASS: resolvedName=net.badlion.a.ZN (entryName=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/ZN.class, fallback=net.badlion.a.ZN)
+  main(String[]) found and accessible
+
+--- Step 3: Invoke Launch.main() ---
+  Invoking with dummy auth arguments...
+  Pre-loading awx class...
+DEBUG FINDCLASS: entering, classCache has name=awx? false classEntryNameCache has name=awx? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=awx
+DEBUG CASE-INSENSITIVE: looking for awx.class
+DEBUG CASE-INSENSITIVE: entry parameter = awx.class
+DEBUG CASE-INSENSITIVE: entryLower = awx.class
+DEBUG CASE-INSENSITIVE: archive 0 name = analysis\out\client\BLClient-1.8.9-bin.decrypted.zip
+DEBUG CASE-INSENSITIVE: archive 1 name = analysis\out\client\BLClient-1.8.9.decrypted.zip
+DEBUG CASE-INSENSITIVE: MATCH FOUND by endsWith - eName=net/badlion/a/awX.class entryLower=awx.class archive=analysis\out\client\BLClient-1.8.9.decrypted.zip
+DEBUG CASE-INSENSITIVE: storing entryName=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/awX.class
+DEBUG CASE-INSENSITIVE: result b=4304, checked=4277 entries
+DEBUG FINDCLASS: findClassBytes returned b=4304
+DEBUG FINDCLASS: entryName AFTER findClassBytes=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/awX.class
+DEBUG FINDCLASS: resolvedName=net.badlion.a.awX (entryName=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/awX.class, fallback=awx)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.awW? false classEntryNameCache has name=net.badlion.a.awW? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.awW
+DEBUG FINDCLASS: findClassBytes returned b=4944
+DEBUG FINDCLASS: entryName AFTER findClassBytes=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/awW.class
+DEBUG FINDCLASS: resolvedName=net.badlion.a.awW (entryName=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/awW.class, fallback=net.badlion.a.awW)
+  awx class pre-loaded successfully
+DEBUG FINDCLASS: entering, classCache has name=java.lang.Module? false classEntryNameCache has name=java.lang.Module? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=java.lang.Module
+DEBUG CASE-INSENSITIVE: looking for java/lang/module.class
+DEBUG CASE-INSENSITIVE: entry parameter = java/lang/Module.class
+DEBUG CASE-INSENSITIVE: entryLower = java/lang/module.class
+DEBUG CASE-INSENSITIVE: archive 0 name = analysis\out\client\BLClient-1.8.9-bin.decrypted.zip
+DEBUG CASE-INSENSITIVE: archive 1 name = analysis\out\client\BLClient-1.8.9.decrypted.zip
+DEBUG CASE-INSENSITIVE: result b=null, checked=7437 entries
+DEBUG FINDCLASS: findClassBytes returned b=null
+DEBUG FINDCLASS: entryName AFTER findClassBytes=null
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.clientcommon.hooks.EncryptionHooks? false classEntryNameCache has name=net.badlion.clientcommon.hooks.EncryptionHooks? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.clientcommon.hooks.EncryptionHooks
+DEBUG FINDCLASS: findClassBytes returned b=816
+DEBUG FINDCLASS: entryName AFTER findClassBytes=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/clientcommon/hooks/EncryptionHooks.class
+DEBUG FINDCLASS: resolvedName=net.badlion.clientcommon.hooks.EncryptionHooks (entryName=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/clientcommon/hooks/EncryptionHooks.class, fallback=net.badlion.clientcommon.hooks.EncryptionHooks)
+DEBUG FINDCLASS: entering, classCache has name=net.minecraft.client.main.Main? false classEntryNameCache has name=net.minecraft.client.main.Main? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.minecraft.client.main.Main
+DEBUG FINDCLASS: findClassBytes returned b=6480
+DEBUG FINDCLASS: entryName AFTER findClassBytes=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/minecraft/client/main/Main.class
+DEBUG FINDCLASS: resolvedName=net.minecraft.client.main.Main (entryName=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/minecraft/client/main/Main.class, fallback=net.minecraft.client.main.Main)
+DEBUG FINDCLASS: entering, classCache has name=net.minecraft.client.main.Main$1? false classEntryNameCache has name=net.minecraft.client.main.Main$1? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.minecraft.client.main.Main$1
+DEBUG FINDCLASS: findClassBytes returned b=624
+DEBUG FINDCLASS: entryName AFTER findClassBytes=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/minecraft/client/main/Main$1.class
+DEBUG FINDCLASS: resolvedName=net.minecraft.client.main.Main$1 (entryName=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/minecraft/client/main/Main$1.class, fallback=net.minecraft.client.main.Main$1)
+DEBUG FINDCLASS: entering, classCache has name=net.minecraft.client.main.Main$2? false classEntryNameCache has name=net.minecraft.client.main.Main$2? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.minecraft.client.main.Main$2
+DEBUG FINDCLASS: findClassBytes returned b=336
+DEBUG FINDCLASS: entryName AFTER findClassBytes=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/minecraft/client/main/Main$2.class
+DEBUG FINDCLASS: resolvedName=net.minecraft.client.main.Main$2 (entryName=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/minecraft/client/main/Main$2.class, fallback=net.minecraft.client.main.Main$2)
+04:32:30.380 [main] ERROR net.badlion.clientcommon.main.Launch - Launch failed to set UUID
+DEBUG FINDCLASS: entering, classCache has name=Config? false classEntryNameCache has name=Config? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=Config
+DEBUG FINDCLASS: findClassBytes returned b=44688
+DEBUG FINDCLASS: entryName AFTER findClassBytes=analysis\out\client\BLClient-1.8.9-bin.decrypted.zip!Config.class
+DEBUG FINDCLASS: resolvedName=Config (entryName=analysis\out\client\BLClient-1.8.9-bin.decrypted.zip!Config.class, fallback=Config)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.client.Wrapper? false classEntryNameCache has name=net.badlion.client.Wrapper? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.client.Wrapper
+DEBUG FINDCLASS: findClassBytes returned b=29008
+DEBUG FINDCLASS: entryName AFTER findClassBytes=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/client/Wrapper.class
+DEBUG FINDCLASS: resolvedName=net.badlion.client.Wrapper (entryName=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/client/Wrapper.class, fallback=net.badlion.client.Wrapper)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.dh? false classEntryNameCache has name=net.badlion.a.dh? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.dh
+DEBUG FINDCLASS: findClassBytes returned b=4400
+DEBUG FINDCLASS: entryName AFTER findClassBytes=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/dh.class
+DEBUG FINDCLASS: resolvedName=net.badlion.a.dh (entryName=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/dh.class, fallback=net.badlion.a.dh)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.VY? false classEntryNameCache has name=net.badlion.a.VY? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.VY
+DEBUG FINDCLASS: findClassBytes returned b=1792
+DEBUG FINDCLASS: entryName AFTER findClassBytes=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/VY.class
+DEBUG FINDCLASS: resolvedName=net.badlion.a.VY (entryName=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/VY.class, fallback=net.badlion.a.VY)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.Wl? false classEntryNameCache has name=net.badlion.a.Wl? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.Wl
+DEBUG FINDCLASS: findClassBytes returned b=8176
+DEBUG FINDCLASS: entryName AFTER findClassBytes=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/Wl.class
+DEBUG FINDCLASS: resolvedName=net.badlion.a.Wl (entryName=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/Wl.class, fallback=net.badlion.a.Wl)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.aPM? false classEntryNameCache has name=net.badlion.a.aPM? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.aPM
+DEBUG FINDCLASS: findClassBytes returned b=2208
+DEBUG FINDCLASS: entryName AFTER findClassBytes=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/aPM.class
+DEBUG FINDCLASS: resolvedName=net.badlion.a.aPM (entryName=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/aPM.class, fallback=net.badlion.a.aPM)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.Yd? false classEntryNameCache has name=net.badlion.a.Yd? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.Yd
+DEBUG FINDCLASS: findClassBytes returned b=192
+DEBUG FINDCLASS: entryName AFTER findClassBytes=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/Yd.class
+DEBUG FINDCLASS: resolvedName=net.badlion.a.Yd (entryName=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/Yd.class, fallback=net.badlion.a.Yd)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.Wf? false classEntryNameCache has name=net.badlion.a.Wf? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.Wf
+DEBUG FINDCLASS: findClassBytes returned b=720
+DEBUG FINDCLASS: entryName AFTER findClassBytes=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/Wf.class
+DEBUG FINDCLASS: resolvedName=net.badlion.a.Wf (entryName=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/Wf.class, fallback=net.badlion.a.Wf)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.VZ? false classEntryNameCache has name=net.badlion.a.VZ? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.VZ
+DEBUG FINDCLASS: findClassBytes returned b=272
+DEBUG FINDCLASS: entryName AFTER findClassBytes=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/VZ.class
+DEBUG FINDCLASS: resolvedName=net.badlion.a.VZ (entryName=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/VZ.class, fallback=net.badlion.a.VZ)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.VW? false classEntryNameCache has name=net.badlion.a.VW? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.VW
+DEBUG FINDCLASS: findClassBytes returned b=192
+DEBUG FINDCLASS: entryName AFTER findClassBytes=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/VW.class
+DEBUG FINDCLASS: resolvedName=net.badlion.a.VW (entryName=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/VW.class, fallback=net.badlion.a.VW)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.E? false classEntryNameCache has name=net.badlion.a.E? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.E
+DEBUG FINDCLASS: findClassBytes returned b=1408
+DEBUG FINDCLASS: entryName AFTER findClassBytes=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/E.class
+DEBUG FINDCLASS: resolvedName=net.badlion.a.E (entryName=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/E.class, fallback=net.badlion.a.E)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.VK? false classEntryNameCache has name=net.badlion.a.VK? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.VK
+DEBUG FINDCLASS: findClassBytes returned b=752
+DEBUG FINDCLASS: entryName AFTER findClassBytes=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/VK.class
+DEBUG FINDCLASS: resolvedName=net.badlion.a.VK (entryName=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/VK.class, fallback=net.badlion.a.VK)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.Vr? false classEntryNameCache has name=net.badlion.a.Vr? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.Vr
+DEBUG FINDCLASS: findClassBytes returned b=528
+DEBUG FINDCLASS: entryName AFTER findClassBytes=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/Vr.class
+DEBUG FINDCLASS: resolvedName=net.badlion.a.Vr (entryName=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/Vr.class, fallback=net.badlion.a.Vr)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.VX? false classEntryNameCache has name=net.badlion.a.VX? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.VX
+DEBUG FINDCLASS: findClassBytes returned b=960
+DEBUG FINDCLASS: entryName AFTER findClassBytes=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/VX.class
+DEBUG FINDCLASS: resolvedName=net.badlion.a.VX (entryName=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/VX.class, fallback=net.badlion.a.VX)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.aFZ? false classEntryNameCache has name=net.badlion.a.aFZ? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.aFZ
+DEBUG FINDCLASS: findClassBytes returned b=128
+DEBUG FINDCLASS: entryName AFTER findClassBytes=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/aFZ.class
+DEBUG FINDCLASS: resolvedName=net.badlion.a.aFZ (entryName=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/aFZ.class, fallback=net.badlion.a.aFZ)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.aBq? false classEntryNameCache has name=net.badlion.a.aBq? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.aBq
+DEBUG FINDCLASS: findClassBytes returned b=160
+DEBUG FINDCLASS: entryName AFTER findClassBytes=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/aBq.class
+DEBUG FINDCLASS: resolvedName=net.badlion.a.aBq (entryName=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/aBq.class, fallback=net.badlion.a.aBq)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.clientcommon.util.b? false classEntryNameCache has name=net.badlion.clientcommon.util.b? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.clientcommon.util.b
+DEBUG FINDCLASS: findClassBytes returned b=14160
+DEBUG FINDCLASS: entryName AFTER findClassBytes=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/clientcommon/util/b.class
+DEBUG FINDCLASS: resolvedName=net.badlion.clientcommon.util.b (entryName=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/clientcommon/util/b.class, fallback=net.badlion.clientcommon.util.b)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.an? false classEntryNameCache has name=net.badlion.a.an? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.an
+DEBUG FINDCLASS: findClassBytes returned b=1408
+DEBUG FINDCLASS: entryName AFTER findClassBytes=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/an.class
+DEBUG FINDCLASS: resolvedName=net.badlion.a.an (entryName=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/an.class, fallback=net.badlion.a.an)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.aaj? false classEntryNameCache has name=net.badlion.a.aaj? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.aaj
+DEBUG FINDCLASS: findClassBytes returned b=336
+DEBUG FINDCLASS: entryName AFTER findClassBytes=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/aaj.class
+DEBUG FINDCLASS: resolvedName=net.badlion.a.aaj (entryName=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/aaj.class, fallback=net.badlion.a.aaj)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.client.mods.misc.a? false classEntryNameCache has name=net.badlion.client.mods.misc.a? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.client.mods.misc.a
+DEBUG FINDCLASS: findClassBytes returned b=944
+DEBUG FINDCLASS: entryName AFTER findClassBytes=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/client/mods/misc/a.class
+DEBUG FINDCLASS: resolvedName=net.badlion.client.mods.misc.a (entryName=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/client/mods/misc/a.class, fallback=net.badlion.client.mods.misc.a)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.di? false classEntryNameCache has name=net.badlion.a.di? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.di
+DEBUG FINDCLASS: findClassBytes returned b=352
+DEBUG FINDCLASS: entryName AFTER findClassBytes=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/di.class
+DEBUG FINDCLASS: resolvedName=net.badlion.a.di (entryName=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/di.class, fallback=net.badlion.a.di)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.Xl? false classEntryNameCache has name=net.badlion.a.Xl? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.Xl
+DEBUG FINDCLASS: findClassBytes returned b=13312
+DEBUG FINDCLASS: entryName AFTER findClassBytes=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/Xl.class
+DEBUG FINDCLASS: resolvedName=net.badlion.a.Xl (entryName=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/Xl.class, fallback=net.badlion.a.Xl)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.aQu? false classEntryNameCache has name=net.badlion.a.aQu? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.aQu
+DEBUG FINDCLASS: findClassBytes returned b=4816
+DEBUG FINDCLASS: entryName AFTER findClassBytes=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/aQu.class
+DEBUG FINDCLASS: resolvedName=net.badlion.a.aQu (entryName=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/aQu.class, fallback=net.badlion.a.aQu)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.aKx? false classEntryNameCache has name=net.badlion.a.aKx? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.aKx
+DEBUG FINDCLASS: findClassBytes returned b=1056
+DEBUG FINDCLASS: entryName AFTER findClassBytes=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/aKx.class
+DEBUG FINDCLASS: resolvedName=net.badlion.a.aKx (entryName=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/aKx.class, fallback=net.badlion.a.aKx)
+DEBUG FINDCLASS: entering, classCache has name=net.badlion.a.cN? false classEntryNameCache has name=net.badlion.a.cN? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=net.badlion.a.cN
+DEBUG FINDCLASS: findClassBytes returned b=2368
+DEBUG FINDCLASS: entryName AFTER findClassBytes=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/cN.class
+DEBUG FINDCLASS: resolvedName=net.badlion.a.cN (entryName=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/cN.class, fallback=net.badlion.a.cN)
+DEBUG FINDCLASS: entering, classCache has name=eu? false classEntryNameCache has name=eu? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=eu
+DEBUG FINDCLASS: findClassBytes returned b=576
+DEBUG FINDCLASS: entryName AFTER findClassBytes=analysis\out\client\BLClient-1.8.9.decrypted.zip!eu.class
+DEBUG FINDCLASS: resolvedName=eu (entryName=analysis\out\client\BLClient-1.8.9.decrypted.zip!eu.class, fallback=eu)
+DEBUG FINDCLASS: entering, classCache has name=axu? false classEntryNameCache has name=axu? false
+DEBUG FINDCLASS: entryName from cache=null
+DEBUG FINDCLASS: not in cache, calling findClassBytes name=axu
+DEBUG FINDCLASS: findClassBytes returned b=20128
+DEBUG FINDCLASS: entryName AFTER findClassBytes=analysis\out\client\BLClient-1.8.9.decrypted.zip!axu.class
+DEBUG FINDCLASS: resolvedName=axu (entryName=analysis\out\client\BLClient-1.8.9.decrypted.zip!axu.class, fallback=axu)
+DEBUG FINDCLASS: entering, classCache has name=awx? true classEntryNameCache has name=awx? true
+DEBUG FINDCLASS: entryName from cache=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/awX.class
+DEBUG FINDCLASS: resolvedName=net.badlion.a.awX (entryName=analysis\out\client\BLClient-1.8.9.decrypted.zip!net/badlion/a/awX.class, fallback=awx)
+java.lang.reflect.InvocationTargetException
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at net.badlion.clientcommon.main.Launch.main(SourceFile:115)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at net.badlion.java.loader.ClientLaunchTest2.main(ClientLaunchTest2.java:94)
+Caused by: java.lang.LinkageError: loader (instance of  net/badlion/java/loader/BadlionClassLoader): attempted  duplicate class definition for name: "net/badlion/a/awX"
+	at java.lang.ClassLoader.defineClass1(Native Method)
+	at java.lang.ClassLoader.defineClass(ClassLoader.java:763)
+	at java.lang.ClassLoader.defineClass(ClassLoader.java:642)
+	at net.badlion.java.loader.BadlionClassLoader.findClass(BadlionClassLoader.java:80)
+	at java.lang.ClassLoader.loadClass(ClassLoader.java:424)
+	at java.lang.ClassLoader.loadClass(ClassLoader.java:357)
+	at java.lang.ClassLoader.defineClass1(Native Method)
+	at java.lang.ClassLoader.defineClass(ClassLoader.java:763)
+	at java.lang.ClassLoader.defineClass(ClassLoader.java:642)
+	at net.badlion.java.loader.BadlionClassLoader.findClass(BadlionClassLoader.java:80)
+	at java.lang.ClassLoader.loadClass(ClassLoader.java:424)
+	at java.lang.ClassLoader.loadClass(ClassLoader.java:357)
+	at net.minecraft.client.main.Main.main(SourceFile:32)
+	... 10 more
+  Launch.main() completed
+
+=== Launch Test Complete ===

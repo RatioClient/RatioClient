@@ -1,0 +1,1 @@
+mvn compile -f D:\Projects\WingClient\reconstructed\java-client\pom.xml -DskipTests 2>&1
