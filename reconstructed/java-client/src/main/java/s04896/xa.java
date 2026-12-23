@@ -94,7 +94,7 @@ public class xa extends yM {
          var1.add(var5);
       }
 
-      ArrayList var9 = new ArrayList<>(this.RP);
+      ArrayList<aAn> var9 = new ArrayList<>(this.RP);
       Collections.sort(var9, this.RT.skinComparator());
 
       for (aAn var6 : var9) {

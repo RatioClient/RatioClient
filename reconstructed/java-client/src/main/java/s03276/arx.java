@@ -59,7 +59,7 @@ public class arx extends aiP {
          int var3 = (int)Math.floor(var1.lP());
          int var4 = (int)Math.floor(var1.lQ());
          app var5 = null;
-         List var6 = null;
+         List<int[]> var6 = null;
          double var7 = Double.MAX_VALUE;
 
          for (app var10 : this.aZn()) {

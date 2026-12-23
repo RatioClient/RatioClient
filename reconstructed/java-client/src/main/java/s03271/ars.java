@@ -40,7 +40,7 @@ public class ars extends Ys {
 
             ArrayList<Integer> var2 = new ArrayList();
 
-            for (Entry var4 : this.bSW.entrySet()) {
+            for (Entry<Integer, ars.a> var4 : this.bSW.entrySet()) {
                if (((ars.a)var4.getValue()).a(this)) {
                   var2.add(var4.getKey());
                }

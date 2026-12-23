@@ -30,7 +30,7 @@ public class aoA extends aiP {
             for (Entry var6 : var4.entrySet()) {
                FishingData.Event var7 = (FishingData.Event)var6.getKey();
 
-               for (Entry var9 : ((Map)var6.getValue()).entrySet()) {
+               for (Entry<String, aoz> var9 : ((Map<String, aoz>)var6.getValue()).entrySet()) {
                   ((aoz)var9.getValue()).setId((String)var9.getKey());
                   this.bEs.add((aoz)var9.getValue());
                   var7.getSeaCreatures().add((aoz)var9.getValue());

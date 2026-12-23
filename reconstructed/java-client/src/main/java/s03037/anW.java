@@ -30,7 +30,7 @@ public class anW extends aiP {
       InputStream var1 = net.badlion.clientcommon.util.x.getResourceAsStream("blc/skyblock/rift/buttonlocations.json");
       if (var1 != null) {
          try (BufferedReader var2 = net.badlion.clientcommon.util.x.j(var1)) {
-            for (int[] var6 : (List)db.iQ.fromJson(var2, new anX(this).getType())) {
+            for (int[] var6 : (List<int[]>)db.iQ.fromJson(var2, new anX(this).getType())) {
                this.buttons.add(new Vector3i(var6[0], var6[1], var6[2]));
             }
          } catch (Exception var17) {

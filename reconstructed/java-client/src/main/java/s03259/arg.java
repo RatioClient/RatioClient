@@ -277,7 +277,7 @@ public class arg extends aiQ {
 
          ArrayList<String> var7 = new ArrayList();
 
-         for (Entry var12 : this.bSi.entrySet()) {
+         for (Entry<String, Integer> var12 : this.bSi.entrySet()) {
             if (!var2.containsKey(var12.getKey())) {
                this.z((String)var12.getKey(), -(Integer)var12.getValue());
                var7.add(var12.getKey());

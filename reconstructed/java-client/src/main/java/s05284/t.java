@@ -130,7 +130,7 @@ public class t extends ait {
       if (var1 == null) {
          return -1;
       } else {
-         for (Vg var4 : var1.YF() == null ? ImmutableList.of() : var1.YF().getContents()) {
+         for (Vg var4 : var1.YF() == null ? ImmutableList.<Vg>of() : var1.YF().getContents()) {
             int var5 = this.Z(var4);
             if (var5 != -1) {
                return var5;

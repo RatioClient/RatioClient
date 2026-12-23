@@ -134,7 +134,7 @@ public class c extends aiP {
       for (Entry var3 : var0.entrySet()) {
          ArrayList var4 = new ArrayList();
 
-         for (List var6 : (List)var3.getValue()) {
+         for (List var6 : (java.util.List<List>)var3.getValue()) {
             var4.add(new Vector3i((Integer)var6.get(0), (Integer)var6.get(1), (Integer)var6.get(2)));
          }
 

@@ -34,7 +34,7 @@ public class ans extends anu {
          this.adj = 0;
          ArrayList<Xk> var1 = new ArrayList();
 
-         for (Entry var3 : this.bBm.entrySet()) {
+         for (Entry<Xk, Long> var3 : this.bBm.entrySet()) {
             if ((Long)var3.getValue() < System.currentTimeMillis() - 2000L) {
                var1.add(var3.getKey());
             }

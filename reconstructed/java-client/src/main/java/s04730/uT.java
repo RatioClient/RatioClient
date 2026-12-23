@@ -407,7 +407,7 @@ public class uT extends yM {
                if (var15.FY() || !var1.isEmpty()) {
                   OJ var17 = OK.j(var15.FX());
                   if (var17 != null) {
-                     List var9 = var17.RA();
+                     List<WK> var9 = var17.RA();
                      Collections.sort(var9, this.PL.getItemComparator());
 
                      for (WK var11 : var9) {

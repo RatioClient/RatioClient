@@ -241,7 +241,7 @@ public class dE {
     }
 
     public boolean c(Yq yq) {
-        Map map = (Map)db.getInstance().getModProfileManager().aom().get(yq.getClass());
+        Map<String, String> map = (Map<String, String>)db.getInstance().getModProfileManager().aom().get(yq.getClass());
         if (map == null) {
             return true;
         }

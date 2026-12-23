@@ -31,7 +31,7 @@ public class akQ {
    }
 
    private void a(akQ.a var1, alH var2) {
-      ArrayList var3 = new ArrayList();
+      ArrayList<akQ.b> var3 = new ArrayList<>();
       TreeSet var4 = new TreeSet();
 
       for (Entry var6 : var1.btK.entrySet()) {
@@ -178,7 +178,7 @@ public class akQ {
                long var15 = akS.a((short)var14.getX(), (short)var14.getY(), (short)var14.getZ(), ((Integer)var32.getValue()).shortValue());
                ArrayList var17 = new ArrayList();
 
-               for (akQ.b var19 : (List)var4.get(var13)) {
+               for (akQ.b var19 : (java.util.List<akQ.b>)var4.get(var13)) {
                   for (alK var23 : var3) {
                      Map var24 = (Map)var5.get(var23);
                      if (var24 != null) {
@@ -204,7 +204,7 @@ public class akQ {
    private List<akQ.b> a(Map<alK, Map<String, long[]>> var1, alK var2) {
       ArrayList var3 = new ArrayList();
       if (var1 != null && var1.get(var2) != null) {
-         for (String var5 : ((Map)var1.get(var2)).keySet()) {
+         for (String var5 : ((Map<String, long[]>)var1.get(var2)).keySet()) {
             var3.add(new akQ.b(var2, var5));
          }
 

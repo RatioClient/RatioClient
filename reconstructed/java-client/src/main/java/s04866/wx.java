@@ -234,7 +234,7 @@ public abstract class wx extends yM {
 
       for (Entry var3 : this.QV.entrySet()) {
          if (var3.getKey() != null && !((wF)var3.getKey()).equals(wF.NONE)) {
-            for (zV.a var5 : (List)var3.getValue()) {
+            for (zV.a var5 : (java.util.List<zV.a>)var3.getValue()) {
                if (var5 != null) {
                   var1.add(var5);
                }

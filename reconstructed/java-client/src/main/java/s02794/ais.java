@@ -3242,15 +3242,15 @@ public class ais extends Ys {
    }
 
    private void q(Map<Integer, Integer> var1) {
-      ArrayList<String, Object> var2 = new ArrayList();
+      ArrayList<Entry<Integer, Integer>> var2 = new ArrayList<>();
 
-      for (Entry var4 : var1.entrySet()) {
+      for (Entry<Integer, Integer> var4 : var1.entrySet()) {
          if (!var1.containsKey(var4.getValue())) {
             var2.add(var4);
          }
       }
 
-      for (Entry var6 : var2) {
+      for (Entry<Integer, Integer> var6 : var2) {
          var1.put(var6.getValue(), var6.getKey());
       }
    }
@@ -5720,7 +5720,7 @@ public class ais extends Ys {
                            return Collections.emptyList();
                         } else {
                            aoX.a var3x = (aoX.a)var1x;
-                           ArrayList var4x = new ArrayList();
+                           ArrayList<zu<?>> var4x = new ArrayList<>();
                            var4x.add(new FF(var2x, var3x.aSu(), var3x.aSv(), var2xx -> {
                               var3x.b(var2xx);
                               var3x.aSw();
@@ -5730,8 +5730,8 @@ public class ais extends Ys {
                            YO var5x = new YO(this, var2x);
                            var3x.a(var5x, var2x, false);
 
-                           for (Map var7x : var5x.r(this).values()) {
-                              for (Entry var9x : var7x.entrySet()) {
+                           for (Map<zu<?>, String> var7x : var5x.r(this).values()) {
+                              for (Entry<zu<?>, String> var9x : var7x.entrySet()) {
                                  var4x.add(var9x.getKey());
                               }
                            }

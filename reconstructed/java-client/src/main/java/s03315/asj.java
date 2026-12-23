@@ -48,7 +48,7 @@ public class asj extends aiP {
    public asj() {
       ais.bgW.a("sack-tracker", var1 -> {
          for (anU.a var3 : var1.allProfiles) {
-            HashMap var4 = new HashMap();
+            HashMap<String, Integer> var4 = new HashMap<>();
 
             for (Entry var6 : new aKy(var3.thePlayer).mN("inventory").mN("sacks_counts").asMap().entrySet()) {
                ((aKy)var6.getValue()).bEt().ifPresent(var2 -> {

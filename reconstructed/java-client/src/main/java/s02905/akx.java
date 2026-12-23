@@ -73,7 +73,7 @@ public class akx {
       this.brP.entrySet().removeIf(var0 -> System.currentTimeMillis() - var0.getKey() > 1000L);
       this.brP.put(System.currentTimeMillis(), var1);
       if (this.brN != -1L && System.currentTimeMillis() - this.brN <= 60000L) {
-         for (List var3 : this.brP.values()) {
+         for (List<amR> var3 : this.brP.values()) {
             for (amR var5 : var3) {
                if (var5.aOy() >= 1) {
                   net.badlion.a.akw var6 = ais.bhq.aFe().dragonTracker;

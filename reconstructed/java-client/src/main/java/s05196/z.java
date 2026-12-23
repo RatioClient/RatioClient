@@ -669,8 +669,8 @@ public class z extends aiP {
                      var4x -> {
                         label72:
                         for (aoH var6x : var1) {
-                           for (Entry var8x : var4x.entrySet()) {
-                              for (Entry var10x : ((aIR.t)var8x.getValue()).inventories.entrySet()) {
+                           for (Entry<amQ, aIR.t> var8x : var4x.entrySet()) {
+                              for (Entry<Integer, aIR.l> var10x : ((aIR.t)var8x.getValue()).inventories.entrySet()) {
                                  aIR.l var11 = (aIR.l)var10x.getValue();
                                  if (var11.bzC() != null && var11.bzC().ej("i")) {
                                     VO var12 = var11.bzC().n("i", 10);

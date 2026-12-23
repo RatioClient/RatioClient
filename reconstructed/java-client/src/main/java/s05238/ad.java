@@ -126,7 +126,7 @@ public class ad extends ait {
       if (var1 == null) {
          return -1;
       } else {
-         for (Vg var4 : var1.YF() == null ? ImmutableList.of() : var1.YF().getContents()) {
+         for (Vg var4 : var1.YF() == null ? ImmutableList.<Vg>of() : var1.YF().getContents()) {
             if (!var4.isEmpty()) {
                Optional var5 = var4.aaO();
                if (var4.getDisplayName() != null && WY.getTextWithoutFormattingCodes(var4.getDisplayName()).contains("Prehistoric Egg") && var5.isPresent()) {

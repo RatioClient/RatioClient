@@ -174,9 +174,9 @@ public class F extends aiP {
                if (!db.minecraft.kA().k(var1).alW().akK()) {
                   return Collections.emptyList();
                } else {
-                  ArrayList var7 = Lists.newArrayList(new Xk[]{var1});
+                  ArrayList<Xk> var7 = Lists.newArrayList(new Xk[]{var1});
                   ArrayList<Xk> var8 = Lists.newArrayList(new Xk[]{var1});
-                  ArrayList var9 = Lists.newArrayList(new Xk[]{var1});
+                  ArrayList<Xk> var9 = Lists.newArrayList(new Xk[]{var1});
 
                   while (!var8.isEmpty()) {
                      ArrayList var10 = new ArrayList();
