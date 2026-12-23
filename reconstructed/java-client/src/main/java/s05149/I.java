@@ -1185,7 +1185,7 @@ public class I extends aiP {
          this.boL = false;
       }
 
-      f(net.badlion.a.UI v0,  net.badlion.clientcommon.mods.misc.skyblockaddons.manager.I$d v1,  net.badlion.clientcommon.mods.misc.skyblockaddons.manager.J v2) {
+      f(UI v0,  I.d v1,  J v2) {
          this(v0, v1);
       }
 

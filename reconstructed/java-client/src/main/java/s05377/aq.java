@@ -177,6 +177,44 @@ import org.lwjgl.opengl.GL11;
  */
 public class aq
 extends Ys {
+
+    public enum a {
+        CIRCLE("Circle"),
+        SQUARE("Square");
+
+        private final String displayName;
+
+        private a(String var3) {
+            this.displayName = var3;
+        }
+
+        public String toString() {
+            return LC.translate(this.displayName);
+        }
+    }
+
+    public enum b {
+        CROSS("Cross"),
+        CIRCLE("Circle"),
+        ARROW("Arrow"),
+        TRIANGLE("Triangle"),
+        SQUARE("Square"),
+        DOT("Dot"),
+        CIRCLE_DOT("Circle Dot"),
+        X("X"),
+        NONE("None");
+
+        private final String displayName;
+
+        private b(String var3) {
+            this.displayName = var3;
+        }
+
+        public String toString() {
+            return LC.translate(this.displayName);
+        }
+    }
+
     public static final int cbc = 16;
     public static final int cbd = 64;
     private static final Preset cbe = new Preset("blc/crosshair/crosshair1.png");

@@ -160,7 +160,7 @@ public class bk {
          GL15.glBindBuffer(34962, db.iW.aeJ());
       }
 
-      a(net.badlion.clientcommon.util.bk$b v0,  net.badlion.clientcommon.util.bl v1) {
+      a(bk.b v0,  bl v1) {
          this(v0);
       }
 

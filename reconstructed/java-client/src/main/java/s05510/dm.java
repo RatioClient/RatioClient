@@ -94,6 +94,12 @@ import org.apache.commons.lang3.mutable.MutableInt;
  */
 public class dm
 extends bF {
+
+    public enum a {
+        DIGITAL,
+        TEXT
+    }
+
     @aBP
     private a formatType = a.TEXT;
     @aBP
