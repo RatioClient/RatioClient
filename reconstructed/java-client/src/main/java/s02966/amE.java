@@ -19,7 +19,7 @@ public class amE {
          }
       }
 
-      Object var4 = this.aNB();
+      String var4 = this.aNB();
       if (var4 != null) {
          var1.add(WY.RED + WY.BOLD.toString() + LC.b("Click to run: "));
          var1.add(WY.YELLOW + var4);
