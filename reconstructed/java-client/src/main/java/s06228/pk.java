@@ -111,7 +111,7 @@ public abstract class pk implements m {
    private final a mutablePos = new a();
    private final aug boundingBoxMirror = a.copy();
    public final bS<eu> renderNameCache = new bS<>();
-   public final ao<eu> rewriteCache = (ao<eu>)cK.eP();
+   public final ao<eu> rewriteCache = (ao<eu>)(ao)cK.eP();
    private final aui lookVec = new aui(0.0, 0.0, 0.0);
    private final aui positionVec = new aui(0.0, 0.0, 0.0);
    protected String uuidAsString;
@@ -621,7 +621,7 @@ public abstract class pk implements m {
             try {
                this.Q();
             } catch (Throwable var53) {
-               b var70 = b.a(var53, "Checking entity block collision");
+               b var70 = mc.b.a(var53, "Checking entity block collision");
                c var72 = var70.a("Entity being checked for collision");
                this.a(var72);
                throw new e(var70);
@@ -687,7 +687,7 @@ public abstract class pk implements m {
                   try {
                      var12.c().a(this.o, var8, var12, this);
                   } catch (Throwable var16) {
-                     b var14 = b.a(var16, "Colliding entity with block");
+                     b var14 = mc.b.a(var16, "Colliding entity with block");
                      c var15 = var14.a("Block being collided with");
                      c.a(var15, var8, var12);
                      throw new e(var14);
@@ -1151,9 +1151,9 @@ public abstract class pk implements m {
 
    public void e(dn var1) {
       try {
-         var1.a("Pos", this.a(this.s, this.t, this.u));
-         var1.a("Motion", this.a(this.v, this.w, this.x));
-         var1.a("Rotation", this.a(this.y, this.z));
+         var1.a("Pos", this.a(new double[]{this.s, this.t, this.u}));
+         var1.a("Motion", this.a(new double[]{this.v, this.w, this.x}));
+         var1.a("Rotation", this.a(new float[]{this.y, this.z}));
          var1.a("FallDistance", this.O);
          var1.a("Fire", (short)this.i);
          var1.a("Air", (short)this.az());
@@ -1181,7 +1181,7 @@ public abstract class pk implements m {
             }
          }
       } catch (Throwable var5) {
-         b var3 = b.a(var5, "Saving entity NBT");
+         b var3 = mc.b.a(var5, "Saving entity NBT");
          c var4 = var3.a("Entity being saved");
          this.a(var4);
          throw new e(var3);
@@ -1243,7 +1243,7 @@ public abstract class pk implements m {
             this.b(this.s, this.t, this.u);
          }
       } catch (Throwable var5) {
-         b var3 = b.a(var5, "Loading entity NBT");
+         b var3 = mc.b.a(var5, "Loading entity NBT");
          c var4 = var3.a("Entity being loaded");
          this.a(var4);
          throw new e(var3);
@@ -1472,8 +1472,8 @@ public abstract class pk implements m {
          if (!this.o.D && !var1.equals(this.an)) {
             this.an = var1;
             amd.b var2 = afi.aY.f(this.o, var1);
-            double var3 = var2.b().k() == cq.a.a ? var2.a().p() : var2.a().n();
-            double var5 = var2.b().k() == cq.a.a ? this.u : this.s;
+            double var3 = var2.b().k() == mc.cq.a.a ? var2.a().p() : var2.a().n();
+            double var5 = var2.b().k() == mc.cq.a.a ? this.u : this.s;
             var5 = Math.abs(ns.c(var5 - (var2.b().e().c() == cq.b.b ? 1 : 0), var3, var3 - var2.d()));
             double var7 = ns.c(this.t - 1.0, var2.a().o(), var2.a().o() - var2.e());
             this.ao = new aui(var5, var7, 0.0);

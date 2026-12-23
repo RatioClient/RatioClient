@@ -1,5 +1,5 @@
 package net.badlion.odin;
 
-public interface OdinEventCallback {
-   void onEvent(Object event);
+public abstract class OdinEventCallback {
+   public abstract void onEvent(Object event);
 }

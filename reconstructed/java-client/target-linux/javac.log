@@ -1,8 +1,3 @@
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02741/ahs.java:23: error: cannot find symbol
-   public Collection<ahC> aBm() {
-          ^
-  symbol:   class Collection
-  location: class ahs
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05049/b.java:33: warning: FwDispatcher is internal proprietary API and may be removed in a future release
 import sun.awt.FwDispatcher;
               ^
@@ -448,22 +443,11 @@ import net.optifine.util.LinkedList;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04004/gj.java:136: error: incompatible types: Object cannot be converted to gn
                for (gn var7 : var5) {
                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01371/Ze.java:22: error: incompatible types: Zg cannot be converted to Function<V,String>
-      this(var1, (V)var2, (V[])var3, var4, new Zg(), var5);
-                                           ^
-  where V is a type-variable:
-    V extends Object declared in class Ze
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02741/ahs.java:70: error: incompatible types: Object cannot be converted to T
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02741/ahs.java:71: error: incompatible types: Object cannot be converted to T
          var4.b(var5.get(), var3);
                         ^
   where T is a type-variable:
     T extends Object declared in method <T>a(long,Object,ahL<T>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04388/nw.java:7: error: nw is not abstract and does not override abstract method compareTo(nt) in Comparable
-public class nw extends ns {
-       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04368/nc.java:535: error: incompatible types: Map<String,Map<zu<?>,String>> cannot be converted to Map<String,Object>
-      Map<String, Object> var6 = var1.getSettings(this.TW, var5);
-                                                 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04368/nc.java:541: error: incompatible types: Object cannot be converted to String
                if ((Boolean)var2.apply(var10.getValue())) {
                                                      ^
@@ -473,62 +457,74 @@ public class nw extends ns {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04368/nc.java:600: error: incompatible types: Object cannot be converted to Entry
             for (Entry var22 : ((Map)var17.getValue()).entrySet()) {
                                                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:114: error: incompatible types: ao<net.badlion.a.eu> cannot be converted to ao<mc.eu>
-   public final ao<eu> rewriteCache = (ao<eu>)cK.eP();
-                                                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:260: error: cannot access m
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:260: error: cannot access od
             if (var1.C()) {
                     ^
-  class file for m not found
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:624: error: int cannot be dereferenced
-               b var70 = b.a(var53, "Checking entity block collision");
-                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:690: error: int cannot be dereferenced
-                     b var14 = b.a(var16, "Colliding entity with block");
-                                ^
+  class file for od not found
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:624: error: non-static variable b cannot be referenced from a static context
+               b var70 = mc.b.a(var53, "Checking entity block collision");
+                           ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:624: error: cannot find symbol
+               b var70 = mc.b.a(var53, "Checking entity block collision");
+                             ^
+  symbol:   method a(Throwable,String)
+  location: variable b of type Gson
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:690: error: non-static variable b cannot be referenced from a static context
+                     b var14 = mc.b.a(var16, "Colliding entity with block");
+                                 ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:690: error: cannot find symbol
+                     b var14 = mc.b.a(var16, "Colliding entity with block");
+                                   ^
+  symbol:   method a(Throwable,String)
+  location: variable b of type Gson
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:692: error: int cannot be dereferenced
                      c.a(var15, var8, var12);
                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1154: error: 'void' type not allowed here
-         var1.a("Pos", this.a(this.s, this.t, this.u));
-                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1155: error: 'void' type not allowed here
-         var1.a("Motion", this.a(this.v, this.w, this.x));
-                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1156: error: 'void' type not allowed here
-         var1.a("Rotation", this.a(this.y, this.z));
-                                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1184: error: int cannot be dereferenced
-         b var3 = b.a(var5, "Saving entity NBT");
-                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1246: error: int cannot be dereferenced
-         b var3 = b.a(var5, "Loading entity NBT");
-                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1475: error: incomparable types: a and cq
-            double var3 = var2.b().k() == cq.a.a ? var2.a().p() : var2.a().n();
-                                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1476: error: incomparable types: a and cq
-            double var5 = var2.b().k() == cq.a.a ? this.u : this.s;
-                                       ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1184: error: non-static variable b cannot be referenced from a static context
+         b var3 = mc.b.a(var5, "Saving entity NBT");
+                    ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1184: error: cannot find symbol
+         b var3 = mc.b.a(var5, "Saving entity NBT");
+                      ^
+  symbol:   method a(Throwable,String)
+  location: variable b of type Gson
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1246: error: non-static variable b cannot be referenced from a static context
+         b var3 = mc.b.a(var5, "Loading entity NBT");
+                    ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1246: error: cannot find symbol
+         b var3 = mc.b.a(var5, "Loading entity NBT");
+                      ^
+  symbol:   method a(Throwable,String)
+  location: variable b of type Gson
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1475: error: cannot find symbol
+            double var3 = var2.b().k() == mc.cq.a.a ? var2.a().p() : var2.a().n();
+                                            ^
+  symbol:   variable cq
+  location: class mc
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1476: error: cannot find symbol
+            double var5 = var2.b().k() == mc.cq.a.a ? this.u : this.s;
+                                            ^
+  symbol:   variable cq
+  location: class mc
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1477: error: incomparable types: b and cq
             var5 = Math.abs(ns.c(var5 - (var2.b().e().c() == cq.b.b ? 1 : 0), var3, var3 - var2.d()));
                                                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1738: error: cannot access od
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1738: error: cannot access os
          MinecraftServer var2 = MinecraftServer.N();
                                                ^
-  class file for od not found
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1740: error: cannot access os
+  class file for os not found
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1740: error: cannot access adp
          le var4 = var2.a(var3);
                        ^
-  class file for os not found
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1741: error: cannot access adp
+  class file for adp not found
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1741: error: cannot access or
          le var5 = var2.a(var1);
                        ^
-  class file for adp not found
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1744: error: cannot access or
+  class file for or not found
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1744: error: cannot access oj
             var5 = var2.a(0);
                        ^
-  class file for or not found
+  class file for oj not found
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1751: error: incompatible types: mc.pk cannot be converted to pk
          var2.ap().a(this, var3, var4, var5);
                      ^
@@ -542,6 +538,6 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-116 errors
+112 errors
 5 warnings
-printing javac parameters to: /home/z/work/extract/WingClient/javac.20261223_113427.args
+printing javac parameters to: /home/z/work/extract/WingClient/javac.20261223_114322.args

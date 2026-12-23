@@ -532,10 +532,10 @@ public abstract class nc extends yM {
       boolean var4 = var3.isShouldUseSettingsCategorySquares();
       float var5 = this.Gw.width - 20.0F;
       var5 /= db.getInstance().fu().hy().getScaleFactor();
-      Map<String, Object> var6 = var1.getSettings(this.TW, var5);
+      Map<String, Map<zu<?>, String>> var6 = var1.getSettings(this.TW, var5);
       if (var4) {
          String var7 = var3.getCurrentCategoryShown();
-         Map<String, Object> var8 = (Map)var6.get(YJ.NONE.getName());
+         Map<zu<?>, String> var8 = var6.get(YJ.NONE.getName());
          if (var7.isEmpty()) {
             for (Entry var10 : var8.entrySet()) {
                if ((Boolean)var2.apply(var10.getValue())) {

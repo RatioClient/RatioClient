@@ -19,7 +19,7 @@ public class Ze<V> extends YN<Ze<V>, V> {
    }
 
    public Ze(String var1, V var2, V[] var3, net.badlion.clientcommon.util.cx<V> var4, String var5) {
-      this(var1, (V)var2, (V[])var3, var4, new Zg(), var5);
+      this(var1, (V)var2, (V[])var3, var4, (Function<V, String>)new Zg(), var5);
    }
 
    public Ze(String var1, V var2, V[] var3, net.badlion.clientcommon.util.cx<V> var4, Function<V, String> var5) {
