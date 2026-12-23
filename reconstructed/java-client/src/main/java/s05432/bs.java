@@ -713,7 +713,7 @@ public class bs extends bF {
       return this.renderMinimalCircles;
    }
 
-   private static enum a {
+   static enum a {
       VANILLA(115, 160, LC.cW("Vanilla")),
       CIRCLE(50, 105, LC.cW("Minimal"));
 

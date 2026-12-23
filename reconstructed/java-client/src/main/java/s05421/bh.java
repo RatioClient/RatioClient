@@ -192,7 +192,7 @@ public class bh extends bF {
       }
    }
 
-   private static enum a {
+   static enum a {
       PERCENT(LC.cW("Percent")),
       TOTAL(LC.cW("Total"));
 

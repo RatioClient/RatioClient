@@ -265,7 +265,7 @@ public class g extends Ys {
    }
 
    @aBN
-   private static enum a {
+   static enum a {
       HIDE(LC.cW("Hide From Chat")),
       SHOW_TITLE(LC.cW("Show Text")),
       HIDE_AND_SHOW_TITLE(LC.cW("Both"));
@@ -281,7 +281,7 @@ public class g extends Ys {
       }
    }
 
-   private static class b extends aHe {
+   static class b extends aHe {
       @aBP
       private String key;
       private transient Pattern pattern = null;

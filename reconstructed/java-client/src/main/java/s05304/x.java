@@ -1305,7 +1305,7 @@ public class x extends ait {
    }
 
    @aBN
-   private static class b {
+   static class b {
       public String secretName;
       public String category;
       public int x;

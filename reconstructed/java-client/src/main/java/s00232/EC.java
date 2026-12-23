@@ -1708,7 +1708,7 @@ public class EC extends Ah<EC> {
       DOWN;
    }
 
-   private static enum d {
+   static enum d {
       NONE,
       SELECTING_CHARS,
       SELECTED_CHARS,
