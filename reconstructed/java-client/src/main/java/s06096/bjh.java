@@ -1,4 +1,6 @@
 package mc;
+
+import mc.bgr.b;
 import java.util.List;
 import net.badlion.a.G;
 import net.badlion.a.aEq;
@@ -249,7 +251,7 @@ public class bjh implements bnj {
       }
 
       abh var5 = db.getInstance().getActiveModProfile().getItemSize();
-      if (var5.isEnabled() && var3 == bgr.b.c) {
+      if (var5.isEnabled() && var3 == b.c) {
          var5.cJ(ave.A().ah().e);
       }
 

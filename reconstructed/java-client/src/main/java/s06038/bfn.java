@@ -1,4 +1,6 @@
 package mc;
+
+import mc.bgr.b;
 import net.badlion.a.G;
 import net.badlion.a.abh;
 import net.badlion.a.agf;
@@ -26,7 +28,7 @@ public class bfn {
    }
 
    public void a(pr var1, zx var2, bgr.b var3) {
-      if (var3 != bgr.b.c || !agf.D(var1)) {
+      if (var3 != b.c || !agf.D(var1)) {
          if (var2 != null) {
             zw var4 = var2.b();
             afh var5 = afh.a(var4);
@@ -288,7 +290,7 @@ public class bfn {
 
          if (var2) {
             bfl.p();
-            this.a((pr)var5, this.d, bgr.b.c);
+            this.a((pr)var5, this.d, b.c);
             bfl.o();
          } else {
             this.a((pr)var5, this.d, bgr.b.c);

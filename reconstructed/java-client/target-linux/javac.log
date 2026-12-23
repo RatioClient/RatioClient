@@ -1,8 +1,3 @@
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03194/aqU.java:64: error: cannot find symbol
-   public void onEvent(Event var1) {
-                       ^
-  symbol:   class Event
-  location: class aqU
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05049/b.java:33: warning: FwDispatcher is internal proprietary API and may be removed in a future release
 import sun.awt.FwDispatcher;
               ^
@@ -18,11 +13,9 @@ import sun.misc.Unsafe;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05052/e.java:7: warning: FwDispatcher is internal proprietary API and may be removed in a future release
 import sun.awt.FwDispatcher;
               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00017/A.java:8: error: cannot find symbol
-      super(ave.A(), var3);
-               ^
-  symbol:   method A()
-  location: class ave
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03976/gH.java:345: error: exception CloneNotSupportedException is never thrown in body of corresponding try statement
+            } catch (CloneNotSupportedException var4) {
+              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05890/ave.java:123: error: non-static variable g cannot be referenced from a static context
    public static final boolean a = g.a() == g.a.d;
                                    ^
@@ -775,1757 +768,923 @@ import sun.awt.FwDispatcher;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06081/biu.java:297: error: 'void' type not allowed here
          var15.a("Location", c.a(var2, var4, var6));
                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:252: error: float cannot be dereferenced
-      if (var5.isEnabled() && var3 == bgr.b.c) {
-                                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:287: error: float cannot be dereferenced
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:254: error: cannot find symbol
+      if (var5.isEnabled() && var3 == b.c) {
+                                       ^
+  symbol:   variable c
+  location: variable b of type jy
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:289: error: float cannot be dereferenced
       var4.f().a(bgr.b.e);
                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:327: error: no suitable method found for a(Throwable,String)
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:329: error: no suitable method found for a(Throwable,String)
             b var5 = b.a(var7, "Rendering item");
                       ^
     method jy.a(String) is not applicable
       (actual and formal argument lists differ in length)
     method jy.a() is not applicable
       (actual and formal argument lists differ in length)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:350: error: float cannot be dereferenced
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:330: error: cannot find symbol
+            c var6 = var5.a("Item being rendered");
+                         ^
+  symbol:   method a(String)
+  location: variable var5 of type b
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:335: error: incompatible types: mc.bgr.b cannot be converted to mc.b
+            throw new e(var5);
+                        ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:352: error: float cannot be dereferenced
                var6 = a.m + String.valueOf(var2.b);
                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:413: error: b has private access in amj
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:415: error: b has private access in amj
       this.a(afi.bZ, akl.a.b.a(), "mossy_cobblestone_wall");
                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:413: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:415: error: cannot find symbol
       this.a(afi.bZ, akl.a.b.a(), "mossy_cobblestone_wall");
                             ^
   symbol:   method a()
   location: variable b of type String
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:414: error: a has private access in amk
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:416: error: a has private access in amk
       this.a(afi.bZ, akl.a.a.a(), "cobblestone_wall");
                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:414: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:416: error: cannot find symbol
       this.a(afi.bZ, akl.a.a.a(), "cobblestone_wall");
                             ^
   symbol:   method a()
   location: variable a of type ImmutableSet<Boolean>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:415: error: b has private access in amm
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:417: error: b has private access in amm
       this.a(afi.d, agf.a.b.a(), "coarse_dirt");
                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:415: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:417: error: cannot find symbol
       this.a(afi.d, agf.a.b.a(), "coarse_dirt");
                            ^
   symbol:   method a()
   location: variable b of type Map<String,T>
   where T is a type-variable:
     T extends Enum<T>,nw declared in class amm
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:416: error: a has private access in amm
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:418: error: a has private access in amm
       this.a(afi.d, agf.a.a.a(), "dirt");
                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:416: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:418: error: cannot find symbol
       this.a(afi.d, agf.a.a.a(), "dirt");
                            ^
   symbol:   method a()
   location: variable a of type ImmutableSet<T>
   where T is a type-variable:
     T extends Enum<T>,nw declared in class amm
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:417: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:419: error: cannot find symbol
       this.a(afi.d, agf.a.c.a(), "podzol");
                          ^
   symbol:   variable c
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:418: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:420: error: cannot find symbol
       this.a(afi.cF, agi.b.d.a(), "double_fern");
                           ^
   symbol:   variable d
   location: variable b of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:419: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:421: error: cannot find symbol
       this.a(afi.cF, agi.b.c.a(), "double_grass");
                           ^
   symbol:   variable c
   location: variable b of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:420: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:422: error: cannot find symbol
       this.a(afi.cF, agi.b.f.a(), "paeonia");
                           ^
   symbol:   variable f
   location: variable b of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:421: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:423: error: cannot find symbol
       this.a(afi.cF, agi.b.e.a(), "double_rose");
                           ^
   symbol:   variable e
   location: variable b of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:422: error: a has private access in amm
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:424: error: a has private access in amm
       this.a(afi.cF, agi.b.a.a(), "sunflower");
                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:422: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:424: error: cannot find symbol
       this.a(afi.cF, agi.b.a.a(), "sunflower");
                             ^
   symbol:   method a()
   location: variable a of type ImmutableSet<T>
   where T is a type-variable:
     T extends Enum<T>,nw declared in class amm
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:423: error: b has private access in amm
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:425: error: b has private access in amm
       this.a(afi.cF, agi.b.b.a(), "syringa");
                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:423: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:425: error: cannot find symbol
       this.a(afi.cF, agi.b.b.a(), "syringa");
                             ^
   symbol:   method a()
   location: variable b of type Map<String,T>
   where T is a type-variable:
     T extends Enum<T>,nw declared in class amm
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:424: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:426: error: cannot find symbol
       this.a(afi.t, aio.a.c.a(), "birch_leaves");
                          ^
   symbol:   variable c
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:425: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:427: error: cannot find symbol
       this.a(afi.t, aio.a.d.a(), "jungle_leaves");
                          ^
   symbol:   variable d
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:426: error: a has private access in amm
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:428: error: a has private access in amm
       this.a(afi.t, aio.a.a.a(), "oak_leaves");
                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:426: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:428: error: cannot find symbol
       this.a(afi.t, aio.a.a.a(), "oak_leaves");
                            ^
   symbol:   method a()
   location: variable a of type ImmutableSet<T>
   where T is a type-variable:
     T extends Enum<T>,nw declared in class amm
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:427: error: b has private access in amm
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:429: error: b has private access in amm
       this.a(afi.t, aio.a.b.a(), "spruce_leaves");
                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:427: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:429: error: cannot find symbol
       this.a(afi.t, aio.a.b.a(), "spruce_leaves");
                            ^
   symbol:   method a()
   location: variable b of type Map<String,T>
   where T is a type-variable:
     T extends Enum<T>,nw declared in class amm
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:428: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:430: error: cannot find symbol
       this.a(afi.u, aio.a.e.a() - 4, "acacia_leaves");
                          ^
   symbol:   variable e
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:429: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:431: error: cannot find symbol
       this.a(afi.u, aio.a.f.a() - 4, "dark_oak_leaves");
                          ^
   symbol:   variable f
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:430: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:432: error: cannot find symbol
       this.a(afi.r, aio.a.c.a(), "birch_log");
                          ^
   symbol:   variable c
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:431: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:433: error: cannot find symbol
       this.a(afi.r, aio.a.d.a(), "jungle_log");
                          ^
   symbol:   variable d
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:432: error: a has private access in amm
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:434: error: a has private access in amm
       this.a(afi.r, aio.a.a.a(), "oak_log");
                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:432: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:434: error: cannot find symbol
       this.a(afi.r, aio.a.a.a(), "oak_log");
                            ^
   symbol:   method a()
   location: variable a of type ImmutableSet<T>
   where T is a type-variable:
     T extends Enum<T>,nw declared in class amm
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:433: error: b has private access in amm
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:435: error: b has private access in amm
       this.a(afi.r, aio.a.b.a(), "spruce_log");
                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:433: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:435: error: cannot find symbol
       this.a(afi.r, aio.a.b.a(), "spruce_log");
                            ^
   symbol:   method a()
   location: variable b of type Map<String,T>
   where T is a type-variable:
     T extends Enum<T>,nw declared in class amm
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:434: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:436: error: cannot find symbol
       this.a(afi.s, aio.a.e.a() - 4, "acacia_log");
                          ^
   symbol:   variable e
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:435: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:437: error: cannot find symbol
       this.a(afi.s, aio.a.f.a() - 4, "dark_oak_log");
                          ^
   symbol:   variable f
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:436: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:438: error: cannot find symbol
       this.a(afi.be, ahz.a.f.a(), "chiseled_brick_monster_egg");
                           ^
   symbol:   variable f
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:437: error: b has private access in amm
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:439: error: b has private access in amm
       this.a(afi.be, ahz.a.b.a(), "cobblestone_monster_egg");
                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:437: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:439: error: cannot find symbol
       this.a(afi.be, ahz.a.b.a(), "cobblestone_monster_egg");
                             ^
   symbol:   method a()
   location: variable b of type Map<String,T>
   where T is a type-variable:
     T extends Enum<T>,nw declared in class amm
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:438: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:440: error: cannot find symbol
       this.a(afi.be, ahz.a.e.a(), "cracked_brick_monster_egg");
                           ^
   symbol:   variable e
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:439: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:441: error: cannot find symbol
       this.a(afi.be, ahz.a.d.a(), "mossy_brick_monster_egg");
                           ^
   symbol:   variable d
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:440: error: a has private access in amm
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:442: error: a has private access in amm
       this.a(afi.be, ahz.a.a.a(), "stone_monster_egg");
                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:440: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:442: error: cannot find symbol
       this.a(afi.be, ahz.a.a.a(), "stone_monster_egg");
                             ^
   symbol:   method a()
   location: variable a of type ImmutableSet<T>
   where T is a type-variable:
     T extends Enum<T>,nw declared in class amm
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:441: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:443: error: cannot find symbol
       this.a(afi.be, ahz.a.c.a(), "stone_brick_monster_egg");
                           ^
   symbol:   variable c
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:442: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:444: error: cannot find symbol
       this.a(afi.f, aio.a.e.a(), "acacia_planks");
                          ^
   symbol:   variable e
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:443: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:445: error: cannot find symbol
       this.a(afi.f, aio.a.c.a(), "birch_planks");
                          ^
   symbol:   variable c
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:444: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:446: error: cannot find symbol
       this.a(afi.f, aio.a.f.a(), "dark_oak_planks");
                          ^
   symbol:   variable f
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:445: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:447: error: cannot find symbol
       this.a(afi.f, aio.a.d.a(), "jungle_planks");
                          ^
   symbol:   variable d
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:446: error: a has private access in amm
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:448: error: a has private access in amm
       this.a(afi.f, aio.a.a.a(), "oak_planks");
                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:446: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:448: error: cannot find symbol
       this.a(afi.f, aio.a.a.a(), "oak_planks");
                            ^
   symbol:   method a()
   location: variable a of type ImmutableSet<T>
   where T is a type-variable:
     T extends Enum<T>,nw declared in class amm
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:447: error: b has private access in amm
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:449: error: b has private access in amm
       this.a(afi.f, aio.a.b.a(), "spruce_planks");
                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:447: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:449: error: cannot find symbol
       this.a(afi.f, aio.a.b.a(), "spruce_planks");
                            ^
   symbol:   method a()
   location: variable b of type Map<String,T>
   where T is a type-variable:
     T extends Enum<T>,nw declared in class amm
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:448: error: b has private access in amm
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:450: error: b has private access in amm
       this.a(afi.cI, aiu.a.b.a(), "prismarine_bricks");
                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:448: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:450: error: cannot find symbol
       this.a(afi.cI, aiu.a.b.a(), "prismarine_bricks");
                             ^
   symbol:   method a()
   location: variable b of type Map<String,T>
   where T is a type-variable:
     T extends Enum<T>,nw declared in class amm
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:449: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:451: error: cannot find symbol
       this.a(afi.cI, aiu.a.c.a(), "dark_prismarine");
                           ^
   symbol:   variable c
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:450: error: a has private access in amm
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:452: error: a has private access in amm
       this.a(afi.cI, aiu.a.a.a(), "prismarine");
                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:450: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:452: error: cannot find symbol
       this.a(afi.cI, aiu.a.a.a(), "prismarine");
                             ^
   symbol:   method a()
   location: variable a of type ImmutableSet<T>
   where T is a type-variable:
     T extends Enum<T>,nw declared in class amm
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:451: error: b has private access in amm
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:453: error: b has private access in amm
       this.a(afi.cq, aiw.a.b.a(), "chiseled_quartz_block");
                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:451: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:453: error: cannot find symbol
       this.a(afi.cq, aiw.a.b.a(), "chiseled_quartz_block");
                             ^
   symbol:   method a()
   location: variable b of type Map<String,T>
   where T is a type-variable:
     T extends Enum<T>,nw declared in class amm
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:452: error: a has private access in amm
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:454: error: a has private access in amm
       this.a(afi.cq, aiw.a.a.a(), "quartz_block");
                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:452: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:454: error: cannot find symbol
       this.a(afi.cq, aiw.a.a.a(), "quartz_block");
                             ^
   symbol:   method a()
   location: variable a of type ImmutableSet<T>
   where T is a type-variable:
     T extends Enum<T>,nw declared in class amm
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:453: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:455: error: cannot find symbol
       this.a(afi.cq, aiw.a.c.a(), "quartz_column");
                           ^
   symbol:   variable c
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:454: error: non-static variable a cannot be referenced from a static context
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:456: error: non-static variable a cannot be referenced from a static context
       this.a(afi.O, agw.a.d.b(), "allium");
                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:454: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:456: error: cannot find symbol
       this.a(afi.O, agw.a.d.b(), "allium");
                          ^
   symbol:   variable d
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:455: error: non-static variable a cannot be referenced from a static context
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:457: error: non-static variable a cannot be referenced from a static context
       this.a(afi.O, agw.a.c.b(), "blue_orchid");
                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:455: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:457: error: cannot find symbol
       this.a(afi.O, agw.a.c.b(), "blue_orchid");
                          ^
   symbol:   variable c
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:456: error: non-static variable a cannot be referenced from a static context
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:458: error: non-static variable a cannot be referenced from a static context
       this.a(afi.O, agw.a.e.b(), "houstonia");
                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:456: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:458: error: cannot find symbol
       this.a(afi.O, agw.a.e.b(), "houstonia");
                          ^
   symbol:   variable e
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:457: error: non-static variable a cannot be referenced from a static context
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:459: error: non-static variable a cannot be referenced from a static context
       this.a(afi.O, agw.a.g.b(), "orange_tulip");
                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:457: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:459: error: cannot find symbol
       this.a(afi.O, agw.a.g.b(), "orange_tulip");
                          ^
   symbol:   variable g
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:458: error: non-static variable a cannot be referenced from a static context
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:460: error: non-static variable a cannot be referenced from a static context
       this.a(afi.O, agw.a.j.b(), "oxeye_daisy");
                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:458: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:460: error: cannot find symbol
       this.a(afi.O, agw.a.j.b(), "oxeye_daisy");
                          ^
   symbol:   variable j
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:459: error: non-static variable a cannot be referenced from a static context
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:461: error: non-static variable a cannot be referenced from a static context
       this.a(afi.O, agw.a.i.b(), "pink_tulip");
                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:459: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:461: error: cannot find symbol
       this.a(afi.O, agw.a.i.b(), "pink_tulip");
                          ^
   symbol:   variable i
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:460: error: non-static variable a cannot be referenced from a static context
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:462: error: non-static variable a cannot be referenced from a static context
       this.a(afi.O, agw.a.b.b(), "poppy");
                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:460: error: b has private access in amm
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:462: error: b has private access in amm
       this.a(afi.O, agw.a.b.b(), "poppy");
                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:460: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:462: error: cannot find symbol
       this.a(afi.O, agw.a.b.b(), "poppy");
                            ^
   symbol:   method b()
   location: variable b of type Map<String,T>
   where T is a type-variable:
     T extends Enum<T>,nw declared in class amm
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:461: error: non-static variable a cannot be referenced from a static context
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:463: error: non-static variable a cannot be referenced from a static context
       this.a(afi.O, agw.a.f.b(), "red_tulip");
                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:461: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:463: error: cannot find symbol
       this.a(afi.O, agw.a.f.b(), "red_tulip");
                          ^
   symbol:   variable f
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:462: error: non-static variable a cannot be referenced from a static context
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:464: error: non-static variable a cannot be referenced from a static context
       this.a(afi.O, agw.a.h.b(), "white_tulip");
                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:462: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:464: error: cannot find symbol
       this.a(afi.O, agw.a.h.b(), "white_tulip");
                          ^
   symbol:   variable h
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:463: error: b has private access in amm
-      this.a(afi.m, ajh.a.b.a(), "red_sand");
-                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:463: error: cannot find symbol
-      this.a(afi.m, ajh.a.b.a(), "red_sand");
-                           ^
-  symbol:   method a()
-  location: variable b of type Map<String,T>
-  where T is a type-variable:
-    T extends Enum<T>,nw declared in class amm
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:464: error: a has private access in amm
-      this.a(afi.m, ajh.a.a.a(), "sand");
-                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:464: error: cannot find symbol
-      this.a(afi.m, ajh.a.a.a(), "sand");
-                           ^
-  symbol:   method a()
-  location: variable a of type ImmutableSet<T>
-  where T is a type-variable:
-    T extends Enum<T>,nw declared in class amm
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:465: error: b has private access in amm
-      this.a(afi.A, aji.a.b.a(), "chiseled_sandstone");
+      this.a(afi.m, ajh.a.b.a(), "red_sand");
                          ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:465: error: cannot find symbol
-      this.a(afi.A, aji.a.b.a(), "chiseled_sandstone");
+      this.a(afi.m, ajh.a.b.a(), "red_sand");
                            ^
   symbol:   method a()
   location: variable b of type Map<String,T>
   where T is a type-variable:
     T extends Enum<T>,nw declared in class amm
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:466: error: a has private access in amm
-      this.a(afi.A, aji.a.a.a(), "sandstone");
+      this.a(afi.m, ajh.a.a.a(), "sand");
                          ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:466: error: cannot find symbol
+      this.a(afi.m, ajh.a.a.a(), "sand");
+                           ^
+  symbol:   method a()
+  location: variable a of type ImmutableSet<T>
+  where T is a type-variable:
+    T extends Enum<T>,nw declared in class amm
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:467: error: b has private access in amm
+      this.a(afi.A, aji.a.b.a(), "chiseled_sandstone");
+                         ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:467: error: cannot find symbol
+      this.a(afi.A, aji.a.b.a(), "chiseled_sandstone");
+                           ^
+  symbol:   method a()
+  location: variable b of type Map<String,T>
+  where T is a type-variable:
+    T extends Enum<T>,nw declared in class amm
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:468: error: a has private access in amm
+      this.a(afi.A, aji.a.a.a(), "sandstone");
+                         ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:468: error: cannot find symbol
       this.a(afi.A, aji.a.a.a(), "sandstone");
                            ^
   symbol:   method a()
   location: variable a of type ImmutableSet<T>
   where T is a type-variable:
     T extends Enum<T>,nw declared in class amm
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:467: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:469: error: cannot find symbol
       this.a(afi.A, aji.a.c.a(), "smooth_sandstone");
                          ^
   symbol:   variable c
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:468: error: b has private access in amm
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:470: error: b has private access in amm
       this.a(afi.cM, aiz.a.b.a(), "chiseled_red_sandstone");
                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:468: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:470: error: cannot find symbol
       this.a(afi.cM, aiz.a.b.a(), "chiseled_red_sandstone");
                             ^
   symbol:   method a()
   location: variable b of type Map<String,T>
   where T is a type-variable:
     T extends Enum<T>,nw declared in class amm
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:469: error: a has private access in amm
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:471: error: a has private access in amm
       this.a(afi.cM, aiz.a.a.a(), "red_sandstone");
                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:469: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:471: error: cannot find symbol
       this.a(afi.cM, aiz.a.a.a(), "red_sandstone");
                             ^
   symbol:   method a()
   location: variable a of type ImmutableSet<T>
   where T is a type-variable:
     T extends Enum<T>,nw declared in class amm
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:470: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:472: error: cannot find symbol
       this.a(afi.cM, aiz.a.c.a(), "smooth_red_sandstone");
                           ^
   symbol:   variable c
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:471: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:473: error: cannot find symbol
       this.a(afi.g, aio.a.e.a(), "acacia_sapling");
                          ^
   symbol:   variable e
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:472: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:474: error: cannot find symbol
       this.a(afi.g, aio.a.c.a(), "birch_sapling");
                          ^
   symbol:   variable c
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:473: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:475: error: cannot find symbol
       this.a(afi.g, aio.a.f.a(), "dark_oak_sapling");
                          ^
   symbol:   variable f
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:474: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:476: error: cannot find symbol
       this.a(afi.g, aio.a.d.a(), "jungle_sapling");
                          ^
   symbol:   variable d
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:475: error: a has private access in amm
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:477: error: a has private access in amm
       this.a(afi.g, aio.a.a.a(), "oak_sapling");
                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:475: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:477: error: cannot find symbol
       this.a(afi.g, aio.a.a.a(), "oak_sapling");
                            ^
   symbol:   method a()
   location: variable a of type ImmutableSet<T>
   where T is a type-variable:
     T extends Enum<T>,nw declared in class amm
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:476: error: b has private access in amm
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:478: error: b has private access in amm
       this.a(afi.g, aio.a.b.a(), "spruce_sapling");
                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:476: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:478: error: cannot find symbol
       this.a(afi.g, aio.a.b.a(), "spruce_sapling");
                            ^
   symbol:   method a()
   location: variable b of type Map<String,T>
   where T is a type-variable:
     T extends Enum<T>,nw declared in class amm
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:527: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:529: error: cannot find symbol
       this.a(afi.b, ajy.a.f.a(), "andesite");
                          ^
   symbol:   variable f
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:528: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:530: error: cannot find symbol
       this.a(afi.b, ajy.a.g.a(), "andesite_smooth");
                          ^
   symbol:   variable g
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:529: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:531: error: cannot find symbol
       this.a(afi.b, ajy.a.d.a(), "diorite");
                          ^
   symbol:   variable d
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:530: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:532: error: cannot find symbol
       this.a(afi.b, ajy.a.e.a(), "diorite_smooth");
                          ^
   symbol:   variable e
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:531: error: b has private access in amm
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:533: error: b has private access in amm
       this.a(afi.b, ajy.a.b.a(), "granite");
                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:531: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:533: error: cannot find symbol
       this.a(afi.b, ajy.a.b.a(), "granite");
                            ^
   symbol:   method a()
   location: variable b of type Map<String,T>
   where T is a type-variable:
     T extends Enum<T>,nw declared in class amm
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:532: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:534: error: cannot find symbol
       this.a(afi.b, ajy.a.c.a(), "granite_smooth");
                          ^
   symbol:   variable c
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:533: error: a has private access in amm
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:535: error: a has private access in amm
       this.a(afi.b, ajy.a.a.a(), "stone");
                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:533: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:535: error: cannot find symbol
       this.a(afi.b, ajy.a.a.a(), "stone");
                            ^
-  symbol:   method a()
-  location: variable a of type ImmutableSet<T>
-  where T is a type-variable:
-    T extends Enum<T>,nw declared in class amm
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:534: error: cannot find symbol
-      this.a(afi.bf, ajz.a.c.a(), "cracked_stonebrick");
-                          ^
-  symbol:   variable c
-  location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:535: error: a has private access in amm
-      this.a(afi.bf, ajz.a.a.a(), "stonebrick");
-                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:535: error: cannot find symbol
-      this.a(afi.bf, ajz.a.a.a(), "stonebrick");
-                            ^
   symbol:   method a()
   location: variable a of type ImmutableSet<T>
   where T is a type-variable:
     T extends Enum<T>,nw declared in class amm
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:536: error: cannot find symbol
+      this.a(afi.bf, ajz.a.c.a(), "cracked_stonebrick");
+                          ^
+  symbol:   variable c
+  location: variable a of type amm<a>
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:537: error: a has private access in amm
+      this.a(afi.bf, ajz.a.a.a(), "stonebrick");
+                          ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:537: error: cannot find symbol
+      this.a(afi.bf, ajz.a.a.a(), "stonebrick");
+                            ^
+  symbol:   method a()
+  location: variable a of type ImmutableSet<T>
+  where T is a type-variable:
+    T extends Enum<T>,nw declared in class amm
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:538: error: cannot find symbol
       this.a(afi.bf, ajz.a.d.a(), "chiseled_stonebrick");
                           ^
   symbol:   variable d
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:537: error: b has private access in amm
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:539: error: b has private access in amm
       this.a(afi.bf, ajz.a.b.a(), "mossy_stonebrick");
                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:537: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:539: error: cannot find symbol
       this.a(afi.bf, ajz.a.b.a(), "mossy_stonebrick");
                             ^
   symbol:   method a()
   location: variable b of type Map<String,T>
   where T is a type-variable:
     T extends Enum<T>,nw declared in class amm
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:538: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:540: error: cannot find symbol
       this.a(afi.U, akb.a.e.a(), "brick_slab");
                          ^
   symbol:   variable e
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:539: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:541: error: cannot find symbol
       this.a(afi.U, akb.a.d.a(), "cobblestone_slab");
                          ^
   symbol:   variable d
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:540: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:542: error: cannot find symbol
       this.a(afi.U, akb.a.c.a(), "old_wood_slab");
                          ^
   symbol:   variable c
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:541: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:543: error: cannot find symbol
       this.a(afi.U, akb.a.g.a(), "nether_brick_slab");
                          ^
   symbol:   variable g
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:542: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:544: error: cannot find symbol
       this.a(afi.U, akb.a.h.a(), "quartz_slab");
                          ^
   symbol:   variable h
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:543: error: b has private access in amm
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:545: error: b has private access in amm
       this.a(afi.U, akb.a.b.a(), "sandstone_slab");
                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:543: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:545: error: cannot find symbol
       this.a(afi.U, akb.a.b.a(), "sandstone_slab");
                            ^
   symbol:   method a()
   location: variable b of type Map<String,T>
   where T is a type-variable:
     T extends Enum<T>,nw declared in class amm
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:544: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:546: error: cannot find symbol
       this.a(afi.U, akb.a.f.a(), "stone_brick_slab");
                          ^
   symbol:   variable f
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:545: error: a has private access in amm
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:547: error: a has private access in amm
       this.a(afi.U, akb.a.a.a(), "stone_slab");
                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:545: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:547: error: cannot find symbol
       this.a(afi.U, akb.a.a.a(), "stone_slab");
                            ^
   symbol:   method a()
   location: variable a of type ImmutableSet<T>
   where T is a type-variable:
     T extends Enum<T>,nw declared in class amm
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:546: error: a has private access in amm
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:548: error: a has private access in amm
       this.a(afi.cP, aih.a.a.a(), "red_sandstone_slab");
                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:546: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:548: error: cannot find symbol
       this.a(afi.cP, aih.a.a.a(), "red_sandstone_slab");
                             ^
   symbol:   method a()
   location: variable a of type ImmutableSet<T>
   where T is a type-variable:
     T extends Enum<T>,nw declared in class amm
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:547: error: a has private access in amm
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:549: error: a has private access in amm
       this.a(afi.H, akc.a.a.a(), "dead_bush");
                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:547: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:549: error: cannot find symbol
       this.a(afi.H, akc.a.a.a(), "dead_bush");
                            ^
   symbol:   method a()
   location: variable a of type ImmutableSet<T>
   where T is a type-variable:
     T extends Enum<T>,nw declared in class amm
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:548: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:550: error: cannot find symbol
       this.a(afi.H, akc.a.c.a(), "fern");
                          ^
   symbol:   variable c
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:549: error: b has private access in amm
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:551: error: b has private access in amm
       this.a(afi.H, akc.a.b.a(), "tall_grass");
                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:549: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:551: error: cannot find symbol
       this.a(afi.H, akc.a.b.a(), "tall_grass");
                            ^
   symbol:   method a()
   location: variable b of type Map<String,T>
   where T is a type-variable:
     T extends Enum<T>,nw declared in class amm
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:550: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:552: error: cannot find symbol
       this.a(afi.bM, aio.a.e.a(), "acacia_slab");
                           ^
   symbol:   variable e
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:551: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:553: error: cannot find symbol
       this.a(afi.bM, aio.a.c.a(), "birch_slab");
                           ^
   symbol:   variable c
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:552: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:554: error: cannot find symbol
       this.a(afi.bM, aio.a.f.a(), "dark_oak_slab");
                           ^
   symbol:   variable f
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:553: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:555: error: cannot find symbol
       this.a(afi.bM, aio.a.d.a(), "jungle_slab");
                           ^
   symbol:   variable d
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:554: error: a has private access in amm
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:556: error: a has private access in amm
       this.a(afi.bM, aio.a.a.a(), "oak_slab");
                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:554: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:556: error: cannot find symbol
       this.a(afi.bM, aio.a.a.a(), "oak_slab");
                             ^
   symbol:   method a()
   location: variable a of type ImmutableSet<T>
   where T is a type-variable:
     T extends Enum<T>,nw declared in class amm
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:555: error: b has private access in amm
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:557: error: b has private access in amm
       this.a(afi.bM, aio.a.b.a(), "spruce_slab");
                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:555: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:557: error: cannot find symbol
       this.a(afi.bM, aio.a.b.a(), "spruce_slab");
                             ^
   symbol:   method a()
   location: variable b of type Map<String,T>
   where T is a type-variable:
     T extends Enum<T>,nw declared in class amm
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:682: error: non-static variable a cannot be referenced from a static context
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:684: error: non-static variable a cannot be referenced from a static context
       this.a(afi.N, agw.a.a.b(), "dandelion");
                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:682: error: a has private access in amm
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:684: error: a has private access in amm
       this.a(afi.N, agw.a.a.b(), "dandelion");
                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:682: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:684: error: cannot find symbol
       this.a(afi.N, agw.a.a.b(), "dandelion");
                            ^
   symbol:   method b()
   location: variable a of type ImmutableSet<T>
   where T is a type-variable:
     T extends Enum<T>,nw declared in class amm
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:790: error: non-static variable a cannot be referenced from a static context
-      this.a(zy.aU, zp.a.a.a(), "cod");
-                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:790: error: int cannot be dereferenced
-      this.a(zy.aU, zp.a.a.a(), "cod");
-                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:791: error: non-static variable a cannot be referenced from a static context
-      this.a(zy.aU, zp.a.b.a(), "salmon");
-                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:791: error: int cannot be dereferenced
-      this.a(zy.aU, zp.a.b.a(), "salmon");
-                        ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:792: error: non-static variable a cannot be referenced from a static context
-      this.a(zy.aU, zp.a.c.a(), "clownfish");
+      this.a(zy.aU, zp.a.a.a(), "cod");
                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:792: error: int cannot be dereferenced
-      this.a(zy.aU, zp.a.c.a(), "clownfish");
+      this.a(zy.aU, zp.a.a.a(), "cod");
                         ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:793: error: non-static variable a cannot be referenced from a static context
-      this.a(zy.aU, zp.a.d.a(), "pufferfish");
+      this.a(zy.aU, zp.a.b.a(), "salmon");
                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:793: error: int cannot be dereferenced
-      this.a(zy.aU, zp.a.d.a(), "pufferfish");
+      this.a(zy.aU, zp.a.b.a(), "salmon");
                         ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:794: error: non-static variable a cannot be referenced from a static context
-      this.a(zy.aV, zp.a.a.a(), "cooked_cod");
+      this.a(zy.aU, zp.a.c.a(), "clownfish");
                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:794: error: int cannot be dereferenced
-      this.a(zy.aV, zp.a.a.a(), "cooked_cod");
+      this.a(zy.aU, zp.a.c.a(), "clownfish");
                         ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:795: error: non-static variable a cannot be referenced from a static context
-      this.a(zy.aV, zp.a.b.a(), "cooked_salmon");
+      this.a(zy.aU, zp.a.d.a(), "pufferfish");
                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:795: error: int cannot be dereferenced
+      this.a(zy.aU, zp.a.d.a(), "pufferfish");
+                        ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:796: error: non-static variable a cannot be referenced from a static context
+      this.a(zy.aV, zp.a.a.a(), "cooked_cod");
+                      ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:796: error: int cannot be dereferenced
+      this.a(zy.aV, zp.a.a.a(), "cooked_cod");
+                        ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:797: error: non-static variable a cannot be referenced from a static context
+      this.a(zy.aV, zp.a.b.a(), "cooked_salmon");
+                      ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:797: error: int cannot be dereferenced
       this.a(zy.aV, zp.a.b.a(), "cooked_salmon");
                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:905: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:907: error: cannot find symbol
       this.a(afi.bg, aho.a.k.a(), "brown_mushroom_block");
                           ^
   symbol:   variable k
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:906: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06096/bjh.java:908: error: cannot find symbol
       this.a(afi.bh, aho.a.k.a(), "red_mushroom_block");
                           ^
   symbol:   variable k
   location: variable a of type amm<a>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06038/bfn.java:29: error: float cannot be dereferenced
-      if (var3 != bgr.b.c || !agf.D(var1)) {
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06038/bfn.java:291: error: float cannot be dereferenced
-            this.a((pr)var5, this.d, bgr.b.c);
-                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06038/bfn.java:294: error: float cannot be dereferenced
-            this.a((pr)var5, this.d, bgr.b.c);
-                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:124: error: cannot find symbol
-      return this.c;
-                 ^
-  symbol: variable c
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:128: error: cannot find symbol
-      this.c = var1;
-          ^
-  symbol: variable c
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:136: error: cannot find symbol
-      this.c = b++;
-          ^
-  symbol: variable c
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:136: error: cannot find symbol
-      this.c = b++;
-               ^
-  symbol:   variable b
-  location: class pk
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:170: error: cannot find symbol
-      return var1 instanceof pk ? ((pk)var1).c == this.c : false;
-                                            ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06038/bfn.java:31: error: cannot find symbol
+      if (var3 != b.c || !agf.D(var1)) {
+                   ^
   symbol:   variable c
-  location: class pk
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:170: error: cannot find symbol
-      return var1 instanceof pk ? ((pk)var1).c == this.c : false;
-                                                      ^
-  symbol: variable c
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:175: error: cannot find symbol
-      return this.c;
+  location: variable b of type jy
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06038/bfn.java:293: error: cannot find symbol
+            this.a((pr)var5, this.d, b.c);
+                                      ^
+  symbol:   variable c
+  location: variable b of type jy
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06038/bfn.java:296: error: float cannot be dereferenced
+            this.a((pr)var5, this.d, bgr.b.c);
+                                          ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:624: error: cannot find symbol
+               mc.b varb = mc.b.a(var53, "Checking entity block collision");
                  ^
-  symbol: variable c
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:623: error: cannot find symbol
-               c var72 = var70.a("Entity being checked for collision");
-                         ^
-  symbol:   variable var70
-  location: class pk
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:625: error: cannot find symbol
-               throw new e(var70);
-                           ^
-  symbol:   variable var70
-  location: class pk
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:689: error: cannot find symbol
-                     c var15 = var14.a("Block being collided with");
+  symbol:   class b
+  location: class mc
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:624: error: non-static variable b cannot be referenced from a static context
+               mc.b varb = mc.b.a(var53, "Checking entity block collision");
+                             ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:624: error: cannot find symbol
+               mc.b varb = mc.b.a(var53, "Checking entity block collision");
                                ^
-  symbol:   variable var14
+  symbol:   method a(Throwable,String)
+  location: variable b of type Gson
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:625: error: cannot find symbol
+               mc.c var72 = var70.a("Entity being checked for collision");
+                 ^
+  symbol:   class c
+  location: class mc
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:625: error: cannot find symbol
+               mc.c var72 = var70.a("Entity being checked for collision");
+                            ^
+  symbol:   variable var70
   location: class pk
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:627: error: cannot find symbol
+               throw new mc.e(var70);
+                           ^
+  symbol:   class e
+  location: class mc
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:627: error: cannot find symbol
+               throw new mc.e(var70);
+                              ^
+  symbol:   variable var70
+  location: class pk
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:690: error: cannot find symbol
+                     mc.b varb2 = mc.b.a(var16, "Colliding entity with block");
+                       ^
+  symbol:   class b
+  location: class mc
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:690: error: non-static variable b cannot be referenced from a static context
+                     mc.b varb2 = mc.b.a(var16, "Colliding entity with block");
+                                    ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:690: error: cannot find symbol
+                     mc.b varb2 = mc.b.a(var16, "Colliding entity with block");
+                                      ^
+  symbol:   method a(Throwable,String)
+  location: variable b of type Gson
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:691: error: cannot find symbol
-                     throw new e(var14);
-                                 ^
+                     mc.c var15 = var14.a("Block being collided with");
+                       ^
+  symbol:   class c
+  location: class mc
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:691: error: cannot find symbol
+                     mc.c var15 = var14.a("Block being collided with");
+                                  ^
   symbol:   variable var14
   location: class pk
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1183: error: cannot find symbol
-         c var4 = var3.a("Entity being saved");
-                  ^
-  symbol:   variable var3
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:692: error: c has private access in mb
+                     mc.c.a(var15, var8, var12);
+                       ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:693: error: cannot find symbol
+                     throw new mc.e(var14);
+                                 ^
+  symbol:   class e
+  location: class mc
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:693: error: cannot find symbol
+                     throw new mc.e(var14);
+                                    ^
+  symbol:   variable var14
   location: class pk
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1184: error: cannot find symbol
+         mc.b varb3 = mc.b.a(var5, "Saving entity NBT");
+           ^
+  symbol:   class b
+  location: class mc
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1184: error: non-static variable b cannot be referenced from a static context
+         mc.b varb3 = mc.b.a(var5, "Saving entity NBT");
+                        ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1184: error: cannot find symbol
+         mc.b varb3 = mc.b.a(var5, "Saving entity NBT");
+                          ^
+  symbol:   method a(Throwable,String)
+  location: variable b of type Gson
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1185: error: cannot find symbol
-         throw new e(var3);
+         mc.c var4 = var3.a("Entity being saved");
+           ^
+  symbol:   class c
+  location: class mc
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1185: error: cannot find symbol
+         mc.c var4 = var3.a("Entity being saved");
                      ^
   symbol:   variable var3
   location: class pk
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1473: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1187: error: cannot find symbol
+         throw new mc.e(var3);
+                     ^
+  symbol:   class e
+  location: class mc
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1187: error: cannot find symbol
+         throw new mc.e(var3);
+                        ^
+  symbol:   variable var3
+  location: class pk
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1246: error: non-static variable b cannot be referenced from a static context
+         b var3 = mc.b.a(var5, "Loading entity NBT");
+                    ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1246: error: cannot find symbol
+         b var3 = mc.b.a(var5, "Loading entity NBT");
+                      ^
+  symbol:   method a(Throwable,String)
+  location: variable b of type Gson
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1475: error: cannot find symbol
             double var3 = var2.b().k() == mc.cq.a.a ? var2.a().p() : var2.a().n();
                                             ^
   symbol:   variable cq
   location: class mc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1474: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1476: error: cannot find symbol
             double var5 = var2.b().k() == mc.cq.a.a ? this.u : this.s;
                                             ^
   symbol:   variable cq
   location: class mc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1475: error: incomparable types: b and cq
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1477: error: incomparable types: b and cq
             var5 = Math.abs(ns.c(var5 - (var2.b().e().c() == cq.b.b ? 1 : 0), var3, var3 - var2.d()));
                                                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1707: error: cannot find symbol
-         this.c,
-             ^
-  symbol: variable c
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1738: error: cannot access adp
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1740: error: cannot access adp
          le var4 = var2.a(var3);
                        ^
   class file for adp not found
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1739: error: cannot access oj
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1741: error: cannot access oj
          le var5 = var2.a(var1);
                        ^
   class file for oj not found
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1742: error: cannot access js
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1744: error: cannot access js
             var5 = var2.a(0);
                        ^
   class file for js not found
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1749: error: incompatible types: mc.pk cannot be converted to pk
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1751: error: incompatible types: mc.pk cannot be converted to pk
          var2.ap().a(this, var3, var4, var5);
                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1796: error: cannot find symbol
-      var1.a("Entity ID", this.c);
-                              ^
-  symbol: variable c
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06230/pr.java:1296: error: method does not override or implement a method from a supertype
-   @Override
-   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06237/wn.java:523: error: incompatible types: Object cannot be converted to auk
-      for (auk var5 : var3) {
-                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06237/wn.java:532: error: cannot find symbol
-         int var3 = var2.l().b();
-                            ^
-  symbol:   method b()
-  location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06237/wn.java:543: error: cannot find symbol
-         int var8 = var7.l().b();
-                            ^
-  symbol:   method b()
-  location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06237/wn.java:1032: error: non-static variable a cannot be referenced from a static context
-            return wn.a.e;
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06237/wn.java:1032: error: e has private access in oq
-            return wn.a.e;
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06237/wn.java:1036: error: non-static variable a cannot be referenced from a static context
-            return wn.a.b;
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06237/wn.java:1036: error: b has private access in oq
-            return wn.a.b;
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06237/wn.java:1040: error: non-static variable a cannot be referenced from a static context
-            return wn.a.c;
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06237/wn.java:1040: error: c has private access in oq
-            return wn.a.c;
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06237/wn.java:1044: error: non-static variable a cannot be referenced from a static context
-            return wn.a.d;
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06237/wn.java:1044: error: d has private access in oq
-            return wn.a.d;
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06237/wn.java:1051: error: non-static variable a cannot be referenced from a static context
-            return wn.a.f;
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06237/wn.java:1051: error: cannot find symbol
-            return wn.a.f;
-                       ^
-  symbol:   variable f
-  location: variable a of type yd
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06237/wn.java:1097: error: non-static variable a cannot be referenced from a static context
-      return wn.a.a;
-               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06237/wn.java:1097: error: a has private access in yd
-      return wn.a.a;
-                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06237/wn.java:1671: error: cannot access adq
-      return MinecraftServer.N().d[0].Q().b("sendCommandFeedback");
-                                     ^
-  class file for adq not found
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06021/bew.java:65: error: float cannot be dereferenced
-         fq var1 = new fq(this.s, this.f.b, this.t, this.u, this.y, this.z, this.C);
-                                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06016/bec.java:175: error: no suitable method found for a(Throwable,String)
-         b var3 = b.a(var6, "Ticking Particle");
-                   ^
-    method jy.a(String) is not applicable
-      (actual and formal argument lists differ in length)
-    method jy.a() is not applicable
-      (actual and formal argument lists differ in length)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06016/bec.java:176: error: incompatible types: mc.c cannot be converted to mc.bej.c
-         c var4 = var3.a("Particle being ticked");
-                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06016/bec.java:178: error: incompatible types: String cannot be converted to int
-         var4.a("Particle", new bec$1(this, var1));
-                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06016/bec.java:179: error: incompatible types: String cannot be converted to int
-         var4.a("Particle Type", new bec$2(this, var5));
-                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06016/bec.java:180: error: constructor e in class e cannot be applied to given types;
-         throw new e(var3);
-               ^
-  required: no arguments
-  found:    b
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06016/bec.java:233: error: no suitable method found for a(Throwable,String)
-                           b var16 = b.a(var19, "Rendering Particle");
-                                      ^
-    method jy.a(String) is not applicable
-      (actual and formal argument lists differ in length)
-    method jy.a() is not applicable
-      (actual and formal argument lists differ in length)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06016/bec.java:234: error: incompatible types: mc.c cannot be converted to mc.bej.c
-                           c var17 = var16.a("Particle being rendered");
-                                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06016/bec.java:235: error: incompatible types: String cannot be converted to int
-                           var17.a("Particle", new bec$3(this, var14));
-                                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06016/bec.java:236: error: incompatible types: String cannot be converted to int
-                           var17.a("Particle Type", new bec$4(this, var8));
-                                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06016/bec.java:237: error: constructor e in class e cannot be applied to given types;
-                           throw new e(var16);
-                                 ^
-  required: no arguments
-  found:    b
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06016/bec.java:251: error: incompatible types: Object cannot be converted to beb
-                  for (beb var21 : var12) {
-                                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05897/avm.java:19: error: non-static variable a cannot be referenced from a static context
-      this.d = avm.a.a(var4);
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05897/avm.java:19: error: cannot find symbol
-      this.d = avm.a.a(var4);
-                    ^
-  symbol:   method a(String)
-  location: variable a of type String
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05897/avm.java:27: error: non-static variable a cannot be referenced from a static context
-      this.d = avm.a.a(var4);
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05897/avm.java:27: error: cannot find symbol
-      this.d = avm.a.a(var4);
-                    ^
-  symbol:   method a(String)
-  location: variable a of type String
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05933/axu.java:113: error: cannot find symbol
-               var4.set(var5, a.h + (String)var4.get(var5));
-                               ^
-  symbol:   variable h
-  location: variable a of type Logger
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05933/axu.java:265: error: cannot find symbol
-               this.a(a.m + "Invalid Item!", var2, var3);
-                       ^
-  symbol:   variable m
-  location: variable a of type Logger
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05933/axu.java:283: error: cannot find symbol
-                     this.a(a.m + "Invalid Entity!", var2, var3);
-                             ^
-  symbol:   variable m
-  location: variable a of type Logger
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05933/axu.java:286: error: cannot find symbol
-                  this.a(a.m + "Invalid Entity!", var2, var3);
-                          ^
-  symbol:   variable m
-  location: variable a of type Logger
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05933/axu.java:307: error: cannot find symbol
-               this.a(a.m + "Invalid statistic/achievement!", var2, var3);
-                       ^
-  symbol:   variable m
-  location: variable a of type Logger
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06034/bfk.java:378: error: non-static variable a cannot be referenced from a static context
-            this.h.s = new auh(auh.a.a, var12, (cq)null, new cj(var12));
-                                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06034/bfk.java:1001: error: int cannot be dereferenced
-               b var31 = b.a(var20, "Rendering screen");
-                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06034/bfk.java:1029: error: non-static variable a cannot be referenced from a static context
-            if (this.h.s != null && this.h.s.a == auh.a.b) {
-                                                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05899/avo.java:483: error: float cannot be dereferenced
-            var7 = a.u + var7;
-                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05899/avo.java:536: error: non-static variable a cannot be referenced from a static context
-            if (this.j.s != null && this.j.s.a == auh.a.b) {
-                                                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:194: error: non-static variable a cannot be referenced from a static context
-         avh.a.f.a(32.0F);
-            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:194: error: float cannot be dereferenced
-         avh.a.f.a(32.0F);
-              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:196: error: non-static variable a cannot be referenced from a static context
-         avh.a.f.a(16.0F);
-            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:196: error: float cannot be dereferenced
-         avh.a.f.a(16.0F);
-              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:273: error: non-static variable a cannot be referenced from a static context
-      if (var1 == avh.a.b) {
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:273: error: float cannot be dereferenced
-      if (var1 == avh.a.b) {
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:277: error: non-static variable a cannot be referenced from a static context
-      if (var1 == avh.a.c) {
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:277: error: float cannot be dereferenced
-      if (var1 == avh.a.c) {
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:281: error: non-static variable a cannot be referenced from a static context
-      if (var1 == avh.a.d) {
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:281: error: float cannot be dereferenced
-      if (var1 == avh.a.d) {
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:285: error: non-static variable a cannot be referenced from a static context
-      if (var1 == avh.a.i) {
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:285: error: float cannot be dereferenced
-      if (var1 == avh.a.i) {
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:289: error: non-static variable a cannot be referenced from a static context
-      if (var1 == avh.a.s) {
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:289: error: float cannot be dereferenced
-      if (var1 == avh.a.s) {
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:294: error: non-static variable a cannot be referenced from a static context
-      if (var1 == avh.a.B) {
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:294: error: float cannot be dereferenced
-      if (var1 == avh.a.B) {
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:299: error: non-static variable a cannot be referenced from a static context
-      if (var1 == avh.a.C) {
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:299: error: float cannot be dereferenced
-      if (var1 == avh.a.C) {
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:304: error: non-static variable a cannot be referenced from a static context
-      if (var1 == avh.a.A) {
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:304: error: float cannot be dereferenced
-      if (var1 == avh.a.A) {
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:309: error: non-static variable a cannot be referenced from a static context
-      if (var1 == avh.a.z) {
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:309: error: float cannot be dereferenced
-      if (var1 == avh.a.z) {
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:314: error: non-static variable a cannot be referenced from a static context
-      if (var1 == avh.a.D) {
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:314: error: float cannot be dereferenced
-      if (var1 == avh.a.D) {
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:325: error: non-static variable a cannot be referenced from a static context
-      if (var1 == avh.a.P) {
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:325: error: float cannot be dereferenced
-      if (var1 == avh.a.P) {
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:330: error: non-static variable a cannot be referenced from a static context
-      if (var1 == avh.a.f) {
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:330: error: float cannot be dereferenced
-      if (var1 == avh.a.f) {
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:335: error: non-static variable a cannot be referenced from a static context
-      if (var1 == avh.a.F) {
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:335: error: float cannot be dereferenced
-      if (var1 == avh.a.F) {
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:339: error: non-static variable a cannot be referenced from a static context
-      if (var1 == avh.a.G) {
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:339: error: float cannot be dereferenced
-      if (var1 == avh.a.G) {
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:344: error: non-static variable a cannot be referenced from a static context
-      if (var1 == avh.a.H) {
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:344: error: float cannot be dereferenced
-      if (var1 == avh.a.H) {
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:349: error: non-static variable a cannot be referenced from a static context
-      if (var1 == avh.a.I) {
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:349: error: float cannot be dereferenced
-      if (var1 == avh.a.I) {
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:353: error: non-static variable a cannot be referenced from a static context
-      if (var1 == avh.a.J) {
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:353: error: float cannot be dereferenced
-      if (var1 == avh.a.J) {
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:359: error: non-static variable a cannot be referenced from a static context
-      if (var1 == avh.a.a) {
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:359: error: float cannot be dereferenced
-      if (var1 == avh.a.a) {
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:363: error: non-static variable a cannot be referenced from a static context
-      if (var1 == avh.a.n) {
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:363: error: float cannot be dereferenced
-      if (var1 == avh.a.n) {
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:367: error: non-static variable a cannot be referenced from a static context
-      if (var1 == avh.a.o) {
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:367: error: float cannot be dereferenced
-      if (var1 == avh.a.o) {
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:371: error: non-static variable a cannot be referenced from a static context
-      if (var1 == avh.a.g) {
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:371: error: float cannot be dereferenced
-      if (var1 == avh.a.g) {
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:375: error: non-static variable a cannot be referenced from a static context
-      if (var1 == avh.a.k) {
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:375: error: float cannot be dereferenced
-      if (var1 == avh.a.k) {
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:379: error: non-static variable a cannot be referenced from a static context
-      if (var1 == avh.a.E) {
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:379: error: float cannot be dereferenced
-      if (var1 == avh.a.E) {
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:384: error: non-static variable a cannot be referenced from a static context
-      if (var1 == avh.a.j) {
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:384: error: float cannot be dereferenced
-      if (var1 == avh.a.j) {
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:388: error: non-static variable a cannot be referenced from a static context
-      if (var1 == avh.a.h) {
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:388: error: float cannot be dereferenced
-      if (var1 == avh.a.h) {
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:393: error: non-static variable a cannot be referenced from a static context
-      if (var1 == avh.a.l) {
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:393: error: float cannot be dereferenced
-      if (var1 == avh.a.l) {
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:398: error: non-static variable a cannot be referenced from a static context
-      if (var1 == avh.a.m) {
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:398: error: float cannot be dereferenced
-      if (var1 == avh.a.m) {
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:403: error: non-static variable a cannot be referenced from a static context
-      if (var1 == avh.a.p) {
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:403: error: float cannot be dereferenced
-      if (var1 == avh.a.p) {
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:407: error: non-static variable a cannot be referenced from a static context
-      if (var1 == avh.a.K) {
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:407: error: float cannot be dereferenced
-      if (var1 == avh.a.K) {
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:411: error: non-static variable a cannot be referenced from a static context
-      if (var1 == avh.a.L) {
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:411: error: float cannot be dereferenced
-      if (var1 == avh.a.L) {
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:415: error: non-static variable a cannot be referenced from a static context
-      if (var1 == avh.a.M) {
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:415: error: float cannot be dereferenced
-      if (var1 == avh.a.M) {
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:419: error: non-static variable a cannot be referenced from a static context
-      if (var1 == avh.a.N) {
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:419: error: float cannot be dereferenced
-      if (var1 == avh.a.N) {
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:423: error: non-static variable a cannot be referenced from a static context
-      if (var1 == avh.a.O) {
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:423: error: float cannot be dereferenced
-      if (var1 == avh.a.O) {
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:427: error: non-static variable a cannot be referenced from a static context
-      if (var1 == avh.a.q) {
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:427: error: float cannot be dereferenced
-      if (var1 == avh.a.q) {
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:431: error: non-static variable a cannot be referenced from a static context
-      if (var1 == avh.a.r) {
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:431: error: float cannot be dereferenced
-      if (var1 == avh.a.r) {
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:435: error: non-static variable a cannot be referenced from a static context
-      if (var1 == avh.a.t) {
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:435: error: float cannot be dereferenced
-      if (var1 == avh.a.t) {
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:439: error: non-static variable a cannot be referenced from a static context
-      if (var1 == avh.a.u) {
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:439: error: float cannot be dereferenced
-      if (var1 == avh.a.u) {
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:443: error: non-static variable a cannot be referenced from a static context
-      if (var1 == avh.a.y) {
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:443: error: float cannot be dereferenced
-      if (var1 == avh.a.y) {
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:447: error: non-static variable a cannot be referenced from a static context
-      if (var1 == avh.a.v) {
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:447: error: float cannot be dereferenced
-      if (var1 == avh.a.v) {
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:454: error: non-static variable a cannot be referenced from a static context
-      if (var1 == avh.a.w) {
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:454: error: float cannot be dereferenced
-      if (var1 == avh.a.w) {
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:459: error: non-static variable a cannot be referenced from a static context
-      if (var1 == avh.a.x) {
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:459: error: float cannot be dereferenced
-      if (var1 == avh.a.x) {
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:464: error: non-static variable a cannot be referenced from a static context
-      if (var1 == avh.a.P) {
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:464: error: float cannot be dereferenced
-      if (var1 == avh.a.P) {
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:469: error: non-static variable a cannot be referenced from a static context
-      if (var1 == avh.a.Q) {
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:469: error: float cannot be dereferenced
-      if (var1 == avh.a.Q) {
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:473: error: non-static variable a cannot be referenced from a static context
-      if (var1 == avh.a.R) {
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:473: error: float cannot be dereferenced
-      if (var1 == avh.a.R) {
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:477: error: non-static variable a cannot be referenced from a static context
-      if (var1 == avh.a.S) {
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:477: error: float cannot be dereferenced
-      if (var1 == avh.a.S) {
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:485: error: non-static variable a cannot be referenced from a static context
-      return var1 == avh.a.c
-                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:485: error: float cannot be dereferenced
-      return var1 == avh.a.c
-                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:488: error: non-static variable a cannot be referenced from a static context
-            var1 == avh.a.d
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:488: error: float cannot be dereferenced
-            var1 == avh.a.d
-                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:491: error: non-static variable a cannot be referenced from a static context
-                  var1 == avh.a.e
-                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:491: error: float cannot be dereferenced
-                  var1 == avh.a.e
-                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:494: error: non-static variable a cannot be referenced from a static context
-                        var1 == avh.a.b
-                                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:494: error: float cannot be dereferenced
-                        var1 == avh.a.b
-                                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:497: error: non-static variable a cannot be referenced from a static context
-                              var1 == avh.a.s
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1801: error: int cannot be dereferenced
+      var1.a("Entity's Block location", c.a(ns.c(this.s), ns.c(this.t), ns.c(this.u)));
                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:497: error: float cannot be dereferenced
-                              var1 == avh.a.s
-                                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:500: error: non-static variable a cannot be referenced from a static context
-                                    var1 == avh.a.B
-                                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:500: error: float cannot be dereferenced
-                                    var1 == avh.a.B
-                                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:503: error: non-static variable a cannot be referenced from a static context
-                                          var1 == avh.a.C
-                                                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:503: error: float cannot be dereferenced
-                                          var1 == avh.a.C
-                                                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:506: error: non-static variable a cannot be referenced from a static context
-                                                var1 == avh.a.z
-                                                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:506: error: float cannot be dereferenced
-                                                var1 == avh.a.z
-                                                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:509: error: non-static variable a cannot be referenced from a static context
-                                                      var1 == avh.a.A
-                                                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:509: error: float cannot be dereferenced
-                                                      var1 == avh.a.A
-                                                                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:512: error: non-static variable a cannot be referenced from a static context
-                                                            var1 == avh.a.i
-                                                                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:512: error: float cannot be dereferenced
-                                                            var1 == avh.a.i
-                                                                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:515: error: non-static variable a cannot be referenced from a static context
-                                                                  var1 == avh.a.D
-                                                                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:515: error: float cannot be dereferenced
-                                                                  var1 == avh.a.D
-                                                                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:518: error: non-static variable a cannot be referenced from a static context
-                                                                        var1 == avh.a.f
-                                                                                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:518: error: float cannot be dereferenced
-                                                                        var1 == avh.a.f
-                                                                                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:521: error: non-static variable a cannot be referenced from a static context
-                                                                              var1 == avh.a.F
-                                                                                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:521: error: float cannot be dereferenced
-                                                                              var1 == avh.a.F
-                                                                                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:524: error: non-static variable a cannot be referenced from a static context
-                                                                                    var1 == avh.a.G
-                                                                                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:524: error: float cannot be dereferenced
-                                                                                    var1 == avh.a.G
-                                                                                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:527: error: non-static variable a cannot be referenced from a static context
-                                                                                          var1 == avh.a.H
-                                                                                                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:527: error: float cannot be dereferenced
-                                                                                          var1 == avh.a.H
-                                                                                                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:529: error: non-static variable a cannot be referenced from a static context
-                                                                                             : (var1 == avh.a.I ? this.N : (var1 == avh.a.J ? this.O : 0.0F))
-                                                                                                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:529: error: float cannot be dereferenced
-                                                                                             : (var1 == avh.a.I ? this.N : (var1 == avh.a.J ? this.O : 0.0F))
-                                                                                                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:529: error: non-static variable a cannot be referenced from a static context
-                                                                                             : (var1 == avh.a.I ? this.N : (var1 == avh.a.J ? this.O : 0.0F))
-                                                                                                                                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:529: error: float cannot be dereferenced
-                                                                                             : (var1 == avh.a.I ? this.N : (var1 == avh.a.J ? this.O : 0.0F))
-                                                                                                                                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:602: error: non-static variable a cannot be referenced from a static context
-         return var1 == avh.a.b
-                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:602: error: float cannot be dereferenced
-         return var1 == avh.a.b
-                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:609: error: non-static variable a cannot be referenced from a static context
-               var1 == avh.a.c
-                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:609: error: float cannot be dereferenced
-               var1 == avh.a.c
-                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:616: error: non-static variable a cannot be referenced from a static context
-                     var1 == avh.a.i
-                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:616: error: float cannot be dereferenced
-                     var1 == avh.a.i
-                                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:619: error: non-static variable a cannot be referenced from a static context
-                           var1 == avh.a.k
-                                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:619: error: float cannot be dereferenced
-                           var1 == avh.a.k
-                                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:622: error: non-static variable a cannot be referenced from a static context
-                                 var1 == avh.a.d
-                                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:622: error: float cannot be dereferenced
-                                 var1 == avh.a.d
-                                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:629: error: non-static variable a cannot be referenced from a static context
-                                       var1 == avh.a.e
-                                                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:629: error: float cannot be dereferenced
-                                       var1 == avh.a.e
-                                                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:632: error: non-static variable a cannot be referenced from a static context
-                                             var1 == avh.a.s
-                                                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:632: error: float cannot be dereferenced
-                                             var1 == avh.a.s
-                                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:635: error: non-static variable a cannot be referenced from a static context
-                                                   var1 == avh.a.C
-                                                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:635: error: float cannot be dereferenced
-                                                   var1 == avh.a.C
-                                                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:638: error: non-static variable a cannot be referenced from a static context
-                                                         var1 == avh.a.B
-                                                                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:638: error: float cannot be dereferenced
-                                                         var1 == avh.a.B
-                                                                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:641: error: non-static variable a cannot be referenced from a static context
-                                                               var1 == avh.a.A
-                                                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:641: error: float cannot be dereferenced
-                                                               var1 == avh.a.A
-                                                                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:644: error: non-static variable a cannot be referenced from a static context
-                                                                     var1 == avh.a.f
-                                                                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:644: error: float cannot be dereferenced
-                                                                     var1 == avh.a.f
-                                                                                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:647: error: non-static variable a cannot be referenced from a static context
-                                                                           var1 == avh.a.D
-                                                                                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:647: error: float cannot be dereferenced
-                                                                           var1 == avh.a.D
-                                                                                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:650: error: non-static variable a cannot be referenced from a static context
-                                                                                 var1 == avh.a.J
-                                                                                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:650: error: float cannot be dereferenced
-                                                                                 var1 == avh.a.J
-                                                                                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:653: error: non-static variable a cannot be referenced from a static context
-                                                                                       var1 == avh.a.I
-                                                                                                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:653: error: float cannot be dereferenced
-                                                                                       var1 == avh.a.I
-                                                                                                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:656: error: non-static variable a cannot be referenced from a static context
-                                                                                             var1 == avh.a.F
-                                                                                                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:656: error: float cannot be dereferenced
-                                                                                             var1 == avh.a.F
-                                                                                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:680: error: non-static variable a cannot be referenced from a static context
-      } else if (var1 == avh.a.n) {
-                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:680: error: float cannot be dereferenced
-      } else if (var1 == avh.a.n) {
-                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:682: error: non-static variable a cannot be referenced from a static context
-      } else if (var1 == avh.a.p) {
-                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:682: error: float cannot be dereferenced
-      } else if (var1 == avh.a.p) {
-                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:684: error: non-static variable a cannot be referenced from a static context
-      } else if (var1 == avh.a.o) {
-                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:684: error: float cannot be dereferenced
-      } else if (var1 == avh.a.o) {
-                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:686: error: non-static variable a cannot be referenced from a static context
-      } else if (var1 == avh.a.m) {
-                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:686: error: float cannot be dereferenced
-      } else if (var1 == avh.a.m) {
-                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:688: error: non-static variable a cannot be referenced from a static context
-      } else if (var1 == avh.a.K) {
-                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:688: error: float cannot be dereferenced
-      } else if (var1 == avh.a.K) {
-                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:690: error: non-static variable a cannot be referenced from a static context
-      } else if (var1 == avh.a.M) {
-                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:690: error: float cannot be dereferenced
-      } else if (var1 == avh.a.M) {
-                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:692: error: non-static variable a cannot be referenced from a static context
-      } else if (var1 == avh.a.N) {
-                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:692: error: float cannot be dereferenced
-      } else if (var1 == avh.a.N) {
-                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:694: error: non-static variable a cannot be referenced from a static context
-      } else if (var1 == avh.a.O) {
-                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:694: error: float cannot be dereferenced
-      } else if (var1 == avh.a.O) {
-                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:696: error: non-static variable a cannot be referenced from a static context
-      } else if (var1 == avh.a.k) {
-                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:696: error: float cannot be dereferenced
-      } else if (var1 == avh.a.k) {
-                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:698: error: non-static variable a cannot be referenced from a static context
-      } else if (var1 == avh.a.l) {
-                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:698: error: float cannot be dereferenced
-      } else if (var1 == avh.a.l) {
-                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:768: error: non-static variable a cannot be referenced from a static context
-                     this.g = (int)avh.a.i.f();
-                                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:768: error: float cannot be dereferenced
-                     this.g = (int)avh.a.i.f();
-                                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:771: error: non-static variable a cannot be referenced from a static context
-                  if (this.g <= 0 || this.g > avh.a.i.f()) {
-                                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:771: error: float cannot be dereferenced
-                  if (this.g <= 0 || this.g > avh.a.i.f()) {
-                                                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:772: error: non-static variable a cannot be referenced from a static context
-                     this.g = (int)avh.a.i.f();
-                                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05894/avh.java:772: error: float cannot be dereferenced
-                     this.g = (int)avh.a.i.f();
-                                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06184/ek.java:35: error: ek is not abstract and does not override abstract method channelRead0(ChannelHandlerContext,ff) in SimpleChannelInboundHandler
-public class ek extends SimpleChannelInboundHandler<ff> {
-       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06184/ek.java:234: error: incompatible types: Class<NioSocketChannel> cannot be converted to Class<EpollSocketChannel>
-         var4 = NioSocketChannel.class;
-                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06140/bnm.java:176: error: incompatible types: Object cannot be converted to File
-      for (File var4 : var1) {
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06140/bnm.java:283: error: cannot find symbol
-         return this.d == null ? a.m + "Invalid pack.mcmeta (or missing 'pack' section)" : this.d.a().d();
-                                  ^
-  symbol:   variable m
-  location: variable a of type bnk
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06121/bmh.java:19: error: bmh is not abstract and does not override abstract method getMultiTexID() in bmk
-public class bmh extends bly implements bmn {
-       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06121/bmh.java:128: error: boolean cannot be dereferenced
-            b var13 = b.a(var19, "Applying mipmap");
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06121/bmh.java:160: error: boolean cannot be dereferenced
-            b var15 = b.a(var17, "Stitching texture atlas");
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06121/bmh.java:172: error: incompatible types: Object cannot be converted to bmi
-      for (bmi var39 : var36.values()) {
-                                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06164/bpz.java:45: error: incompatible types: Object cannot be converted to Entry
-                  for (Entry var8 : var6.entrySet()) {
-                                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06048/bgd.java:60: error: no suitable method found for a(Throwable,String)
-         b var6 = b.a(var8, "Tesselating block in world");
-                   ^
-    method avh.a(avb,int) is not applicable
-      (argument mismatch; Throwable cannot be converted to avb)
-    method avh.a(a,float) is not applicable
-      (argument mismatch; Throwable cannot be converted to a)
-    method avh.a(a,int) is not applicable
-      (argument mismatch; Throwable cannot be converted to a)
-    method avh.a(String[],int) is not applicable
-      (argument mismatch; Throwable cannot be converted to String[])
-    method avh.a(bpg,float) is not applicable
-      (argument mismatch; Throwable cannot be converted to bpg)
-    method avh.a(wo,boolean) is not applicable
-      (argument mismatch; Throwable cannot be converted to wo)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06048/bgd.java:62: error: incompatible types: c cannot be converted to boq
-         c.a(var7, var2, var1.c(), var1.c().c(var1));
-             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02160/aOX.java:14: error: aOX is not abstract and does not override abstract method v(axu) in Vp
-public class aOX extends Vp<axu> {
-       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:62: error: bcy is not abstract and does not override abstract method a(fy) in fj
-public class bcy implements fj {
-       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:96: error: reference to a is ambiguous
-         this.f.a(null);
-               ^
-  both method <V>a(Callable<V>) in ave and method a(Runnable) in ave match
-  where V is a type-variable:
-    V extends Object declared in method <V>a(Callable<V>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:493: error: incompatible types: mc.eu cannot be converted to eu
-            this.f.a(new DisconnectedRealmsScreen(((awr)this.e).a(), "disconnect.lost", var1).getProxy());
-                                                                                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:528: error: method a in class fh cannot be applied to given types;
-      fh.a(var1, this, this.f);
-        ^
-  required: ff<T>,T,od
-  found:    fy,bcy,ave
-  reason: cannot infer type-variable(s) T
-    (argument mismatch; fy cannot be converted to ff<T>)
-  where T is a type-variable:
-    T extends ep declared in method <T>a(ff<T>,T,od)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:529: error: cannot find symbol
-      Xl var2 = ais.bhl.b(new aQu(var1.a()), var1.c());
-                                      ^
-  symbol:   method a()
-  location: variable var1 of type fy
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:529: error: cannot find symbol
-      Xl var2 = ais.bhl.b(new aQu(var1.a()), var1.c());
-                                                 ^
-  symbol:   method c()
-  location: variable var1 of type fy
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:530: error: cannot find symbol
-      var2 = akc.c(var2, var1.c());
-                             ^
-  symbol:   method c()
-  location: variable var1 of type fy
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:531: error: cannot find symbol
-      if (var1.c() == 2) {
-              ^
-  symbol:   method c()
-  location: variable var1 of type fy
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:543: error: cannot find symbol
-            if (!aBQ.lu(var1.a().c())) {
-                            ^
-  symbol:   method a()
-  location: variable var1 of type fy
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:545: error: cannot find symbol
-               if (var1.c() == 2) {
-                       ^
-  symbol:   method c()
-  location: variable var1 of type fy
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:715: error: reference to a is ambiguous
-            this.f.a(null);
-                  ^
-  both method <V>a(Callable<V>) in ave and method a(Runnable) in ave match
-  where V is a type-variable:
-    V extends Object declared in method <V>a(Callable<V>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:772: error: reference to a is ambiguous
-         var4.a(var5);
-             ^
-  both method a(og) in bew and method a(ol) in bew match
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:913: error: method a in class fh cannot be applied to given types;
-      fh.a(var1, this, this.f);
-        ^
-  required: ff<T>,T,od
-  found:    fu,bcy,ave
-  reason: cannot infer type-variable(s) T
-    (argument mismatch; fu cannot be converted to ff<T>)
-  where T is a type-variable:
-    T extends ep declared in method <T>a(ff<T>,T,od)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:914: error: cannot find symbol
-      this.f.f.c(var1.a(), var1.d(), var1.b(), var1.c());
-                     ^
-  symbol:   method a()
-  location: variable var1 of type fu
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:914: error: cannot find symbol
-      this.f.f.c(var1.a(), var1.d(), var1.b(), var1.c());
-                               ^
-  symbol:   method d()
-  location: variable var1 of type fu
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:914: error: cannot find symbol
-      this.f.f.c(var1.a(), var1.d(), var1.b(), var1.c());
-                                         ^
-  symbol:   method b()
-  location: variable var1 of type fu
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:914: error: cannot find symbol
-      this.f.f.c(var1.a(), var1.d(), var1.b(), var1.c());
-                                                   ^
-  symbol:   method c()
-  location: variable var1 of type fu
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:1046: error: non-static variable a cannot be referenced from a static context
-      if (var1.a == gy.a.b) {
-                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:1050: error: non-static variable a cannot be referenced from a static context
-      } else if (var1.a == gy.a.c) {
-                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:1126: error: non-static variable a cannot be referenced from a static context
-         if (var1.b() == gz.a.e) {
-                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:1133: error: non-static variable a cannot be referenced from a static context
-               if (var1.b() == gz.a.a) {
-                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:1199: error: non-static variable a cannot be referenced from a static context
-               var4.a(bde.a.valueOf(var6.ado().name()));
-                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:1217: error: non-static variable a cannot be referenced from a static context
-            } else if (var4 != null && var4.b() == bde.a.a) {
-                                                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:1217: error: cannot find symbol
-            } else if (var4 != null && var4.b() == bde.a.a) {
-                                                        ^
-  symbol:   variable a
-  location: variable a of type String
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:1220: error: non-static variable a cannot be referenced from a static context
-            } else if (var4 != null && var4.b() != bde.a.c) {
-                                                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:1220: error: cannot find symbol
-            } else if (var4 != null && var4.b() != bde.a.c) {
-                                                        ^
-  symbol:   variable c
-  location: variable a of type String
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:1316: error: incompatible types: bdb cannot be converted to adm
-            ave.A().j.a(new aX(ave.A().f, var36, var39, var8, var10, var12, var14, var16));
-                                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05992/bcy.java:1397: error: int cannot be dereferenced
-            var3.a(a.a(var1.h()));
-                    ^
 Note: Some input files use or override a deprecated API.
 Note: Recompile with -Xlint:deprecation for details.
 Note: Some input files use or override a deprecated API that is marked for removal.
@@ -2533,6 +1692,6 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-551 errors
+295 errors
 5 warnings
-printing javac parameters to: /home/z/work/extract/WingClient/javac.20261223_224357.args
+printing javac parameters to: /home/z/work/extract/WingClient/javac.20261223_234027.args

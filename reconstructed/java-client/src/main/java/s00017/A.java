@@ -5,7 +5,7 @@ public class A extends avrX {
    double dc;
 
    public A(double var1, int var3) {
-      super(ave.A(), var3);
+      super(var1, var3);
       this.dc = var1;
    }
 

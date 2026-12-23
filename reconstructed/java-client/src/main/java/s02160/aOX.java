@@ -57,6 +57,11 @@ public class aOX extends Vp<axu> {
       return var1 == null ? true : !(var1 instanceof awz) && !(var1 instanceof axs) && !(var1 instanceof axr) && !(var1 instanceof ct);
    }
 
+   @Override
+   public boolean v(axu var1) {
+      return this.b(var1);
+   }
+
    public At.a a(awz var1) {
       return new aOY(this, var1);
    }
