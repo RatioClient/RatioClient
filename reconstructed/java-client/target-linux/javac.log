@@ -3,46 +3,17 @@
           ^
   symbol:   class Collection
   location: class ahs
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06264/bgg.java:2: error: package net.minecraftforge.client.model.pipeline does not exist
-import net.minecraftforge.client.model.pipeline.IVertexConsumer;
-                                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06264/bgg.java:3: error: package net.minecraftforge.client.model.pipeline does not exist
-import net.minecraftforge.client.model.pipeline.IVertexProducer;
-                                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06264/bgg.java:4: error: package net.optifine.model does not exist
-import net.optifine.model.QuadBounds;
-                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06264/bgg.java:6: error: cannot find symbol
-public class bgg implements IVertexProducer {
-                            ^
-  symbol: class IVertexProducer
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06264/bgg.java:12: error: cannot find symbol
-   private QuadBounds quadBounds;
-           ^
-  symbol:   class QuadBounds
-  location: class bgg
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06264/bgg.java:112: error: cannot find symbol
-   public void pipe(IVertexConsumer var1) {
-                    ^
-  symbol:   class IVertexConsumer
-  location: class bgg
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06264/bgg.java:171: error: cannot find symbol
-   public QuadBounds getQuadBounds() {
-          ^
-  symbol:   class QuadBounds
-  location: class bgg
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05049/b.java:21: error: package me.friwi.jcefmaven does not exist
-import me.friwi.jcefmaven.CefAppBuilder;
-                         ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05049/b.java:33: warning: FwDispatcher is internal proprietary API and may be removed in a future release
 import sun.awt.FwDispatcher;
               ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03511/awT.java:19: error: cannot inherit from final awQ
 extends awQ {
         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03622/ayY.java:8: error: package net.badlion.odin.settings.AudioDeviceList does not exist
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03622/ayY.java:8: error: cannot find symbol
 import net.badlion.odin.settings.AudioDeviceList.AudioDevice;
                                                 ^
+  symbol:   class AudioDevice
+  location: class AudioDeviceList
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03622/ayY.java:27: error: cannot find symbol
    public Optional<AudioDevice> aI(List<AudioDevice> var1) {
                                         ^
@@ -56,61 +27,11 @@ import net.badlion.odin.settings.AudioDeviceList.AudioDevice;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05052/e.java:7: warning: FwDispatcher is internal proprietary API and may be removed in a future release
 import sun.awt.FwDispatcher;
               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06268/aRw.java:8: error: cannot find symbol
-import net.optifine.SmartAnimations;
-                   ^
-  symbol:   class SmartAnimations
-  location: package net.optifine
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06268/aRw.java:9: error: package net.optifine.shaders does not exist
-import net.optifine.shaders.Shaders;
-                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05050/c.java:5: error: package me.friwi.jcefmaven does not exist
-import me.friwi.jcefmaven.EnumProgress;
-                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05050/c.java:6: error: package me.friwi.jcefmaven.impl.progress does not exist
-import me.friwi.jcefmaven.impl.progress.ConsoleProgressHandler;
-                                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05050/c.java:9: error: cannot find symbol
-class c extends ConsoleProgressHandler {
-                ^
-  symbol: class ConsoleProgressHandler
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05050/c.java:17: error: cannot find symbol
-   public void handleProgress(EnumProgress var1, float var2) {
-                              ^
-  symbol:   class EnumProgress
-  location: class c
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06069/bhl.java:7: error: cannot access IEntityRenderer
-public class bhl extends bhd<alp> {
-                         ^
-  class file for net.optifine.entity.model.IEntityRenderer not found
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06277/GuiOtherSettingsOF.java:26: error: cannot find symbol
    private TooltipManager tooltipManager = new TooltipManager(this, new TooltipProviderOptions());
            ^
   symbol:   class TooltipManager
   location: class GuiOtherSettingsOF
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:15: error: package net.optifine.config does not exist
-import net.optifine.config.Matches;
-                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:16: error: package net.optifine.model does not exist
-import net.optifine.model.BlockModelUtils;
-                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:17: error: package net.optifine.model does not exist
-import net.optifine.model.ListQuadsOverlay;
-                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:18: error: cannot find symbol
-import net.optifine.render.RenderEnv;
-                          ^
-  symbol:   class RenderEnv
-  location: package net.optifine.render
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:19: error: package net.optifine.util does not exist
-import net.optifine.util.PropertiesOrdered;
-                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:20: error: package net.optifine.util does not exist
-import net.optifine.util.ResUtils;
-                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:21: error: package net.optifine.util does not exist
-import net.optifine.util.TileEntityUtils;
-                        ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:27: error: cannot find symbol
    private static ConnectedProperties[][] blockProperties = (ConnectedProperties[][])null;
                   ^
@@ -201,40 +122,10 @@ import net.optifine.util.TileEntityUtils;
                         ^
   symbol:   class BlockDir
   location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:60: error: cannot find symbol
-   public static bgg[] getConnectedTexture(adq var0, alz var1, cj var2, bgg var3, RenderEnv var4) {
-                                                                                  ^
-  symbol:   class RenderEnv
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:76: error: cannot find symbol
-   private static boolean skipConnectedTexture(adq var0, alz var1, cj var2, bgg var3, RenderEnv var4) {
-                                                                                      ^
-  symbol:   class RenderEnv
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:137: error: cannot find symbol
-   protected static bgg[] getQuads(bmi var0, bgg var1, RenderEnv var2) {
-                                                       ^
-  symbol:   class RenderEnv
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:223: error: cannot find symbol
-   private static bgg[] getConnectedTextureMultiPass(adq var0, alz var1, cj var2, cq var3, bgg var4, RenderEnv var5) {
-                                                                                                     ^
-  symbol:   class RenderEnv
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:256: error: cannot find symbol
-   public static bgg[] getConnectedTextureSingle(adq var0, alz var1, cj var2, cq var3, bgg var4, boolean var5, int var6, RenderEnv var7) {
-                                                                                                                         ^
-  symbol:   class RenderEnv
-  location: class ConnectedTextures
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:349: error: cannot find symbol
    private static bgg[] getConnectedTexture(ConnectedProperties var0, adq var1, aly var2, cj var3, int var4, bgg var5, int var6, RenderEnv var7) {
                                             ^
   symbol:   class ConnectedProperties
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:349: error: cannot find symbol
-   private static bgg[] getConnectedTexture(ConnectedProperties var0, adq var1, aly var2, cj var3, int var4, bgg var5, int var6, RenderEnv var7) {
-                                                                                                                                 ^
-  symbol:   class RenderEnv
   location: class ConnectedTextures
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:501: error: cannot find symbol
    private static bmi getConnectedTextureRandom(ConnectedProperties var0, adq var1, aly var2, cj var3, int var4) {
@@ -256,70 +147,35 @@ import net.optifine.util.TileEntityUtils;
                                              ^
   symbol:   class ConnectedProperties
   location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:597: error: cannot find symbol
-   private static bmi getConnectedTextureCtm(ConnectedProperties var0, adq var1, alz var2, cj var3, int var4, int var5, bmi var6, int var7, RenderEnv var8) {
-                                                                                                                                            ^
-  symbol:   class RenderEnv
-  location: class ConnectedTextures
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:603: error: cannot find symbol
-      ConnectedProperties var0, adq var1, alz var2, cj var3, int var4, int var5, bgg var6, int var7, RenderEnv var8
-      ^
-  symbol:   class ConnectedProperties
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:603: error: cannot find symbol
-      ConnectedProperties var0, adq var1, alz var2, cj var3, int var4, int var5, bgg var6, int var7, RenderEnv var8
-                                                                                                     ^
-  symbol:   class RenderEnv
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:611: error: cannot find symbol
       ConnectedProperties var0, adq var1, alz var2, cj var3, int var4, int var5, bgg var6, int var7, RenderEnv var8
       ^
   symbol:   class ConnectedProperties
   location: class ConnectedTextures
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:611: error: cannot find symbol
       ConnectedProperties var0, adq var1, alz var2, cj var3, int var4, int var5, bgg var6, int var7, RenderEnv var8
-                                                                                                     ^
-  symbol:   class RenderEnv
+      ^
+  symbol:   class ConnectedProperties
   location: class ConnectedTextures
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:754: error: cannot find symbol
    private static bgg[] getConnectedTextureOverlayFixed(ConnectedProperties var0, bgg var1, RenderEnv var2) {
                                                         ^
   symbol:   class ConnectedProperties
   location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:754: error: cannot find symbol
-   private static bgg[] getConnectedTextureOverlayFixed(ConnectedProperties var0, bgg var1, RenderEnv var2) {
-                                                                                            ^
-  symbol:   class RenderEnv
-  location: class ConnectedTextures
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:778: error: cannot find symbol
    private static bgg[] getConnectedTextureOverlayRandom(ConnectedProperties var0, adq var1, aly var2, cj var3, int var4, bgg var5, RenderEnv var6) {
                                                          ^
   symbol:   class ConnectedProperties
   location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:778: error: cannot find symbol
-   private static bgg[] getConnectedTextureOverlayRandom(ConnectedProperties var0, adq var1, aly var2, cj var3, int var4, bgg var5, RenderEnv var6) {
-                                                                                                                                    ^
-  symbol:   class RenderEnv
-  location: class ConnectedTextures
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:802: error: cannot find symbol
    private static bgg[] getConnectedTextureOverlayRepeat(ConnectedProperties var0, cj var1, int var2, bgg var3, RenderEnv var4) {
                                                          ^
   symbol:   class ConnectedProperties
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:802: error: cannot find symbol
-   private static bgg[] getConnectedTextureOverlayRepeat(ConnectedProperties var0, cj var1, int var2, bgg var3, RenderEnv var4) {
-                                                                                                                ^
-  symbol:   class RenderEnv
   location: class ConnectedTextures
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:827: error: cannot find symbol
       ConnectedProperties var0, adq var1, alz var2, cj var3, int var4, int var5, bgg var6, int var7, RenderEnv var8
       ^
   symbol:   class ConnectedProperties
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:827: error: cannot find symbol
-      ConnectedProperties var0, adq var1, alz var2, cj var3, int var4, int var5, bgg var6, int var7, RenderEnv var8
-                                                                                                     ^
-  symbol:   class RenderEnv
   location: class ConnectedTextures
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:852: error: cannot find symbol
    private static BlockDir[] getSideDirections(int var0, int var1) {
@@ -335,11 +191,6 @@ import net.optifine.util.TileEntityUtils;
    private static int getConnectedTextureCtmIndex(ConnectedProperties var0, adq var1, alz var2, cj var3, int var4, int var5, bmi var6, int var7, RenderEnv var8) {
                                                   ^
   symbol:   class ConnectedProperties
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:910: error: cannot find symbol
-   private static int getConnectedTextureCtmIndex(ConnectedProperties var0, adq var1, alz var2, cj var3, int var4, int var5, bmi var6, int var7, RenderEnv var8) {
-                                                                                                                                                 ^
-  symbol:   class RenderEnv
   location: class ConnectedTextures
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:1204: error: cannot find symbol
    private static boolean isNeighbourOverlay(ConnectedProperties var0, adq var1, alz var2, cj var3, int var4, bmi var5, int var6) {
@@ -411,187 +262,23 @@ import net.optifine.util.TileEntityUtils;
                                  ^
   symbol:   class ConnectedProperties
   location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03682/azf.java:8: error: package net.badlion.odin does not exist
-import net.badlion.odin.OdinNative;
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03685/azi.java:10: error: package net.badlion.odin does not exist
-import net.badlion.odin.OdinNative;
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03685/azi.java:11: error: package net.badlion.odin.settings does not exist
-import net.badlion.odin.settings.AudioDeviceList;
-                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03685/azi.java:12: error: package net.badlion.odin.settings does not exist
-import net.badlion.odin.settings.OdinSettings;
-                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03685/azi.java:13: error: package net.badlion.odin.settings.AudioDeviceList does not exist
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03685/azi.java:13: error: cannot find symbol
 import net.badlion.odin.settings.AudioDeviceList.AudioDevice;
                                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03620/ayW.java:5: error: package net.badlion.odin.settings does not exist
-import net.badlion.odin.settings.OdinCaptureType;
-                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03620/ayW.java:25: error: cannot find symbol
-   public OdinCaptureType toOdin() {
-          ^
-  symbol:   class OdinCaptureType
-  location: class ayW
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03685/azi.java:23: error: cannot find symbol
-   private final OdinNative coX = OdinNative.getInstance();
-                 ^
-  symbol:   class OdinNative
-  location: class azi
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03686/azj.java:9: error: package net.badlion.odin does not exist
-import net.badlion.odin.OdinEventCallback;
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03686/azj.java:14: error: cannot find symbol
+  symbol:   class AudioDevice
+  location: class AudioDeviceList
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03686/azj.java:14: error: no interface expected here
 public class azj extends OdinEventCallback {
                          ^
-  symbol: class OdinEventCallback
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03685/azi.java:365: error: cannot find symbol
-   public AudioDeviceList bod() {
-          ^
-  symbol:   class AudioDeviceList
-  location: class azi
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03685/azi.java:377: error: cannot find symbol
-   public OdinNative bof() {
-          ^
-  symbol:   class OdinNative
-  location: class azi
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:37: error: cannot find symbol
-import net.optifine.DynamicLights;
-                   ^
-  symbol:   class DynamicLights
-  location: package net.optifine
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:38: error: cannot find symbol
-import net.optifine.GlErrors;
-                   ^
-  symbol:   class GlErrors
-  location: package net.optifine
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:39: error: cannot find symbol
-import net.optifine.VersionCheckThread;
-                   ^
-  symbol:   class VersionCheckThread
-  location: package net.optifine
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:40: error: package net.optifine.config does not exist
-import net.optifine.config.GlVersion;
-                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:41: error: cannot find symbol
-import net.optifine.gui.GuiMessage;
-                       ^
-  symbol:   class GuiMessage
-  location: package net.optifine.gui
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:42: error: package net.optifine.reflect does not exist
-import net.optifine.reflect.Reflector;
-                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:43: error: package net.optifine.reflect does not exist
-import net.optifine.reflect.ReflectorForge;
-                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:44: error: package net.optifine.shaders does not exist
-import net.optifine.shaders.Shaders;
-                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:45: error: package net.optifine.util does not exist
-import net.optifine.util.DisplayModeComparator;
-                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:46: error: package net.optifine.util does not exist
-import net.optifine.util.PropertiesOrdered;
-                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:47: error: package net.optifine.util does not exist
-import net.optifine.util.TextureUtils;
-                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:48: error: package net.optifine.util does not exist
-import net.optifine.util.TimedEvent;
-                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:76: error: cannot find symbol
-   public static GlVersion glVersion = null;
-                 ^
-  symbol:   class GlVersion
-  location: class Config
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:77: error: cannot find symbol
-   public static GlVersion glslVersion = null;
-                 ^
-  symbol:   class GlVersion
-  location: class Config
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:235: error: cannot find symbol
-   private static GlVersion getGlVersionLwjgl() {
-                  ^
-  symbol:   class GlVersion
-  location: class Config
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:271: error: cannot find symbol
-   public static GlVersion getGlVersion() {
-                 ^
-  symbol:   class GlVersion
-  location: class Config
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:287: error: cannot find symbol
-   public static GlVersion getGlslVersion() {
-                 ^
-  symbol:   class GlVersion
-  location: class Config
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:299: error: cannot find symbol
-   public static GlVersion parseGlVersion(String var0, GlVersion var1) {
-                                                       ^
-  symbol:   class GlVersion
-  location: class Config
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:299: error: cannot find symbol
-   public static GlVersion parseGlVersion(String var0, GlVersion var1) {
-                 ^
-  symbol:   class GlVersion
-  location: class Config
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05607/Internals.java:9: warning: Unsafe is internal proprietary API and may be removed in a future release
 import sun.misc.Unsafe;
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06270/aRy.java:12: error: package net.optifine.util does not exist
-import net.optifine.util.TextureUtils;
-                        ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03510/awS.java:19: error: cannot inherit from final awQ
 extends awQ {
         ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05674/av.java:9: warning: Unsafe is internal proprietary API and may be removed in a future release
 import sun.misc.Unsafe;
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06267/aRv.java:9: error: package net.optifine.shaders does not exist
-import net.optifine.shaders.Shaders;
-                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06265/bms.java:4: error: package net.optifine.reflect does not exist
-import net.optifine.reflect.ReflectorClass;
-                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06265/bms.java:5: error: package net.optifine.reflect does not exist
-import net.optifine.reflect.ReflectorField;
-                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06265/bms.java:6: error: package net.optifine.shaders does not exist
-import net.optifine.shaders.SVertexFormat;
-                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06265/bms.java:13: error: cannot find symbol
-   public static ReflectorClass Attributes = new ReflectorClass("net.minecraftforge.client.model.Attributes");
-                 ^
-  symbol:   class ReflectorClass
-  location: class bms
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06265/bms.java:14: error: cannot find symbol
-   public static ReflectorField Attributes_DEFAULT_BAKED_FORMAT = new ReflectorField(Attributes, "DEFAULT_BAKED_FORMAT");
-                 ^
-  symbol:   class ReflectorField
-  location: class bms
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06265/bms.java:52: error: cannot find symbol
-   public static Object getFieldValue(ReflectorField var0) {
-                                      ^
-  symbol:   class ReflectorField
-  location: class bms
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06276/RandomEntities.java:14: error: package net.optifine.reflect does not exist
-import net.optifine.reflect.Reflector;
-                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06276/RandomEntities.java:15: error: package net.optifine.reflect does not exist
-import net.optifine.reflect.ReflectorRaw;
-                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06276/RandomEntities.java:16: error: package net.optifine.util does not exist
-import net.optifine.util.IntegratedServerUtils;
-                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06276/RandomEntities.java:17: error: package net.optifine.util does not exist
-import net.optifine.util.PropertiesOrdered;
-                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06276/RandomEntities.java:18: error: package net.optifine.util does not exist
-import net.optifine.util.ResUtils;
-                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06276/RandomEntities.java:19: error: package net.optifine.util does not exist
-import net.optifine.util.StrUtils;
-                        ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06276/RandomEntities.java:22: error: cannot find symbol
    private static Map<String, RandomEntityProperties> mapProperties = new HashMap<>();
                               ^
@@ -622,29 +309,6 @@ import net.optifine.util.StrUtils;
                   ^
   symbol:   class RandomEntityProperties
   location: class RandomEntities
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:19: error: package net.optifine.config does not exist
-import net.optifine.config.NbtTagValue;
-                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:20: error: cannot find symbol
-import net.optifine.render.Blender;
-                          ^
-  symbol:   class Blender
-  location: package net.optifine.render
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:21: error: package net.optifine.shaders does not exist
-import net.optifine.shaders.Shaders;
-                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:22: error: package net.optifine.shaders does not exist
-import net.optifine.shaders.ShadersRender;
-                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:23: error: package net.optifine.util does not exist
-import net.optifine.util.PropertiesOrdered;
-                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:24: error: package net.optifine.util does not exist
-import net.optifine.util.ResUtils;
-                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:25: error: package net.optifine.util does not exist
-import net.optifine.util.StrUtils;
-                        ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:28: error: cannot find symbol
    private static CustomItemProperties[][] itemProperties = (CustomItemProperties[][])null;
                   ^
@@ -720,21 +384,9 @@ import net.optifine.util.StrUtils;
                              ^
   symbol:   class HttpRequest
   location: class HttpPipelineSender
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06271/aRz.java:5: error: cannot find symbol
-import net.optifine.player.CapeImageBuffer;
-                          ^
-  symbol:   class CapeImageBuffer
-  location: package net.optifine.player
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03509/awR.java:19: error: cannot inherit from final awQ
 extends awQ {
         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05051/d.java:5: error: package me.friwi.jcefmaven does not exist
-import me.friwi.jcefmaven.MavenCefAppHandlerAdapter;
-                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05051/d.java:8: error: cannot find symbol
-class d extends MavenCefAppHandlerAdapter {
-                ^
-  symbol: class MavenCefAppHandlerAdapter
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05120/Launch.java:37: warning: Unsafe is internal proprietary API and may be removed in a future release
 import sun.misc.Unsafe;
                ^
@@ -753,16 +405,6 @@ import sun.misc.Unsafe;
            ^
   symbol:   class HttpResponse
   location: class HttpPipelineReceiver
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06281/PlayerConfigurations.java:8: error: cannot find symbol
-import net.optifine.http.FileDownloadThread;
-                        ^
-  symbol:   class FileDownloadThread
-  location: package net.optifine.http
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06281/PlayerConfigurations.java:9: error: cannot find symbol
-import net.optifine.http.HttpUtils;
-                        ^
-  symbol:   class HttpUtils
-  location: package net.optifine.http
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06281/PlayerConfigurations.java:23: error: cannot find symbol
    public static synchronized PlayerConfiguration getPlayerConfiguration(bet var0) {
                               ^
@@ -776,9 +418,10 @@ import net.optifine.http.HttpUtils;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05560/c.java:20: error: cannot inherit from final Types
 extends MessageAttachment.Types {
                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:9: error: package net.optifine.util does not exist
-import net.optifine.util.LinkedList;
-                        ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:17: error: reference to LinkedList is ambiguous
+   private LinkedList<VboRange> rangeList = new LinkedList();
+           ^
+  both class java.util.LinkedList in java.util and class net.optifine.util.LinkedList in net.optifine.util match
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:17: error: cannot find symbol
    private LinkedList<VboRange> rangeList = new LinkedList();
                       ^
@@ -799,6 +442,9 @@ import net.optifine.util.LinkedList;
                                     ^
   symbol:   class VboRange
   location: class VboRegion
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:9: error: a type with the same simple name is already defined by the single-type-import of LinkedList
+import net.optifine.util.LinkedList;
+^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04004/gj.java:136: error: incompatible types: Object cannot be converted to gn
                for (gn var7 : var5) {
                               ^
@@ -896,6 +542,6 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-206 errors
+116 errors
 5 warnings
-printing javac parameters to: /home/z/work/extract/WingClient/javac.20261223_113259.args
+printing javac parameters to: /home/z/work/extract/WingClient/javac.20261223_113427.args
