@@ -24,7 +24,7 @@ import sys
 
 ROOT = '/home/z/work/extract/WingClient'
 SRC = os.path.join(ROOT, 'reconstructed/java-client/src/main/java')
-JAVAP = '/usr/lib/jvm/java-21-openjdk-amd64/bin/javap'
+JAVAP = '/home/z/work/jdk/jdk-21.0.13.1+2/bin/javap'
 CLS = '/tmp/probe-classes'  # last full-build output dir for javap lookups
 
 def load_failures():
