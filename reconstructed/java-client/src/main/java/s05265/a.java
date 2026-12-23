@@ -96,7 +96,7 @@ public class a extends ait {
             this.aDY();
             byte var3 = 3;
             int var4 = 0;
-            Map<String, Object> var5;
+            Map<ast, DwarvenMinesData.State> var5;
             if (var2) {
                var5 = bQX;
             } else {
@@ -198,7 +198,7 @@ public class a extends ait {
       }
 
       if (!this.bQY.isEmpty()) {
-         ArrayList<ast> var8 = Lists.newArrayList((Object[])bQW.clone());
+         ArrayList<ast> var8 = Lists.newArrayList(bQW.clone());
          var8.removeAll(this.bQY);
 
          for (ast var11 : var8) {

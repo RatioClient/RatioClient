@@ -97,7 +97,7 @@ public class p extends ait {
       }
 
       List var1 = this.dH;
-      ArrayList<Pair> var2 = new ArrayList();
+      ArrayList<Pair<String, String>> var2 = new ArrayList<>();
       boolean var3 = db.getInstance().fD().isOpen();
       List<aky> var4 = ais.bhH.aIA();
       if (var4.isEmpty() && var3) {

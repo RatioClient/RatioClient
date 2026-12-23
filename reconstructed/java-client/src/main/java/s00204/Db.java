@@ -24,7 +24,7 @@ public abstract class Db<T, K extends Db<T, K>> extends Ay<K> {
    private boolean acx = false;
 
    public Db(T var1, String var2, net.badlion.clientcommon.util.cx<T> var3) {
-      this((T)var1, var2, var3, new Dc());
+      this((T)var1, var2, var3, (Function<T, String>)new Dc());
    }
 
    public Db(T var1, String var2, net.badlion.clientcommon.util.cx<T> var3, Function<T, String> var4) {
@@ -149,10 +149,10 @@ public abstract class Db<T, K extends Db<T, K>> extends Ay<K> {
 
             this.Dz();
             this.acp.ca(false);
-            db.getInstance().fI().q(this);
+            db.getInstance().fI().q((zu<?>)this);
          } else {
             this.acp.ca(true);
-            db.getInstance().fI().q(null);
+            db.getInstance().fI().q((zu<?>)null);
          }
       }
    }

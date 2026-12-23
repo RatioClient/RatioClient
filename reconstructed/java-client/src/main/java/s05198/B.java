@@ -124,7 +124,7 @@ public class B extends aiQ {
          .aJA()
          .ifPresent(
             var1 -> {
-               Collection var2 = var1.aKO();
+               Collection<alB> var2 = var1.aKO();
                this.bHz = var2.stream().mapToInt(this::e).sum();
                if (this.bHA != var2.size()) {
                   this.bHB.Lh();

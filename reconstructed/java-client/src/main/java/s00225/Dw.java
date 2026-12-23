@@ -14,7 +14,7 @@ public class Dw<T> extends Db<T, Dw<T>> {
    }
 
    public Dw(T var1, net.badlion.clientcommon.util.cx<T> var2) {
-      this((T)var1, var2, new Dx());
+      this((T)var1, var2, (Function<T, String>)new Dx());
    }
 
    public Dw(T var1, net.badlion.clientcommon.util.cx<T> var2, Function<T, String> var3) {
@@ -30,12 +30,12 @@ public class Dw<T> extends Db<T, Dw<T>> {
 
       for (Dw.a var3 : this.values) {
          Object var4 = var3.acK;
-         DE var5 = new DE<>(var4, new Dy(this))
+         DE<T> var5 = new DE<>((T)var4, (net.badlion.clientcommon.util.cx<T>)new Dy(this))
             .s(this.nk().Ky(), this.nl().Ky())
             .d(
                new zu[]{
-                  ((Ah)((Ah)new Ah((String)this.YJ.apply(var4)).bT("dropdown-segment-text")).b(this.nl())).aH(6),
-                  ((AO)((AO)new AO(var3.acL).bT("dropdown-segment-btn")).f(var3.acM)).aH(6)
+                  (zu)((Ah)((Ah)new Ah((String)this.YJ.apply(var4)).bT("dropdown-segment-text")).b(this.nl())).aH(6),
+                  (zu)((AO)((AO)new AO(var3.acL).bT("dropdown-segment-btn")).f(var3.acM)).aH(6)
                }
             );
          if (var1 == 0) {

@@ -135,6 +135,11 @@ public class nt {
          return var1.a < this.a ? -1 : (var1.a > this.a ? 1 : var1.c.compareTo(this.c));
       }
 
+      @Override
+      public int compareTo(nt.a var1) {
+         return this.a(var1);
+      }
+
       public int a() {
          return (this.c.hashCode() & 11184810) + 4473924;
       }

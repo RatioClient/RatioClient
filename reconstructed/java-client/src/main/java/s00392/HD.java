@@ -3,6 +3,7 @@ import mc.*;
 
 
 class HD implements net.badlion.clientcommon.util.co<WJ> {
+   final HB ajx;
    HD(HB var1) {
       this.ajx = var1;
    }
@@ -15,5 +16,10 @@ class HD implements net.badlion.clientcommon.util.co<WJ> {
       } else {
          return var1;
       }
+   }
+
+   @Override
+   public WJ get() {
+      return this.FU();
    }
 }

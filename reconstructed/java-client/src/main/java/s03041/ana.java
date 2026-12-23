@@ -44,7 +44,7 @@ public class ana extends aiP {
 
    @Override
    public YN<?, ?> B(Runnable var1) {
-      HashMap var2 = new HashMap();
+      HashMap<String, String> var2 = new HashMap<>();
 
       for (asH var4 : asI.bbn()) {
          var2.put(var4.bbk(), var4.bbk().replaceFirst("^none\\.", ""));

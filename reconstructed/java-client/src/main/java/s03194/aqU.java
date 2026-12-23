@@ -1,4 +1,4 @@
-package net.badlion.clientcommon.mods.misc.skyblockaddons.mods;
+package net.badlion.a;
 import mc.*;
 
 
@@ -23,7 +23,7 @@ import org.joml.Vector3d;
 import org.joml.Vector3dc;
 import org.lwjgl.opengl.GL11;
 
-public class as {
+public class aqU {
    private static final int bLi = 9;
    private static final int bLj = 3;
    private static final int bLk = 3;

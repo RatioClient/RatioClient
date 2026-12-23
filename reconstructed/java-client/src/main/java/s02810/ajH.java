@@ -252,7 +252,7 @@ public class ajH {
             this.internalName = var1.get("internalname").getAsString();
             aoH var3 = ais.bhx.aFK().get(this.internalName);
             if (!var2.isEmpty()) {
-               Optional var4 = var2.aaO();
+               Optional<VN> var4 = var2.aaO();
                var4.ifPresent(var1x -> this.dungeonTier = var1x.ek("dungeon_item_level"));
                JsonObject var5 = var1.getAsJsonObject("enchantments");
                if (var5 != null) {

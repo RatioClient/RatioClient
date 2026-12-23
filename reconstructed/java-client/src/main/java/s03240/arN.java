@@ -132,7 +132,7 @@ public class arN {
       this.bUq = var2;
       this.b(var1, var3, var4);
       this.aZD();
-      ArrayList var6 = new ArrayList<>(Arrays.asList(this.bUt));
+      ArrayList<Character[]> var6 = new ArrayList<>(Arrays.asList(this.bUt));
       var6.remove(0);
       this.bUt = var6.toArray(new Character[0][]);
       if (this.bUu || this.aZA()) {

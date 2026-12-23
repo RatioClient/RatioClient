@@ -35,7 +35,7 @@ public class wz extends wx {
 
    protected Es<?> sN() {
       return (Es<?>)new Et(LC.b("Categories"))
-         .d(new zu[]{new zt().bT("center-blcs-menu-container").y(this.Ew = new zV().bT("center-blcs-menu-container-search").n(this.c(this.Rk)))});
+         .d(new zu[]{new zt().bT("center-blcs-menu-container").y(this.Ew = new zV().bT("center-blcs-menu-container-search").n((java.util.Collection<zV.a>)this.c(this.Rk)))});
    }
 
    protected void sP() {

@@ -1,5 +1,6 @@
 package net.badlion.clientcommon.mods.misc.skyblockaddons.mods;
 import mc.*;
+import java.util.Collection;
 
 
 import java.util.ArrayList;
@@ -42,7 +43,7 @@ public class W extends ait {
             return;
          }
 
-         List<amR> var3 = db.getInstance().fD().isOpen() ? bJb : ais.bhb.<amR>aFU();
+         Collection<amR> var3 = db.getInstance().fD().isOpen() ? bJb : ais.bhb.aFU();
          if (var3.isEmpty()) {
             return;
          }

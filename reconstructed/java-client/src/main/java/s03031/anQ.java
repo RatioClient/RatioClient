@@ -19,13 +19,13 @@ public class anQ {
    }
 
    public anQ.a aQI() {
-      Entry var1 = null;
+      Entry<anP, anQ.a> var1 = null;
 
-      for (Entry var3 : this.bCz.entrySet()) {
+      for (Entry<anP, anQ.a> var3 : this.bCz.entrySet()) {
          if (((anQ.a)var3.getValue()).timestamp + 100L > System.currentTimeMillis()) {
             if (var1 == null) {
                var1 = var3;
-            } else if (((anP)var1.getKey()).compareTo((Enum)var3.getKey()) < 0) {
+            } else if (var1.getKey().compareTo(var3.getKey()) < 0) {
                var1 = var3;
             }
          }

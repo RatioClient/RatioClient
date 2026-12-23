@@ -38,4 +38,9 @@ public class apm implements Comparable<apm> {
       int var2 = var1.aSO() - this.aSO();
       return Math.abs(var2) <= 1 ? WY.getTextWithoutFormattingCodes(var1.aSM()).compareTo(WY.getTextWithoutFormattingCodes(this.aSM())) : var2;
    }
+
+   @Override
+   public int compareTo(apm var1) {
+      return this.a(var1);
+   }
 }

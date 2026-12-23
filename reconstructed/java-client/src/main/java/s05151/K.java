@@ -65,7 +65,7 @@ public class K {
    private static final Pattern boP = Pattern.compile("([\\w -](, )?)+");
    private static final Pattern boQ = Pattern.compile("(\\u00A7k)(.+\\u00A7r)(\\u00A7[0-9])?");
    private static final Pattern boR = Pattern.compile("^(?<name>.+?)(?: x(?<size>\\d+))?");
-   private static final Map<app, String> boS = ImmutableMap.builder()
+   private static final Map<app, String> boS = ImmutableMap.<app, String>builder()
       .put(app.RUBY, "§7Gain back §a1%§7 of your missing §c❤ Health")
       .put(app.SAPPHIRE, "§7Gain §b+5 ✎ Mana")
       .put(app.JASPER, "§7Gain §c+10 ❁ Strength§7 for §a5s")
@@ -881,7 +881,7 @@ public class K {
    }
 
    public void a(List<String> var1, Vg var2, VN var3) {
-      HashMap<String, Object> var4 = new HashMap();
+      HashMap<String, Pair<app, Double>> var4 = new HashMap<>();
 
       for (String var6 : var3.ady()) {
          for (apq var10 : apq.values()) {

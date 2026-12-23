@@ -379,7 +379,7 @@ public class ann extends aiP {
 
                   for (Vg var8 : var3.getContents()) {
                      if (!var8.isEmpty()) {
-                        List var9 = var8.dB(false);
+                        List<String> var9 = var8.dB(false);
                         if (var9.size() > 1) {
                            String var10 = WY.getTextWithoutFormattingCodes((String)var9.get(1));
                            if (var10.startsWith("/warp ")) {
