@@ -548,7 +548,7 @@ public class atn extends net.badlion.clientcommon.mods.render.bF {
       return db.getInstance().getActiveModProfile().getToggleSneak();
    }
 
-   private static enum a {
+   static enum a  {
       CLASSIC(220, 24),
       ICONS(92, 74);
 

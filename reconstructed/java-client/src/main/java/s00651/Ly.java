@@ -215,7 +215,7 @@ public class Ly {
       return var1;
    }
 
-   private static final class a<V> extends FutureTask<V> {
+   static final class a <V> extends FutureTask<V> {
       private final Callable<V> arW;
       private final Executor Qz;
 

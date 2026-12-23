@@ -176,7 +176,7 @@ public class aLV extends aMd {
       return var0;
    }
 
-   private static class a {
+   static class a  {
       private final String cPT;
       private final String name;
       private final int cPU;

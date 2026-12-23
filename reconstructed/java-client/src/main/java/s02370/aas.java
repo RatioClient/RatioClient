@@ -107,7 +107,7 @@ public class aas extends Ys {
       return false;
    }
 
-   private static class a extends aHe {
+   static class a  extends aHe {
       @aBP
       private String value;
 
@@ -127,7 +127,7 @@ public class aas extends Ys {
       }
    }
 
-   private static class b extends aHe {
+   static class b  extends aHe {
       private b(String var1) {
          super(var1, true);
       }

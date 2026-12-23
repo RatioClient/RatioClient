@@ -74,7 +74,7 @@ public class aBy extends Thread {
    }
 
    @aBN
-   private static class a {
+   static class a  {
       public UUID uuid;
       public String type = "GUILD_DATA";
 
@@ -83,7 +83,7 @@ public class aBy extends Thread {
    }
 
    @aBN
-   private static class b {
+   static class b  {
       public boolean success;
       public aBy.b.a data = new aBy.b.a();
 

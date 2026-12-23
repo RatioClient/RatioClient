@@ -158,7 +158,7 @@ public class rQ extends yM {
       db.getInstance().fI().a(new qk(LC.b("Warning"), var1, LC.b("Confirm"), null, var2), true);
    }
 
-   private static class a {
+   static class a  {
       private String name;
       private ahH ML;
       private Ah<?> CG = null;

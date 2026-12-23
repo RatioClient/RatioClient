@@ -516,7 +516,7 @@ public class abq extends Ys {
       return var0 == null ? null : var0.getPackTweaks();
    }
 
-   private static class a implements aHf {
+   static class a  implements aHf {
       @aBP
       private float scale = 2.0F;
       @aBP

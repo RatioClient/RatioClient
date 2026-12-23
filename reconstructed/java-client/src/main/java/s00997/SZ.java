@@ -297,7 +297,7 @@ public class SZ {
       return !var1.equals(var4) && var4 != null ? var4 : var2;
    }
 
-   private interface a<O> {
+   interface a <O> {
       boolean a(Qa var1, PP.a var2, O var3);
    }
 }

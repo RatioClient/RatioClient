@@ -127,7 +127,7 @@ public class Tr {
       return new TF(this, var1);
    }
 
-   private static enum a {
+   static enum a  {
       ON("options.on"),
       OFF("options.off"),
       DEFAULT("Default");

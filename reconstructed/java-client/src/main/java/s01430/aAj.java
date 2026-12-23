@@ -238,7 +238,7 @@ public class aAj {
       return var1.toString();
    }
 
-   private static class a {
+   static class a  {
       private final int id;
       private final String url;
 

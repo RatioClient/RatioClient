@@ -310,7 +310,7 @@ public class o extends aiP {
       }
    }
 
-   private static class d {
+   static class d  {
       public final int startIndex;
       public final int endIndex;
       public final long itemId;
@@ -322,7 +322,7 @@ public class o extends aiP {
       }
    }
 
-   private interface e {
+   interface e  {
       void c(long var1, long var3);
 
       void aEY();
