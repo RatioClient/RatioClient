@@ -1,29 +1,20 @@
 {
   "java_sources": 6282,
-  "source_files_with_errors": 19,
-  "source_files_clean": 6263,
+  "source_files_with_errors": 10,
+  "source_files_clean": 6272,
   "classpath_entries": 55,
   "javac_exit": 4,
-  "error_lines": 112,
+  "error_lines": 42,
   "failed_files": {
-    "s02741/ahs.java": 1,
     "s03509/awR.java": 1,
     "s03510/awS.java": 1,
     "s03511/awT.java": 1,
-    "s03622/ayY.java": 3,
-    "s03685/azi.java": 1,
-    "s03686/azj.java": 1,
-    "s04004/gj.java": 1,
-    "s04368/nc.java": 3,
+    "s04368/nc.java": 10,
     "s05560/c.java": 1,
     "s06228/pk.java": 19,
-    "s06273/ConnectedTextures.java": 46,
-    "s06275/CustomItems.java": 12,
-    "s06276/RandomEntities.java": 6,
+    "s06276/RandomEntities.java": 2,
     "s06277/GuiOtherSettingsOF.java": 1,
-    "s06278/HttpPipelineReceiver.java": 3,
-    "s06279/HttpPipelineSender.java": 3,
     "s06281/PlayerConfigurations.java": 2,
-    "s06283/VboRegion.java": 6
+    "s06283/VboRegion.java": 4
   }
 }

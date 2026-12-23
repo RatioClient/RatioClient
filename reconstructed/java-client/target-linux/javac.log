@@ -4,21 +4,6 @@ import sun.awt.FwDispatcher;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03511/awT.java:19: error: cannot inherit from final awQ
 extends awQ {
         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03622/ayY.java:8: error: cannot find symbol
-import net.badlion.odin.settings.AudioDeviceList.AudioDevice;
-                                                ^
-  symbol:   class AudioDevice
-  location: class AudioDeviceList
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03622/ayY.java:27: error: cannot find symbol
-   public Optional<AudioDevice> aI(List<AudioDevice> var1) {
-                                        ^
-  symbol:   class AudioDevice
-  location: class ayY
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03622/ayY.java:27: error: cannot find symbol
-   public Optional<AudioDevice> aI(List<AudioDevice> var1) {
-                   ^
-  symbol:   class AudioDevice
-  location: class ayY
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05052/e.java:7: warning: FwDispatcher is internal proprietary API and may be removed in a future release
 import sun.awt.FwDispatcher;
               ^
@@ -27,244 +12,6 @@ import sun.awt.FwDispatcher;
            ^
   symbol:   class TooltipManager
   location: class GuiOtherSettingsOF
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:27: error: cannot find symbol
-   private static ConnectedProperties[][] blockProperties = (ConnectedProperties[][])null;
-                  ^
-  symbol:   class ConnectedProperties
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:28: error: cannot find symbol
-   private static ConnectedProperties[][] tileProperties = (ConnectedProperties[][])null;
-                  ^
-  symbol:   class ConnectedProperties
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:42: error: cannot find symbol
-   private static final BlockDir[] SIDES_Y_NEG_DOWN = new BlockDir[]{BlockDir.WEST, BlockDir.EAST, BlockDir.NORTH, BlockDir.SOUTH};
-                        ^
-  symbol:   class BlockDir
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:43: error: cannot find symbol
-   private static final BlockDir[] SIDES_Y_POS_UP = new BlockDir[]{BlockDir.WEST, BlockDir.EAST, BlockDir.SOUTH, BlockDir.NORTH};
-                        ^
-  symbol:   class BlockDir
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:44: error: cannot find symbol
-   private static final BlockDir[] SIDES_Z_NEG_NORTH = new BlockDir[]{BlockDir.EAST, BlockDir.WEST, BlockDir.DOWN, BlockDir.UP};
-                        ^
-  symbol:   class BlockDir
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:45: error: cannot find symbol
-   private static final BlockDir[] SIDES_Z_POS_SOUTH = new BlockDir[]{BlockDir.WEST, BlockDir.EAST, BlockDir.DOWN, BlockDir.UP};
-                        ^
-  symbol:   class BlockDir
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:46: error: cannot find symbol
-   private static final BlockDir[] SIDES_X_NEG_WEST = new BlockDir[]{BlockDir.NORTH, BlockDir.SOUTH, BlockDir.DOWN, BlockDir.UP};
-                        ^
-  symbol:   class BlockDir
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:47: error: cannot find symbol
-   private static final BlockDir[] SIDES_X_POS_EAST = new BlockDir[]{BlockDir.SOUTH, BlockDir.NORTH, BlockDir.DOWN, BlockDir.UP};
-                        ^
-  symbol:   class BlockDir
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:48: error: cannot find symbol
-   private static final BlockDir[] SIDES_Z_NEG_NORTH_Z_AXIS = new BlockDir[]{BlockDir.WEST, BlockDir.EAST, BlockDir.UP, BlockDir.DOWN};
-                        ^
-  symbol:   class BlockDir
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:49: error: cannot find symbol
-   private static final BlockDir[] SIDES_X_POS_EAST_X_AXIS = new BlockDir[]{BlockDir.NORTH, BlockDir.SOUTH, BlockDir.UP, BlockDir.DOWN};
-                        ^
-  symbol:   class BlockDir
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:50: error: cannot find symbol
-   private static final BlockDir[] EDGES_Y_NEG_DOWN = new BlockDir[]{BlockDir.NORTH_EAST, BlockDir.NORTH_WEST, BlockDir.SOUTH_EAST, BlockDir.SOUTH_WEST};
-                        ^
-  symbol:   class BlockDir
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:51: error: cannot find symbol
-   private static final BlockDir[] EDGES_Y_POS_UP = new BlockDir[]{BlockDir.SOUTH_EAST, BlockDir.SOUTH_WEST, BlockDir.NORTH_EAST, BlockDir.NORTH_WEST};
-                        ^
-  symbol:   class BlockDir
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:52: error: cannot find symbol
-   private static final BlockDir[] EDGES_Z_NEG_NORTH = new BlockDir[]{BlockDir.DOWN_WEST, BlockDir.DOWN_EAST, BlockDir.UP_WEST, BlockDir.UP_EAST};
-                        ^
-  symbol:   class BlockDir
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:53: error: cannot find symbol
-   private static final BlockDir[] EDGES_Z_POS_SOUTH = new BlockDir[]{BlockDir.DOWN_EAST, BlockDir.DOWN_WEST, BlockDir.UP_EAST, BlockDir.UP_WEST};
-                        ^
-  symbol:   class BlockDir
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:54: error: cannot find symbol
-   private static final BlockDir[] EDGES_X_NEG_WEST = new BlockDir[]{BlockDir.DOWN_SOUTH, BlockDir.DOWN_NORTH, BlockDir.UP_SOUTH, BlockDir.UP_NORTH};
-                        ^
-  symbol:   class BlockDir
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:55: error: cannot find symbol
-   private static final BlockDir[] EDGES_X_POS_EAST = new BlockDir[]{BlockDir.DOWN_NORTH, BlockDir.DOWN_SOUTH, BlockDir.UP_NORTH, BlockDir.UP_SOUTH};
-                        ^
-  symbol:   class BlockDir
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:56: error: cannot find symbol
-   private static final BlockDir[] EDGES_Z_NEG_NORTH_Z_AXIS = new BlockDir[]{BlockDir.UP_EAST, BlockDir.UP_WEST, BlockDir.DOWN_EAST, BlockDir.DOWN_WEST};
-                        ^
-  symbol:   class BlockDir
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:57: error: cannot find symbol
-   private static final BlockDir[] EDGES_X_POS_EAST_X_AXIS = new BlockDir[]{BlockDir.UP_SOUTH, BlockDir.UP_NORTH, BlockDir.DOWN_SOUTH, BlockDir.DOWN_NORTH};
-                        ^
-  symbol:   class BlockDir
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:349: error: cannot find symbol
-   private static bgg[] getConnectedTexture(ConnectedProperties var0, adq var1, aly var2, cj var3, int var4, bgg var5, int var6, RenderEnv var7) {
-                                            ^
-  symbol:   class ConnectedProperties
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:501: error: cannot find symbol
-   private static bmi getConnectedTextureRandom(ConnectedProperties var0, adq var1, aly var2, cj var3, int var4) {
-                                                ^
-  symbol:   class ConnectedProperties
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:543: error: cannot find symbol
-   private static bmi getConnectedTextureFixed(ConnectedProperties var0) {
-                                               ^
-  symbol:   class ConnectedProperties
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:547: error: cannot find symbol
-   private static bmi getConnectedTextureRepeat(ConnectedProperties var0, cj var1, int var2) {
-                                                ^
-  symbol:   class ConnectedProperties
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:597: error: cannot find symbol
-   private static bmi getConnectedTextureCtm(ConnectedProperties var0, adq var1, alz var2, cj var3, int var4, int var5, bmi var6, int var7, RenderEnv var8) {
-                                             ^
-  symbol:   class ConnectedProperties
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:603: error: cannot find symbol
-      ConnectedProperties var0, adq var1, alz var2, cj var3, int var4, int var5, bgg var6, int var7, RenderEnv var8
-      ^
-  symbol:   class ConnectedProperties
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:611: error: cannot find symbol
-      ConnectedProperties var0, adq var1, alz var2, cj var3, int var4, int var5, bgg var6, int var7, RenderEnv var8
-      ^
-  symbol:   class ConnectedProperties
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:754: error: cannot find symbol
-   private static bgg[] getConnectedTextureOverlayFixed(ConnectedProperties var0, bgg var1, RenderEnv var2) {
-                                                        ^
-  symbol:   class ConnectedProperties
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:778: error: cannot find symbol
-   private static bgg[] getConnectedTextureOverlayRandom(ConnectedProperties var0, adq var1, aly var2, cj var3, int var4, bgg var5, RenderEnv var6) {
-                                                         ^
-  symbol:   class ConnectedProperties
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:802: error: cannot find symbol
-   private static bgg[] getConnectedTextureOverlayRepeat(ConnectedProperties var0, cj var1, int var2, bgg var3, RenderEnv var4) {
-                                                         ^
-  symbol:   class ConnectedProperties
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:827: error: cannot find symbol
-      ConnectedProperties var0, adq var1, alz var2, cj var3, int var4, int var5, bgg var6, int var7, RenderEnv var8
-      ^
-  symbol:   class ConnectedProperties
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:852: error: cannot find symbol
-   private static BlockDir[] getSideDirections(int var0, int var1) {
-                  ^
-  symbol:   class BlockDir
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:879: error: cannot find symbol
-   private static BlockDir[] getEdgeDirections(int var0, int var1) {
-                  ^
-  symbol:   class BlockDir
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:910: error: cannot find symbol
-   private static int getConnectedTextureCtmIndex(ConnectedProperties var0, adq var1, alz var2, cj var3, int var4, int var5, bmi var6, int var7, RenderEnv var8) {
-                                                  ^
-  symbol:   class ConnectedProperties
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:1204: error: cannot find symbol
-   private static boolean isNeighbourOverlay(ConnectedProperties var0, adq var1, alz var2, cj var3, int var4, bmi var5, int var6) {
-                                             ^
-  symbol:   class ConnectedProperties
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:1241: error: cannot find symbol
-   private static boolean isNeighbourMatching(ConnectedProperties var0, adq var1, alz var2, cj var3, int var4, bmi var5, int var6) {
-                                              ^
-  symbol:   class ConnectedProperties
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:1265: error: cannot find symbol
-   private static boolean isNeighbour(ConnectedProperties var0, adq var1, alz var2, cj var3, int var4, bmi var5, int var6) {
-                                      ^
-  symbol:   class ConnectedProperties
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:1270: error: cannot find symbol
-   private static boolean isNeighbour(ConnectedProperties var0, adq var1, alz var2, cj var3, alz var4, int var5, bmi var6, int var7) {
-                                      ^
-  symbol:   class ConnectedProperties
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:1335: error: cannot find symbol
-   private static bmi getConnectedTextureHorizontal(ConnectedProperties var0, adq var1, alz var2, cj var3, int var4, int var5, bmi var6, int var7) {
-                                                    ^
-  symbol:   class ConnectedProperties
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:1442: error: cannot find symbol
-   private static bmi getConnectedTextureVertical(ConnectedProperties var0, adq var1, alz var2, cj var3, int var4, int var5, bmi var6, int var7) {
-                                                  ^
-  symbol:   class ConnectedProperties
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:1499: error: cannot find symbol
-   private static bmi getConnectedTextureHorizontalVertical(ConnectedProperties var0, adq var1, alz var2, cj var3, int var4, int var5, bmi var6, int var7) {
-                                                            ^
-  symbol:   class ConnectedProperties
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:1516: error: cannot find symbol
-   private static bmi getConnectedTextureVerticalHorizontal(ConnectedProperties var0, adq var1, alz var2, cj var3, int var4, int var5, bmi var6, int var7) {
-                                                            ^
-  symbol:   class ConnectedProperties
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:1533: error: cannot find symbol
-   private static bmi getConnectedTextureTop(ConnectedProperties var0, adq var1, alz var2, cj var3, int var4, int var5, bmi var6, int var7) {
-                                             ^
-  symbol:   class ConnectedProperties
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:1633: error: cannot find symbol
-   private static List makePropertyList(ConnectedProperties[][] var0) {
-                                        ^
-  symbol:   class ConnectedProperties
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:1686: error: cannot find symbol
-   private static ConnectedProperties[][] propertyListToArray(List var0) {
-                  ^
-  symbol:   class ConnectedProperties
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:1700: error: cannot find symbol
-   private static void addToTileList(ConnectedProperties var0, List var1) {
-                                     ^
-  symbol:   class ConnectedProperties
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:1718: error: cannot find symbol
-   private static void addToBlockList(ConnectedProperties var0, List var1) {
-                                      ^
-  symbol:   class ConnectedProperties
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06273/ConnectedTextures.java:1731: error: cannot find symbol
-   private static void addToList(ConnectedProperties var0, List var1, int var2) {
-                                 ^
-  symbol:   class ConnectedProperties
-  location: class ConnectedTextures
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03685/azi.java:13: error: cannot find symbol
-import net.badlion.odin.settings.AudioDeviceList.AudioDevice;
-                                                ^
-  symbol:   class AudioDevice
-  location: class AudioDeviceList
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03686/azj.java:14: error: no interface expected here
-public class azj extends OdinEventCallback {
-                         ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05607/Internals.java:9: warning: Unsafe is internal proprietary API and may be removed in a future release
 import sun.misc.Unsafe;
                ^
@@ -274,16 +21,6 @@ extends awQ {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05674/av.java:9: warning: Unsafe is internal proprietary API and may be removed in a future release
 import sun.misc.Unsafe;
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06276/RandomEntities.java:22: error: cannot find symbol
-   private static Map<String, RandomEntityProperties> mapProperties = new HashMap<>();
-                              ^
-  symbol:   class RandomEntityProperties
-  location: class RandomEntities
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06276/RandomEntities.java:25: error: cannot find symbol
-   private static RandomEntity randomEntity = new RandomEntity();
-                  ^
-  symbol:   class RandomEntity
-  location: class RandomEntities
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06276/RandomEntities.java:27: error: cannot find symbol
    private static RandomTileEntity randomTileEntity = new RandomTileEntity();
                   ^
@@ -294,112 +31,12 @@ import sun.misc.Unsafe;
                   ^
   symbol:   class IRandomEntity
   location: class RandomEntities
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06276/RandomEntities.java:154: error: cannot find symbol
-   private static RandomEntityProperties makeProperties(jy var0, boolean var1) {
-                  ^
-  symbol:   class RandomEntityProperties
-  location: class RandomEntities
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06276/RandomEntities.java:168: error: cannot find symbol
-   private static RandomEntityProperties parseProperties(jy var0, jy var1) {
-                  ^
-  symbol:   class RandomEntityProperties
-  location: class RandomEntities
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:28: error: cannot find symbol
-   private static CustomItemProperties[][] itemProperties = (CustomItemProperties[][])null;
-                  ^
-  symbol:   class CustomItemProperties
-  location: class CustomItems
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:29: error: cannot find symbol
-   private static CustomItemProperties[][] enchantmentProperties = (CustomItemProperties[][])null;
-                  ^
-  symbol:   class CustomItemProperties
-  location: class CustomItems
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:186: error: cannot find symbol
-   private static List<CustomItemProperties> getAllProperties() {
-                       ^
-  symbol:   class CustomItemProperties
-  location: class CustomItems
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:193: error: cannot find symbol
-   private static void addAll(CustomItemProperties[][] var0, List<CustomItemProperties> var1) {
-                              ^
-  symbol:   class CustomItemProperties
-  location: class CustomItems
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:193: error: cannot find symbol
-   private static void addAll(CustomItemProperties[][] var0, List<CustomItemProperties> var1) {
-                                                                  ^
-  symbol:   class CustomItemProperties
-  location: class CustomItems
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:356: error: cannot find symbol
-   private static List makePropertyList(CustomItemProperties[][] var0) {
-                                        ^
-  symbol:   class CustomItemProperties
-  location: class CustomItems
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:373: error: cannot find symbol
-   private static CustomItemProperties[][] propertyListToArray(List var0) {
-                  ^
-  symbol:   class CustomItemProperties
-  location: class CustomItems
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:388: error: cannot find symbol
-   private static void addToItemList(CustomItemProperties var0, List var1) {
-                                     ^
-  symbol:   class CustomItemProperties
-  location: class CustomItems
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:401: error: cannot find symbol
-   private static void addToEnchantmentList(CustomItemProperties var0, List var1) {
-                                            ^
-  symbol:   class CustomItemProperties
-  location: class CustomItems
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:411: error: cannot find symbol
-   private static void addToList(CustomItemProperties var0, List var1, int var2) {
-                                 ^
-  symbol:   class CustomItemProperties
-  location: class CustomItems
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:487: error: cannot find symbol
-   public static CustomItemProperties getCustomItemProperties(zx var0, int var1) {
-                 ^
-  symbol:   class CustomItemProperties
-  location: class CustomItems
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06275/CustomItems.java:534: error: cannot find symbol
-   private static boolean matchesProperties(CustomItemProperties var0, zx var1, int[][] var2) {
-                                            ^
-  symbol:   class CustomItemProperties
-  location: class CustomItems
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06279/HttpPipelineSender.java:16: error: cannot find symbol
-   private HttpPipelineConnection httpPipelineConnection = null;
-           ^
-  symbol:   class HttpPipelineConnection
-  location: class HttpPipelineSender
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06279/HttpPipelineSender.java:21: error: cannot find symbol
-   public HttpPipelineSender(HttpPipelineConnection var1) {
-                             ^
-  symbol:   class HttpPipelineConnection
-  location: class HttpPipelineSender
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06279/HttpPipelineSender.java:73: error: cannot find symbol
-   private void writeRequest(HttpRequest var1, OutputStream var2) {
-                             ^
-  symbol:   class HttpRequest
-  location: class HttpPipelineSender
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03509/awR.java:19: error: cannot inherit from final awQ
 extends awQ {
         ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05120/Launch.java:37: warning: Unsafe is internal proprietary API and may be removed in a future release
 import sun.misc.Unsafe;
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06278/HttpPipelineReceiver.java:15: error: cannot find symbol
-   private HttpPipelineConnection httpPipelineConnection = null;
-           ^
-  symbol:   class HttpPipelineConnection
-  location: class HttpPipelineReceiver
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06278/HttpPipelineReceiver.java:22: error: cannot find symbol
-   public HttpPipelineReceiver(HttpPipelineConnection var1) {
-                               ^
-  symbol:   class HttpPipelineConnection
-  location: class HttpPipelineReceiver
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06278/HttpPipelineReceiver.java:55: error: cannot find symbol
-   private HttpResponse readResponse(InputStream var1) {
-           ^
-  symbol:   class HttpResponse
-  location: class HttpPipelineReceiver
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06281/PlayerConfigurations.java:23: error: cannot find symbol
    public static synchronized PlayerConfiguration getPlayerConfiguration(bet var0) {
                               ^
@@ -413,50 +50,68 @@ import sun.misc.Unsafe;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05560/c.java:20: error: cannot inherit from final Types
 extends MessageAttachment.Types {
                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:17: error: reference to LinkedList is ambiguous
-   private LinkedList<VboRange> rangeList = new LinkedList();
-           ^
-  both class java.util.LinkedList in java.util and class net.optifine.util.LinkedList in net.optifine.util match
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:17: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:16: error: cannot find symbol
    private LinkedList<VboRange> rangeList = new LinkedList();
                       ^
   symbol:   class VboRange
   location: class VboRegion
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:18: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:17: error: cannot find symbol
    private VboRange compactRangeLast = null;
            ^
   symbol:   class VboRange
   location: class VboRegion
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:37: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:36: error: cannot find symbol
    public void bufferData(ByteBuffer var1, VboRange var2) {
                                            ^
   symbol:   class VboRange
   location: class VboRegion
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:201: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:200: error: cannot find symbol
    public void drawArrays(int var1, VboRange var2) {
                                     ^
   symbol:   class VboRange
   location: class VboRegion
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java:9: error: a type with the same simple name is already defined by the single-type-import of LinkedList
-import net.optifine.util.LinkedList;
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04004/gj.java:136: error: incompatible types: Object cannot be converted to gn
-               for (gn var7 : var5) {
-                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02741/ahs.java:71: error: incompatible types: Object cannot be converted to T
-         var4.b(var5.get(), var3);
-                        ^
-  where T is a type-variable:
-    T extends Object declared in method <T>a(long,Object,ahL<T>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04368/nc.java:541: error: incompatible types: Object cannot be converted to String
-               if ((Boolean)var2.apply(var10.getValue())) {
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04368/nc.java:577: error: incompatible types: Entry<String,Map<zu<?>,String>> cannot be converted to Entry<zu<?>,String>
+      for (Entry<zu<?>, String> var17 : var6.entrySet()) {
                                                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04368/nc.java:586: error: incompatible types: Object cannot be converted to Entry
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04368/nc.java:578: error: incompatible types: zu<CAP#1> cannot be converted to String
+         if (!((String)var17.getKey()).equals(YJ.NONE.getName())) {
+                                   ^
+  where CAP#1 is a fresh type-variable:
+    CAP#1 extends zu<?> from capture of ?
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04368/nc.java:580: error: incompatible types: zu<CAP#1> cannot be converted to String
+            if (((String)var17.getKey()).equals(LC.b("Advanced Settings"))) {
+                                     ^
+  where CAP#1 is a fresh type-variable:
+    CAP#1 extends zu<?> from capture of ?
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04368/nc.java:581: error: incompatible types: zu<CAP#1> cannot be converted to String
+               var20 = new FN((Ys)var1, this, (String)var17.getKey(), var5);
+                                                                  ^
+  where CAP#1 is a fresh type-variable:
+    CAP#1 extends zu<?> from capture of ?
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04368/nc.java:583: error: incompatible types: zu<CAP#1> cannot be converted to String
+               var20 = new FN((Ys)var1, this, (String)var17.getKey(), var5, (String)null, db.eX());
+                                                                  ^
+  where CAP#1 is a fresh type-variable:
+    CAP#1 extends zu<?> from capture of ?
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04368/nc.java:586: error: incompatible types: String cannot be converted to Map
             for (Entry var26 : ((Map)var17.getValue()).entrySet()) {
-                                                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04368/nc.java:600: error: incompatible types: Object cannot be converted to Entry
+                                                   ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04368/nc.java:590: error: incompatible types: zu<CAP#1> cannot be converted to String
+            if (((String)var17.getKey()).equals(YJ.ADVANCED.getName())) {
+                                     ^
+  where CAP#1 is a fresh type-variable:
+    CAP#1 extends zu<?> from capture of ?
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04368/nc.java:591: error: incompatible types: String cannot be converted to Map<zu<?>,String>
+               boolean var24 = FN.a(var1, (Map<zu<?>, String>)var17.getValue());
+                                                                            ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04368/nc.java:598: error: incompatible types: zu<CAP#1> cannot be converted to String
+            this.GF.put((String)var17.getKey(), var20);
+                                            ^
+  where CAP#1 is a fresh type-variable:
+    CAP#1 extends zu<?> from capture of ?
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04368/nc.java:600: error: incompatible types: String cannot be converted to Map
             for (Entry var22 : ((Map)var17.getValue()).entrySet()) {
-                                                               ^
+                                                   ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:260: error: cannot access od
             if (var1.C()) {
                     ^
@@ -538,6 +193,6 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-112 errors
+42 errors
 5 warnings
-printing javac parameters to: /home/z/work/extract/WingClient/javac.20261223_114322.args
+printing javac parameters to: /home/z/work/extract/WingClient/javac.20261223_115253.args

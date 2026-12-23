@@ -66,7 +66,7 @@ public class ahs implements ahH {
    }
 
    private <T> void a(long var1, Object var3, ahL<T> var4) {
-      aim var5 = this.a(var4, var1);
+      aim<T> var5 = this.a(var4, var1);
       if (var5.isPresent()) {
          var4.b(var5.get(), var3);
       }

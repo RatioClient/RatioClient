@@ -132,7 +132,7 @@ public abstract class gj {
          return null;
       } else {
          synchronized (this) {
-            for (List var5 : this.rR.values()) {
+            for (List<gn> var5 : this.rR.values()) {
                for (gn var7 : var5) {
                   gm var8 = var7.mr();
                   if (var8 != null

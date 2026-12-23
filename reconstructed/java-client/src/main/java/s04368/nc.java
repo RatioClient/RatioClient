@@ -537,7 +537,7 @@ public abstract class nc extends yM {
          String var7 = var3.getCurrentCategoryShown();
          Map<zu<?>, String> var8 = var6.get(YJ.NONE.getName());
          if (var7.isEmpty()) {
-            for (Entry var10 : var8.entrySet()) {
+            for (Entry<zu<?>, String> var10 : var8.entrySet()) {
                if ((Boolean)var2.apply(var10.getValue())) {
                   FN var11 = (FN)var10.getKey();
                   boolean var12 = false;
@@ -557,7 +557,7 @@ public abstract class nc extends yM {
                }
             }
          } else {
-            for (Entry var21 : var8.entrySet()) {
+            for (Entry<zu<?>, String> var21 : var8.entrySet()) {
                if (((String)var21.getValue()).equals(var7)) {
                   FN var25 = (FN)var21.getKey();
 
@@ -574,7 +574,7 @@ public abstract class nc extends yM {
          }
       }
 
-      for (Entry var17 : var6.entrySet()) {
+      for (Entry<zu<?>, String> var17 : var6.entrySet()) {
          if (!((String)var17.getKey()).equals(YJ.NONE.getName())) {
             FN var20;
             if (((String)var17.getKey()).equals(LC.b("Advanced Settings"))) {
