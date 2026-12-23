@@ -20,3 +20,6 @@ analysis/work/*/target/
 
 # GitHub push credential for AI agents (never commit).
 Github-token-For-Push-for-ai-agents.txt
+
+# compiled third-party stubs ARE tracked (build classpath needs them on fresh clones)
+!analysis/work/javac-trial/stub-classes/**/*.class

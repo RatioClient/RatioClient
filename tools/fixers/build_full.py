@@ -35,6 +35,31 @@ for f in sorted(os.listdir(LIBS)) if os.path.isdir(LIBS) else []:
         cp.append(os.path.join(LIBS, f))
 cp = [p for p in cp if os.path.exists(p)]
 
+# Self-heal: if stub-classes is missing/stale (fresh clone, .gitignore accidents), compile
+# stubs-src into it before the main build so the classpath is always complete.
+STUBS_SRC = os.path.join(ANALYSIS, 'work/javac-trial/stubs-src')
+STUBS_OUT = os.path.join(ANALYSIS, 'work/javac-trial/stub-classes')
+if os.path.isdir(STUBS_SRC):
+    srcs = []
+    for dp, dn, fn in os.walk(STUBS_SRC):
+        for f in fn:
+            if f.endswith('.java'):
+                srcs.append(os.path.join(dp, f))
+    newest_src = max((os.path.getmtime(p) for p in srcs), default=0)
+    have_all = all(
+        os.path.exists(os.path.join(STUBS_OUT, os.path.relpath(p, STUBS_SRC)[:-5] + '.class'))
+        for p in srcs)
+    if srcs and (not have_all
+                 or any(os.path.getmtime(os.path.join(STUBS_OUT, os.path.relpath(p, STUBS_SRC)[:-5] + '.class')) < newest_src for p in srcs if os.path.exists(os.path.join(STUBS_OUT, os.path.relpath(p, STUBS_SRC)[:-5] + '.class')))):
+        os.makedirs(STUBS_OUT, exist_ok=True)
+        print('compiling %d stub sources -> stub-classes (self-heal)...' % len(srcs))
+        rs = subprocess.run([JAVAC, '-d', STUBS_OUT] + srcs, capture_output=True, text=True)
+        if rs.returncode != 0:
+            print('STUB COMPILE FAILED:\n' + (rs.stdout + rs.stderr)[:2000])
+            sys.exit(1)
+        if STUBS_OUT not in cp:
+            cp.append(STUBS_OUT)
+
 java_files = []
 for dp, dn, fn in os.walk(SRC):
     for f in fn:
