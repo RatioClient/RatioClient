@@ -63,13 +63,14 @@ public class arx extends aiP {
          double var7 = Double.MAX_VALUE;
 
          for (app var10 : this.aZn()) {
-            any var11 = this.a(var10);
+            any<?> var11 = this.a(var10);
             if (!var11.aPV()) {
                double var12 = var11.length();
                if (!(var12 > var7)) {
                   var7 = var12;
                   var5 = var10;
-                  var6 = var11.getPath().stream().map(var0 -> new int[]{var0.getX(), var0.getY(), var0.getZ()}).collect(Collectors.toList());
+                  List<anA<?>> var13 = (List<anA<?>>)var11.getPath();
+                  var6 = var13.stream().map(var0 -> new int[]{var0.getX(), var0.getY(), var0.getZ()}).collect(Collectors.toList());
                   var6.add(0, new int[]{var2, var3, var4});
                }
             }

@@ -520,7 +520,7 @@ public class d {
       if (!z(var0)) {
          return false;
       } else {
-         Optional var1 = var0.aaO();
+         Optional<VN> var1 = var0.aaO();
          return var1.filter(var0x -> !var0x.ej("uuid")).isPresent();
       }
    }

@@ -49,9 +49,9 @@ public class oE extends yM {
       var4 /= var6.getScaleFactor();
       var3 /= var6.getScaleFactor();
       zt var7 = new zt().p(var4, var3).bT("sba-fw-island-anchor");
-      EnumMap<aps, oE.b> var8 = new EnumMap<>(aps.class);
+      EnumMap<aps, apu> var8 = new EnumMap<>(aps.class);
 
-      for (Entry var10 : var1.entrySet()) {
+      for (Entry<apt, apu> var10 : var1.entrySet()) {
          aps var11 = ((apt)var10.getKey()).getIsland();
          apu var12 = (apu)var8.get(var11);
          apu var13 = (apu)var10.getValue();
@@ -60,7 +60,7 @@ public class oE extends yM {
          }
       }
 
-      for (Entry<aps, oE.b> var19 : var8.entrySet()) {
+      for (Entry<aps, apu> var19 : var8.entrySet()) {
          float var20 = ((aps)var19.getKey()).getX();
          float var21 = ((aps)var19.getKey()).getY();
          float var22 = ((aps)var19.getKey()).getW();

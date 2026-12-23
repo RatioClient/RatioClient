@@ -322,15 +322,16 @@ public class FairySoulWaypoints extends Ys {
    public void iO(String var1) {
       this.aTP();
       aoC var2 = this.aTO();
-      Object var3 = var2.iq(var1);
+      Map<asw, List<FairySoulWaypoints.FairySoul>> var3 = (Map<asw, List<FairySoulWaypoints.FairySoul>>)var2.iq(var1);
       if (var3 == null) {
-         var2.aRD().put(var1, (Map<asw, List<FairySoulWaypoints.FairySoul>>)(var3 = new HashMap()));
+         var3 = new HashMap<>();
+         var2.aRD().put(var1, var3);
       }
 
       int var4 = 0;
       int var5 = 0;
 
-      for (Entry var7 : var3.entrySet()) {
+      for (Entry<asw, List<FairySoulWaypoints.FairySoul>> var7 : var3.entrySet()) {
          var4++;
          var5 += ((List)var7.getValue()).size();
          this.a((asw)var7.getKey(), (List<FairySoulWaypoints.FairySoul>)var7.getValue());

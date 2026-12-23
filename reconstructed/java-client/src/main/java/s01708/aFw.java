@@ -236,7 +236,7 @@ public class aFw {
 
       String var32 = "";
       net.badlion.clientcommon.util.b var33 = db.getInstance().fo();
-      Object var34 = db.minecraft.getGameSettings().ahE();
+      Set<UU> var34 = db.minecraft.getGameSettings().ahE();
       UUID var35 = db.minecraft.lT().getPlayerUUID();
       String var36;
       if (this.cyq == null) {

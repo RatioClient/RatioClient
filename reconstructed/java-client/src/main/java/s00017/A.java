@@ -1,11 +1,11 @@
 package net.badlion.a;
 import mc.*;
 
-public class A extends avr {
+public class A extends mc.avr {
    double dc;
 
    public A(double var1, int var3) {
-      super(ave.A(), var3);
+      super(mc.ave.A(), var3);
       this.dc = var1;
    }
 

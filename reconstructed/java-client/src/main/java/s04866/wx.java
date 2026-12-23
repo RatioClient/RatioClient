@@ -117,10 +117,10 @@ public abstract class wx extends yM {
    }
 
    public void a(wF var1, List<zV.a> var2) {
-      Object var3 = this.QV.get(var1);
+      List<zV.a> var3 = this.QV.get(var1);
       if (var3 == null) {
-         var3 = new ArrayList();
-         this.QV.put(var1, (List<zV.a>)var3);
+         var3 = new ArrayList<>();
+         this.QV.put(var1, var3);
       }
 
       var3.addAll(var2);
@@ -993,7 +993,7 @@ public abstract class wx extends yM {
    private void xz() {
       ArrayList var1 = new ArrayList();
       String var2 = LC.b("Controls");
-      TreeMap var3 = new TreeMap<>(String::compareTo);
+      TreeMap<String, ArrayList<gn>> var3 = new TreeMap<>(String::compareTo);
 
       for (gn var5 : db.jI.me()) {
          if (var5.mt()) {
@@ -1008,10 +1008,10 @@ public abstract class wx extends yM {
          }
       }
 
-      for (Entry var10 : var3.entrySet()) {
+      for (Entry<String, ArrayList<gn>> var10 : var3.entrySet()) {
          var1.add(this.bx((String)var10.getKey()));
 
-         for (gn var12 : (ArrayList)var10.getValue()) {
+         for (gn var12 : var10.getValue()) {
             zV.a var8 = this.a(var2, var12.mq(), var12.getName(), var12.mr());
             var1.add(var8);
          }

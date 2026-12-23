@@ -3,6 +3,8 @@ import mc.*;
 
 
 class wB implements At.a {
+   final wz Rp;
+   final wF Rq;
    wB(wz var1, wF var2) {
       this.Rp = var1;
       this.Rq = var2;

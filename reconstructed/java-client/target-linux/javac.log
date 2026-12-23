@@ -1,3 +1,8 @@
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00017/A.java:4: error: cannot find symbol
+public class A extends mc.avr {
+                         ^
+  symbol:   class avr
+  location: class mc
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05049/b.java:33: warning: FwDispatcher is internal proprietary API and may be removed in a future release
 import sun.awt.FwDispatcher;
               ^
@@ -43,116 +48,66 @@ class Eh implements net.badlion.clientcommon.util.cx<String> {
          db.minecraft.k(null);
                      ^
   both method k(File) in Us and method k(WJ) in Us match
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06025/bfd$2.java:8: error: cannot find symbol
-         $SwitchMap$net$minecraft$client$renderer$vertex$VertexFormatElement$EnumType[a.a.ordinal()] = 1;
-         ^
-  symbol:   variable $SwitchMap$net$minecraft$client$renderer$vertex$VertexFormatElement$EnumType
-  location: class bfd$2
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06025/bfd$2.java:13: error: cannot find symbol
-         $SwitchMap$net$minecraft$client$renderer$vertex$VertexFormatElement$EnumType[a.f.ordinal()] = 2;
-         ^
-  symbol:   variable $SwitchMap$net$minecraft$client$renderer$vertex$VertexFormatElement$EnumType
-  location: class bfd$2
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06025/bfd$2.java:18: error: cannot find symbol
-         $SwitchMap$net$minecraft$client$renderer$vertex$VertexFormatElement$EnumType[a.g.ordinal()] = 3;
-         ^
-  symbol:   variable $SwitchMap$net$minecraft$client$renderer$vertex$VertexFormatElement$EnumType
-  location: class bfd$2
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06025/bfd$2.java:23: error: cannot find symbol
-         $SwitchMap$net$minecraft$client$renderer$vertex$VertexFormatElement$EnumType[a.d.ordinal()] = 4;
-         ^
-  symbol:   variable $SwitchMap$net$minecraft$client$renderer$vertex$VertexFormatElement$EnumType
-  location: class bfd$2
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06025/bfd$2.java:28: error: cannot find symbol
-         $SwitchMap$net$minecraft$client$renderer$vertex$VertexFormatElement$EnumType[a.e.ordinal()] = 5;
-         ^
-  symbol:   variable $SwitchMap$net$minecraft$client$renderer$vertex$VertexFormatElement$EnumType
-  location: class bfd$2
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06025/bfd$2.java:33: error: cannot find symbol
-         $SwitchMap$net$minecraft$client$renderer$vertex$VertexFormatElement$EnumType[a.b.ordinal()] = 6;
-         ^
-  symbol:   variable $SwitchMap$net$minecraft$client$renderer$vertex$VertexFormatElement$EnumType
-  location: class bfd$2
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06025/bfd$2.java:38: error: cannot find symbol
-         $SwitchMap$net$minecraft$client$renderer$vertex$VertexFormatElement$EnumType[a.c.ordinal()] = 7;
-         ^
-  symbol:   variable $SwitchMap$net$minecraft$client$renderer$vertex$VertexFormatElement$EnumType
-  location: class bfd$2
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06025/bfd$2.java:9: error: cannot find symbol
+      $SwitchMap$net$minecraft$client$renderer$vertex$VertexFormatElement$EnumType = new int[mc.bmv.a.values().length];
+                                                                                               ^
+  symbol:   variable bmv
+  location: class mc
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06223/nt.java:123: error: a is not abstract and does not override abstract method compareTo(a) in Comparable
    public static final class a implements Comparable<nt.a> {
                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00017/A.java:8: error: cannot find symbol
-      super(ave.A(), var3);
-               ^
-  symbol:   method A()
-  location: class ave
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00017/A.java:12: error: method does not override or implement a method from a supertype
    @Override
    ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00017/A.java:14: error: cannot find symbol
       return super.d() - super.d() * this.dc;
-                  ^
-  symbol: method d()
+             ^
+  symbol:   variable super
+  location: class A
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00017/A.java:14: error: cannot find symbol
       return super.d() - super.d() * this.dc;
-                              ^
-  symbol: method d()
+                         ^
+  symbol:   variable super
+  location: class A
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00017/A.java:17: error: method does not override or implement a method from a supertype
    @Override
    ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00017/A.java:19: error: cannot find symbol
       return super.c() - super.c() * this.dc;
-                  ^
-  symbol: method c()
+             ^
+  symbol:   variable super
+  location: class A
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00017/A.java:19: error: cannot find symbol
       return super.c() - super.c() * this.dc;
-                              ^
-  symbol: method c()
+                         ^
+  symbol:   variable super
+  location: class A
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00017/A.java:22: error: method does not override or implement a method from a supertype
    @Override
    ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00017/A.java:24: error: cannot find symbol
       return super.b() - (int)(super.b() * this.dc);
-                  ^
-  symbol: method b()
+             ^
+  symbol:   variable super
+  location: class A
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00017/A.java:24: error: cannot find symbol
       return super.b() - (int)(super.b() * this.dc);
-                                    ^
-  symbol: method b()
+                               ^
+  symbol:   variable super
+  location: class A
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00017/A.java:27: error: method does not override or implement a method from a supertype
    @Override
    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00017/A.java:29: error: method a in class avr cannot be applied to given types;
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00017/A.java:29: error: cannot find symbol
       return super.a() - (int)(super.a() * this.dc);
-                  ^
-  required: avo,float,aCN
-  found:    no arguments
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00017/A.java:29: error: method a in class avr cannot be applied to given types;
+             ^
+  symbol:   variable super
+  location: class A
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00017/A.java:29: error: cannot find symbol
       return super.a() - (int)(super.a() * this.dc);
-                                    ^
-  required: avo,float,aCN
-  found:    no arguments
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05349/aO.java:129: error: incompatible types: aP cannot be converted to a<T>
-      this.lock(var1);
-                ^
-  where T is a type-variable:
-    T extends bF declared in class aO
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05349/aO.java:142: error: incompatible types: bF cannot be converted to T
-         if (var1.K(var5)) {
-                    ^
-  where T is a type-variable:
-    T extends bF declared in class aO
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05349/aO.java:166: error: incompatible types: List<net.badlion.a.b> cannot be converted to List<net.badlion.clientcommon.mods.render.b>
-         List<b> var3 = net.badlion.a.g.a(var1);
-                                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05349/aO.java:167: error: incompatible types: List<b> cannot be converted to List<? extends f>
-         this.updateBoxes(var3);
-                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05349/aO.java:169: error: incompatible types: net.badlion.clientcommon.mods.render.b cannot be converted to net.badlion.a.b
-         for (net.badlion.a.b var5 : var3) {
-                                     ^
+                               ^
+  symbol:   variable super
+  location: class A
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03041/ana.java:58: error: cannot infer type arguments for Ze<>
             new Ze<>(LC.b("Custom Sound"), this.customSoundSound, var2.keySet().toArray(new String[0]), var1x -> this.customSoundSound = var1x, var2::get),
             ^
@@ -201,11 +156,6 @@ class Eh implements net.badlion.clientcommon.util.cx<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05196/z.java:116: error: incompatible types: Map<Object,String> cannot be converted to Map<? extends Integer,? extends l>
                         var14.inventories.putAll(var16);
                                                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05158/d.java:524: error: cannot find symbol
-         return var1.filter(var0x -> !var0x.ej("uuid")).isPresent();
-                                           ^
-  symbol:   method ej(String)
-  location: variable var0x of type Object
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03315/asj.java:55: error: incompatible types: Object cannot be converted to String
                   Integer var10000 = var4.put(var6.getKey(), var2);
                                                          ^
@@ -311,11 +261,6 @@ class Eh implements net.badlion.clientcommon.util.cx<String> {
                                        ^
   symbol:   method z()
   location: variable var4 of type List
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05156/b.java:239: error: cannot find symbol
-         switch (net.badlion.clientcommon.mods.misc.skyblockaddons.manager.c.bjA[this.ordinal()]) {
-                                                                            ^
-  symbol:   variable bjA
-  location: class c
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02991/amd.java:89: error: incompatible types: invalid method reference
          amg var2 = var1.stream().map(amb::aMl).reduce(amg.bxj, amg::a);
                                       ^
@@ -400,26 +345,6 @@ class Eh implements net.badlion.clientcommon.util.cx<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05175/c.java:141: error: incompatible types: Object cannot be converted to String
          var1.put(var3.getKey(), var4);
                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02964/amC.java:79: error: cannot find symbol
-            var3.ifPresent(var0 -> var0.bya++);
-                                       ^
-  symbol:   variable bya
-  location: variable var0 of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02964/amC.java:133: error: cannot find symbol
-                                       var16.ifPresent(var2x -> var2x.P(var14));
-                                                                     ^
-  symbol:   method P(long)
-  location: variable var2x of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02964/amC.java:177: error: cannot find symbol
-                                    var2x.aNt();
-                                         ^
-  symbol:   method aNt()
-  location: variable var2x of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02964/amC.java:181: error: cannot find symbol
-                                 var2x.O(var11 - this.bxS);
-                                      ^
-  symbol:   method O(int)
-  location: variable var2x of type Object
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03248/arV.java:442: error: incompatible types: Map<UX,List<Pair<UX,c>>> cannot be converted to Map<Object,Pair>
       Map<Object, Pair> var3 = this.bVu.get(this.bVx);
                                            ^
@@ -485,11 +410,6 @@ class Eh implements net.badlion.clientcommon.util.cx<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03240/arN.java:137: error: incompatible types: Object[] cannot be converted to Character[][]
       this.bUt = var6.toArray(new Character[0][]);
                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05203/FairySoulWaypoints.java:333: error: cannot find symbol
-      for (Entry var7 : var3.entrySet()) {
-                            ^
-  symbol:   method entrySet()
-  location: variable var3 of type Object
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05304/x.java:222: error: incompatible types: HashMap<Xk,Integer> cannot be converted to HashMap<String,Object>
          HashMap<String, Object> var5 = this.i(var4);
                                               ^
@@ -621,24 +541,6 @@ class Eh implements net.badlion.clientcommon.util.cx<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03267/aro.java:278: error: incompatible types: aro.a cannot be converted to net.badlion.a.aRh.a
             for (aRh.a var11 : var14) {
                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03276/arx.java:72: error: cannot find symbol
-                  var6 = var11.getPath().stream().map(var0 -> new int[]{var0.getX(), var0.getY(), var0.getZ()}).collect(Collectors.toList());
-                                                                            ^
-  symbol:   method getX()
-  location: variable var0 of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03276/arx.java:72: error: cannot find symbol
-                  var6 = var11.getPath().stream().map(var0 -> new int[]{var0.getX(), var0.getY(), var0.getZ()}).collect(Collectors.toList());
-                                                                                         ^
-  symbol:   method getY()
-  location: variable var0 of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03276/arx.java:72: error: cannot find symbol
-                  var6 = var11.getPath().stream().map(var0 -> new int[]{var0.getX(), var0.getY(), var0.getZ()}).collect(Collectors.toList());
-                                                                                                      ^
-  symbol:   method getZ()
-  location: variable var0 of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03276/arx.java:72: error: incompatible types: Object cannot be converted to List<int[]>
-                  var6 = var11.getPath().stream().map(var0 -> new int[]{var0.getX(), var0.getY(), var0.getZ()}).collect(Collectors.toList());
-                                                                                                                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03233/arG.java:207: error: constructor a in class a cannot be applied to given types;
       return var1 == null ? Optional.empty() : Optional.of(this.bTV.computeIfAbsent(var1, var0 -> new arG.a(null)));
                                                                                                   ^
@@ -707,16 +609,6 @@ class Eh implements net.badlion.clientcommon.util.cx<String> {
       (argument mismatch; alB cannot be converted to alH)
     method akQ.a(alB,Map<Xk,Integer>,alH) is not applicable
       (argument mismatch; Map<Object,akQ.b> cannot be converted to Map<Xk,Integer>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04397/oE.java:52: error: cannot find symbol
-      EnumMap<aps, oE.b> var8 = new EnumMap<>(aps.class);
-                     ^
-  symbol:   class b
-  location: class oE
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04397/oE.java:63: error: cannot find symbol
-      for (Entry<aps, oE.b> var19 : var8.entrySet()) {
-                        ^
-  symbol:   class b
-  location: class oE
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03159/apm.java:5: error: apm is not abstract and does not override abstract method compareTo(apm) in Comparable
 public class apm implements Comparable<apm> {
        ^
@@ -793,21 +685,6 @@ class HD implements net.badlion.clientcommon.util.co<WJ> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00225/Dw.java:33: error: cannot infer type arguments for DE<>
          DE var5 = new DE<>(var4, new Dy(this))
                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05157/c.java:9: error: cannot find symbol
-         bjA[net.badlion.clientcommon.mods.misc.skyblockaddons.manager.b.bR.SLAYER_BOSS.ordinal()] = 1;
-         ^
-  symbol:   variable bjA
-  location: class c
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05157/c.java:14: error: cannot find symbol
-         bjA[net.badlion.clientcommon.mods.misc.skyblockaddons.manager.b.bR.VANQUISHER.ordinal()] = 2;
-         ^
-  symbol:   variable bjA
-  location: class c
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05157/c.java:19: error: cannot find symbol
-         bjA[net.badlion.clientcommon.mods.misc.skyblockaddons.manager.b.bR.INQUISITOR.ordinal()] = 3;
-         ^
-  symbol:   variable bjA
-  location: class c
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04900/xe.java:5: error: xe is not abstract and does not override abstract method get() in co
 class xe implements net.badlion.clientcommon.util.co<Boolean> {
 ^
@@ -825,18 +702,9 @@ class xe implements net.badlion.clientcommon.util.co<Boolean> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04900/xe.java:11: error: a has private access in xa
       return xa.a(this.RV) == xa.a.ALL;
                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01708/aFw.java:300: error: cannot find symbol
-         if (var34.contains(UU.HAT)) {
-                  ^
-  symbol:   method contains(UU)
-  location: variable var34 of type Object
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03900/el.java:28: error: incompatible types: Map<String,c> cannot be converted to Map<String,Object>
       Map<String, Object> var2 = eF.c(var1);
                                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03094/aoa.java:11: error: cannot find symbol
-      this.bDc = var1;
-          ^
-  symbol: variable bDc
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04649/ss.java:7: error: ss is not abstract and does not override abstract method apply(Boolean) in Function
 class ss implements Function<Boolean, Boolean> {
 ^
@@ -848,41 +716,6 @@ class ss implements Function<Boolean, Boolean> {
       db.minecraft.k(null);
                   ^
   both method k(File) in Us and method k(WJ) in Us match
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04818/wB.java:7: error: cannot find symbol
-      this.Rp = var1;
-          ^
-  symbol: variable Rp
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04818/wB.java:8: error: cannot find symbol
-      this.Rq = var2;
-          ^
-  symbol: variable Rq
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04818/wB.java:13: error: cannot find symbol
-      if (this.Rp.BI.Eg().DU().isEmpty()) {
-              ^
-  symbol: variable Rp
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04818/wB.java:14: error: cannot find symbol
-         this.Rp.Rm = false;
-             ^
-  symbol: variable Rp
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04818/wB.java:15: error: cannot find symbol
-         this.Rp.b(this.Rq, null);
-                       ^
-  symbol: variable Rq
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04818/wB.java:15: error: cannot find symbol
-         this.Rp.b(this.Rq, null);
-             ^
-  symbol: variable Rp
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04866/wx.java:126: error: cannot find symbol
-      var3.addAll(var2);
-          ^
-  symbol:   method addAll(List<a>)
-  location: variable var3 of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04866/wx.java:1011: error: incompatible types: Object cannot be converted to Entry
-      for (Entry var10 : var3.entrySet()) {
-                                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04866/wx.java:1014: error: incompatible types: Object cannot be converted to gn
-         for (gn var12 : (ArrayList)var10.getValue()) {
-                         ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04866/wx.java:1152: error: incompatible types: Object cannot be converted to String
             for (String var12 : var9) {
                                 ^
@@ -1034,6 +867,6 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-231 errors
+193 errors
 5 warnings
-printing javac parameters to: /home/z/work/extract/WingClient/javac.20261223_210508.args
+printing javac parameters to: /home/z/work/extract/WingClient/javac.20261223_211427.args

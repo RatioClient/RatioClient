@@ -4,6 +4,8 @@ import mc.*;
 
 // $VF: synthetic class
 class c {
+   static final int[] bjA = new int[net.badlion.clientcommon.mods.misc.skyblockaddons.manager.b.bR.values().length];
+
    static {
       try {
          bjA[net.badlion.clientcommon.mods.misc.skyblockaddons.manager.b.bR.SLAYER_BOSS.ordinal()] = 1;

@@ -3,7 +3,10 @@ import mc.bmv.a;
 
 // $VF: synthetic class
 class bfd$2 {
+   static final int[] $SwitchMap$net$minecraft$client$renderer$vertex$VertexFormatElement$EnumType;
+
    static {
+      $SwitchMap$net$minecraft$client$renderer$vertex$VertexFormatElement$EnumType = new int[mc.bmv.a.values().length];
       try {
          $SwitchMap$net$minecraft$client$renderer$vertex$VertexFormatElement$EnumType[a.a.ordinal()] = 1;
       } catch (NoSuchFieldError var7) {

@@ -75,7 +75,7 @@ public class amC extends aiP {
       XS var2 = var1.alK();
       if (var2 != XS.NONE) {
          if (this.bxQ == var2) {
-            Optional var3 = this.aNm();
+            Optional<amC.b> var3 = this.aNm();
             var3.ifPresent(var0 -> var0.bya++);
          } else {
             this.bxU = true;
@@ -85,7 +85,7 @@ public class amC extends aiP {
    }
 
    public void axI() {
-      Optional var1 = this.aNn();
+      Optional<Map<XS, amC.b>> var1 = this.aNn();
       if (var1.isPresent()) {
          Map<String, Object> var2 = (Map)var1.get();
 
@@ -129,7 +129,7 @@ public class amC extends aiP {
                                     try {
                                        String var13 = var12.replace("Total: ", "").replace(",", "");
                                        long var14 = Long.parseLong(var13);
-                                       Optional var16 = this.a(var9);
+                                       Optional<amC.b> var16 = this.a(var9);
                                        var16.ifPresent(var2x -> var2x.P(var14));
                                     } catch (Exception var17) {
                                     }
@@ -148,7 +148,7 @@ public class amC extends aiP {
    }
 
    private void b(fK var1) {
-      Optional var2 = this.aNn();
+      Optional<Map<XS, amC.b>> var2 = this.aNn();
       if (var2.isPresent()) {
          Map var3 = (Map)var2.get();
          if (!var3.isEmpty()) {
@@ -171,7 +171,7 @@ public class amC extends aiP {
                      if (var11 != -1) {
                         if (this.bxS != var11) {
                            if (!var7) {
-                              Optional var12 = this.aNm();
+                              Optional<amC.b> var12 = this.aNm();
                               var12.ifPresent(var2x -> {
                                  if (this.bxU) {
                                     var2x.aNt();
@@ -197,7 +197,7 @@ public class amC extends aiP {
    }
 
    private Optional<amC.b> a(XS var1) {
-      Optional var2 = this.aNn();
+      Optional<Map<XS, amC.b>> var2 = this.aNn();
       if (!var2.isPresent()) {
          return Optional.empty();
       } else {
@@ -252,7 +252,7 @@ public class amC extends aiP {
    }
 
    private void aNo() {
-      Optional var1 = this.aNn();
+      Optional<Map<XS, amC.b>> var1 = this.aNn();
       if (var1.isPresent()) {
          Map var2 = (Map)var1.get();
 
