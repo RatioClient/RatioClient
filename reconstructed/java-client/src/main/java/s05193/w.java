@@ -222,7 +222,7 @@ public class w extends aiP {
    }
 
    private Map<String, apM> t(Map<String, apM> var1) {
-      LinkedList var2 = new LinkedList(var1.entrySet());
+      LinkedList<Map.Entry<String, apM>> var2 = new LinkedList<>(var1.entrySet());
       var2.sort(Comparator.comparingDouble(var0 -> ((apM)var0.getValue()).aVt()));
       LinkedHashMap var3 = new LinkedHashMap();
 

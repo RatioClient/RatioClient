@@ -42,7 +42,7 @@ public class W extends ait {
             return;
          }
 
-         Object var3 = db.getInstance().fD().isOpen() ? bJb : ais.bhb.aFU();
+         List<amR> var3 = db.getInstance().fD().isOpen() ? bJb : ais.bhb.aFU();
          if (var3.isEmpty()) {
             return;
          }

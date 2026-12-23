@@ -1,4 +1,5 @@
 package net.badlion.clientcommon.mods.misc.skyblockaddons.mods;
+import net.badlion.clientcommon.util.Pair;
 import mc.*;
 
 
@@ -287,7 +288,7 @@ public class O extends bF {
       @Override
       public void i(String[] var1) {
          db.jp.l(() -> {
-            Optional var2 = bq.mz(var1[0]);
+            Optional<Pair<String, UUID>> var2 = bq.mz(var1[0]);
             var2.ifPresent(var2x -> {
                UUID var3 = (UUID)var2x.getB();
                aIV var4 = O.i(var3, var1[0]);

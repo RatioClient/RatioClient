@@ -92,7 +92,7 @@ public class ne<T> extends AbstractSet<T> {
    }
 
    public <S> Iterable<S> c(Class<S> var1) {
-      return new ne$1(this, var1);
+      return new ne$1<S>(this, var1);
    }
 
    @Override

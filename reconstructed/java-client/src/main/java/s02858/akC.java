@@ -1,4 +1,5 @@
 package net.badlion.a;
+import net.badlion.clientcommon.util.Pair;
 import mc.*;
 
 
@@ -1145,7 +1146,7 @@ public class akC extends aiP {
       db.jp
          .l(
             () -> {
-               Optional var3 = net.badlion.clientcommon.util.bq.mz(var1);
+               Optional<Pair<String, UUID>> var3 = net.badlion.clientcommon.util.bq.mz(var1);
                var3.ifPresent(
                   var3x -> {
                      UUID var4 = (UUID)var3x.getB();

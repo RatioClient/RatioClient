@@ -156,14 +156,14 @@ public class x extends ait {
 
          int[] var28 = this.bHu.ae(var4.getX(), var4.getY(), var4.getZ());
          x.b var29 = new x.b(var2, var3, var28[0], var28[1], var28[2]);
-         Object var10;
+         Map<String, List<x.b>> var10;
          if (this.bHf != null) {
             var10 = this.bHf;
          } else {
-            var10 = new HashMap();
+            var10 = new HashMap<>();
          }
 
-         List var11 = (List)var10.get(var1);
+         List<x.b> var11 = var10.get(var1);
          if (var11 == null) {
             var11 = new ArrayList();
          }

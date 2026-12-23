@@ -245,7 +245,7 @@ public class aqL extends ait {
    }
 
    public List<Entry<akI, akH>> aXD() {
-      ArrayList var1 = new ArrayList<>(bQm.entrySet());
+      ArrayList<Entry<akI, akH>> var1 = new ArrayList<>(bQm.entrySet());
       Collections.sort(var1, (var0, var1x) -> {
          akH var2 = (akH)var0.getValue();
          akH var3 = (akH)var1x.getValue();
