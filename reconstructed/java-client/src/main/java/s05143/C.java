@@ -338,7 +338,7 @@ public class C extends aiP {
       }
 
       var44.shutdown();
-      Entry[] var45 = var43.entrySet().toArray(new Entry[0]);
+      Entry<?, ?>[] var45 = var43.entrySet().toArray(new Entry[0]);
       Arrays.sort(var45, (var0, var1x) -> {
          C.d var2x = (C.d)var0.getValue();
          C.d var3 = (C.d)var1x.getValue();
@@ -845,6 +845,10 @@ public class C extends aiP {
       private final String type = "AUCTIONS_AVERAGE";
 
       private c() {
+      }
+
+      c(D var1) {
+         this();
       }
    }
 

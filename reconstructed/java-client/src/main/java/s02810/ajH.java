@@ -186,7 +186,7 @@ public class ajH {
          if (this.stack.aaM() && this.stack.aaN().ej("display")) {
             if (var7.aSi() != null && this.dungeonTier < 5) {
                String var8 = "Dungenization Price:";
-               Map<String, Object> var10 = var7.aSi().aSo();
+               Map<String, List<Integer>> var10 = var7.aSi().aSo();
                StringBuilder var11 = new StringBuilder();
 
                for (Entry var6 : var10.entrySet()) {

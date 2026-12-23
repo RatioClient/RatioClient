@@ -99,7 +99,7 @@ public class z extends aiP {
    public Map<amQ, aIR.t> a(amQ... var1) {
       aIT var2 = (aIT)this.bnb.getIfPresent(db.minecraft.UP().WI().toString());
       if (var2 != null && var2.success) {
-         List<amR> var15 = Arrays.asList(var1);
+         List<amQ> var15 = Arrays.asList(var1);
          HashMap var4 = new HashMap();
          JsonObject var5 = var2.data.get("profiles").getAsJsonObject();
 
@@ -111,7 +111,7 @@ public class z extends aiP {
                   if (var15.contains(var11)) {
                      JsonObject var12 = ((JsonElement)var10.getValue()).getAsJsonObject();
                      if (!var12.has("type") && !var12.has("data")) {
-                        Map<Object, String> var16 = (Map)db.iR.fromJson(var12, new A(this).getType());
+                        Map<Integer, aIR.l> var16 = (Map<Integer, aIR.l>)db.iR.fromJson(var12, new A(this).getType());
                         aIR.t var14 = new aIR.t();
                         var14.inventories.putAll(var16);
                         var4.put(var11, var14);

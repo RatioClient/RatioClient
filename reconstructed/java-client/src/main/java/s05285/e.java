@@ -55,7 +55,7 @@ public class e extends ait {
             return;
          }
 
-         Map<String, Object> var3 = ais.bhw.aEr();
+         Map<net.badlion.clientcommon.mods.misc.skyblockaddons.manager.e.a, Integer> var3 = ais.bhw.aEr();
          if (var2) {
             var3 = net.badlion.clientcommon.mods.misc.skyblockaddons.manager.e.bjM;
          }
@@ -68,7 +68,7 @@ public class e extends ait {
          ais var5 = db.getInstance().getWrapper().getActiveModProfile().getSkyblockAddons();
          byte var6 = 0;
 
-         for (Entry var8 : var3.entrySet()) {
+         for (Entry<net.badlion.clientcommon.mods.misc.skyblockaddons.manager.e.a, Integer> var8 : var3.entrySet()) {
             if ((Integer)var8.getValue() != 0) {
                net.badlion.clientcommon.util.aF.glPushMatrix();
                net.badlion.clientcommon.util.aF.glScaled(2.0, 2.0, 1.0);

@@ -94,9 +94,9 @@ public abstract class aox {
    public void KO() {
       if (asw.isInTheRift() && db.minecraft.UP() != null && db.minecraft.UP().Zb() != null && db.minecraft.UP().Zb() instanceof UZ) {
          List<a> var1 = this.aRy();
-         List<a> var2 = this.fI(this.bEn);
+         List<asw.a> var2 = this.fI(this.bEn);
          boolean var3 = false;
-         List<a> var4 = this.aRz();
+         List<asw.a> var4 = this.aRz();
 
          for (asw.a var6 : var4) {
             if (this.bEl.containsKey(var6)) {

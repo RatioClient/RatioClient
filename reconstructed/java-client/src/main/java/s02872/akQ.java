@@ -22,7 +22,7 @@ public class akQ {
 
    public void a(alB var1, alH var2, boolean var3) {
       if (var1 != null && var2 != null && !var2.aLA().is0Secrets() && (var2.aLA() != alL.UNKNOWN || !var3)) {
-         Map<Object, akQ.b> var4 = this.d(var2);
+         Map<Xk, Integer> var4 = this.d(var2);
          akQ.a var5 = this.a(var1, var4, var2);
          if (var5 != null && var5.btK != null) {
             this.a(var5, var2);

@@ -270,7 +270,7 @@ public class aro extends ait {
             var1.append(": $");
             var1.append(WY.GOLD);
             var1.append(String.format(Locale.ROOT, "%,.0f", var3.get(var13)));
-            List<a> var14 = this.bSR.cZe.get(var13);
+            List<aRh.a> var14 = this.bSR.cZe.get(var13);
             var14.sort((var0, var1x) -> Double.compare(var1x.cZh, var0.cZh));
             double var7 = 0.0;
             int var15 = 0;

@@ -219,7 +219,7 @@ public class x extends ait {
          LOGGER.warn("Tried saving a dungeon room when dungeon room is null");
       } else if (var2.aKV() != null && var2.aKV().aLk() != null) {
          alH var4 = var2.aKV().aLk();
-         HashMap<String, Object> var5 = this.i(var4);
+         HashMap<Xk, Integer> var5 = this.i(var4);
          ArrayList var6 = new ArrayList();
          ArrayList var7 = new ArrayList();
 
@@ -714,7 +714,7 @@ public class x extends ait {
       UP var1 = db.minecraft.UP();
       if (var1 != null) {
          if (this.isEnabled() && this.bHg != null) {
-            this.a(var1, Arrays.asList((Object[])x.c.values().clone()), 16.0, null);
+            this.a(var1, Arrays.asList(x.c.values().clone()), 16.0, null);
          }
       }
    }
@@ -738,7 +738,7 @@ public class x extends ait {
          if (this.bHu != null && this.bHu.aLL() != null && this.bHf != null) {
             String var2 = this.bHu.aLL();
             ArrayList var3 = new ArrayList();
-            List<Vector2i> var4 = this.bHf.get(var2);
+            List<x.b> var4 = this.bHf.get(var2);
             if (var4 != null) {
                var3.addAll(var4);
             }

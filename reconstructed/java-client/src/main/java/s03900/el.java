@@ -25,7 +25,7 @@ public class el {
    }
 
    public void b(eF.a var1) {
-      Map<String, Object> var2 = eF.c(var1);
+      Map<String, eF.c> var2 = eF.c(var1);
       ArrayList var3 = new ArrayList();
 
       for (Entry var5 : var2.entrySet()) {

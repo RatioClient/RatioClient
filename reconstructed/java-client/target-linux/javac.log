@@ -110,54 +110,15 @@ class Eh implements net.badlion.clientcommon.util.cx<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03041/ana.java:58: error: cannot infer type arguments for Ze<>
             new Ze<>(LC.b("Custom Sound"), this.customSoundSound, var2.keySet().toArray(new String[0]), var1x -> this.customSoundSound = var1x, var2::get),
             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02757/aiH.java:88: error: cannot infer type arguments for a<>
-         return (aiH.a<T>)this.biI.computeIfAbsent(var1, var0 -> new aiH.a<>(null));
-                                                                 ^
-  reason: cannot infer type-variable(s) T
-    (actual and formal argument lists differ in length)
-  where T is a type-variable:
-    T extends Event declared in class a
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02811/ajI.java:424: error: incompatible types: Set cannot be converted to List
                List var66 = (Set)var63.get(var37);
                             ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02811/ajI.java:426: error: incompatible types: HashSet cannot be converted to List
                   var63.put(var37, var66 = new HashSet());
                                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02811/ajI.java:847: error: incompatible types: HashMap<String,String> cannot be converted to HashMap<String,Object>
-               var17 = this.a(var15.aaN(), -1);
-                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02811/ajI.java:871: error: no suitable method found for a(JsonArray,HashMap<String,Object>)
-               var24.a("Lore", this.a(var1.get("lore").getAsJsonArray(), var17));
-                                   ^
-    method ajI.a(String,boolean,String...) is not applicable
-      (argument mismatch; JsonArray cannot be converted to String)
-    method ajI.a(JsonObject,boolean) is not applicable
-      (argument mismatch; JsonArray cannot be converted to JsonObject)
-    method ajI.a(JsonArray,HashMap<String,String>) is not applicable
-      (argument mismatch; HashMap<String,Object> cannot be converted to HashMap<String,String>)
-    method ajI.a(VN,int) is not applicable
-      (argument mismatch; JsonArray cannot be converted to VN)
-    method ajI.a(Vg,String) is not applicable
-      (argument mismatch; JsonArray cannot be converted to Vg)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05196/z.java:102: error: incompatible types: inference variable T has incompatible bounds
-         List<amR> var15 = Arrays.asList(var1);
-                                        ^
-    equality constraints: amR
-    lower bounds: amQ
-  where T is a type-variable:
-    T extends Object declared in method <T>asList(T...)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05196/z.java:116: error: incompatible types: Map<Object,String> cannot be converted to Map<? extends Integer,? extends l>
-                        var14.inventories.putAll(var16);
-                                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03315/asj.java:55: error: incompatible types: Object cannot be converted to String
-                  Integer var10000 = var4.put(var6.getKey(), var2);
-                                                         ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05151/K.java:75: error: incompatible types: ImmutableMap<Object,Object> cannot be converted to Map<app,String>
       .build();
             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05151/K.java:739: error: incompatible types: Map<String,List<Integer>> cannot be converted to Map<String,Object>
-            Map<String, Object> var14 = var19.aSi().aSo();
-                                                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05151/K.java:892: error: incompatible types: HashMap<String,Object> cannot be converted to Map<String,Pair<app,Double>>
                   this.a(var2, var4, var11, var12);
                                ^
@@ -167,38 +128,14 @@ class Eh implements net.badlion.clientcommon.util.cx<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03031/anQ.java:28: error: incompatible types: Enum cannot be converted to anP
             } else if (((anP)var1.getKey()).compareTo((Enum)var3.getKey()) < 0) {
                                                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05143/C.java:341: error: incompatible types: Object[] cannot be converted to Entry[]
-      Entry[] var45 = var43.entrySet().toArray(new Entry[0]);
-                                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05143/C.java:761: error: constructor c in class c cannot be applied to given types;
-                  String var1 = db.iR.toJson(new C.c(null));
-                                             ^
-  required: no arguments
-  found:    <null>
-  reason: actual and formal argument lists differ in length
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05143/C.java:341: error: incompatible types: Object[] cannot be converted to Entry<?,?>[]
+      Entry<?, ?>[] var45 = var43.entrySet().toArray(new Entry[0]);
+                                                    ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05164/c.java:249: error: unexpected type
                         ArrayList<int> var21;
                                   ^
   required: reference
   found:    int
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03012/amy.java:65: error: constructor aR in class aR cannot be applied to given types;
-      public net.badlion.a.amy.a.aR mayor = new net.badlion.a.amy.a.aR(null);
-                                            ^
-  required: no arguments
-  found:    <null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03012/amy.java:72: error: constructor c in class c cannot be applied to given types;
-         public net.badlion.a.amy.a.c minister = new net.badlion.a.amy.a.c(null);
-                                                 ^
-  required: no arguments
-  found:    <null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03012/amy.java:93: error: non-static variable this cannot be referenced from a static context
-         public net.badlion.a.amy.a.b perk = new net.badlion.a.amy.a.b(null);
-                                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03012/amy.java:93: error: incompatible types: <null> cannot be converted to boolean
-         public net.badlion.a.amy.a.b perk = new net.badlion.a.amy.a.b(null);
-                                                                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03054/ann.java:387: error: no suitable method found for getTextWithoutFormattingCodes(Object)
                               if (bAN.contains(var11) && var9.stream().anyMatch(var0 -> WY.getTextWithoutFormattingCodes(var0).contains("Click to warp!"))) {
                                                                                           ^
@@ -206,42 +143,6 @@ class Eh implements net.badlion.clientcommon.util.cx<String> {
       (argument mismatch; Object cannot be converted to String)
     method WY.getTextWithoutFormattingCodes(Xl) is not applicable
       (argument mismatch; Object cannot be converted to Xl)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02981/amT.java:41: error: incompatible types: Vector3dc cannot be converted to List
-      List var4 = asA.bbe();
-                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02981/amT.java:47: error: incompatible types: Vector3d cannot be converted to int
-         var4 = var4.add(var3, net.badlion.clientcommon.util.bi.bBS());
-                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02981/amT.java:48: error: cannot find symbol
-         if (var5 != (int)Math.floor(var4.x()) || var6 != (int)Math.floor(var4.y()) || var7 != (int)Math.floor(var4.z())) {
-                                         ^
-  symbol:   method x()
-  location: variable var4 of type List
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02981/amT.java:48: error: cannot find symbol
-         if (var5 != (int)Math.floor(var4.x()) || var6 != (int)Math.floor(var4.y()) || var7 != (int)Math.floor(var4.z())) {
-                                                                              ^
-  symbol:   method y()
-  location: variable var4 of type List
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02981/amT.java:48: error: cannot find symbol
-         if (var5 != (int)Math.floor(var4.x()) || var6 != (int)Math.floor(var4.y()) || var7 != (int)Math.floor(var4.z())) {
-                                                                                                                   ^
-  symbol:   method z()
-  location: variable var4 of type List
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02981/amT.java:49: error: cannot find symbol
-            var5 = (int)Math.floor(var4.x());
-                                       ^
-  symbol:   method x()
-  location: variable var4 of type List
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02981/amT.java:50: error: cannot find symbol
-            var6 = (int)Math.floor(var4.y());
-                                       ^
-  symbol:   method y()
-  location: variable var4 of type List
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02981/amT.java:51: error: cannot find symbol
-            var7 = (int)Math.floor(var4.z());
-                                       ^
-  symbol:   method z()
-  location: variable var4 of type List
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02991/amd.java:89: error: incompatible types: invalid method reference
          amg var2 = var1.stream().map(amb::aMl).reduce(amg.bxj, amg::a);
                                       ^
@@ -320,31 +221,10 @@ class Eh implements net.badlion.clientcommon.util.cx<String> {
                                      ^
   symbol:   method aMm()
   location: variable var1x of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05175/c.java:126: error: incompatible types: Map<Object,String> cannot be converted to Map<String,List<List<Integer>>>
-            bzW = x(var1);
-                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05175/c.java:141: error: incompatible types: Object cannot be converted to String
-         var1.put(var3.getKey(), var4);
-                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03248/arV.java:442: error: incompatible types: Map<UX,List<Pair<UX,c>>> cannot be converted to Map<Object,Pair>
-      Map<Object, Pair> var3 = this.bVu.get(this.bVx);
-                                           ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05220/W.java:45: error: incompatible types: bad type in conditional expression
          List<amR> var3 = db.getInstance().fD().isOpen() ? bJb : ais.bhb.<amR>aFU();
                                                                                  ^
     Collection<amR> cannot be converted to List<amR>
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05285/e.java:58: error: incompatible types: Map<a,Integer> cannot be converted to Map<String,Object>
-         Map<String, Object> var3 = ais.bhw.aEr();
-                                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05285/e.java:60: error: incompatible types: Map<a,Integer> cannot be converted to Map<String,Object>
-            var3 = net.badlion.clientcommon.mods.misc.skyblockaddons.manager.e.bjM;
-                                                                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05241/ag.java:146: error: constructor a in class a cannot be applied to given types;
-      this.bJX = new ag.a(null);
-                 ^
-  required: no arguments
-  found:    <null>
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05198/B.java:128: error: incompatible types: invalid method reference
                this.bHz = var2.stream().mapToInt(this::e).sum();
                                                  ^
@@ -384,51 +264,6 @@ class Eh implements net.badlion.clientcommon.util.cx<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03240/arN.java:137: error: incompatible types: Object[] cannot be converted to Character[][]
       this.bUt = var6.toArray(new Character[0][]);
                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05304/x.java:222: error: incompatible types: HashMap<Xk,Integer> cannot be converted to HashMap<String,Object>
-         HashMap<String, Object> var5 = this.i(var4);
-                                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05304/x.java:717: error: no suitable method found for a(UP,List<Object>,double,<null>)
-            this.a(var1, Arrays.asList((Object[])x.c.values().clone()), 16.0, null);
-                ^
-    method bF.a(gb...) is not applicable
-      (varargs mismatch; UP cannot be converted to gb)
-    method bF.a(boolean,gp...) is not applicable
-      (argument mismatch; UP cannot be converted to boolean)
-    method bF.a(boolean,boolean,gp...) is not applicable
-      (argument mismatch; UP cannot be converted to boolean)
-    method bF.a(MutableInt,int,int,Xl) is not applicable
-      (argument mismatch; UP cannot be converted to MutableInt)
-    method bF.a(cq...) is not applicable
-      (varargs mismatch; UP cannot be converted to cq)
-    method bF.a(int,cq...) is not applicable
-      (argument mismatch; UP cannot be converted to int)
-    method bF.a(int,int,cq...) is not applicable
-      (argument mismatch; UP cannot be converted to int)
-    method bF.a(int,int,boolean,cq...) is not applicable
-      (argument mismatch; UP cannot be converted to int)
-    method bF.a(int,int,boolean,boolean,cq...) is not applicable
-      (argument mismatch; UP cannot be converted to int)
-    method bF.a(int,int,int,int,cq...) is not applicable
-      (argument mismatch; UP cannot be converted to int)
-    method bF.a(int,int,int,int,boolean,boolean,cq...) is not applicable
-      (argument mismatch; UP cannot be converted to int)
-    method bF.a(int,int,int,boolean,cq...) is not applicable
-      (argument mismatch; UP cannot be converted to int)
-    method bF.a(YO,float,bF...) is not applicable
-      (argument mismatch; UP cannot be converted to YO)
-    method x.a(String,String,String,Xk) is not applicable
-      (argument mismatch; UP cannot be converted to String)
-    method x.a(UI,List<c>,double,Xk) is not applicable
-      (argument mismatch; inference variable T has incompatible bounds
-          equality constraints: c
-          lower bounds: Object)
-    method x.a(Wf,Xk,c,aCN) is not applicable
-      (argument mismatch; UP cannot be converted to Wf)
-  where T is a type-variable:
-    T extends Object declared in method <T>asList(T...)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05304/x.java:741: error: incompatible types: List<b> cannot be converted to List<Vector2i>
-            List<Vector2i> var4 = this.bHf.get(var2);
-                                              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05265/a.java:101: error: incompatible types: Map<ast,State> cannot be converted to Map<String,Object>
                var5 = bQX;
                       ^
@@ -442,67 +277,6 @@ class Eh implements net.badlion.clientcommon.util.cx<String> {
     lower bounds: Object
   where E is a type-variable:
     E extends Object declared in method <E>newArrayList(E...)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05259/ay.java:228: error: incompatible types: Vector3dc cannot be converted to List
-            List var3 = asA.bbe();
-                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05259/ay.java:231: error: incompatible types: Vector3d cannot be converted to int
-               var3 = var3.add(var2, bi.bBS());
-                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05259/ay.java:232: error: cannot find symbol
-               double var6 = var3.x();
-                                 ^
-  symbol:   method x()
-  location: variable var3 of type List
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05259/ay.java:233: error: cannot find symbol
-               double var8 = var3.y();
-                                 ^
-  symbol:   method y()
-  location: variable var3 of type List
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05259/ay.java:234: error: cannot find symbol
-               double var10 = var3.z();
-                                  ^
-  symbol:   method z()
-  location: variable var3 of type List
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05173/a.java:182: error: incompatible types: HashMap<String,Object> cannot be converted to HashMap<String,Integer>
-      this.bzN = var2;
-                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03117/aox.java:97: error: incompatible types: List<net.badlion.a.asw.a> cannot be converted to List<net.badlion.a.aox.a>
-         List<a> var2 = this.fI(this.bEn);
-                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03117/aox.java:99: error: incompatible types: List<net.badlion.a.asw.a> cannot be converted to List<net.badlion.a.aox.a>
-         List<a> var4 = this.aRz();
-                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03117/aox.java:101: error: incompatible types: net.badlion.a.aox.a cannot be converted to net.badlion.a.asw.a
-         for (asw.a var6 : var4) {
-                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03117/aox.java:118: error: incompatible types: net.badlion.a.aox.a cannot be converted to net.badlion.a.asw.a
-         for (asw.a var16 : var2) {
-                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03117/aox.java:127: error: incompatible types: net.badlion.a.aox.a cannot be converted to net.badlion.a.asw.a
-         for (asw.a var17 : var4) {
-                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03267/aro.java:273: error: incompatible types: List<net.badlion.a.aRh.a> cannot be converted to List<aro.a>
-            List<a> var14 = this.bSR.cZe.get(var13);
-                                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03267/aro.java:274: error: cannot find symbol
-            var14.sort((var0, var1x) -> Double.compare(var1x.cZh, var0.cZh));
-                                                            ^
-  symbol:   variable cZh
-  location: variable var1x of type aro.a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03267/aro.java:274: error: cannot find symbol
-            var14.sort((var0, var1x) -> Double.compare(var1x.cZh, var0.cZh));
-                                                                      ^
-  symbol:   variable cZh
-  location: variable var0 of type aro.a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03267/aro.java:278: error: incompatible types: aro.a cannot be converted to net.badlion.a.aRh.a
-            for (aRh.a var11 : var14) {
-                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03233/arG.java:207: error: constructor a in class a cannot be applied to given types;
-      return var1 == null ? Optional.empty() : Optional.of(this.bTV.computeIfAbsent(var1, var0 -> new arG.a(null)));
-                                                                                                  ^
-  required: no arguments
-  found:    <null>
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03645/ayv.java:258: error: cannot infer type arguments for Dg<>
          Dg var4 = new Dg<>(var2, this.b(var1), var3, this::format);
                    ^
@@ -526,36 +300,12 @@ class Eh implements net.badlion.clientcommon.util.cx<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03645/ayv.java:326: error: f is not abstract and does not override abstract method b(axP) in b
    private static class f extends net.badlion.a.ayv.b<String> {
                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03028/anN.java:108: error: incompatible types: Map<String,aoH> cannot be converted to Map<Object,aoH>
-        Map<Object, aoH> map = ais.bhx.aFK();
-                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02996/ami.java:36: error: incompatible types: Object cannot be converted to List<List<aMc>>
-            List<List<aMc>> var5 = var1.computeIfAbsent(var4.getParent().getFileName().toString(), var0 -> new ArrayList());
-                                                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02996/ami.java:44: error: incompatible types: amb cannot be converted to List<aMc>
-                  var5.add(var9);
-                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02872/akQ.java:25: error: incompatible types: Map<Xk,Integer> cannot be converted to Map<Object,akQ.b>
-         Map<Object, akQ.b> var4 = this.d(var2);
-                                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02872/akQ.java:26: error: no suitable method found for a(alB,Map<Object,akQ.b>,alH)
-         akQ.a var5 = this.a(var1, var4, var2);
-                          ^
-    method akQ.a(alB,alH,boolean) is not applicable
-      (argument mismatch; Map<Object,akQ.b> cannot be converted to alH)
-    method akQ.a(alH,Map<Xk,Integer>,alK...) is not applicable
-      (argument mismatch; alB cannot be converted to alH)
-    method akQ.a(alB,Map<Xk,Integer>,alH) is not applicable
-      (argument mismatch; Map<Object,akQ.b> cannot be converted to Map<Xk,Integer>)
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02996/ami.java:36: error: incompatible types: Object cannot be converted to List<amb>
+            List<amb> var5 = var1.computeIfAbsent(var4.getParent().getFileName().toString(), var0 -> new ArrayList<>());
+                                                 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03159/apm.java:5: error: apm is not abstract and does not override abstract method compareTo(apm) in Comparable
 public class apm implements Comparable<apm> {
        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02263/aQU.java:179: error: incompatible types: Object cannot be converted to b
-         for (aRp.b var7 : var5) {
-                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02810/ajH.java:189: error: incompatible types: Map<String,List<Integer>> cannot be converted to Map<String,Object>
-               Map<String, Object> var10 = var7.aSi().aSo();
-                                                         ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02810/ajH.java:256: error: cannot find symbol
                var4.ifPresent(var1x -> this.dungeonTier = var1x.ek("dungeon_item_level"));
                                                                ^
@@ -589,18 +339,6 @@ class HD implements net.badlion.clientcommon.util.co<WJ> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00392/HD.java:14: error: non-static method a(IR) cannot be referenced from a static context
          return HB.a(this.ajx).getResourceLocation();
                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04730/uT.java:76: error: incompatible types: Object cannot be converted to WK
-         for (WK var6 : var3) {
-                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04730/uT.java:332: error: incompatible types: Object cannot be converted to WK
-         for (WK var11 : var1) {
-                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04730/uT.java:354: error: incompatible types: Object cannot be converted to Da
-      for (Da var4 : var2) {
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04730/uT.java:532: error: incompatible types: Object cannot be converted to WK
-      for (WK var4 : var5) {
-                     ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00204/Db.java:27: error: incompatible types: Dc cannot be converted to Function<T,String>
       this((T)var1, var2, var3, new Dc());
                                 ^
@@ -640,9 +378,6 @@ class xe implements net.badlion.clientcommon.util.co<Boolean> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04900/xe.java:11: error: a has private access in xa
       return xa.a(this.RV) == xa.a.ALL;
                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03900/el.java:28: error: incompatible types: Map<String,c> cannot be converted to Map<String,Object>
-      Map<String, Object> var2 = eF.c(var1);
-                                     ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04649/ss.java:7: error: ss is not abstract and does not override abstract method apply(Boolean) in Function
 class ss implements Function<Boolean, Boolean> {
 ^
@@ -650,15 +385,6 @@ class ss implements Function<Boolean, Boolean> {
       this.Nn = var1;
           ^
   symbol: variable Nn
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04866/wx.java:1152: error: incompatible types: Object cannot be converted to String
-            for (String var12 : var9) {
-                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04866/wx.java:1193: error: incompatible types: Object cannot be converted to boolean
-                  .lN(var0x ? LC.b("Profiler Test Complete") : LC.b("Profiler Test Failed"))
-                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04866/wx.java:1194: error: incompatible types: Object cannot be converted to boolean
-                  .a(var0x ? aHH.a.SUCCESS : aHH.a.ERROR)
-                     ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04868/wz.java:38: error: incompatible types: void cannot be converted to zV
          .d(new zu[]{new zt().bT("center-blcs-menu-container").y(this.Ew = new zV().bT("center-blcs-menu-container-search").n(this.c(this.Rk)))});
                                                                                                                              ^
@@ -783,6 +509,6 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-177 errors
+118 errors
 5 warnings
-printing javac parameters to: /home/z/work/extract/WingClient/javac.20261223_212601.args
+printing javac parameters to: /home/z/work/extract/WingClient/javac.20261223_214746.args

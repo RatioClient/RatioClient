@@ -70,7 +70,7 @@ public class uT extends yM {
       this.PM = db.getInstance().fu().hg();
       this.xi();
       if (this.PM.isEmpty()) {
-         List var3 = db.minecraft.UZ().acC();
+         List<WK> var3 = db.minecraft.UZ().acC();
          ArrayList var4 = new ArrayList();
 
          for (WK var6 : var3) {
@@ -303,7 +303,7 @@ public class uT extends yM {
       }
 
       this.PT = true;
-      ArrayList var1 = new ArrayList();
+      ArrayList<WK> var1 = new ArrayList<>();
       ArrayList var2 = new ArrayList();
       ArrayList var3 = new ArrayList();
 
@@ -348,7 +348,7 @@ public class uT extends yM {
    }
 
    public void l(zu<?> var1) {
-      ArrayList var2 = new ArrayList<>(this.PH.Df());
+      ArrayList<Da> var2 = new ArrayList<>(this.PH.Df());
       var2.addAll(this.PI.Df());
 
       for (Da var4 : var2) {
@@ -526,7 +526,7 @@ public class uT extends yM {
       }
 
       db.minecraft.UZ().acH();
-      List var5 = db.minecraft.UZ().acE();
+      List<WK> var5 = db.minecraft.UZ().acE();
       HashMap var6 = new HashMap();
 
       for (WK var4 : var5) {

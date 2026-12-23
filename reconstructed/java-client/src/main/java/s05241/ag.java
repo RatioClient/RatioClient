@@ -349,6 +349,10 @@ public class ag extends ait {
 
       private a() {
       }
+
+      a(ah var1) {
+         this();
+      }
    }
 
    @aBN

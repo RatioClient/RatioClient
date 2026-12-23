@@ -38,7 +38,7 @@ public class amT extends aiP {
       UP var1 = db.minecraft.UP();
       Yc var2 = db.minecraft.kA();
       Vector3d var3 = var1.WJ().normalize(net.badlion.clientcommon.util.bi.bBS()).mul(0.02);
-      List var4 = asA.bbe();
+      Vector3dc var4 = asA.bbe();
       int var5 = 0;
       int var6 = 0;
       int var7 = 0;

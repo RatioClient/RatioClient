@@ -73,10 +73,14 @@ public class amy extends aiP {
 
          private aR() {
          }
+
+         aR(net.badlion.a.amz var1) {
+            this();
+         }
       }
 
       @aBN
-      private class b {
+      private static class b {
          public String name = "";
          public boolean minister;
 
@@ -86,6 +90,10 @@ public class amy extends aiP {
          b( boolean v0,  net.badlion.a.amz v1) {
             this(v0);
          }
+
+         b(net.badlion.a.amz var1) {
+            this(false);
+         }
       }
 
       @aBN
@@ -93,6 +101,10 @@ public class amy extends aiP {
          public net.badlion.a.amy.a.b perk = new net.badlion.a.amy.a.b(null);
 
          private c() {
+         }
+
+         c(net.badlion.a.amz var1) {
+            this();
          }
       }
    }

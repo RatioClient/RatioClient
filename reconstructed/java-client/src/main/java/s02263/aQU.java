@@ -175,7 +175,7 @@ public class aQU {
    private double aU(List<List<aRp.b>> var1) {
       double var2 = 0.0;
 
-      for (List var5 : var1) {
+      for (List<aRp.b> var5 : var1) {
          for (aRp.b var7 : var5) {
             var2 += this.a(var7);
          }

@@ -1143,7 +1143,7 @@ public abstract class wx extends yM {
       }
 
       if (!var8) {
-         List var9 = (List)var6.get();
+         List<String> var9 = (List<String>)var6.get();
          if (var9 != null && !var9.isEmpty()) {
             StringBuilder var10 = new StringBuilder();
             var10.append(LC.b("Conflicts"));
@@ -1183,7 +1183,7 @@ public abstract class wx extends yM {
 
    public static void xA() {
       db.getInstance().fJ().a(new aHI().lM("Badlion Profiler").lN(LC.b("Started profiler")).a(aHH.a.INFO).byS());
-      CompletableFuture var0 = db.getInstance().fX().a(20L, 60000L, TimeUnit.MILLISECONDS);
+      CompletableFuture<Boolean> var0 = db.getInstance().fX().a(20L, 60000L, TimeUnit.MILLISECONDS);
       var0.thenAccept(
          var0x -> db.getInstance()
             .fJ()

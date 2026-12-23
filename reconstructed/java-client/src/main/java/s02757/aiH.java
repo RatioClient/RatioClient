@@ -47,6 +47,16 @@ public class aiH {
       private a() {
       }
 
+
+
+      a(aiI var1) {
+
+
+         this();
+
+
+      }
+
       public void e(Consumer<T> var1) {
          this.biK.add(var1);
       }

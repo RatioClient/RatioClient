@@ -221,6 +221,16 @@ public class arG extends ait {
       private a() {
       }
 
+
+
+      a(arH var1) {
+
+
+         this();
+
+
+      }
+
       public void a(long var1, long var3, long var5, double var7) {
          this.bUc++;
          this.bUd += var7;

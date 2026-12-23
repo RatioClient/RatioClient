@@ -122,7 +122,7 @@ public class c extends aiP {
          if (!var0.isSuccess()) {
             aPf();
          } else {
-            Map<Object, String> var1 = (Map)db.iQ.fromJson(var0.getContent(), new e().getType());
+            Map<String, List<List<Integer>>> var1 = (Map)db.iQ.fromJson(var0.getContent(), new e().getType());
             bzW = x(var1);
          }
       });
@@ -131,11 +131,11 @@ public class c extends aiP {
    private static Map<String, List<Vector3i>> x(Map<String, List<List<Integer>>> var0) {
       f var1 = new f();
 
-      for (Entry var3 : var0.entrySet()) {
-         ArrayList var4 = new ArrayList();
+      for (Entry<String, List<List<Integer>>> var3 : var0.entrySet()) {
+         ArrayList<Vector3i> var4 = new ArrayList<>();
 
-         for (List var6 : (java.util.List<List>)var3.getValue()) {
-            var4.add(new Vector3i((Integer)var6.get(0), (Integer)var6.get(1), (Integer)var6.get(2)));
+         for (List<Integer> var6 : var3.getValue()) {
+            var4.add(new Vector3i(var6.get(0), var6.get(1), var6.get(2)));
          }
 
          var1.put(var3.getKey(), var4);

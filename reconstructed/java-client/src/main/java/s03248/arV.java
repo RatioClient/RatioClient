@@ -439,9 +439,9 @@ public class arV extends ait {
 
    private int i(UX var1) {
       int var2 = 0;
-      Map<Object, Pair> var3 = this.bVu.get(this.bVx);
+      Map<UX, List<Pair<UX, arV.c>>> var3 = this.bVu.get(this.bVx);
       if (var3 != null) {
-         for (Pair var6 : (java.util.List<Pair>)var3.get(var1)) {
+         for (Pair<UX, arV.c> var6 : var3.get(var1)) {
             if (var6 != null) {
                arV.a var7 = this.bVB.get(var6.getA());
                if (var7 != null && this.a(UX.LEVER, var7)) {

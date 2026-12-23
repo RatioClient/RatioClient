@@ -26,6 +26,7 @@ import net.badlion.clientcommon.event.Event;
 import net.badlion.clientcommon.util.bi;
 import net.badlion.clientcommon.util.ci;
 import org.joml.Vector3d;
+import org.joml.Vector3dc;
 
 public class ay extends ait {
    private static final Ve bGY = db.minecraft.UW().b(UX.CHEST).kC();
@@ -225,7 +226,7 @@ public class ay extends ait {
          } else {
             UP var1 = db.minecraft.UP();
             Vector3d var2 = var1.WJ().normalize(bi.bBS()).mul(0.005);
-            List var3 = asA.bbe();
+            Vector3dc var3 = asA.bbe();
 
             for (double var4 = 0.0; var4 < 5.0; var4 += 0.005) {
                var3 = var3.add(var2, bi.bBS());

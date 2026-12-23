@@ -736,7 +736,7 @@ public class K {
       if (var19 != null) {
          if (var4 != -1 && var7.showDungeonizationPrice.isTrue() && var19.aSi() != null) {
             String var20 = "Dungenization Price: ";
-            Map<String, Object> var14 = var19.aSi().aSo();
+            Map<String, List<Integer>> var14 = var19.aSi().aSo();
             boolean var15 = false;
 
             for (Entry var17 : var14.entrySet()) {

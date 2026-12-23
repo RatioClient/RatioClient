@@ -842,12 +842,12 @@ public class ajI extends aiP {
                var15.e(var7);
             }
 
-            HashMap<String, Object> var17 = new HashMap();
+            HashMap<String, String> var17 = new HashMap<>();
             if (var3) {
                var17 = this.a(var15.aaN(), -1);
                String var19 = var1.get("displayname").getAsString();
 
-               for (Entry var25 : var17.entrySet()) {
+               for (Entry<String, String> var25 : var17.entrySet()) {
                   var19 = var19.replace("{" + (String)var25.getKey() + "}", (CharSequence)var25.getValue());
                }
 
