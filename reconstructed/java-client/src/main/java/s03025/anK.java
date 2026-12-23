@@ -172,7 +172,7 @@ public class anK extends aiP {
             var3 -> var3.allProfiles
                .forEach(
                   var3x -> {
-                     Set var4 = new aKy(var3x.thePlayer)
+                     Set<anO> var4 = new aKy(var3x.thePlayer)
                         .mN("pets_data")
                         .mN("pets")
                         .asList()

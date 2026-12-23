@@ -205,7 +205,7 @@ public abstract class gj {
          }
 
          String var7 = this.a(var3, var4, var5, var6);
-         List var8 = this.rR.get(var7);
+         List<gn> var8 = this.rR.get(var7);
          if ((var3 || var5) && var8 == null) {
             var7 = this.a(false, var4, false, var6);
             var8 = this.rR.get(var7);
@@ -281,7 +281,7 @@ public abstract class gj {
       UnmodifiableIterator var2 = var1.iterator();
 
       while (var2.hasNext()) {
-         List var3 = (List)var2.next();
+         List<gn> var3 = (List)var2.next();
 
          for (gn var5 : var3) {
             var5.mr().reset();

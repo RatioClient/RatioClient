@@ -227,7 +227,7 @@ public final class Mx {
             }
 
             for (Entry var7 : this.awY.Pf().entrySet()) {
-               Map var8 = (Map)var7.getValue();
+               Map<String, Object> var8 = (Map)var7.getValue();
 
                for (Entry var10 : var8.entrySet()) {
                   if (!((List)var10.getValue()).isEmpty()) {

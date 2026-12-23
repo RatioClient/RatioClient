@@ -22,7 +22,7 @@ public class akQ {
 
    public void a(alB var1, alH var2, boolean var3) {
       if (var1 != null && var2 != null && !var2.aLA().is0Secrets() && (var2.aLA() != alL.UNKNOWN || !var3)) {
-         Map var4 = this.d(var2);
+         Map<Object, akQ.b> var4 = this.d(var2);
          akQ.a var5 = this.a(var1, var4, var2);
          if (var5 != null && var5.btK != null) {
             this.a(var5, var2);
@@ -89,7 +89,7 @@ public class akQ {
 
    private Map<Xk, Integer> d(alH var1) {
       HashMap var2 = new HashMap();
-      List var3 = this.fw(32);
+      List<Vector3dc> var3 = this.fw(32);
       UP var4 = db.minecraft.UP();
       Yc var5 = db.minecraft.kA();
       if (var4 != null && var5 != null) {
@@ -163,7 +163,7 @@ public class akQ {
             var6.addAll(this.a(var5, var10));
          }
 
-         List var27 = akS.e(var1);
+         List<alJ> var27 = akS.e(var1);
          Map var28 = akS.a(var27, var1);
 
          for (alJ var31 : var27) {

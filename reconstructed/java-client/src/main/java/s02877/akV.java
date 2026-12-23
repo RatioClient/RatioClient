@@ -61,7 +61,7 @@ public class akV {
          this.b(var1, var2, var3, var5, var9, var11);
          this.a(var1, var2, var3, var5, var9, var11);
          if (var1.currentRoomInfo.getValue() != alr.OFF && var2.aKV() != null && var2.aKV().aLk() != null) {
-            List var13 = var2.aKV().aLk().aKl();
+            List<String> var13 = var2.aKV().aLk().aKl();
             if (var1.currentRoomInfo.getValue() == alr.RIGHT) {
                alg.a((var3 + 100.0) * this.btY - 8.0, var5 * this.btY + 16.0, var13);
             } else {

@@ -471,7 +471,7 @@ public class F extends aiP {
                   float var21 = 1.6F;
                   float var22 = 0.016666668F * var21;
                   db.iW.aes();
-                  List var23 = db.getInstance().eY().H(var14.WI());
+                  List<aCU> var23 = db.getInstance().eY().H(var14.WI());
                   boolean var24 = false;
                   if (var23 != null) {
                      for (aCU var26 : var23) {
@@ -600,7 +600,7 @@ public class F extends aiP {
          }
 
          if (var2.minesOfDivanMetalDetectorHelper.isTrue() && asw.getCurrentLocation() != null && asw.getCurrentLocation() == asw.MINES_OF_DIVAN) {
-            Set var47 = ais.bht.aEd();
+            Set<Vector3i> var47 = ais.bht.aEd();
             if (var47.size() == 1) {
                for (Vector3i var52 : var47) {
                   Vw var54 = db.minecraft.getRenderManager();

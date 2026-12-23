@@ -736,7 +736,7 @@ public class K {
       if (var19 != null) {
          if (var4 != -1 && var7.showDungeonizationPrice.isTrue() && var19.aSi() != null) {
             String var20 = "Dungenization Price: ";
-            Map var14 = var19.aSi().aSo();
+            Map<String, Object> var14 = var19.aSi().aSo();
             boolean var15 = false;
 
             for (Entry var17 : var14.entrySet()) {
@@ -801,7 +801,7 @@ public class K {
 
    public void Z(List<String> var1) {
       if (this.aHg()) {
-         List var2 = this.aa(var1);
+         List<String> var2 = this.aa(var1);
          if (!var2.isEmpty()) {
             VN var3 = db.minecraft.Vp().adw();
             VN var4 = db.minecraft.Vp().adw();

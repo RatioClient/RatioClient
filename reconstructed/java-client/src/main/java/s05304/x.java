@@ -738,7 +738,7 @@ public class x extends ait {
          if (this.bHu != null && this.bHu.aLL() != null && this.bHf != null) {
             String var2 = this.bHu.aLL();
             ArrayList var3 = new ArrayList();
-            List var4 = this.bHf.get(var2);
+            List<Vector2i> var4 = this.bHf.get(var2);
             if (var4 != null) {
                var3.addAll(var4);
             }

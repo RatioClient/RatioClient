@@ -168,7 +168,7 @@ public class az extends Ys {
       ListIterator var5 = var4.listIterator();
 
       while (var5.hasNext()) {
-         List var6 = this.b(var2, (Xl)var5.next(), var3);
+         List<Xl> var6 = this.b(var2, (Xl)var5.next(), var3);
          var5.remove();
 
          for (Xl var8 : var6) {
@@ -182,7 +182,7 @@ public class az extends Ys {
          var2.s(var12);
       }
 
-      List var11 = this.c(var1, var2, var3);
+      List<Xl> var11 = this.c(var1, var2, var3);
       if (var11 == null) {
          return var2;
       } else {

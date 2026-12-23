@@ -25,7 +25,7 @@ public class aoA extends aiP {
       InputStream var1 = net.badlion.clientcommon.util.x.getResourceAsStream("blc/skyblock/seaCreatures2.json");
       if (var1 != null) {
          try (BufferedReader var2 = net.badlion.clientcommon.util.x.j(var1)) {
-            Map var4 = (Map)db.iR.fromJson(var2, new aoB(this).getType());
+            Map<String, Object> var4 = (Map)db.iR.fromJson(var2, new aoB(this).getType());
 
             for (Entry var6 : var4.entrySet()) {
                FishingData.Event var7 = (FishingData.Event)var6.getKey();

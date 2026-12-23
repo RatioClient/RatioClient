@@ -168,7 +168,7 @@ public class asd extends ait {
          }
 
          if (var2 != null && var2.name().startsWith("FLOOR")) {
-            List var4 = this.gc(var3);
+            List<Pair<String, String>> var4 = this.gc(var3);
             byte var5 = 3;
             byte var6 = 3;
             double var7 = 0.0;

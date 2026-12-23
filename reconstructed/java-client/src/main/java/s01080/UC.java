@@ -27,7 +27,7 @@ public abstract class UC {
    protected void a(List<UD> var1, String var2, boolean var3) {
       UD.a var4 = this.a(var3, var2);
       String[] var5 = var2.split("/");
-      List var6 = var1;
+      List<UD> var6 = var1;
       int var7 = 0;
 
       for (String var11 : var5) {

@@ -138,7 +138,7 @@ public class aQU {
 
    private void a(double var1, aRn var3, aRh var4) {
       if (var1 == 0.0) {
-         List var5 = aRc.cYS.get(var3.cZm);
+         List<String> var5 = aRc.cYS.get(var3.cZm);
          if (var5 != null) {
             for (String var7 : var5) {
                aRp var8 = this.cXQ.nq(var7);
@@ -349,7 +349,7 @@ public class aQU {
       if (var2 != null && var1.cZU != null && var2.daf != null) {
          ArrayList var4 = new ArrayList();
          HashSet var5 = new HashSet();
-         Set var6 = var1.cZU.getKeys();
+         Set<String> var6 = var1.cZU.getKeys();
          List var7 = var1.cZU.ns("unlocked_slots");
          HashSet var8 = new HashSet();
 

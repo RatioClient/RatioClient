@@ -20,7 +20,7 @@ public class api {
       if (!ais.bhA.isEnabled()) {
          return false;
       } else {
-         List var1 = ais.bhA.aSB();
+         List<apf> var1 = ais.bhA.aSB();
          if (var1 == null) {
             return false;
          } else {
@@ -121,7 +121,7 @@ public class api {
             int var50 = var47;
 
             for (apf var53 : var1) {
-               List var55 = var53.aSy();
+               List<apg> var55 = var53.aSy();
                if (var48 != null) {
                   var55.remove(var48);
                }

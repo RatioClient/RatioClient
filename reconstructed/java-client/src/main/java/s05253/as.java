@@ -45,7 +45,7 @@ public class as {
          UP var1 = db.minecraft.UP();
          Yc var2 = db.minecraft.kA();
          if (var1 != null && var2 != null) {
-            List var3 = this.a(var2, var1.Zm());
+            List<UI> var3 = this.a(var2, var1.Zm());
             if (var3.isEmpty()) {
                if (this.bLs != null) {
                   this.reset();
@@ -158,7 +158,7 @@ public class as {
    }
 
    private List<UI> a(Yc var1, Vector3dc var2) {
-      List var3 = var1.e(var2.x() - 6.0, var2.y() - 6.0, var2.z() - 6.0, var2.x() + 6.0, var2.y() + 6.0, var2.z() + 6.0);
+      List<UI> var3 = var1.e(var2.x() - 6.0, var2.y() - 6.0, var2.z() - 6.0, var2.x() + 6.0, var2.y() + 6.0, var2.z() + 6.0);
       ArrayList var4 = new ArrayList();
 
       for (UI var6 : var3) {

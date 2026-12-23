@@ -75,7 +75,7 @@ public class auV extends net.badlion.clientcommon.mods.render.bF implements aHf 
    }
 
    private int getRemaining() {
-      List var1 = db.minecraft.UP().YF().getContents();
+      List<Vg> var1 = db.minecraft.UP().YF().getContents();
       int var2 = 0;
 
       for (Vg var4 : var1) {

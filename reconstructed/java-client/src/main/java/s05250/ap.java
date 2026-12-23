@@ -38,8 +38,8 @@ public class ap extends ait {
          boolean var2 = db.getInstance().fD().isOpen();
          db.iW.color(1.0F, 1.0F, 1.0F, 1.0F);
          db.iW.adZ();
-         List var3 = ais.bhs.aSQ();
-         List var4 = ais.bhs.aSR();
+         List<apm> var3 = ais.bhs.aSQ();
+         List<apm> var4 = ais.bhs.aSR();
          if (var3.isEmpty() && var4.isEmpty()) {
             if (!var2 && ais.bhs.aSV() == 0) {
                return;

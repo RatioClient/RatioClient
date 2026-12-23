@@ -96,7 +96,7 @@ public class a extends ait {
             this.aDY();
             byte var3 = 3;
             int var4 = 0;
-            Map var5;
+            Map<String, Object> var5;
             if (var2) {
                var5 = bQX;
             } else {
@@ -214,7 +214,7 @@ public class a extends ait {
    }
 
    public void i(Vector3dc var1) {
-      List var2 = db.minecraft.kA().e(var1.x() - 3.0, var1.y() - 3.0, var1.z() - 3.0, var1.x() + 3.0, var1.y() + 3.0, var1.z() + 3.0);
+      List<UI> var2 = db.minecraft.kA().e(var1.x() - 3.0, var1.y() - 3.0, var1.z() - 3.0, var1.x() + 3.0, var1.y() + 3.0, var1.z() + 3.0);
       UI var3 = null;
 
       for (UI var5 : var2) {

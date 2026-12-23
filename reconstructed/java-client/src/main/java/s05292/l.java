@@ -75,7 +75,7 @@ public class l {
          if (var1 instanceof fT) {
             VF var2 = db.minecraft.UY();
             if (var2 != null) {
-               List var3 = var2.acT();
+               List<VH> var3 = var2.acT();
                boolean var4 = false;
 
                for (VH var6 : var3) {

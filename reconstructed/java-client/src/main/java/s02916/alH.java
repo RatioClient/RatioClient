@@ -131,7 +131,7 @@ public class alH implements akU {
             double var2 = (System.currentTimeMillis() - this.bwq) / 1000.0;
             if (this.bwr != null) {
                String var4 = this.bwr.fs(true);
-               List var5 = this.aLF();
+               List<alB> var5 = this.aLF();
                if (var5.size() > 0) {
                   StringBuilder var6 = new StringBuilder();
                   boolean var7 = true;
@@ -175,7 +175,7 @@ public class alH implements akU {
             && (var1 == alE.CLEARED || var1 == alE.COMPLETED)
             && this.aLA() != alL.FAIRY
             && this.aLA() != alL.SPAWN) {
-            List var10 = this.aLF();
+            List<alB> var10 = this.aLF();
             alD var3 = new alD(var10, this);
 
             for (alB var12 : var10) {

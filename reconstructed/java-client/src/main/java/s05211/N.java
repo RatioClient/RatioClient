@@ -96,7 +96,7 @@ public class N extends ait {
                int var5 = 0;
                double var6 = 0.0;
                double var8 = 0.0;
-               List var10 = this.a(var3);
+               List<Pair<String, String>> var10 = this.a(var3);
                byte var11 = 3;
 
                for (Pair var13 : var10) {
@@ -226,7 +226,7 @@ public class N extends ait {
          ? 15.0
          : (var1.aQy() == asF.UNCOMMON ? 20.0 : (var1.aQy() == asF.RARE ? 20.0 : (var1.aQy() == asF.EPIC ? 25.0 : (var1.aQy() == asF.LEGENDARY ? 25.0 : 15.0))));
       UP var6 = db.minecraft.UP();
-      List var7 = db.minecraft.UP().kA().ang();
+      List<UP> var7 = db.minecraft.UP().kA().ang();
       int var8 = 0;
 
       for (UP var10 : var7) {

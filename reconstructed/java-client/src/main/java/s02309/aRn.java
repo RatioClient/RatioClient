@@ -133,7 +133,7 @@ public class aRn {
             }
 
             boolean var27 = false;
-            List var14 = var5.ns("Lore");
+            List<String> var14 = var5.ns("Lore");
             boolean var15 = false;
             if (!var14.isEmpty()) {
                String var16 = (String)var14.get(var14.size() - 1);

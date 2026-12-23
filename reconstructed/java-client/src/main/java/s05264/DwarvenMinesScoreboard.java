@@ -173,7 +173,7 @@ public class DwarvenMinesScoreboard extends bF {
             return;
          }
 
-         List var2 = this.dH;
+         List<Pair<String, String>> var2 = this.dH;
          this.bn(this.bGG, this.bGH);
          byte var3 = 3;
          byte var4 = 3;
@@ -319,7 +319,7 @@ public class DwarvenMinesScoreboard extends bF {
 
    private void aTj() {
       boolean var1 = db.getInstance().fD().isOpen();
-      List var2 = this.gc(var1);
+      List<Pair<String, String>> var2 = this.gc(var1);
       byte var3 = 3;
       byte var4 = 3;
       double var5 = 0.0;

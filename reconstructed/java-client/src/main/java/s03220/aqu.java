@@ -15,7 +15,7 @@ public class aqu extends aqh {
    }
 
    public void aWA() {
-      Map var1 = this.bOw.get(this.aWh());
+      Map<Object, aqk> var1 = this.bOw.get(this.aWh());
       if (var1 != null) {
          for (aqk var3 : var1.values()) {
             if (var3.selected) {
@@ -34,7 +34,7 @@ public class aqu extends aqh {
    }
 
    public boolean jo(String var1) {
-      Map var2 = this.bOw.get(var1);
+      Map<Object, aqk> var2 = this.bOw.get(var1);
       if (var2 != null) {
          for (aqk var4 : var2.values()) {
             if (var4.selected) {

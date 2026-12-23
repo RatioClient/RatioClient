@@ -439,7 +439,7 @@ public class arV extends ait {
 
    private int i(UX var1) {
       int var2 = 0;
-      Map var3 = this.bVu.get(this.bVx);
+      Map<Object, Pair> var3 = this.bVu.get(this.bVx);
       if (var3 != null) {
          for (Pair var6 : (List)var3.get(var1)) {
             if (var6 != null) {

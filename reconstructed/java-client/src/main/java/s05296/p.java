@@ -99,7 +99,7 @@ public class p extends ait {
       List var1 = this.dH;
       ArrayList var2 = new ArrayList();
       boolean var3 = db.getInstance().fD().isOpen();
-      List var4 = ais.bhH.aIA();
+      List<aky> var4 = ais.bhH.aIA();
       if (var4.isEmpty() && var3) {
          var4 = akx.aID();
       }

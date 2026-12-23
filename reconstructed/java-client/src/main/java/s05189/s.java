@@ -404,7 +404,7 @@ public class s extends aiP {
                            }
 
                            int var12 = bZ.mF(var8);
-                           List var13 = var5.dB(false);
+                           List<String> var13 = var5.dB(false);
                            long var14 = 1L;
                            boolean var16 = false;
 

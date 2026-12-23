@@ -24,7 +24,7 @@ public class aqI {
             break;
          }
 
-         List var7 = var6.dB(false);
+         List<String> var7 = var6.dB(false);
          boolean var8 = true;
          int var9 = 0;
 

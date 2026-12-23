@@ -63,7 +63,7 @@ public class aqU extends ait {
    protected void eF(boolean var1) {
       if (var1 || asw.isInDungeon()) {
          ais var2 = this.getSkyblockAddons();
-         Map var3 = var1 && this.bQN.isEmpty() ? bQM : this.bQN;
+         Map<String, Object> var3 = var1 && this.bQN.isEmpty() ? bQM : this.bQN;
          this.aDY();
          boolean var4 = var2.fancyFont.isTrue();
          boolean var5 = this.graphicModeSettings.jp().booleanValue();

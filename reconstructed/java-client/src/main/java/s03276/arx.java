@@ -112,7 +112,7 @@ public class arx extends aiP {
    }
 
    private any<?> a(app var1) {
-      List var2 = bTK.get(var1);
+      List<Vector3ic> var2 = bTK.get(var1);
       if (var2 == null) {
          return any.aPU();
       } else {

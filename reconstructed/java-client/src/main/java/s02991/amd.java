@@ -250,7 +250,7 @@ public class amd {
          int[] var4 = ((alH)var3.get()).i(var1);
          if (this.bwV == null) {
             this.aMv().forEach(var2x -> {
-               List var3x = var2x.aMf().aMV();
+               List<Pair> var3x = var2x.aMf().aMV();
                if (var2x.aMh().size() > 1 && !var3x.isEmpty()) {
                   for (Pair var5x : var3x) {
                      int[] var6x = (int[])var5x.getB();

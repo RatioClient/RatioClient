@@ -49,7 +49,7 @@ public enum app {
          if (var3 != null && !var3.isEmpty()) {
             Map var4 = (Map)var3.get(var1);
             if (var4 != null && !var3.isEmpty()) {
-               List var5 = (List)var4.get(var0);
+               List<String> var5 = (List)var4.get(var0);
                String var6 = null;
                if (var5 != null) {
                   for (String var8 : var5) {

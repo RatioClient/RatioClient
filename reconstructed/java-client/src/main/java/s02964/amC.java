@@ -87,7 +87,7 @@ public class amC extends aiP {
    public void axI() {
       Optional var1 = this.aNn();
       if (var1.isPresent()) {
-         Map var2 = (Map)var1.get();
+         Map<String, Object> var2 = (Map)var1.get();
 
          for (Entry var4 : var2.entrySet()) {
             amC.b var5 = (amC.b)var4.getValue();

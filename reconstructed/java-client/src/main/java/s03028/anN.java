@@ -105,7 +105,7 @@ public class anN {
         for (Map.Entry object : anI2.bBF.entrySet()) {
             hashMap.put(object.getKey(), new anN((String)object.getKey(), anM.ie((String)((String)object.getValue()))));
         }
-        Map map = ais.bhx.aFK();
+        Map<Object, aoH> map = ais.bhx.aFK();
         for (aoH aoH2 : map.values()) {
             Vg vg = aoH2.BB();
             List list = vg.dB(false);

@@ -1442,7 +1442,7 @@ public abstract class pk implements m {
    public void a(double var1, double var3, double var5, float var7, float var8, int var9, boolean var10) {
       this.b(var1, var3, var5);
       this.b(var7, var8);
-      List var11 = this.o.a(this, this.getBoundingBoxMirror().contractThis(0.03125, 0.0, 0.03125));
+      List<aug> var11 = this.o.a(this, this.getBoundingBoxMirror().contractThis(0.03125, 0.0, 0.03125));
       if (!var11.isEmpty()) {
          double var12 = 0.0;
 

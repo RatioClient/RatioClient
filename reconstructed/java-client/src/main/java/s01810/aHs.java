@@ -452,7 +452,7 @@ public final class aHs<T extends aHm> {
    private void b(aHt var1) {
       var1.byJ().clear();
       aHr.b var2 = var1.byG();
-      List var3 = var1.bys();
+      List<aHu> var3 = var1.bys();
       List var4 = var1.byJ();
       Vector3f var5 = net.badlion.clientcommon.util.bi.bBQ();
       Vector3f var6 = net.badlion.clientcommon.util.bi.bBQ();

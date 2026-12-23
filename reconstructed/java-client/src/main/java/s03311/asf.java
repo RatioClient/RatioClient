@@ -135,7 +135,7 @@ public class asf extends ait {
          asf.a var2 = this.bal();
          boolean var3 = var2 != null && var2.name().startsWith("FLOOR");
          boolean var4 = false;
-         List var5 = this.QG();
+         List<Pair<String, String>> var5 = this.QG();
          if (var5 != null) {
             int var6 = 0;
             if (var3) {

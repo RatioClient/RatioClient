@@ -48,7 +48,7 @@ public class Ab<T extends Ab<?>> extends zu<T> {
          gI.a(this.x, this.y, this.width, this.height, var9);
       }
 
-      List var10 = var2.of();
+      List<Jk> var10 = var2.of();
       if (var10 != null) {
          for (Jk var8 : var10) {
             if (var8.IT()) {

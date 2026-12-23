@@ -306,7 +306,7 @@ public class v extends ait {
 
             if (!var7.isEmpty() && !WY.getTextWithoutFormattingCodes(var7.getDisplayName()).trim().equals("")) {
                String var8 = var7.getDisplayName();
-               List var9 = var7.dB(false);
+               List<String> var9 = var7.dB(false);
                boolean var10 = false;
                double var11 = 0.0;
                double var13 = 0.0;

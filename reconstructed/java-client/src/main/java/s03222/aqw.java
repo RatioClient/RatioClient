@@ -26,7 +26,7 @@ public class aqw extends aqh {
 
    @Override
    public void end() {
-      Map var1 = this.bOA.get(this.aWh());
+      Map<Object, String> var1 = this.bOA.get(this.aWh());
       if (var1 != null) {
          ArrayList var2 = new ArrayList();
 
@@ -43,7 +43,7 @@ public class aqw extends aqh {
    }
 
    public void jp(String var1) {
-      Map var2 = this.bOA.get(var1);
+      Map<Object, aqx> var2 = this.bOA.get(var1);
       if (var2 != null) {
          for (aqx var4 : var2.values()) {
             var4.delete();

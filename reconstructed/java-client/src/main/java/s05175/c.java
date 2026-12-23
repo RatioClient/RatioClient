@@ -51,7 +51,7 @@ public class c extends aiP {
                if (var3 != null) {
                   Wx var4 = var3.dr(1);
                   if (var4 != null) {
-                     List var5 = Lists.reverse(var3.a(var4));
+                     List<Ww> var5 = Lists.reverse(var3.a(var4));
                      boolean var6 = db.getInstance().fr().ordinal() >= aBS.v1_14.ordinal();
                      String[] var7 = null;
 
@@ -122,7 +122,7 @@ public class c extends aiP {
          if (!var0.isSuccess()) {
             aPf();
          } else {
-            Map var1 = (Map)db.iQ.fromJson(var0.getContent(), new e().getType());
+            Map<Object, String> var1 = (Map)db.iQ.fromJson(var0.getContent(), new e().getType());
             bzW = x(var1);
          }
       });

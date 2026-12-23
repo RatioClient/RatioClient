@@ -84,7 +84,7 @@ public class akO {
          Vector2i var5 = akS.a(var1, var2.getComponents().get(0).aMc(), var2.getComponents().get(0).aMd());
          XH var6 = new XH(var5.x, var3, var5.y);
          List var7 = akS.e(var2);
-         Map var8 = akS.a(var7, var2);
+         Map<String, Object> var8 = akS.a(var7, var2);
          alJ var9 = null;
 
          for (Entry var11 : var8.entrySet()) {

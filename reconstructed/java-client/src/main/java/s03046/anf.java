@@ -26,7 +26,7 @@ public class anf extends aiP {
                String var3 = WY.getTextWithoutFormattingCodes(var2.ZQ());
                if ("Fossil Excavator".equals(var3)) {
                   ang var4 = ang.al(var2.getContents());
-                  List var5 = var4.aPw();
+                  List<ani> var5 = var4.aPw();
                   if (!var5.isEmpty()) {
                      int var6 = 0;
 

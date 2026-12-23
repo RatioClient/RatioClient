@@ -80,7 +80,7 @@ public class j extends ait {
             UI var13 = ((eY)var1).kw();
             UP var14 = db.minecraft.UP();
             if (var13 == var14) {
-               List var4 = db.minecraft.kA().e(var14.lO() - 3.0, var14.lP() - 2.0, var14.lQ() - 3.0, var14.lO() + 3.0, var14.lP() + 2.0, var14.lQ() + 3.0);
+               List<UI> var4 = db.minecraft.kA().e(var14.lO() - 3.0, var14.lP() - 2.0, var14.lQ() - 3.0, var14.lO() + 3.0, var14.lP() + 2.0, var14.lQ() + 3.0);
                boolean var15 = false;
 
                for (UI var16 : var4) {

@@ -189,7 +189,7 @@ public class akC extends aiP {
             if (!var12.isEmpty() && WY.getTextWithoutFormattingCodes(var5).toLowerCase(Locale.ROOT).startsWith(var12)) {
                this.aJi();
             } else {
-               List var13 = var11.getBossCompletedMessage();
+               List<String> var13 = var11.getBossCompletedMessage();
                if (this.aJy() && var11.getMasterBossCompletedMessage() != null) {
                   var13 = var11.getMasterBossCompletedMessage();
                }
@@ -296,7 +296,7 @@ public class akC extends aiP {
 
                         this.bsZ = var9 ? "600M" : "7M";
                         var22 = true;
-                        List var14 = var1.kA().e(var27.lO() - 1.0, var27.lP() - 1.0, var27.lQ() - 1.0, var27.lO() + 1.0, var27.lP() + 3.0, var27.lQ() + 1.0);
+                        List<UI> var14 = var1.kA().e(var27.lO() - 1.0, var27.lP() - 1.0, var27.lQ() - 1.0, var27.lO() + 1.0, var27.lP() + 3.0, var27.lQ() + 1.0);
                         if (var14.isEmpty() && this.btb != null) {
                            var14 = var1.kA().e(this.btb.x - 5.0, this.btb.y - 5.0, this.btb.z - 5.0, this.btb.x + 5.0, this.btb.y + 5.0, this.btb.z + 5.0);
                         }
@@ -664,7 +664,7 @@ public class akC extends aiP {
    private void aIP() {
       if (this.bsB != null) {
          VF var1 = db.minecraft.UY();
-         List var2 = var1 == null ? Collections.emptyList() : var1.acU();
+         List<VH> var2 = var1 == null ? Collections.emptyList() : var1.acU();
          int var3 = 0;
          int var4 = 0;
          int var5 = 0;

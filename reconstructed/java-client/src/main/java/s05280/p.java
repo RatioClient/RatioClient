@@ -70,7 +70,7 @@ public class p extends Ys {
             Ye var3 = db.minecraft.Vr();
             Xk var4 = var3.T((int)var1.lO() - 3, (int)var1.lP() - 3, (int)var1.lQ() - 3);
             Xk var5 = var3.T((int)var1.lO() + 3, (int)var1.lP() + 3, (int)var1.lQ() + 3);
-            List var6 = var3.c(var4, var5);
+            List<Xk> var6 = var3.c(var4, var5);
             int var7 = 0;
 
             for (Xk var9 : var6) {

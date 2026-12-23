@@ -55,7 +55,7 @@ public class e extends ait {
             return;
          }
 
-         Map var3 = ais.bhw.aEr();
+         Map<String, Object> var3 = ais.bhw.aEr();
          if (var2) {
             var3 = net.badlion.clientcommon.mods.misc.skyblockaddons.manager.e.bjM;
          }

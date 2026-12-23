@@ -38,7 +38,7 @@ public class M extends aiP {
    private void a(eK var1) {
       UI var2 = var1.kw();
       if (var2.Xk() && !var2.isDead()) {
-         List var3 = db.minecraft.kA().e(var2.lO() - 1.0, var2.lP(), var2.lQ() - 1.0, var2.lO() + 1.0, var2.lP() + 5.0, var2.lQ() + 1.0);
+         List<UI> var3 = db.minecraft.kA().e(var2.lO() - 1.0, var2.lP(), var2.lQ() - 1.0, var2.lO() + 1.0, var2.lP() + 5.0, var2.lQ() + 1.0);
          if (!var3.isEmpty()) {
             for (UI var5 : var3) {
                if (var5.WL()) {

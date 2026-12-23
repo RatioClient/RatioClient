@@ -175,7 +175,7 @@ public abstract class aox {
          if (var3.equals("Rift Guide")) {
             for (Vg var5 : var2.getContents()) {
                if (!var5.isEmpty()) {
-                  List var6 = var5.dB(false);
+                  List<String> var6 = var5.dB(false);
                   if (var6.size() >= 10) {
                      for (String var8 : var6) {
                         this.a(var1, var8);
@@ -222,7 +222,7 @@ public abstract class aox {
          if (var4.equals("Rift Guide")) {
             for (Vg var6 : var3.getContents()) {
                if (!var6.isEmpty()) {
-                  List var7 = var6.dB(false);
+                  List<String> var7 = var6.dB(false);
                   if (var7.size() >= 10) {
                      for (String var9 : var7) {
                         String var10 = WY.getTextWithoutFormattingCodes(var9);
@@ -255,7 +255,7 @@ public abstract class aox {
             label52:
             for (Vg var5 : var2.getContents()) {
                if (!var5.isEmpty()) {
-                  List var6 = var5.dB(false);
+                  List<String> var6 = var5.dB(false);
                   if (var6.size() >= 10) {
                      for (String var8 : var6) {
                         String var9 = WY.getTextWithoutFormattingCodes(var8);

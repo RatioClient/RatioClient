@@ -50,7 +50,7 @@ public class aue {
 
    public void bhQ() {
       if (this.cgU && this.bia()) {
-         List var1 = this.bhV();
+         List<aud> var1 = this.bhV();
          this.aD(var1);
 
          for (aud var3 : var1) {
