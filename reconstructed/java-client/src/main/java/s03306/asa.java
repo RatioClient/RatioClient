@@ -103,6 +103,10 @@ public class asa {
          this.kZ = var4;
       }
 
+      b(int v0,  int v1,  boolean v2,  net.badlion.a.XH v3,  net.badlion.a.asb v4) {
+         this(v0, v1, v2, v3);
+      }
+
       public boolean a(asa.b var1) {
          return Math.abs(this.x - var1.x) == 1 && Math.abs(this.y - var1.y) == 0 || Math.abs(this.x - var1.x) == 0 && Math.abs(this.y - var1.y) == 1;
       }

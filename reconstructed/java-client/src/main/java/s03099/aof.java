@@ -132,6 +132,10 @@ public class aof extends aiP {
          this.bDy = var3;
       }
 
+      a(int v0,  int v1,  int v2,  net.badlion.a.aog v3) {
+         this(v0, v1, v2);
+      }
+
       public int aRb() {
          return this.bDw;
       }

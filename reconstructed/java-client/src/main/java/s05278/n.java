@@ -154,6 +154,10 @@ public class n extends Ys {
          this.color.dL(1.0F);
       }
 
+      b(int v0,  int v1,  int v2,  long v3,  net.badlion.a.XU v4,  net.badlion.clientcommon.mods.misc.skyblockaddons.mods.dwarven.o v5) {
+         this(v0, v1, v2, v3, v4);
+      }
+
       private boolean E(Xk var1) {
          double var2 = this.x - var1.getX();
          double var4 = this.y - var1.getY();

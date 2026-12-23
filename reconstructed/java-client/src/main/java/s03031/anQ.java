@@ -90,6 +90,10 @@ public class anQ {
          this.timestamp = System.currentTimeMillis();
       }
 
+      a(net.badlion.a.anP v0,  int v1,  net.badlion.a.anR v2) {
+         this(v0, v1);
+      }
+
       public anP aQJ() {
          return this.bCA;
       }

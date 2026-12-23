@@ -432,5 +432,9 @@ public class alB implements akU {
          this.y = var5;
          this.z = var7;
       }
+
+      a(double v0,  double v1,  double v2,  double v3,  net.badlion.a.alC v4) {
+         this(v0, v1, v2, v3);
+      }
    }
 }

@@ -147,6 +147,10 @@ public class amF extends aiP {
          this.aNG();
       }
 
+      a(java.util.List v0,  int v1,  int v2,  net.badlion.a.amG v3) {
+         this(v0, v1, v2);
+      }
+
       private void aNG() {
          int var1 = 0;
 

@@ -112,6 +112,10 @@ public class Zl extends YN<Zl, Float> {
          this.aSy = var1;
       }
 
+      a(org.apache.commons.lang3.mutable.MutableDouble v0,  net.badlion.a.Zm v1) {
+         this(v0);
+      }
+
       @Override
       public void slide(Iq<?> var1, float var2) {
          this.aSy.setValue(var2);
@@ -123,6 +127,10 @@ public class Zl extends YN<Zl, Float> {
 
       private b(MutableFloat var1) {
          this.aSz = var1;
+      }
+
+      b(org.apache.commons.lang3.mutable.MutableFloat v0,  net.badlion.a.Zm v1) {
+         this(v0);
       }
 
       @Override

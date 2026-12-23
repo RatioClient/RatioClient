@@ -1006,6 +1006,10 @@ public class I extends aiP {
          this.bbR = var4;
       }
 
+      a(int v0,  java.util.List v1,  int v2,  int v3,  net.badlion.clientcommon.mods.misc.skyblockaddons.manager.J v4) {
+         this(v0, v1, v2, v3);
+      }
+
       private void b(int var1, int var2, ais var3) {
          this.time = var1;
          this.bbR = var2;
@@ -1039,6 +1043,10 @@ public class I extends aiP {
       private b(int var1, List<Vector3i> var2) {
          this.boA = var1;
          this.boB = var2;
+      }
+
+      b(int v0,  java.util.List v1,  net.badlion.clientcommon.mods.misc.skyblockaddons.manager.J v2) {
+         this(v0, v1);
       }
 
       private boolean aGZ() {
@@ -1115,6 +1123,10 @@ public class I extends aiP {
          this.boH = new HashSet<>();
       }
 
+      d(net.badlion.a.UI v0,  org.joml.Vector3d v1,  net.badlion.clientcommon.mods.misc.skyblockaddons.manager.J v2) {
+         this(v0, v1);
+      }
+
       public void tick() {
          this.boG.removeIf(I.f::aHe);
       }
@@ -1150,6 +1162,10 @@ public class I extends aiP {
       private e(UI var1) {
          this.qw = var1;
       }
+
+      e(net.badlion.a.UI v0,  net.badlion.clientcommon.mods.misc.skyblockaddons.manager.J v1) {
+         this(v0);
+      }
    }
 
    private static class f {
@@ -1163,6 +1179,10 @@ public class I extends aiP {
          this.boK = var2;
          this.boJ = System.currentTimeMillis();
          this.boL = false;
+      }
+
+      f(net.badlion.a.UI v0,  net.badlion.clientcommon.mods.misc.skyblockaddons.manager.I$d v1,  net.badlion.clientcommon.mods.misc.skyblockaddons.manager.J v2) {
+         this(v0, v1);
       }
 
       public boolean aHe() {

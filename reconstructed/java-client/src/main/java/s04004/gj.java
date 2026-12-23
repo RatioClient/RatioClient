@@ -41,7 +41,7 @@ public abstract class gj {
       }
 
       synchronized (this) {
-         List var5 = this.rR.get(var2);
+         List<gn> var5 = this.rR.get(var2);
          if (var5 == null) {
             var5 = new ArrayList();
             this.rR.put(var2, (List<gn>)var5);

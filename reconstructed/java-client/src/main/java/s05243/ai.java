@@ -420,6 +420,10 @@ public class ai {
          this.column = var2;
       }
 
+      b(int v0,  int v1,  net.badlion.clientcommon.mods.misc.skyblockaddons.mods.aj v2) {
+         this(v0, v1);
+      }
+
       @Override
       public boolean equals(Object var1) {
          if (this == var1) {

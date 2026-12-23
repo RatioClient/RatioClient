@@ -347,6 +347,10 @@ public class ash extends aiP {
          this.dataKnown = false;
       }
 
+      a(net.badlion.a.ajX v0,  net.badlion.a.asi v1) {
+         this(v0);
+      }
+
       public ajX bau() {
          return this.type;
       }
