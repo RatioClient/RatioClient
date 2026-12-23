@@ -622,9 +622,9 @@ public abstract class pk implements m {
                this.Q();
             } catch (Throwable var53) {
                mc.b b = mc.b.a(var53, "Checking entity block collision");
-               c var72 = var70.a("Entity being checked for collision");
+               mc.c var72 = var70.a("Entity being checked for collision");
                this.a(var72);
-               throw new e(var70);
+               throw new mc.e(var70);
             }
 
             boolean var69 = this.U();
@@ -688,9 +688,9 @@ public abstract class pk implements m {
                      var12.c().a(this.o, var8, var12, this);
                   } catch (Throwable var16) {
                      mc.b b = mc.b.a(var16, "Colliding entity with block");
-                     c var15 = var14.a("Block being collided with");
-                     c.a(var15, var8, var12);
-                     throw new e(var14);
+                     mc.c var15 = var14.a("Block being collided with");
+                     mc.c.a(var15, var8, var12);
+                     throw new mc.e(var14);
                   }
                }
             }
@@ -1182,9 +1182,9 @@ public abstract class pk implements m {
          }
       } catch (Throwable var5) {
          mc.b b = mc.b.a(var5, "Saving entity NBT");
-         c var4 = var3.a("Entity being saved");
+         mc.c var4 = var3.a("Entity being saved");
          this.a(var4);
-         throw new e(var3);
+         throw new mc.e(var3);
       }
    }
 
@@ -1243,10 +1243,10 @@ public abstract class pk implements m {
             this.b(this.s, this.t, this.u);
          }
       } catch (Throwable var5) {
-         b var3 = mc.b.a(var5, "Loading entity NBT");
-         c var4 = var3.a("Entity being loaded");
+         mc.b var3 = mc.b.a(var5, "Loading entity NBT");
+         mc.c var4 = var3.a("Entity being loaded");
          this.a(var4);
-         throw new e(var3);
+         throw new mc.e(var3);
       }
    }
 
@@ -1793,12 +1793,12 @@ public abstract class pk implements m {
       return false;
    }
 
-   public void a(c var1) {
+   public void a(mc.c var1) {
       var1.a("Entity Type", new pk$1(this));
       var1.a("Entity ID", this.c);
       var1.a("Entity Name", new pk$2(this));
       var1.a("Entity's Exact location", String.format("%.2f, %.2f, %.2f", this.s, this.t, this.u));
-      var1.a("Entity's Block location", c.a(ns.c(this.s), ns.c(this.t), ns.c(this.u)));
+      var1.a("Entity's Block location", mc.c.a(ns.c(this.s), ns.c(this.t), ns.c(this.u)));
       var1.a("Entity's Momentum", String.format("%.2f, %.2f, %.2f", this.v, this.w, this.x));
       var1.a("Entity's Rider", new pk$3(this));
       var1.a("Entity's Vehicle", new pk$4(this));
