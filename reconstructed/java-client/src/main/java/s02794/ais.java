@@ -6538,7 +6538,7 @@ public class ais extends Ys {
             this.iceFillSolver.reset();
             apt var12 = oE.tx();
             if (var12 != null) {
-               oE.a(null);
+               oE.a((apt)null);
                db.minecraft.UP().dP("/warp " + var12.getWarpName());
             }
 

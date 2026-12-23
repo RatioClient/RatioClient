@@ -55,7 +55,7 @@ public class akZ extends akX {
                   (float)var11.getTextureHeight()
                );
             double var34 = Double.POSITIVE_INFINITY;
-            this.bsC.a(null);
+            this.bsC.a((alB)null);
             if (var1.aKE()) {
                for (alB var37 : var2.aKO()) {
                   if (!var37.lb()) {

@@ -88,7 +88,7 @@ public class l extends aiP {
       .aHW()
       .b(Pattern.compile("You applied the (?<reforge>\\w+) reforge to (?:\\d+) accessories in your Accessory Bag!"))
       .a(() -> aiP.getSkyblockAddons().showEnchantmentsReforges.isTrue())
-      .a((var1, var2) -> this.bkH = var2.group("reforge"));
+      .a((java.util.function.BiConsumer<net.badlion.a.aka, java.util.regex.Matcher>)((var1, var2) -> this.bkH = var2.group("reforge")));
    @aiG
    private final ajZ.a bkK = new ajZ.a().aHW().b(Pattern.compile("You selected the (?<power>\\w+) power for your Accessory Bag!")).a((var1, var2) -> {
       this.bkI = var2.group("power");

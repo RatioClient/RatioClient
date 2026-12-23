@@ -108,7 +108,7 @@ public class FH extends zu<FH> {
       } else if (var8 instanceof Iq) {
          Iq var18 = (Iq)var8;
          if (!db.eX()) {
-            this.y(this.agu = new Ah<Ah<?>>(this.a(var18)).bT("mod-option-slider-value"));
+            this.y(this.agu = new Ah<Ah<?>>(this.a((Iu)var18)).bT("mod-option-slider-value"));
          }
 
          Iq.a var20 = var18.Go();

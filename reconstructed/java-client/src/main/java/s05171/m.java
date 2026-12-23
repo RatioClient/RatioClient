@@ -112,7 +112,7 @@ public class m extends aiP {
                         ? ((m)var0.get()).bkM != m.a.STAGE_5 && ((m)var0.get()).bkM != m.a.GOLEM_ALIVE
                         : false
                   )
-                  .a((var1, var2) -> ((m)var0.get()).bkM = m.a.values()[((m)var0.get()).bkM.ordinal() + 1])
+                  .a((java.util.function.BiConsumer<net.badlion.a.aka, java.util.regex.Matcher>)((var1, var2) -> ((m)var0.get()).bkM = m.a.values()[((m)var0.get()).bkM.ordinal() + 1]))
                   .aIa(),
                new ajZ.a()
                   .a(ake.EQUALS, "BEWARE - An Endstone Protector has risen!")

@@ -113,7 +113,7 @@ public class aqq extends aqh {
          if (var5 && var6) {
             ais.bhk.fn(-1);
             if (!ais.bhk.aEZ()) {
-               ais.bhk.a(null);
+               ais.bhk.a((Vk)null);
             }
          }
 

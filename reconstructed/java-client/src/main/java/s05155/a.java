@@ -96,7 +96,7 @@ public class a extends aiP {
    public final ajZ.a bju = new ajZ.a().aHX().aHU().aHW().a(ake.STARTS_WITH, "You found").a(() -> {
       ais var0 = db.getInstance().getWrapper().getActiveModProfile().getSkyblockAddons();
       return var0.minesOfDivanMetalDetectorHelper.isTrue();
-   }).a((var0, var1) -> ais.bht.aEg());
+   }).a((java.util.function.BiConsumer<net.badlion.a.aka, java.util.regex.Matcher>)((var0, var1) -> ais.bht.aEg()));
    @aiG
    public final ajZ.a bjv = new ajZ.a().aHX().aHU().aHY().a((var0, var1) -> {
       ais var2 = db.getInstance().getWrapper().getActiveModProfile().getSkyblockAddons();

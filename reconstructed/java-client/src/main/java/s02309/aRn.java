@@ -99,9 +99,9 @@ public class aRn {
             this.cZz = var4.c("donated_museum", false);
             this.skin = var4.getString("skin", null);
             this.cZA = var4.getLong("price", null);
-            this.cZB = var4.a("auction", null);
-            this.cZC = var4.a("bid", null);
-            this.cZD = var4.a("winning_bid", null);
+            this.cZB = var4.a("auction", (Integer)null);
+            this.cZC = var4.a("bid", (Integer)null);
+            this.cZD = var4.a("winning_bid", (Integer)null);
             this.attributes = new ArrayList<>();
             aRs var23 = var4.nr("attributes");
 

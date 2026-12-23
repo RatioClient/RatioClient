@@ -72,7 +72,7 @@ public class u extends aiP {
       .a(() -> aiP.getSkyblockAddons().showDungeon3FireFreezeTimer.isTrue())
       .hq("[BOSS] The Professor: Oh? You found my Guardians' one weakness?")
       .aHW()
-      .a((var1, var2) -> this.bmg = System.currentTimeMillis() + 5100L);
+      .a((java.util.function.BiConsumer<net.badlion.a.aka, java.util.regex.Matcher>)((var1, var2) -> this.bmg = System.currentTimeMillis() + 5100L));
    @aiG
    private final ajZ.a bml = new ajZ.a().a(() -> aiP.getSkyblockAddons().betterBatphone.isTrue() && this.bmi).a(ake.STARTS_WITH, "§a✆").a((var1, var2) -> {
       for (Xl var4 : var1.qE.ajr()) {

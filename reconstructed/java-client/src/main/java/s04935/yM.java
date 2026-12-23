@@ -785,7 +785,7 @@ public abstract class yM {
    public void zF() {
       yQ var1 = db.getInstance().fI();
       if (var1.Ab() == this) {
-         var1.j(null);
+         var1.j((yM)null);
       }
    }
 
