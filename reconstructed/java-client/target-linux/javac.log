@@ -1,3 +1,8 @@
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02741/ahs.java:23: error: cannot find symbol
+   public Collection<ahC> aBm() {
+          ^
+  symbol:   class Collection
+  location: class ahs
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06264/bgg.java:2: error: package net.minecraftforge.client.model.pipeline does not exist
 import net.minecraftforge.client.model.pipeline.IVertexConsumer;
                                                ^
@@ -794,71 +799,22 @@ import net.optifine.util.LinkedList;
                                     ^
   symbol:   class VboRange
   location: class VboRegion
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01592/aDm.java:98: error: incompatible types: Object cannot be converted to Map<String,b>
-            this.emoteNameToAnimation = var2.stream().collect(Collectors.toMap(aNS::getDisplayName, var0 -> new aDL.b(var0.bHI() + ".md5anim")));
-                                                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04980/zE.java:114: error: int cannot be dereferenced
-      db.ja.a(4, Wf.a.POSITION);
-                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04980/zE.java:120: error: int cannot be dereferenced
-      db.ja.a(4, Wf.a.POSITION);
-                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01244/XH.java:8: error: XH is not abstract and does not override abstract method M(int,int,int) in Xk
-public class XH implements Xx {
-       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04004/gj.java:95: error: incompatible types: Object cannot be converted to gn
-         for (gn var5 : var3) {
-                        ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04004/gj.java:136: error: incompatible types: Object cannot be converted to gn
                for (gn var7 : var5) {
                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01371/Ze.java:18: error: no suitable constructor found for Ze(String,V,V[],cx<V>,Zf)
-      this(var1, (V)var2, (V[])var3, var4, new Zf());
-      ^
-    constructor Ze.Ze(String,V,V[],cx<V>,String) is not applicable
-      (argument mismatch; Zf cannot be converted to String)
-    constructor Ze.Ze(String,V,V[],cx<V>,Function<V,String>) is not applicable
-      (argument mismatch; Zf cannot be converted to Function<V,String>)
-  where V is a type-variable:
-    V extends Object declared in class Ze
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01371/Ze.java:22: error: incompatible types: Zg cannot be converted to Function<V,String>
       this(var1, (V)var2, (V[])var3, var4, new Zg(), var5);
                                            ^
   where V is a type-variable:
     V extends Object declared in class Ze
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02611/afU.java:15: error: cannot find symbol
-      this.bcE = var3;
-          ^
-  symbol: variable bcE
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02611/afU.java:26: error: cannot find symbol
-      if (!var2.containsValue(var1)) {
-               ^
-  symbol:   method containsValue(String)
-  location: variable var2 of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02611/afU.java:30: error: cannot find symbol
-      var2.put(this.bcE, var1);
-                   ^
-  symbol: variable bcE
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02741/ahs.java:15: error: ahs is not abstract and does not override abstract method aBm() in ahH
-public class ahs implements ahH {
-       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02741/ahs.java:65: error: incompatible types: Object cannot be converted to T
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02741/ahs.java:70: error: incompatible types: Object cannot be converted to T
          var4.b(var5.get(), var3);
                         ^
   where T is a type-variable:
     T extends Object declared in method <T>a(long,Object,ahL<T>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04388/nw.java:7: error: nw is not abstract and does not override abstract method b(nc) in nt
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04388/nw.java:7: error: nw is not abstract and does not override abstract method compareTo(nt) in Comparable
 public class nw extends ns {
        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04368/nc.java:454: error: incompatible types: LinkedList<net.badlion.clientcommon.util.bo> cannot be converted to LinkedList<net.badlion.a.bo>
-         LinkedList<bo> var5 = db.getInstance().getWrapper().getActiveModProfile().getModCategories().bCi();
-                                                                                                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04368/nc.java:457: error: incompatible types: net.badlion.clientcommon.util.bo cannot be converted to net.badlion.a.bo
-            var5.add(var5.indexOf(var4) + 1, var2);
-                                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04368/nc.java:460: error: incompatible types: net.badlion.clientcommon.util.bo cannot be converted to net.badlion.a.bo
-            var5.add(0, var2);
-                        ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04368/nc.java:535: error: incompatible types: Map<String,Map<zu<?>,String>> cannot be converted to Map<String,Object>
       Map<String, Object> var6 = var1.getSettings(this.TW, var5);
                                                  ^
@@ -871,18 +827,9 @@ public class nw extends ns {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04368/nc.java:600: error: incompatible types: Object cannot be converted to Entry
             for (Entry var22 : ((Map)var17.getValue()).entrySet()) {
                                                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04997/zV.java:151: error: incompatible types: void cannot be converted to zV
-      return this.n(Arrays.asList(var1));
-                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06234/vo$1.java:4: error: vo$1 is not abstract and does not override abstract method apply(vp) in Predicate
-class vo$1 implements Predicate<vp> {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06234/vo$1.java:5: error: method does not override or implement a method from a supertype
-   @Override
-   ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:114: error: incompatible types: ao<net.badlion.a.eu> cannot be converted to ao<mc.eu>
-   public final ao<eu> rewriteCache = cK.eP();
-                                           ^
+   public final ao<eu> rewriteCache = (ao<eu>)cK.eP();
+                                                   ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:260: error: cannot access m
             if (var1.C()) {
                     ^
@@ -949,6 +896,6 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-221 errors
+206 errors
 5 warnings
-printing javac parameters to: /home/z/work/extract/WingClient/javac.20261223_105236.args
+printing javac parameters to: /home/z/work/extract/WingClient/javac.20261223_113259.args

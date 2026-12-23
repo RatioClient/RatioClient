@@ -148,7 +148,7 @@ public class zV extends zu<zV> {
    }
 
    public zV a(zV.a... var1) {
-      return this.n(Arrays.asList(var1));
+      return this.n((Collection<zV.a>)Arrays.asList(var1));
    }
 
    public void n(List<zV.a> var1) {

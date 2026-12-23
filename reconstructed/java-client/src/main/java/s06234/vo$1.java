@@ -3,7 +3,7 @@ import com.google.common.base.Predicate;
 
 class vo$1 implements Predicate<vp> {
    @Override
-   public boolean test(vp var1) {
+   public boolean apply(vp var1) {
       return this.a(var1);
    }
    final vo this$0;

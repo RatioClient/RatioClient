@@ -93,7 +93,7 @@ public class aDm {
 
    public void a(aNP var1) {
       if (this.emoteNameToAnimation == null) {
-         List var2 = var1.bId();
+         List<aNS> var2 = var1.bId();
          if (var2 != null && !var2.isEmpty()) {
             this.emoteNameToAnimation = var2.stream().collect(Collectors.toMap(aNS::getDisplayName, var0 -> new aDL.b(var0.bHI() + ".md5anim")));
          } else {

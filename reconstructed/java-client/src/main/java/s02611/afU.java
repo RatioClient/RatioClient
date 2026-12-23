@@ -8,7 +8,8 @@ import org.apache.commons.codec.digest.DigestUtils;
 
 class afU implements Runnable {
    final afR bcC;
-   byte[] bcD;
+   final byte[] bcD;
+   final int bcE;
    afU(afR var1, byte[] var2, int var3) {
       this.bcC = var1;
       this.bcD = var2;
@@ -18,9 +19,9 @@ class afU implements Runnable {
    @Override
    public void run() {
       String var1 = DigestUtils.shaHex(this.bcD);
-      Object var2 = this.bcC.bcq;
+      Map<Integer, String> var2 = this.bcC.bcq;
       if (var2 == null) {
-         var2 = new HashMap();
+         var2 = new HashMap<>();
       }
 
       if (!var2.containsValue(var1)) {

@@ -111,13 +111,13 @@ public class zE extends Ab<zE> {
       db.iW.aW(770, 771);
       db.iW.aen();
       net.badlion.clientcommon.util.W.a(var2.op().Io().Ay());
-      db.ja.a(4, Wf.a.POSITION);
+      db.ja.a(4, net.badlion.a.Wf.a.POSITION);
       db.ja.A(var4, var7, 0.0).endVertex();
       db.ja.A(var5, var8, 0.0).endVertex();
       db.ja.A(var6, var9, 0.0).endVertex();
       db.ja.RH();
       net.badlion.clientcommon.util.W.a(var2.getColor().Ay());
-      db.ja.a(4, Wf.a.POSITION);
+      db.ja.a(4, net.badlion.a.Wf.a.POSITION);
       db.ja.A(var10, var13, 0.0).endVertex();
       db.ja.A(var11, var14, 0.0).endVertex();
       db.ja.A(var12, var15, 0.0).endVertex();

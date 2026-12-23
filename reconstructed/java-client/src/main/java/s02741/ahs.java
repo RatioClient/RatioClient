@@ -18,6 +18,11 @@ public class ahs implements ahH {
    public java.util.List<net.badlion.clientcommon.util.Pair<agT, agT>> aBl() {
       return this.aBk();
    }
+
+   @Override
+   public Collection<ahC> aBm() {
+      return this.aBj();
+   }
    private final List<ahE> paths = new ArrayList<>();
    private Map<String, ahL> properties = new HashMap<>();
    private Deque<ahg> bfw = new ArrayDeque<>();

@@ -91,7 +91,7 @@ public abstract class gj {
    public Collection<String> ma() {
       HashSet var1 = new HashSet();
 
-      for (List var3 : this.rR.values()) {
+      for (List<gn> var3 : this.rR.values()) {
          for (gn var5 : var3) {
             var1.add(var5.mq());
          }

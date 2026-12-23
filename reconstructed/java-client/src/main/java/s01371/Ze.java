@@ -15,7 +15,7 @@ public class Ze<V> extends YN<Ze<V>, V> {
    private Float aSp = null;
 
    public Ze(String var1, V var2, V[] var3, net.badlion.clientcommon.util.cx<V> var4) {
-      this(var1, (V)var2, (V[])var3, var4, new Zf());
+      this(var1, (V)var2, (V[])var3, var4, (Function<V, String>)new Zf());
    }
 
    public Ze(String var1, V var2, V[] var3, net.badlion.clientcommon.util.cx<V> var4, String var5) {

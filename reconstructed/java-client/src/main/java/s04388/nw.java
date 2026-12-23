@@ -9,6 +9,10 @@ public class nw extends ns {
    public zu<?> b(mR var1) {
       return this.d(var1);
    }
+   @Override
+   public zu<?> b(nc var1) {
+      return this.e(var1);
+   }
    private final Yq GR;
    private final net.badlion.clientcommon.util.bo GS;
    private final boolean GT;

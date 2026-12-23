@@ -111,7 +111,7 @@ public abstract class pk implements m {
    private final a mutablePos = new a();
    private final aug boundingBoxMirror = a.copy();
    public final bS<eu> renderNameCache = new bS<>();
-   public final ao<eu> rewriteCache = cK.eP();
+   public final ao<eu> rewriteCache = (ao<eu>)cK.eP();
    private final aui lookVec = new aui(0.0, 0.0, 0.0);
    private final aui positionVec = new aui(0.0, 0.0, 0.0);
    protected String uuidAsString;
