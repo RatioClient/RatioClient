@@ -75,8 +75,13 @@ with open(argfile, 'w', encoding='utf-8') as fh:
         fh.write(p + '\n')
 
 cmd = [JAVAC, '-encoding', 'UTF-8', '-source', '8', '-target', '8', '-nowarn',
-       '-Xmaxerrs', '1000000', '-proc:none', '-implicit:none', '-d', os.path.join(TARGET, 'classes'),
+       '-Xmaxerrs', '1000000', '-XDshouldStopPolicyIfError=NONE',
+       '-proc:none', '-implicit:none', '-d', os.path.join(TARGET, 'classes'),
        '-cp', ':'.join(cp), '@' + argfile]
+# NOTE: -XDshouldStopPolicyIfError=NONE forces FULL attribution of every source file even when
+# errors are found. Without it javac stops attributing at the first errors and every file it
+# never reached gets miscounted as 'clean' (the session-5 '6,277/5' was exactly this artifact:
+# the honest number for that same tree was 84 failing).
 print('running javac...')
 r = subprocess.run(cmd, capture_output=True, text=True, errors='replace')
 out = r.stdout + r.stderr
