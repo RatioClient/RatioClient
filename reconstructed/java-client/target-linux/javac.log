@@ -3,6 +3,12 @@ public class A extends mc.avr {
                          ^
   symbol:   class avr
   location: class mc
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04900/xe.java:6: error: a has private access in xa
+   final xa.a RV;
+           ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04900/xe.java:7: error: a has private access in xa
+   xe(xa.a var1) {
+        ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05049/b.java:33: warning: FwDispatcher is internal proprietary API and may be removed in a future release
 import sun.awt.FwDispatcher;
               ^
@@ -34,13 +40,13 @@ extends awQ {
 class Eh implements net.badlion.clientcommon.util.cx<String> {
 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00263/Eh.java:12: error: non-static method a(gH<?>) cannot be referenced from a static context
-      Ef.a(this.adw).aK(var1);
-        ^
+      net.badlion.a.Ef.a(this.adw).aK(var1);
+                      ^
   where T is a type-variable:
     T extends gH<?> declared in class gH
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00263/Eh.java:12: error: cannot find symbol
-      Ef.a(this.adw).aK(var1);
-                    ^
+      net.badlion.a.Ef.a(this.adw).aK(var1);
+                                  ^
   symbol:   method aK(String)
   location: class gH
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00263/Eh.java:16: error: name clash: update(Object) in Eh and update(String) in cx have the same erasure, yet neither overrides the other
@@ -114,20 +120,6 @@ class Eh implements net.badlion.clientcommon.util.cx<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02794/ais.java:6713: error: incompatible types: aqU cannot be converted to Yq
       var1.add(this.blessingDisplay);
                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02811/ajI.java:424: error: incompatible types: Set cannot be converted to List
-               List var66 = (Set)var63.get(var37);
-                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02811/ajI.java:426: error: incompatible types: HashSet cannot be converted to List
-                  var63.put(var37, var66 = new HashSet());
-                                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05143/C.java:341: error: incompatible types: Object[] cannot be converted to Entry<?,?>[]
-      Entry<?, ?>[] var45 = var43.entrySet().toArray(new Entry[0]);
-                                                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05164/c.java:249: error: unexpected type
-                        ArrayList<int> var21;
-                                  ^
-  required: reference
-  found:    int
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02991/amd.java:89: error: incompatible types: invalid method reference
          amg var2 = var1.stream().map(amb::aMl).reduce(amg.bxj, amg::a);
                                       ^
@@ -206,14 +198,9 @@ class Eh implements net.badlion.clientcommon.util.cx<String> {
                                      ^
   symbol:   method aMm()
   location: variable var1x of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05253/as.java:253: error: cannot find symbol
-      return var1.isEmpty() ? 0 : ((Entry<Integer, Integer>)Collections.max(var1.entrySet(), new at(this))).getKey();
-                                    ^
-  symbol:   class Entry
-  location: class as
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03194/aqU.java:253: error: constructor at in class at cannot be applied to given types;
-      return var1.isEmpty() ? 0 : Collections.max(var1.entrySet(), new at(this)).getKey();
-                                                                   ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03194/aqU.java:254: error: constructor at in class at cannot be applied to given types;
+      return var1.isEmpty() ? 0 : ((Map.Entry<Integer, Integer>)Collections.max(var1.entrySet(), new at(this))).getKey();
+                                                                                                 ^
   required: no arguments
   found:    aqU
   reason: actual and formal argument lists differ in length
@@ -240,37 +227,34 @@ class Eh implements net.badlion.clientcommon.util.cx<String> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03645/ayv.java:326: error: f is not abstract and does not override abstract method b(axP) in b
    private static class f extends net.badlion.a.ayv.b<String> {
                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02996/ami.java:36: error: incompatible types: Object cannot be converted to List<amb>
-            List<amb> var5 = var1.computeIfAbsent(var4.getParent().getFileName().toString(), var0 -> new ArrayList<>());
-                                                 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00392/HD.java:12: error: non-static method a(gH<?>) cannot be referenced from a static context
-      WJ var1 = HB.a(this.ajx).getResourceLocation();
-                  ^
+      WJ var1 = net.badlion.a.HB.a(this.ajx).getResourceLocation();
+                                ^
   where T is a type-variable:
     T extends gH<?> declared in class gH
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00392/HD.java:12: error: cannot find symbol
-      WJ var1 = HB.a(this.ajx).getResourceLocation();
-                              ^
+      WJ var1 = net.badlion.a.HB.a(this.ajx).getResourceLocation();
+                                            ^
   symbol:   method getResourceLocation()
   location: class HA
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00392/HD.java:14: error: non-static method a(gH<?>) cannot be referenced from a static context
-         HB.a(this.ajx).aiv();
-           ^
+         net.badlion.a.HB.a(this.ajx).aiv();
+                         ^
   where T is a type-variable:
     T extends gH<?> declared in class gH
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00392/HD.java:14: error: cannot find symbol
-         HB.a(this.ajx).aiv();
-                       ^
+         net.badlion.a.HB.a(this.ajx).aiv();
+                                     ^
   symbol:   method aiv()
   location: class HA
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00392/HD.java:15: error: non-static method a(gH<?>) cannot be referenced from a static context
-         return HB.a(this.ajx).getResourceLocation();
-                  ^
+         return net.badlion.a.HB.a(this.ajx).getResourceLocation();
+                                ^
   where T is a type-variable:
     T extends gH<?> declared in class gH
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00392/HD.java:15: error: cannot find symbol
-         return HB.a(this.ajx).getResourceLocation();
-                              ^
+         return net.badlion.a.HB.a(this.ajx).getResourceLocation();
+                                            ^
   symbol:   method getResourceLocation()
   location: class HA
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00225/Dw.java:37: error: incompatible types: Object cannot be converted to T
@@ -278,95 +262,122 @@ class Eh implements net.badlion.clientcommon.util.cx<String> {
                                                              ^
   where T is a type-variable:
     T extends Object declared in class Dw
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04900/xe.java:12: error: no suitable method found for a(xa)
-      return xa.a(this.RV) == xa.a.ALL;
-               ^
-    method yM.a(zj) is not applicable
-      (argument mismatch; xa cannot be converted to zj)
-    method yM.a(yV) is not applicable
-      (argument mismatch; xa cannot be converted to yV)
-    method xa.a(zu<?>) is not applicable
-      (argument mismatch; xa cannot be converted to zu<?>)
-    method xa.a(Id) is not applicable
-      (argument mismatch; xa cannot be converted to Id)
-    method xa.a(aAn) is not applicable
-      (argument mismatch; xa cannot be converted to aAn)
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04900/xe.java:12: error: a has private access in xa
-      return xa.a(this.RV) == xa.a.ALL;
-                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06231/pz.java:75: error: boolean cannot be dereferenced
-         b var4 = b.a(var6, "Getting synched entity data");
-                   ^
+      return this.RV == xa.a.ALL;
+                          ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06231/pz.java:75: error: cannot find symbol
+         mc.b var4 = mc.b.a(var6, "Getting synched entity data");
+           ^
+  symbol:   class b
+  location: class mc
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06231/pz.java:75: error: non-static variable b cannot be referenced from a static context
+         mc.b var4 = mc.b.a(var6, "Getting synched entity data");
+                       ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06231/pz.java:75: error: cannot find symbol
+         mc.b var4 = mc.b.a(var6, "Getting synched entity data");
+                         ^
+  symbol:   method a(Throwable,String)
+  location: variable b of type Gson
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:624: error: cannot find symbol
-               mc.b b = mc.b.a(var53, "Checking entity block collision");
+               mc.b varb = mc.b.a(var53, "Checking entity block collision");
                  ^
   symbol:   class b
   location: class mc
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:624: error: non-static variable b cannot be referenced from a static context
-               mc.b b = mc.b.a(var53, "Checking entity block collision");
-                          ^
+               mc.b varb = mc.b.a(var53, "Checking entity block collision");
+                             ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:624: error: cannot find symbol
-               mc.b b = mc.b.a(var53, "Checking entity block collision");
-                            ^
+               mc.b varb = mc.b.a(var53, "Checking entity block collision");
+                               ^
   symbol:   method a(Throwable,String)
   location: variable b of type Gson
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:625: error: cannot find symbol
-               c var72 = var70.a("Entity being checked for collision");
-                         ^
+               mc.c var72 = var70.a("Entity being checked for collision");
+                 ^
+  symbol:   class c
+  location: class mc
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:625: error: cannot find symbol
+               mc.c var72 = var70.a("Entity being checked for collision");
+                            ^
   symbol:   variable var70
   location: class pk
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:627: error: cannot find symbol
-               throw new e(var70);
+               throw new mc.e(var70);
                            ^
+  symbol:   class e
+  location: class mc
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:627: error: cannot find symbol
+               throw new mc.e(var70);
+                              ^
   symbol:   variable var70
   location: class pk
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:690: error: cannot find symbol
-                     mc.b b = mc.b.a(var16, "Colliding entity with block");
+                     mc.b varb2 = mc.b.a(var16, "Colliding entity with block");
                        ^
   symbol:   class b
   location: class mc
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:690: error: non-static variable b cannot be referenced from a static context
-                     mc.b b = mc.b.a(var16, "Colliding entity with block");
-                                ^
+                     mc.b varb2 = mc.b.a(var16, "Colliding entity with block");
+                                    ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:690: error: cannot find symbol
-                     mc.b b = mc.b.a(var16, "Colliding entity with block");
-                                  ^
+                     mc.b varb2 = mc.b.a(var16, "Colliding entity with block");
+                                      ^
   symbol:   method a(Throwable,String)
   location: variable b of type Gson
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:691: error: cannot find symbol
-                     c var15 = var14.a("Block being collided with");
-                               ^
+                     mc.c var15 = var14.a("Block being collided with");
+                       ^
+  symbol:   class c
+  location: class mc
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:691: error: cannot find symbol
+                     mc.c var15 = var14.a("Block being collided with");
+                                  ^
   symbol:   variable var14
   location: class pk
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:692: error: int cannot be dereferenced
-                     c.a(var15, var8, var12);
-                      ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:692: error: c has private access in mb
+                     mc.c.a(var15, var8, var12);
+                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:693: error: cannot find symbol
-                     throw new e(var14);
+                     throw new mc.e(var14);
                                  ^
+  symbol:   class e
+  location: class mc
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:693: error: cannot find symbol
+                     throw new mc.e(var14);
+                                    ^
   symbol:   variable var14
   location: class pk
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1184: error: cannot find symbol
-         mc.b b = mc.b.a(var5, "Saving entity NBT");
+         mc.b varb3 = mc.b.a(var5, "Saving entity NBT");
            ^
   symbol:   class b
   location: class mc
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1184: error: non-static variable b cannot be referenced from a static context
-         mc.b b = mc.b.a(var5, "Saving entity NBT");
-                    ^
+         mc.b varb3 = mc.b.a(var5, "Saving entity NBT");
+                        ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1184: error: cannot find symbol
-         mc.b b = mc.b.a(var5, "Saving entity NBT");
-                      ^
+         mc.b varb3 = mc.b.a(var5, "Saving entity NBT");
+                          ^
   symbol:   method a(Throwable,String)
   location: variable b of type Gson
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1185: error: cannot find symbol
-         c var4 = var3.a("Entity being saved");
-                  ^
+         mc.c var4 = var3.a("Entity being saved");
+           ^
+  symbol:   class c
+  location: class mc
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1185: error: cannot find symbol
+         mc.c var4 = var3.a("Entity being saved");
+                     ^
   symbol:   variable var3
   location: class pk
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1187: error: cannot find symbol
-         throw new e(var3);
+         throw new mc.e(var3);
                      ^
+  symbol:   class e
+  location: class mc
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1187: error: cannot find symbol
+         throw new mc.e(var3);
+                        ^
   symbol:   variable var3
   location: class pk
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06228/pk.java:1246: error: non-static variable b cannot be referenced from a static context
@@ -415,6 +426,6 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-89 errors
+92 errors
 5 warnings
-printing javac parameters to: /home/z/work/extract/WingClient/javac.20261223_215435.args
+printing javac parameters to: /home/z/work/extract/WingClient/javac.20261223_220125.args

@@ -421,9 +421,10 @@ public class ajI extends aiP {
                   this.bpu.put(var56, (Map<Integer, Set<String>>)(var63 = new HashMap()));
                }
 
-               List var66 = (Set)var63.get(var37);
+               Set<String> var66 = (Set<String>)var63.get(var37);
                if (var66 == null) {
-                  var63.put(var37, var66 = new HashSet());
+                  var66 = new HashSet<>();
+                  var63.put(var37, var66);
                }
 
                var66.add(var2);

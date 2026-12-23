@@ -9,10 +9,10 @@ class HD implements net.badlion.clientcommon.util.co<WJ> {
    }
 
    public WJ FU() {
-      WJ var1 = HB.a(this.ajx).getResourceLocation();
+      WJ var1 = net.badlion.a.HB.a(this.ajx).getResourceLocation();
       if (var1 == null) {
-         HB.a(this.ajx).aiv();
-         return HB.a(this.ajx).getResourceLocation();
+         net.badlion.a.HB.a(this.ajx).aiv();
+         return net.badlion.a.HB.a(this.ajx).getResourceLocation();
       } else {
          return var1;
       }

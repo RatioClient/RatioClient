@@ -1,5 +1,6 @@
 package net.badlion.a;
 import mc.*;
+import java.util.Map;
 
 
 import java.util.ArrayList;
@@ -250,7 +251,7 @@ public class aqU {
          }
       }
 
-      return var1.isEmpty() ? 0 : Collections.max(var1.entrySet(), new at(this)).getKey();
+      return var1.isEmpty() ? 0 : ((Map.Entry<Integer, Integer>)Collections.max(var1.entrySet(), new at(this))).getKey();
    }
 
    private boolean a(char[][] var1) {

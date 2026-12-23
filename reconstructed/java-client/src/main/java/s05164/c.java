@@ -246,7 +246,7 @@ public class c extends aiP {
                         net.badlion.clientcommon.mods.misc.skyblockaddons.manager.fishing.c.d var17;
                         net.badlion.clientcommon.mods.misc.skyblockaddons.manager.fishing.c.cR var18;
                         double var19;
-                        ArrayList<int> var21;
+                        ArrayList<Integer> var21;
                         while (true) {
                            if (!var16.hasNext()) {
                               if (!var39) {

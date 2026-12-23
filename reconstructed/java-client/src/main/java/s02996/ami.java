@@ -29,7 +29,7 @@ public class ami {
    private final File bxo = new File(db.minecraft.UE(), "BLClient-Skyblock" + File.separator + "Dungeon-Routes" + File.separator);
 
    public Map<String, List<amb>> aMY() {
-      HashMap var1 = new HashMap();
+      HashMap<String, List<amb>> var1 = new HashMap<>();
 
       try {
          for (Path var4 : this.aMZ()) {

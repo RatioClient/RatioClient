@@ -1,5 +1,6 @@
 package net.badlion.clientcommon.mods.misc.skyblockaddons.mods;
 import mc.*;
+import java.util.Map.Entry;
 
 
 import java.util.ArrayList;

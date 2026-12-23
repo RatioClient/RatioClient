@@ -9,7 +9,7 @@ class Eh implements net.badlion.clientcommon.util.cx<String> {
    }
 
    public void av(String var1) {
-      Ef.a(this.adw).aK(var1);
+      net.badlion.a.Ef.a(this.adw).aK(var1);
    }
 
    @Override

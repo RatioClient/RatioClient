@@ -1,30 +1,25 @@
 {
   "java_sources": 6282,
-  "source_files_with_errors": 20,
-  "source_files_clean": 6262,
+  "source_files_with_errors": 15,
+  "source_files_clean": 6267,
   "classpath_entries": 55,
   "javac_exit": 4,
-  "error_lines": 89,
+  "error_lines": 92,
   "failed_files": {
     "s00017/A.java": 13,
     "s00225/Dw.java": 1,
     "s00263/Eh.java": 5,
     "s00392/HD.java": 6,
     "s02794/ais.java": 3,
-    "s02811/ajI.java": 2,
     "s02991/amd.java": 16,
-    "s02996/ami.java": 1,
     "s03194/aqU.java": 1,
     "s03509/awR.java": 1,
     "s03510/awS.java": 1,
     "s03511/awT.java": 1,
     "s03645/ayv.java": 5,
-    "s04900/xe.java": 2,
-    "s05143/C.java": 1,
-    "s05164/c.java": 1,
-    "s05253/as.java": 1,
+    "s04900/xe.java": 3,
     "s05560/c.java": 1,
-    "s06228/pk.java": 26,
-    "s06231/pz.java": 1
+    "s06228/pk.java": 32,
+    "s06231/pz.java": 3
   }
 }

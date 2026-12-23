@@ -3,13 +3,13 @@ import mc.*;
 
 
 class xe implements net.badlion.clientcommon.util.co<Boolean> {
-   final xa RV;
-   xe(xa var1) {
+   final xa.a RV;
+   xe(xa.a var1) {
       this.RV = var1;
    }
 
    public Boolean oX() {
-      return xa.a(this.RV) == xa.a.ALL;
+      return this.RV == xa.a.ALL;
    }
 
    @Override
