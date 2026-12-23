@@ -25,7 +25,7 @@ public class az extends MutableBoolean {
    }
 
    public boolean isFalse() {
-      return !this.cFj == null ? super.getValue() : this.cFj;
+      return this.cFj != null ? super.getValue() : this.cFj;
    }
 
    public boolean isTrue() {

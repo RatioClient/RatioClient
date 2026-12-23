@@ -174,7 +174,7 @@ public class M extends ait {
                var17 = true;
                var9 += 10;
                var7 -= var8;
-               Object var10 = var20 ? String.format("%.2f", var8) : String.valueOf((int)var8);
+               String var10 = var20 ? String.format("%.2f", var8) : String.valueOf((int)var8);
                this.a(this.bFY[0], 0.0F, var9, var10 + WY.RED + LC.b(" ⫽ Endermen"), var6, true, aCN.afV);
             }
 
@@ -204,7 +204,7 @@ public class M extends ait {
             }
          }
 
-         Object var28 = var20 ? String.format("%.2f", var7) : String.valueOf((int)var7);
+         String var28 = var20 ? String.format("%.2f", var7) : String.valueOf((int)var7);
          this.a(this.bFY[3], 0.0F, 0.0F, var28 + WY.RED + " ⫽ Ferocity", var6, true, aCN.afV);
          this.aDZ();
       }

@@ -554,7 +554,7 @@ public class K {
             String var4 = "ExtraAttributes: " + this.j((VN)var3.get());
             String[] var5 = var4.split("\n");
 
-            for (Object var9 : var5) {
+            for (String var9 : var5) {
                var2.add(WY.GRAY + var9);
             }
          }

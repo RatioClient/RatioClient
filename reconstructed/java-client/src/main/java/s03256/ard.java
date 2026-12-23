@@ -78,7 +78,7 @@ public class ard extends ait {
          net.badlion.clientcommon.util.aF.glScaled(0.6666666666666666, 0.6666666666666666, 1.0);
          int var16 = amC.a(var13, var14);
          boolean var17 = var16 == -1;
-         Object var18 = WY.GRAY + var13.getName() + " ";
+         String var18 = WY.GRAY + var13.getName() + " ";
          if (var17) {
             var18 = LC.b("{0}MAXED", var18 + WY.GOLD);
          } else {

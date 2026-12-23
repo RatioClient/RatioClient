@@ -320,7 +320,7 @@ public class aqL extends ait {
             var5 = WY.GREEN;
          }
 
-         Object var6 = formatTime(var4.aJP());
+         String var6 = formatTime(var4.aJP());
          if (var4.aJS()) {
             var6 = var6 + WY.RED + WY.BOLD.toString() + " (✕)";
          }

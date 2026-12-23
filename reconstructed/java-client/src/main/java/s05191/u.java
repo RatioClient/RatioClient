@@ -186,7 +186,7 @@ public class u extends aiP {
             this.gV(WY.GREEN + "NOW!");
          } else {
             this.a(u.b.FIRE_FREEZE_ALERT, System.currentTimeMillis());
-            Object var3 = String.format(Locale.ROOT, "%.2f", (this.bmg - System.currentTimeMillis()) / 1000.0);
+            String var3 = String.format(Locale.ROOT, "%.2f", (this.bmg - System.currentTimeMillis()) / 1000.0);
             this.gV(WY.RED + var3 + "s");
          }
       }
@@ -211,7 +211,7 @@ public class u extends aiP {
                }
             } else {
                this.a(u.b.SPIRIT_BEAR_SPAWN, System.currentTimeMillis());
-               Object var4 = String.format(Locale.ROOT, "%.2f", (this.bmh - System.currentTimeMillis()) / 1000.0);
+               String var4 = String.format(Locale.ROOT, "%.2f", (this.bmh - System.currentTimeMillis()) / 1000.0);
                this.gV(WY.RED + var4 + "s");
             }
          }

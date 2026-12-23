@@ -30,7 +30,7 @@ public class aqP extends ait {
          net.badlion.clientcommon.util.aF.glPushMatrix();
          net.badlion.clientcommon.util.aF.glScaled(2.0, 2.0, 1.0);
          boolean var4 = db.getInstance().fD().isOpen();
-         Object var5;
+         String var5;
          WY var6;
          if (var4) {
             var5 = "6.2M";

@@ -57,7 +57,7 @@ public class aH extends ait {
 
             if (var4 != 0L) {
                double var10 = var4 / 1000.0;
-               Object var9;
+               String var9;
                if (var2.witherImpact1Dp.isTrue()) {
                   var9 = String.format(Locale.ROOT, "%.1f", var10);
                } else {

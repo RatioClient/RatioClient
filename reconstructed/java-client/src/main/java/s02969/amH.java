@@ -146,7 +146,7 @@ public class amH extends ait {
             net.badlion.clientcommon.util.aF.glPopMatrix();
             amH.b var10 = (amH.b)var2.get(var6);
             if (var10.aNO() > 0.0) {
-               Object var11 = ((amH.b)var8.getValue()).isEnchant ? WY.BLUE + ((amH.b)var8.getValue()).name : var9.BB().getDisplayName();
+               String var11 = ((amH.b)var8.getValue()).isEnchant ? WY.BLUE + ((amH.b)var8.getValue()).name : var9.BB().getDisplayName();
                String var12 = var11 + WY.RESET + ": " + WY.BOLD + WY.GOLD + net.badlion.clientcommon.mods.misc.skyblockaddons.manager.C.format(var10.aNO());
                this.a(var3, this.XI.get(var6), 20.0F, (int)(4 * var6 / 0.25) + 4, var12, var4, true, aCN.afV);
             }

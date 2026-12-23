@@ -627,7 +627,7 @@ public class DwarvenMinesScoreboard extends bF {
             var3.append(", ");
          }
 
-         Object var4 = var2 ? "04:59" : WY.getTextWithoutFormattingCodes(this.bRw);
+         String var4 = var2 ? "04:59" : WY.getTextWithoutFormattingCodes(this.bRw);
          if (var4.startsWith("00:")) {
             var4 = WY.RED + var4;
             if (var4.equals("00:00")) {

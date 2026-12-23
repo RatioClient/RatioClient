@@ -1194,7 +1194,7 @@ public class ajI extends aiP {
          long var9 = 0L;
          String var10 = hl(var1);
 
-         for (Entry var6 : this.bpt.entrySet()) {
+         for (Map.Entry<Pattern, Long> var6 : this.bpt.entrySet()) {
             Matcher var7 = ((Pattern)var6.getKey()).matcher(var10);
             if (var7.find()) {
                String var8 = var7.group(1);

@@ -14,7 +14,7 @@ public class alD {
    }
 
    public String c(alB var1) {
-      Object var2 = this.bwe.fu(false);
+      String var2 = this.bwe.fu(false);
       WY var3 = this.bwe.aLA().getChatColor();
       String var4 = var3 + var2 + " (" + this.bwe.aLA() + ")";
       if (!this.aLz()) {
