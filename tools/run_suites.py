@@ -38,6 +38,17 @@ def main():
     parser.add_argument("--out", required=True, help="path of the results JSON to write")
     args = parser.parse_args()
 
+    # Fresh clones lose exec bits on node_modules/.bin shims (git stores them, but
+    # zip/checkout pipelines can drop them); restore before running any suite.
+    import glob
+    import stat
+    for shim in glob.glob(str(ROOT / "reconstructed" / "*" / "node_modules" / ".bin" / "*")):
+        try:
+            st = os.stat(shim)
+            os.chmod(shim, st.st_mode | stat.S_IEXEC | stat.S_IXGRP | stat.S_IXOTH)
+        except OSError:
+            pass
+
     results = {"schema_version": 1, "generated_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"), "packages": {}}
     failed_runs = []
 
