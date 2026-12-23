@@ -23,7 +23,7 @@ ROOT = '/home/z/work/extract/WingClient'
 SRC = os.path.join(ROOT, 'reconstructed/java-client/src/main/java')
 DAT = os.path.join(ROOT, 'analysis/out/client/BLClient-1.8.9.decrypted.zip')
 BIN = os.path.join(ROOT, 'analysis/out/client/BLClient-1.8.9-bin.decrypted.zip')
-JAVAP = '/home/z/work/jdk-debs/extracted/usr/lib/jvm/java-21-openjdk-amd64/bin/javap'
+JAVAP = '/usr/lib/jvm/java-21-openjdk-amd64/bin/javap'
 TMP = '/tmp/visfix'
 os.makedirs(TMP, exist_ok=True)
 

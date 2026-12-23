@@ -18,7 +18,7 @@ import sys
 ROOT = '/home/z/work/extract/WingClient'
 SRC = os.path.join(ROOT, 'reconstructed/java-client/src/main/java')
 ANALYSIS = os.path.join(ROOT, 'analysis')
-JAVAC = '/home/z/work/jdk-debs/extracted/usr/lib/jvm/java-21-openjdk-amd64/bin/javac'
+JAVAC = '/usr/lib/jvm/java-21-openjdk-amd64/bin/javac'
 
 cp = [
     os.path.join(ANALYSIS, 'out/client/BLClient-1.8.9.decrypted.zip'),

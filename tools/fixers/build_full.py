@@ -21,7 +21,7 @@ SRC = os.path.join(ROOT, 'reconstructed/java-client/src/main/java')
 ANALYSIS = os.path.join(ROOT, 'analysis')
 TARGET = os.path.join(ROOT, 'reconstructed/java-client/target-linux')
 LIBS = '/home/z/work/libs'
-JAVAC = '/home/z/work/jdk-debs/extracted/usr/lib/jvm/java-21-openjdk-amd64/bin/javac'
+JAVAC = '/usr/lib/jvm/java-21-openjdk-amd64/bin/javac'
 
 cp = [
     os.path.join(ANALYSIS, 'work/mc-relocated-dat/mc-1.8.9-dat-relocated.jar'),
