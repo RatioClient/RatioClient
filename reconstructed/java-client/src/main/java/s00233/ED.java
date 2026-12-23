@@ -4,6 +4,11 @@ import mc.*;
 
 // $VF: synthetic class
 class ED {
+   static final int[] aeG;
+   static final int[] aeH;
+   static final int[] DB;
+   static final int[] Xs;
+
    static {
       try {
          Xs[Ah.a.ZERO.ordinal()] = 1;

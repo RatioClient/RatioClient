@@ -4,6 +4,9 @@ import mc.*;
 
 // $VF: synthetic class
 class ld {
+   static final int[] DA;
+   static final int[] DB;
+
    static {
       try {
          DB[Xv.a.KEY_UP.ordinal()] = 1;
