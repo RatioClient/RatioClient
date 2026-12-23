@@ -36,7 +36,7 @@ public final class aHs<T extends aHm> {
 
    public aHs(aHr var1) {
       this.cAR = var1;
-      List var2 = var1.byn();
+      List<aHr.b> var2 = var1.byn();
       ArrayList var3 = new ArrayList(var2.size());
 
       for (aHr.b var5 : var2) {
@@ -490,7 +490,7 @@ public final class aHs<T extends aHm> {
 
    private void c(aHt var1) {
       aHr.b var2 = var1.byG();
-      List var3 = var2.byv();
+      List<aHr.c> var3 = var2.byv();
       var1.cBc = BufferUtils.createIntBuffer(var3.size() * 3);
 
       for (aHr.c var5 : var3) {

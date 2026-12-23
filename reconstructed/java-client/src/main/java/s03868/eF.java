@@ -178,7 +178,7 @@ public class eF {
 
    public static eF.c d(eF.a var0) {
       net.badlion.clientcommon.util.aL var1 = new net.badlion.clientcommon.util.aL();
-      ArrayList var2 = new ArrayList();
+      ArrayList<eF.d> var2 = new ArrayList();
 
       for (eF.b var4 : var0.oZ) {
          var2.addAll(var4.qc);

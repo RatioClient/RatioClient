@@ -35,7 +35,7 @@ public class g extends aiP {
       if (var1 != null) {
          asw var2 = asw.getCurrentLocation();
          if (var2 == asw.ISLAND) {
-            ArrayList var3 = new ArrayList();
+            ArrayList<g.c> var3 = new ArrayList();
 
             for (g.c var5 : this.bke) {
                if (var5.getTime() + 3000L <= System.currentTimeMillis()) {

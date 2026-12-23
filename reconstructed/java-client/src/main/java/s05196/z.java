@@ -293,7 +293,7 @@ public class z extends aiP {
                }
             }
 
-            LinkedList var15 = new LinkedList();
+            LinkedList<amR> var15 = new LinkedList();
             HashSet<String> var16 = new HashSet(var3.keySet());
             var16.addAll(var4.keySet());
 

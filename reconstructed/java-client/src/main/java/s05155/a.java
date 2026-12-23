@@ -127,7 +127,7 @@ public class a extends aiP {
       }
 
       String[] var2 = var1.split(" {2,}");
-      LinkedList var3 = new LinkedList();
+      LinkedList<String> var3 = new LinkedList();
       ais.bhe.ff(true);
       ais.bhe.fl(-1);
       String var4 = WY.getTextWithoutFormattingCodes(var1);

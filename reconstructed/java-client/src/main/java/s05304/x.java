@@ -746,7 +746,7 @@ public class x extends ait {
             if (!var3.isEmpty()) {
                this.bHg = var3;
                if ((this.bHr.isEmpty() || this.bHq.isEmpty()) && this.skyblockAddons.dungeonSecretPartySupport.isTrue()) {
-                  ArrayList var5 = new ArrayList();
+                  ArrayList<x.b> var5 = new ArrayList();
 
                   for (x.b var7 : this.bHg) {
                      ArrayList<aHS> var8 = new ArrayList();

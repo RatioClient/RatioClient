@@ -283,8 +283,8 @@ public class aq extends Ys {
          if (var1.b(this.bKY) <= 100.0) {
             if (this.bKM.size() < 25) {
                List<UI> var2 = this.qA.e(this.bKY.getX(), this.bKY.getY() + 1, this.bKY.getZ() + 1, this.bKX.getX() + 1, this.bKX.getY(), this.bKX.getZ());
-               ArrayList var3 = new ArrayList();
-               ArrayList var4 = new ArrayList();
+               ArrayList<aq.a> var3 = new ArrayList();
+               ArrayList<aq.a> var4 = new ArrayList();
                Iterator var5 = XH.b(this.bKX, this.bKY).iterator();
                int var6 = 0;
 

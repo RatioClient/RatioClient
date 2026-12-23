@@ -13,7 +13,7 @@ public class asa {
       int var3 = var1[0].length;
       int var4 = var3 / 2;
       asa.b var5 = null;
-      ArrayList var6 = new ArrayList();
+      ArrayList<asa.b> var6 = new ArrayList();
 
       for (int var7 = 0; var7 < var2; var7++) {
          for (int var8 = 0; var8 < var3; var8++) {
