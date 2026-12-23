@@ -255,15 +255,15 @@ public enum ayv {
 
       @Override
       public zu<?> a(axP var1, Object var2, net.badlion.clientcommon.util.cx<Object> var3) {
-         Dg var4 = new Dg<>(var2, this.b(var1), var3, this::format);
+         Dg<Object> var4 = new Dg<>(var2, this.b(var1), var3, this::format);
          JC.b(var4, 0.0F);
          var4.bT("waypoint-group-list-rendermode");
          return var4;
       }
 
-      protected abstract T[] b(axP var1);
+      protected abstract Object[] b(axP var1);
 
-      protected abstract String format(T var1);
+      protected abstract String format(Object var1);
    }
 
    private interface c {
@@ -313,6 +313,16 @@ public enum ayv {
       protected String f(T var1) {
          return this.cnJ.apply((T)var1);
       }
+
+      @Override
+      protected Object[] b(axP var1) {
+         return this.c(var1);
+      }
+
+      @Override
+      protected String format(Object var1) {
+         return this.f((T)var1);
+      }
    }
 
    private interface e {
@@ -338,6 +348,16 @@ public enum ayv {
 
       protected String format(String var1) {
          return this.cnK ? LC.translate(var1) : var1;
+      }
+
+      @Override
+      protected Object[] b(axP var1) {
+         return this.d(var1);
+      }
+
+      @Override
+      protected String format(Object var1) {
+         return this.format((String)var1);
       }
    }
 

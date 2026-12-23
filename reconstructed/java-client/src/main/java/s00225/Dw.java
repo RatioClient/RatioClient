@@ -34,8 +34,8 @@ public class Dw<T> extends Db<T, Dw<T>> {
             .s(this.nk().Ky(), this.nl().Ky())
             .d(
                new zu[]{
-                  (zu)((Ah)((Ah)new Ah((String)this.YJ.apply(var4)).bT("dropdown-segment-text")).b(this.nl())).aH(6),
-                  (zu)((AO)((AO)new AO(var3.acL).bT("dropdown-segment-btn")).f(var3.acM)).aH(6)
+                  (zu)((Ah)new Ah((String)this.YJ.apply(var4)).bT("dropdown-segment-text")).b(this.nl()).aH(6),
+                  (zu)((AO)new AO(var3.acL).bT("dropdown-segment-btn")).f(var3.acM).aH(6)
                }
             );
          if (var1 == 0) {

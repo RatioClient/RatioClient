@@ -13,7 +13,7 @@ class Eh implements net.badlion.clientcommon.util.cx<String> {
    }
 
    @Override
-   public void update(Object var1) {
-      this.av((String)var1);
+   public void update(String var1) {
+      this.av(var1);
    }
 }

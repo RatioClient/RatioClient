@@ -81,7 +81,7 @@ public class amd {
       if (!this.aMw()) {
          return Stream.empty();
       } else {
-         List var1 = this.aMx()
+         List<amb> var1 = this.aMx()
             .filter(var0 -> !var0.aMo().hidden)
             .filter(var1x -> var1x.a(this.bwW))
             .filter(var1x -> this.bwX.h(var1x))

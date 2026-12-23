@@ -72,7 +72,7 @@ public class pz {
       try {
          return this.watchedObjects[var1];
       } catch (Throwable var6) {
-         mc.b var4 = mc.b.a(var6, "Getting synched entity data");
+         b var4 = b.a(var6, "Getting synched entity data");
          c var5 = var4.a("Synched entity data");
          var5.a("Data ID", var1);
          throw new e(var4);

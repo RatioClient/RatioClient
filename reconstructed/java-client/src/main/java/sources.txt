@@ -6281,3 +6281,4 @@ D:\Projects\WingClient\analysis\work\stage3\s06280\CapeUtils.java
 D:\Projects\WingClient\analysis\work\stage3\s06281\PlayerConfigurations.java
 D:\Projects\WingClient\analysis\work\stage3\s06282\PlayerItemsLayer.java
 D:\Projects\WingClient\analysis\work\stage3\s06283\VboRegion.java
+D:\Projects\WingClient\analysis\work\stage3\s99999\avrX.java

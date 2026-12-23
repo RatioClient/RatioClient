@@ -15,7 +15,12 @@ public interface MessageAttachment {
 
    @aBP
    public static enum Types {
-      MOD_PROFILE("Profile");
+      MOD_PROFILE("Profile") {
+         @Override
+         public MessageAttachment createMessageAttachment() {
+            return new d();
+         }
+      };
 
       private final String displayName;
 

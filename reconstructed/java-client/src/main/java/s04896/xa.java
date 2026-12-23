@@ -195,7 +195,7 @@ public class xa extends yM {
       db.getInstance().fn().a(No.CLIENT_OPEN_MENU, new Ns("Skins").Qr());
    }
 
-   private static enum a {
+   static enum a {
       ALL,
       FAVORITES;
    }

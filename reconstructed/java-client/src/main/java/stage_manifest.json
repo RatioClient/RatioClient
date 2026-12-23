@@ -43979,5 +43979,12 @@
   "declared": "VboRegion",
   "path": "D:\\Projects\\WingClient\\analysis\\work\\stage3\\s06283\\VboRegion.java",
   "base": "VboRegion"
+ },
+ {
+  "internal": "mc/avrX",
+  "origin": "synthetic-alias",
+  "declared": "avrX",
+  "path": "D:\\Projects\\WingClient\\analysis\\work\\stage3\\s99999\\avrX.java",
+  "base": "avrX"
  }
 ]

@@ -16,6 +16,14 @@ public class Ef<T extends Ef<?>> extends zu<T> {
       this.y(this.adu);
    }
 
+   static Ec a(Ef var0) {
+      return var0.adv;
+   }
+
+   static EN b(Ef var0) {
+      return var0.adu;
+   }
+
    public Ec<?> DI() {
       return this.adv;
    }

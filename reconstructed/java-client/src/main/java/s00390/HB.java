@@ -51,6 +51,10 @@ public class HB extends HA {
       }
    }
 
+   static WK a(HB var0) {
+      return var0.ajv;
+   }
+
    public WK FT() {
       return this.ajv;
    }
