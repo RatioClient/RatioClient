@@ -1082,6 +1082,10 @@ public class I extends aiP {
          this.boC = var1;
       }
 
+      c(org.joml.Vector3i v0,  net.badlion.clientcommon.mods.misc.skyblockaddons.manager.J v1) {
+         this(v0);
+      }
+
       public Vector3i aHa() {
          return this.boC;
       }

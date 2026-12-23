@@ -135,7 +135,7 @@ public class anK extends aiP {
       )
       .a((java.util.function.BiConsumer<net.badlion.a.aka, java.util.regex.Matcher>)(var1, var2) -> this.a(Integer.parseInt(var2.group("petLevel")), var2.group("petRarity"), var2.group("petName")));
    @aiG
-   private final ajZ.a bCb = new ajZ.a().aHW().a(ake.STARTS_WITH, "You despawned your").a(() -> ais.bhJ.aQf().isPresent()).a((var1, var2) -> this.c((anO)null));
+   private final ajZ.a bCb = new ajZ.a().aHW().a(ake.STARTS_WITH, "You despawned your").a(() -> ais.bhJ.aQf().isPresent()).a((java.util.function.BiConsumer<net.badlion.a.aka, java.util.regex.Matcher>)(var1, var2) -> this.c((anO)null));
    @aiG
    private final ajZ.a bCc = new ajZ.a()
       .aHW()

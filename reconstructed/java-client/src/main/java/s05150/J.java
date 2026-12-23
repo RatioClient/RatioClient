@@ -6,6 +6,8 @@ import net.badlion.a.aoU;
 
 // $VF: synthetic class
 class J {
+   static final int[] boz;
+
    static {
       try {
          boz[aoU.REVENANT.ordinal()] = 1;
