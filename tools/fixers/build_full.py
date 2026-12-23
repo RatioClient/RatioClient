@@ -20,7 +20,7 @@ ROOT = '/home/z/work/extract/WingClient'
 SRC = os.path.join(ROOT, 'reconstructed/java-client/src/main/java')
 ANALYSIS = os.path.join(ROOT, 'analysis')
 TARGET = os.path.join(ROOT, 'reconstructed/java-client/target-linux')
-LIBS = '/home/z/work/libs'
+LIBS = os.path.join(ROOT, 'third-party/libs')
 JAVAC = '/usr/lib/jvm/java-21-openjdk-amd64/bin/javac'
 
 cp = [
