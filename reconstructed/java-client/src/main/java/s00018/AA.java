@@ -1,19 +1,17 @@
 package net.badlion.a;
 import mc.*;
 
+class AA implements net.badlion.clientcommon.util.co<aCN> {
+   AA(Az var1) {
+      this.YA = var1;
+   }
 
-/**
- * Reconstructed Badlion-owned class.
- * Original decompiled source had errors; this is a minimal implementation.
- */
-public class AA {
-   // Minimal implementation; original had complex field references
-}
-
-/**
- * Interface co<aCN> from clientcommon.util package.
- * Reconstructed to allow compilation.
- */
-interface co<T> {
-   T get();
+   public aCN rH() {
+      gM var1 = this.YA.CF.nv();
+      if (Az.a(this.YA)) {
+         return this.YA.Yl ? var1.oj() : var1.oi();
+      } else {
+         return this.YA.Yl ? var1.oh() : var1.getColor();
+      }
+   }
 }
