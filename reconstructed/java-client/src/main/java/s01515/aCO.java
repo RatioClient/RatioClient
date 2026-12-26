@@ -22,7 +22,7 @@ class aCO {
       } catch (NoSuchFieldError var5) {
       }
 
-      csv = new int[aCN.values().length];
+      csv = new int[aCN.a.values().length];
 
       try {
          csv[aCN.b.TOP_LEFT.ordinal()] = 1;

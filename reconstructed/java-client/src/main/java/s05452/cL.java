@@ -19,7 +19,7 @@ class cL {
       } catch (NoSuchFieldError var3) {
       }
 
-      cew = new int[cJ.values().length];
+      cew = new int[cJ.a.values().length];
 
       try {
          cew[cJ.a.ICON.ordinal()] = 1;

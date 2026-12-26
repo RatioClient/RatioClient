@@ -1,15 +1,15 @@
 package mc;
 // $VF: synthetic class
 class cq$1 {
-   static final int[] $SwitchMap$net$minecraft$util$EnumFacing$Plane = new int[mc.cqNames.pvalues().length];
+   static final int[] $SwitchMap$net$minecraft$util$EnumFacing$Plane = new int[mc.cq.c.values().length];
    static {
       try {
-         $SwitchMap$net$minecraft$util$EnumFacing$Plane[mc.cqNames.PA.ordinal()] = 1;
+         $SwitchMap$net$minecraft$util$EnumFacing$Plane[cq.c.PA.ordinal()] = 1;
       } catch (NoSuchFieldError var11) {
       }
 
       try {
-         $SwitchMap$net$minecraft$util$EnumFacing$Plane[mc.cqNames.PB.ordinal()] = 2;
+         $SwitchMap$net$minecraft$util$EnumFacing$Plane[cq.c.PB.ordinal()] = 2;
       } catch (NoSuchFieldError var10) {
       }
 
@@ -48,17 +48,17 @@ class cq$1 {
       int[] $SwitchMap$net$minecraft$util$EnumFacing$Axis = new int[cq.values().length];
 
       try {
-         $SwitchMap$net$minecraft$util$EnumFacing$Axis[cqNames.A.ordinal()] = 1;
+         $SwitchMap$net$minecraft$util$EnumFacing$Axis[cq.a.A.ordinal()] = 1;
       } catch (NoSuchFieldError var3) {
       }
 
       try {
-         $SwitchMap$net$minecraft$util$EnumFacing$Axis[cqNames.B.ordinal()] = 2;
+         $SwitchMap$net$minecraft$util$EnumFacing$Axis[cq.a.B.ordinal()] = 2;
       } catch (NoSuchFieldError var2) {
       }
 
       try {
-         $SwitchMap$net$minecraft$util$EnumFacing$Axis[cqNames.C.ordinal()] = 3;
+         $SwitchMap$net$minecraft$util$EnumFacing$Axis[cq.a.C.ordinal()] = 3;
       } catch (NoSuchFieldError var1) {
       }
    }

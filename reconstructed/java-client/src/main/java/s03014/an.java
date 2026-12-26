@@ -13,6 +13,10 @@ public class an extends net.badlion.clientcommon.util.b {
       ave.A().ab().loadProfileTextures(var3, new ao(this, var3, var1), false, true);
    }
 
+   static org.apache.logging.log4j.Logger access$000() {
+      return LOGGER;
+   }
+
    @Override
    public VL a(net.badlion.clientcommon.util.b.bR var1) {
       return new aPv(var1.getDisplayName(), var1.getUuid(), var1.getAccessToken(), var1.bzZ() ? "MOJANG" : "LEGACY", var1.getUserID());

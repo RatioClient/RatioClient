@@ -14,6 +14,10 @@ import org.lwjgl.opengl.GL11;
 import org.lwjgl.opengl.GLContext;
 
 public class cC extends net.badlion.clientcommon.util.j {
+   static org.apache.logging.log4j.Logger access$000() {
+      return LOGGER;
+   }
+
    static Map a(cC var0) {
       return var0.ic;
    }

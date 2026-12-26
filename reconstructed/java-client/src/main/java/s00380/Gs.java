@@ -5,7 +5,7 @@ import mc.*;
 import java.util.Collection;
 
 public class Gs extends Gv<Gs> {
-   static cx a(Gs var0) {
+   static net.badlion.clientcommon.util.cx<Float> a(Gs var0) {
       return var0.aic;
    }
 

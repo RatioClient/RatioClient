@@ -22,7 +22,7 @@ class Nh {
       } catch (NoSuchFieldError var7) {
       }
 
-      aAq = new int[Nc.values().length];
+      aAq = new int[Nc.b.values().length];
 
       try {
          aAq[Nc.c.COLOR_FLOAT.ordinal()] = 1;

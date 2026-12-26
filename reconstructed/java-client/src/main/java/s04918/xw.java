@@ -5,7 +5,7 @@ import mc.*;
 import java.util.ArrayList;
 
 public class xw extends qH {
-   static cx a(xw var0) {
+   static net.badlion.clientcommon.util.cx<Boolean> a(xw var0) {
       return var0.Ln;
    }
 

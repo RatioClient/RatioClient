@@ -25,7 +25,7 @@ class ED {
       } catch (NoSuchFieldError var27) {
       }
 
-      DB = new int[Xv.values().length];
+      DB = new int[Xv.a.values().length];
 
       try {
          DB[Xv.a.KEY_BACK.ordinal()] = 1;
@@ -119,7 +119,7 @@ class ED {
       } catch (NoSuchFieldError var9) {
       }
 
-      aeG = new int[EC.values().length];
+      aeG = new int[EC.d.values().length];
 
       try {
          aeG[EC.d.SELECTING_CHARS.ordinal()] = 1;

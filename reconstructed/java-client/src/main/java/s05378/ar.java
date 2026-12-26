@@ -28,7 +28,7 @@ class ar {
       } catch (NoSuchFieldError var12) {
       }
 
-      cbm = new int[aq.values().length];
+      cbm = new int[aq.b.values().length];
 
       try {
          cbm[aq.b.CIRCLE.ordinal()] = 1;

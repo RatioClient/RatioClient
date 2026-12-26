@@ -103,6 +103,11 @@ public class Qm extends ST {
          this.optionType = var5;
       }
 
+      static String access$000(a var0) {
+         return var0.optionName;
+      }
+
+
       @Override
       public String toString() {
          return this.name;

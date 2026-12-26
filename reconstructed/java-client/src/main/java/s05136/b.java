@@ -21,6 +21,11 @@ import org.jetbrains.annotations.Nullable;
 
 public abstract class b {
    private static final Logger LOGGER = LogManager.getLogger(net.badlion.clientcommon.mods.importer.b.class);
+
+   static org.apache.logging.log4j.Logger access$000() {
+      return LOGGER;
+   }
+
    private final Path aSK;
    private final String aSL;
    private final String aSM;

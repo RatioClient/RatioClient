@@ -13,7 +13,7 @@ public class DF extends Ab<DF> {
       return var0.acR;
    }
 
-   static cx c(DF var0) {
+   static net.badlion.clientcommon.util.cx<File> c(DF var0) {
       return var0.acQ;
    }
 

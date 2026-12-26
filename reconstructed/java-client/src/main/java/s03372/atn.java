@@ -23,7 +23,7 @@ public class atn extends net.badlion.clientcommon.mods.render.bF {
       return var0.indicator;
    }
 
-   static cx c(atn var0) {
+   static net.badlion.clientcommon.util.cx<Boolean> c(atn var0) {
       return var0.bZe;
    }
 

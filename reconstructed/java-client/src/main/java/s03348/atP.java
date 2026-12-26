@@ -27,7 +27,7 @@ class atP {
       } catch (NoSuchFieldError var7) {
       }
 
-      cfz = new int[atE.values().length];
+      cfz = new int[atE.b.values().length];
 
       try {
          cfz[atE.b.OFFHAND.ordinal()] = 1;

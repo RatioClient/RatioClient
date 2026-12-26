@@ -176,6 +176,11 @@ public class QX {
          this.tooltip = var4;
       }
 
+      static String access$000(a var0) {
+         return var0.optionName;
+      }
+
+
       public String[] getSettings() {
          Uh var1 = PP.aGA;
          String var2 = var1.translate("options.gamma.default");

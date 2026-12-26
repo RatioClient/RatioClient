@@ -14,7 +14,7 @@ public class Ik extends zu<Ik> {
       return var1;
    }
 
-   static cx b(Ik var0) {
+   static net.badlion.clientcommon.util.cx<Integer> b(Ik var0) {
       return var0.aiu;
    }
 

@@ -4,7 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class c {
-   static final int[] bjA = new int[net.badlion.clientcommon.mods.misc.skyblockaddons.manager.b.values().length];
+   static final int[] bjA = new int[net.badlion.clientcommon.mods.misc.skyblockaddons.manager.b.b.values().length];
 
    static {
       try {

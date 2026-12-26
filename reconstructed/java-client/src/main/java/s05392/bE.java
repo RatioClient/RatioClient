@@ -19,7 +19,7 @@ class bE {
       } catch (NoSuchFieldError var4) {
       }
 
-      ccI = new int[bC.values().length];
+      ccI = new int[bC.a.values().length];
 
       try {
          ccI[bC.a.NOT_ON_TARGET.ordinal()] = 1;

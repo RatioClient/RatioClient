@@ -24,7 +24,7 @@ public class Ck extends Cq {
       return var0.aau;
    }
 
-   static cx d(Ck var0) {
+   static net.badlion.clientcommon.util.cx<Integer> d(Ck var0) {
       return var0.aaw;
    }
 

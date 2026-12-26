@@ -19,7 +19,7 @@ class bm {
       } catch (NoSuchFieldError var3) {
       }
 
-      ccb = new int[bh.values().length];
+      ccb = new int[bh.a.values().length];
 
       try {
          ccb[bh.a.PERCENT.ordinal()] = 1;

@@ -3,7 +3,7 @@ import mc.*;
 
 
 public class YY implements YR {
-   static cx aoz() {
+   static net.badlion.clientcommon.util.cx<Boolean> aoz() {
       return aSg;
    }
 

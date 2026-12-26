@@ -9,7 +9,7 @@ public class AE<K, T extends AE<?, ?>> extends AC<T> {
       var0.T(var1, var2);
    }
 
-   static cx a(AE var0) {
+   static net.badlion.clientcommon.util.cx<K> a(AE var0) {
       return var0.Pk;
    }
 

@@ -33,7 +33,7 @@ public class aaz extends Ys {
       return var0.customMessages;
    }
 
-   static cx b(aaz var0) {
+   static net.badlion.clientcommon.util.cx<MutableBoolean> b(aaz var0) {
       return var0.refreshSettings;
    }
 

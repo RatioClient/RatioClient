@@ -1,20 +1,20 @@
 package mc;
 // $VF: synthetic class
 class bgo$1 {
-   static final int[] $SwitchMap$net$minecraft$util$EnumFacing$Axis = new int[mc.cqNames.values().length];
+   static final int[] $SwitchMap$net$minecraft$util$EnumFacing$Axis = new int[mc.cq.a.values().length];
    static {
       try {
-         $SwitchMap$net$minecraft$util$EnumFacing$Axis[cqNames.A.ordinal()] = 1;
+         $SwitchMap$net$minecraft$util$EnumFacing$Axis[cq.a.A.ordinal()] = 1;
       } catch (NoSuchFieldError var9) {
       }
 
       try {
-         $SwitchMap$net$minecraft$util$EnumFacing$Axis[cqNames.B.ordinal()] = 2;
+         $SwitchMap$net$minecraft$util$EnumFacing$Axis[cq.a.B.ordinal()] = 2;
       } catch (NoSuchFieldError var8) {
       }
 
       try {
-         $SwitchMap$net$minecraft$util$EnumFacing$Axis[cqNames.C.ordinal()] = 3;
+         $SwitchMap$net$minecraft$util$EnumFacing$Axis[cq.a.C.ordinal()] = 3;
       } catch (NoSuchFieldError var7) {
       }
 

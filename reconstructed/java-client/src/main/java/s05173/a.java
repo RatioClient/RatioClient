@@ -226,4 +226,11 @@ public class a extends ait {
    public void aPb() {
       this.R(0.0);
    }
+   static org.apache.logging.log4j.Logger access$000() {
+      return LOGGER;
+   }
+
+   static String[] aPc() {
+      return bzQ;
+   }
 }

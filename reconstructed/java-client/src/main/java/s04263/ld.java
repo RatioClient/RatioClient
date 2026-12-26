@@ -28,7 +28,7 @@ class ld {
       } catch (NoSuchFieldError var4) {
       }
 
-      DA = new int[dH.values().length];
+      DA = new int[dH.a.values().length];
 
       try {
          DA[dH.a.TRANSPARENT.ordinal()] = 1;

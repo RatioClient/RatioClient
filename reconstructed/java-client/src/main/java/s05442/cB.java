@@ -39,7 +39,7 @@ class cB {
       } catch (NoSuchFieldError var14) {
       }
 
-      ceg = new int[cz.values().length];
+      ceg = new int[cz.a.values().length];
 
       try {
          ceg[cz.a.NW.ordinal()] = 1;
@@ -81,7 +81,7 @@ class cB {
       } catch (NoSuchFieldError var6) {
       }
 
-      cef = new int[cz.values().length];
+      cef = new int[cz.a.values().length];
 
       try {
          cef[cz.b.COMPASS.ordinal()] = 1;
