@@ -3,7 +3,7 @@ import mc.*;
 
 
 class wb implements At.a {
-   private final vY QJ;
+    final vY QJ;
    wb(vY var1) {
       this.QJ = var1;
    }

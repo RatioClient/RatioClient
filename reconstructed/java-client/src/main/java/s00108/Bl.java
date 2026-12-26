@@ -10,7 +10,7 @@ class Bl implements net.badlion.clientcommon.util.cx<MutableBoolean> {
 
 
 
-   private final Bk ZI;
+    final Bk ZI;
    Bl(Bk var1) {
       this.ZI = var1;
    }

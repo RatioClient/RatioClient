@@ -4,7 +4,7 @@ import mc.*;
 
 class atd implements zJ.a {
    private final asZ.a bYv;
-   private final asY bYs;
+    final asY bYs;
    private final zJ bYt;
    private final aeN bYu;
    atd(asZ.a var1, asY var2, zJ var3, aeN var4) {

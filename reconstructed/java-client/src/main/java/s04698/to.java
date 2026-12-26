@@ -3,7 +3,7 @@ import mc.*;
 
 
 class to implements At.a {
-   private final sZ NY;
+    final sZ NY;
    to(sZ var1) {
       this.NY = var1;
    }

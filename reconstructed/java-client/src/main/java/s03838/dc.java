@@ -8,7 +8,7 @@ import org.apache.http.client.methods.HttpGet;
 import org.apache.http.util.EntityUtils;
 
 class dc implements Runnable {
-   private final db kU;
+    final db kU;
    dc(db var1) {
       this.kU = var1;
    }

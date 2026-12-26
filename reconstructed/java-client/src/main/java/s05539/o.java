@@ -16,7 +16,7 @@ import net.badlion.a.zu;
 import org.apache.commons.lang3.mutable.MutableBoolean;
 
 class o implements adL<aHf, Float, List<zu<?>>> {
-   private final g bZw;
+    final g bZw;
    public List<zu<?>> apply(aHf var1, Float var2) {
       return this.a(var1, var2);
    }

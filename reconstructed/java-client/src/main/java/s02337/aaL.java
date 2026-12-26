@@ -184,7 +184,7 @@ public class aaL extends Ys {
       }
    }
 
-   private static enum b {
+    static enum b {
       SMART(LC.cW("Smart")),
       RANDOM(LC.cW("Random"));
 

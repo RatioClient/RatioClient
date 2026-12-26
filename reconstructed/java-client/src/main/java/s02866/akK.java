@@ -228,7 +228,7 @@ public class akK extends Ys {
       }
    }
 
-   private static class b {
+    static class b {
       private final transient int x;
       private final transient int y;
       private final transient int z;

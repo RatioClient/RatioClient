@@ -10,7 +10,7 @@ class aaH implements adL<aHf, Float, List<zu<?>>> {
       return this.a(var1, var2);
    }
    
-   private final aaz aTn;
+    final aaz aTn;
    aaH(aaz var1) {
       this.aTn = var1;
    }

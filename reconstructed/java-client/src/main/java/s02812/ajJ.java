@@ -6,7 +6,7 @@ import java.util.HashSet;
 import java.util.Map.Entry;
 
 class ajJ implements Runnable {
-   private final ajI bpY;
+    final ajI bpY;
    ajJ(ajI var1) {
       this.bpY = var1;
    }

@@ -5,7 +5,7 @@ import mc.*;
 import net.badlion.a.db;
 
 class c implements Runnable {
-   private final a bRa;
+    final a bRa;
    c(a var1) {
       this.bRa = var1;
    }

@@ -10,7 +10,7 @@ import mc.cj;
 public class bI extends bff {
    private final ave minecraft = ave.A();
 
-   public bI(adm var1, cj var2, cj var3, int var4) {
+   public bI(mc.adm var1, cj var2, cj var3, int var4) {
       super(var1, var2, var3, var4);
    }
 

@@ -146,7 +146,7 @@ public class aBi {
       var7.b(true, true, true, true);
    }
 
-   private static final class a implements aBi.c {
+    static final class a implements aBi.c {
       private final List<ye> cru;
 
       a(List<ye> var1) {

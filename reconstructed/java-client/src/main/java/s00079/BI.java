@@ -4,7 +4,7 @@ import mc.*;
 
 class BI implements At.a {
    private final BH ZZ;
-   private final net.badlion.clientcommon.util.cx ZN;
+    final net.badlion.clientcommon.util.cx ZN;
    BI(BH var1, net.badlion.clientcommon.util.cx var2) {
       this.ZZ = var1;
       this.ZN = var2;

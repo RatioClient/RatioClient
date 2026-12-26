@@ -3,8 +3,8 @@ import mc.*;
 
 
 class uZ implements At.a {
-   private final uT PZ;
-   private final HE Qa;
+    final uT PZ;
+    final HE Qa;
    uZ(uT var1, HE var2) {
       this.PZ = var1;
       this.Qa = var2;

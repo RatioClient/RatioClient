@@ -92,9 +92,24 @@
                                       ^
   symbol:   class cj
   location: class mc
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03712/bI.java:13: error: cannot find symbol
+   public bI(mc.adm var1, cj var2, cj var3, int var4) {
+               ^
+  symbol:   class adm
+  location: class mc
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03723/bT.java:10: error: cannot find symbol
    public bT(mc.adm var1, bfr var2, cj var3, int var4) {
                ^
+  symbol:   class adm
+  location: class mc
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03724/bU.java:8: error: cannot find symbol
+   public bU(mc.adm var1, bfr var2, cj var3, int var4) {
+               ^
+  symbol:   class adm
+  location: class mc
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03724/bU.java:35: error: cannot find symbol
+   protected bff createRegionRenderCache(mc.adm var1, cj var2, cj var3, int var4) {
+                                           ^
   symbol:   class adm
   location: class mc
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03725/bV.java:7: error: cannot find symbol
@@ -779,22 +794,10 @@ import sun.misc.Unsafe;
   where T#1,T#2 are type-variables:
     T#1 extends Object declared in class AK
     T#2 extends Object declared in method <T#2>asList(T#2...)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01024/T.java:14: error: dW has private access in S
-      this.dZ.dW.reconnect();
-             ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00043/AZ.java:147: error: incompatible types: invalid method reference
             !var4 ? null : new IB(this.color.bqX(), aCN.c.values(), this.color::a).bT("color-picker-popup-effect-swipe"),
                                                                     ^
     incompatible types: Object cannot be converted to c
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00080/BJ.java:17: error: ZN has private access in BI
-      this.aaa.ZN.update(var1);
-              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00109/Bm.java:17: error: ZI has private access in Bl
-      this.ZJ.ZI.ZF.pV();
-             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00119/Bw.java:17: error: ZN has private access in Bv
-      this.ZP.ZN.update(var1);
-             ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00128/CE.java:22: error: incompatible types: CA.a cannot be converted to int
       return this.abm.H(CA.a.a(this.abm), CA.a.b(this.abm)) ? this.abk : this.abl;
                               ^
@@ -865,24 +868,6 @@ import sun.misc.Unsafe;
   where T#1,T#2 are type-variables:
     T#1 extends Object declared in class DD
     T#2 extends Object declared in class Dj
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00218/Dp.java:18: error: acE has private access in Do
-         Dm.a(this.acF.acE).yl();
-                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00222/Dt.java:17: error: Si has private access in Ds
-         if (Dm.b(this.acH.acE).HX() == this.acH.Si) {
-                                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00222/Dt.java:21: error: Si has private access in Ds
-         Dm.b(this.acH.acE).k(this.acH.Si);
-                                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00222/Dt.java:22: error: Si has private access in Ds
-         Dm.b(this.acH.acE).m(this.acH.Si);
-                                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00260/Ee.java:14: error: ads has private access in Ed
-         lQ.a(Ec.a(this.adt.ads), Ec.b(this.adt.ads).zs());
-                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00260/Ee.java:14: error: ads has private access in Ed
-         lQ.a(Ec.a(this.adt.ads), Ec.b(this.adt.ads).zs());
-                                               ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00285/FC.java:95: error: incompatible types: Pair<zt,Ab> cannot be converted to Pair<zt,? extends Ab<?>>
                this.agn = Pair.of(var11, var6);
                                  ^
@@ -898,12 +883,6 @@ import sun.misc.Unsafe;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00335/G.java:128: error: float cannot be dereferenced
             } else if (var2 == bgr.b.b) {
                                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00349/GN.java:13: error: aiw has private access in GM
-      db.getInstance().fl().Rx().a(this.aiy.aiw, true);
-                                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00351/GP.java:13: error: aiw has private access in GO
-      db.getInstance().fl().Rx().a(this.aiz.aiw, false);
-                                           ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00364/Gc.java:231: error: constructor a in class a cannot be applied to given types;
       Gc.a var2 = new Gc.a(null);
                   ^
@@ -962,38 +941,11 @@ import sun.misc.Unsafe;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04896/xa.java:121: error: incompatible types: xa cannot be converted to a
                ((IH)new IH("skin-changer-menu-submenu", (String)null, LC.b("All")).f(new xf(this))).s(new xe(this)),
                                                                                                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00411/HW.java:19: error: ajX has private access in HV
-         aAi var3 = HT.c(this.ajY.ajX);
-                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00414/HZ.java:13: error: akb has private access in HY
-      HT.d(this.akc.akb.aka.ajY.ajX).xW();
-                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00414/HZ.java:13: error: aka has private access in HX
-      HT.d(this.akc.akb.aka.ajY.ajX).xW();
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00414/HZ.java:13: error: ajY has private access in HW
-      HT.d(this.akc.akb.aka.ajY.ajX).xW();
-                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00414/HZ.java:13: error: ajX has private access in HV
-      HT.d(this.akc.akb.aka.ajY.ajX).xW();
-                               ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00443/IB.java:24: error: incompatible types: IC cannot be converted to Function<V,String>
       this((V)var1, (V[])var2, var3, new IC());
                                      ^
   where V is a type-variable:
     V extends Object declared in class IB
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00463/IV.java:34: error: ame has private access in IU
-         for (Entry var9 : (Iterable<Entry>) IS.a(this.amf.ame).entrySet()) {
-                                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00463/IV.java:37: error: ame has private access in IU
-               if (IS.b(this.amf.ame).equals(var9.getValue())) {
-                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00463/IV.java:38: error: ame has private access in IU
-                  this.amf.ame.cE("Dark");
-                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00463/IV.java:44: error: ame has private access in IU
-            IS.a(this.amf.ame).remove(var10);
-                         ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00476/Ii.java:52: error: no suitable constructor found for b(gN,int,<null>)
       var6.y(this.akv = new Ii.b(gP.vg, -1, null).bT("sba-profile-viewer-page-arrow"));
                         ^
@@ -1046,12 +998,6 @@ public class KI extends Kx<KI> implements KB {
                     ^
   symbol:   variable var1
   location: class KI
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00566/KS.java:16: error: aqz has private access in KR
-      MP var1 = this.aqE.aqz.aqe.getAndSet(this.aqD);
-                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00566/KS.java:17: error: aqz has private access in KR
-      this.aqE.aqz.clearCache();
-              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00601/LA.java:16: error: cannot find symbol
          Ly.a.a(var1, Ly.a.a(var1).call());
                           ^
@@ -1353,12 +1299,6 @@ final class ND implements Xg<NB> {
          String var3 = this.aIo[var2];
                            ^
   symbol: variable aIo
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00945/Ra.java:19: error: aIi has private access in QZ
-         Sf var2 = new Sf(this.aIk.aIi.aJp);
-                                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00945/Ra.java:22: error: aIj has private access in QZ
-         db.minecraft.k((Wr)this.aIk.aIj.get());
-                                    ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00955/Rk.java:22: error: cannot find symbol
       this.aHF.k(QX.a.access$000(this.aIg), var2);
                      ^
@@ -1448,30 +1388,6 @@ final class ND implements Xg<NB> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01027/TC.java:23: error: incompatible types: Object cannot be converted to V
          var1 = this.aKn;
                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01061/Tk.java:22: error: aJK has private access in Tj
-      new SZ(SZ.c(this.aJS.aJK), (Wr)SZ.d(this.aJS.aJK).get(), (aNr)this.aJR.getValue(), SZ.a(this.aJS.aJK));
-                                                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01061/Tk.java:22: error: aJK has private access in Tj
-      new SZ(SZ.c(this.aJS.aJK), (Wr)SZ.d(this.aJS.aJK).get(), (aNr)this.aJR.getValue(), SZ.a(this.aJS.aJK));
-                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01061/Tk.java:22: error: aJK has private access in Tj
-      new SZ(SZ.c(this.aJS.aJK), (Wr)SZ.d(this.aJS.aJK).get(), (aNr)this.aJR.getValue(), SZ.a(this.aJS.aJK));
-                                                                                                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01063/Tm.java:22: error: aJK has private access in Tl
-         new SZ(SZ.c(this.aJV.aJK), (Wr)SZ.d(this.aJV.aJK).get(), this.aJQ, SZ.a(this.aJV.aJK));
-                                                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01063/Tm.java:22: error: aJK has private access in Tl
-         new SZ(SZ.c(this.aJV.aJK), (Wr)SZ.d(this.aJV.aJK).get(), this.aJQ, SZ.a(this.aJV.aJK));
-                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01063/Tm.java:22: error: aJK has private access in Tl
-         new SZ(SZ.c(this.aJV.aJK), (Wr)SZ.d(this.aJV.aJK).get(), this.aJQ, SZ.a(this.aJV.aJK));
-                                                                                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01064/Tn.java:14: error: aJK has private access in Tl
-      return "Profile: " + SZ.a(this.aJV.aJK, "profile." + var1, var1, this.aJV.aHG);
-                                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01064/Tn.java:14: error: aHG has private access in Tl
-      return "Profile: " + SZ.a(this.aJV.aJK, "profile." + var1, var1, this.aJV.aHG);
-                                                                               ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01120/Uq.java:27: error: incompatible types: Object[] cannot be converted to String[]
             this.aLa = var2.toArray(new String[0]);
                                    ^
@@ -1613,15 +1529,6 @@ class Xr implements Iterator<Xl.a> {
               ^
   symbol:   method update(boolean)
   location: class cx
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01432/aAl.java:20: error: cqe has private access in aAk
-      aAj.b(this.cqh.cqe).put(this.cqf.getId(), var1);
-                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01432/aAl.java:21: error: cqe has private access in aAk
-      aAj.c(this.cqh.cqe).remove(this.cqf.getId());
-                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01483/aBj.java:27: error: a has private access in aBi
-         aBi.a(this.crs, new aBi.a(var3));
-                                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01491/aBr.java:155: error: cannot find symbol
                var18.forEach((var1x, var2x) -> var33.computeIfAbsent(var1x, var0xx -> new HashSet()).addAll(var2x));
                                                                                                     ^
@@ -1645,12 +1552,6 @@ class Xr implements Iterator<Xl.a> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01553/aD.java:62: error: incompatible types: cq cannot be converted to a
                         var16 = cq.a.a(var14.toLowerCase());
                                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01642/aEj.java:13: error: eD has private access in aEi
-      aEh.b(this.cxt.cxs).remove(this.cxt.eD);
-                                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01642/aEj.java:13: error: cxs has private access in aEi
-      aEh.b(this.cxt.cxs).remove(this.cxt.eD);
-                    ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01722/aGJ.java:89: error: incompatible types: aGK cannot be converted to TypeAdapter<T>
          return new aGK(this, var3);
                 ^
@@ -1772,9 +1673,12 @@ public class aM extends SimpleChannelInboundHandler<ff> {
   required: net.badlion.a.UK.a
   found:    net.badlion.a.UK.a,<null>
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02075/aMs.java:21: error: a has private access in aMr
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02075/aMs.java:21: error: constructor a in class net.badlion.a.aMr.a cannot be applied to given types;
          aMr.a(var3).add(new aMr.a(UM.a.byName(var6), var7, null));
-                                ^
+                         ^
+  required: net.badlion.a.UM.a,aMj
+  found:    net.badlion.a.UM.a,aMj,<null>
+  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02086/aNC.java:7: error: aNC is not abstract and does not override abstract method setTarget(Quaternionf) in aNE
 public class aNC implements aNE<Quaternionf> {
        ^
@@ -1963,9 +1867,6 @@ public class aQu extends Xl {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02322/aX.java:25: error: method does not override or implement a method from a supertype
    @Override
    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02325/aa.java:14: error: ei has private access in Z
-      return this.el.ei.i();
-                    ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02377/aaz.java:37: error: incompatible types: net.badlion.clientcommon.util.cx<MutableBoolean> cannot be converted to net.badlion.a.cx
       return var0.refreshSettings;
                  ^
@@ -1975,23 +1876,11 @@ public class aQu extends Xl {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02330/aaE.java:8: error: incompatible types: net.badlion.a.aaz.b cannot be converted to net.badlion.a.b
       return this.b((b)var1);
                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02334/aaI.java:17: error: aTn has private access in aaH
-      aaz.b(this.aTp.aTn).update(null);
-                    ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02334/aaI.java:17: error: cannot find symbol
       aaz.b(this.aTp.aTn).update(null);
                          ^
   symbol:   method update(<null>)
   location: class cx
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02338/aaM.java:7: error: b has private access in aaL
-   static final int[] aTu = new int[aaL.b.values().length];
-                                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02338/aaM.java:10: error: b has private access in aaL
-         aTu[aaL.b.SMART.ordinal()] = 1;
-                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02338/aaM.java:15: error: b has private access in aaL
-         aTu[aaL.b.RANDOM.ordinal()] = 2;
-                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02470/acm.java:24: error: no suitable constructor found for a(String,<null>,<null>)
       return new acm(Collections.singletonList(new acm.a("all", null, null)));
                                                ^
@@ -2039,30 +1928,9 @@ public class aQu extends Xl {
             ^
   symbol:   method eD(boolean)
   location: class aas
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02378/ab.java:14: error: ei has private access in Z
-      return this.el.ei.c() + " x " + this.el.ei.d();
-                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02378/ab.java:14: error: ei has private access in Z
-      return this.el.ei.c() + " x " + this.el.ei.d();
-                                             ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02421/abq.java:21: error: incompatible types: net.badlion.clientcommon.util.az cannot be converted to net.badlion.a.az
       return var0.customSky;
                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02381/abC.java:25: error: aUT has private access in abB
-            var2 = abq.a(this.aUV.aUT, var2);
-                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02381/abC.java:36: error: aUT has private access in abB
-               String var6 = abq.a(this.aUV.aUT, var3);
-                                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02381/abC.java:39: error: aUT has private access in abB
-                  this.aUV.aUT.refreshSettingsPage();
-                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02382/abD.java:19: error: aUT has private access in abB
-            this.aUU.fp(abq.a(this.aUV.aUT, var1));
-                                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02382/abD.java:20: error: aUT has private access in abB
-            this.aUV.aUT.refreshSettingsPage();
-                    ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02386/abH.java:6: error: incompatible types: net.badlion.a.abF.b cannot be converted to net.badlion.a.b
       this.a((b)var1);
                 ^
@@ -2082,9 +1950,6 @@ public class aQu extends Xl {
                   ^
   symbol:   method access$300(a)
   location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02395/abQ.java:22: error: abP.b has private access in abP
-         double var2 = abP.a(this.aVf, (abP.b)var1);
-                                           ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02412/abh.java:256: error: incompatible types: invalid method reference
                return var3.map(abh.a::aqu).orElseGet(this::aqu);
                                ^
@@ -2103,15 +1968,9 @@ public class aQu extends Xl {
                      ^
   symbol:   method setValue(Boolean)
   location: class az
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02431/ac.java:14: error: ei has private access in Z
-      return this.el.ei.k() + " frames";
-                    ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02441/acJ.java:14: error: acJ is not abstract and does not override abstract method postVisitDirectory(Path,IOException) in FileVisitor
 class acJ implements FileVisitor<Path> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02453/acV.java:13: error: aWJ has private access in acU
-      this.aWL.aWJ.login();
-              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02457/acZ.java:10: error: acZ is not abstract and does not override abstract method serialize(Date) in acY
 public class acZ extends acY<Date> {
        ^
@@ -2261,9 +2120,6 @@ public class adc extends acY<acf> {
                                     ^
   symbol:   method getB()
   location: variable var1x of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02813/ajK.java:17: error: bpY has private access in ajJ
-      ajI.a(this.bqa.bpY, this.bpZ);
-                    ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02829/aja.java:83: error: cannot find symbol
                var21.sort((var0, var1x) -> Double.compare(var1x.cZh, var0.cZh));
                                                                ^
@@ -2274,18 +2130,6 @@ public class adc extends acY<acf> {
                                                                          ^
   symbol:   variable cZh
   location: variable var0 of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02867/akL.java:7: error: b has private access in akK
-   static final int[] btr = new int[akK.b.a.values().length];
-                                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02867/akL.java:10: error: b has private access in akK
-         btr[akK.b.a.TERMINAL.ordinal()] = 1;
-                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02867/akL.java:15: error: b has private access in akK
-         btr[akK.b.a.DEVICE.ordinal()] = 2;
-                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02867/akL.java:20: error: b has private access in akK
-         btr[akK.b.a.LEVER.ordinal()] = 3;
-                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02869/akN.java:12: error: akN is not abstract and does not override abstract method postVisitDirectory(Path,IOException) in FileVisitor
 class akN implements FileVisitor<Path> {
 ^
@@ -2331,18 +2175,6 @@ class amj implements FileVisitor<Path> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03226/ar.java:22: error: non-static variable a cannot be referenced from a static context
       if (var1 != null && var1.a == auh.a.b) {
                                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03260/arh.java:7: error: b has private access in arg
-   static final int[] bSq = new int[arg.b.values().length];
-                                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03260/arh.java:10: error: b has private access in arg
-         bSq[arg.b.BAZAAR_INSTA_SELL.ordinal()] = 1;
-                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03260/arh.java:15: error: b has private access in arg
-         bSq[arg.b.BAZAAR_SELL_OFFER.ordinal()] = 2;
-                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03260/arh.java:20: error: b has private access in arg
-         bSq[arg.b.NPC_SELL.ordinal()] = 3;
-                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03279/as.java:53: error: constructor a in class a cannot be applied to given types;
          var2 = new as.a(null);
                 ^
@@ -2368,18 +2200,6 @@ class amj implements FileVisitor<Path> {
   required: no arguments
   found:    <null>
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03319/asn.java:7: error: e has private access in asm
-   static final int[] bWH = new int[asm.e.values().length];
-                                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03319/asn.java:10: error: e has private access in asm
-         bWH[asm.e.OPERATION.ordinal()] = 1;
-                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03319/asn.java:15: error: e has private access in asm
-         bWH[asm.e.NUMBER.ordinal()] = 2;
-                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03319/asn.java:20: error: e has private access in asm
-         bWH[asm.e.GROUP.ordinal()] = 3;
-                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03333/atA.java:19: error: cannot find symbol
       atn.c(this.bZf).update(var1);
                      ^
@@ -2405,9 +2225,6 @@ class amj implements FileVisitor<Path> {
       required: no arguments
       found:    Object
       reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03363/ate.java:24: error: bYs has private access in atd
-            this.bYw.bYs.gP(var2);
-                    ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03365/atg.java:441: error: bad operand types for binary operator '=='
          this.a((atg.c)var7.getValue(), var7.getKey() == 0 ? this.polyhedronFirstMarker : this.polyhedronSecondaryMarker);
                                                       ^
@@ -2426,9 +2243,6 @@ class amj implements FileVisitor<Path> {
                                                                              ^
   symbol:   method getAsInt()
   location: variable var19 of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03402/auQ.java:21: error: cie has private access in auK
-      for (auV var3 : auG.c(this.cig.cie)) {
-                                    ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03402/auQ.java:21: error: incompatible types: Object cannot be converted to auV
       for (auV var3 : auG.c(this.cig.cie)) {
                            ^
@@ -2591,9 +2405,9 @@ class bH implements bR {
          return !var5.d(var4) ? afi.a.Q() : super.p(var1);
                                                    ^
     mc.alz cannot be converted to net.badlion.a.alz
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03724/bU.java:18: error: d has private access in bhs
-            ce var6 = (ce)this.d;
-                              ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03724/bU.java:18: error: d has protected access in bht
+            ce var6 = (ce)((bht)this).d;
+                                     ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03729/bZ.java:19: error: cannot find symbol
          zw var5 = var3.c((mc.adm)var1, var2);
                              ^
@@ -2747,9 +2561,6 @@ final class cl extends Recycler<ck> {
                               ^
   symbol:   method a(dI)
   location: class dI
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03839/dd.java:13: error: kU has private access in dc
-      this.kV.kU.fI().m(yQ.Aj());
-             ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03857/dv.java:22: error: cannot find symbol
       return Long.compare(dt.b.g(var2).getAverage(), dt.b.g(var1).getAverage());
                               ^
@@ -2774,16 +2585,10 @@ final class cl extends Recycler<ck> {
                               ^
   symbol:   method a(ed)
   location: class ed
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04056/hi.java:18: error: Ah has private access in hh
-         this.Ai.Ah.mr().reset();
-                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04106/_if.java:33: error: cannot find symbol
         return this.oX();
                    ^
   symbol: method oX()
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04115/io.java:17: error: a has private access in im
-      if (im.c(this.Bb) == im.a.FRIENDS) {
-                             ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04137/jJ.java:91: error: no suitable method found for a(zN<CAP#1>,boolean)
                                           this.Ca = new zN<zN<?>>(30, 4, var2, var1x -> this.a(var1x, false))
                                                                                             ^
@@ -2803,24 +2608,6 @@ final class cl extends Recycler<ck> {
                 ^
   symbol:   class List
   location: class jd
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04191/kK.java:13: error: Dc has private access in kJ
-      this.Df.Dc.qG();
-             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04195/kO.java:17: error: Dm has private access in kN
-      kL.a(this.Dn.Dm).setLabel(var1);
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04196/kP.java:18: error: Dm has private access in kN
-         kL.a(this.Dn.Dm).setLabel(LC.b("Downloaded Resource Pack"));
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04196/kP.java:19: error: Dm has private access in kN
-         kL.a(this.Dn.Dm).bT("data-pack-view-menu-download-success");
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04196/kP.java:21: error: Dm has private access in kN
-         kL.a(this.Dn.Dm).setLabel(LC.b("Download Resource Pack"));
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04196/kP.java:22: error: Dm has private access in kN
-         kL.a(this.Dn.Dm).bT("data-pack-view-menu-download-error");
-                     ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04216/kj.java:196: error: cannot find symbol
                Optional var9 = var1.stream().filter(var1x -> var1x.bru() == var8).findFirst();
                                                                   ^
@@ -2848,15 +2635,9 @@ final class cl extends Recycler<ck> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04222/kp.java:19: error: incompatible types: kj cannot be converted to int
       kj.a(this.CK, var2);
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04253/lT.java:23: error: d has private access in lQ
-               this.Ee.add(new lQ.d(var7));
-                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04253/lT.java:27: error: d has private access in lQ
-                     this.Ee.add(new lQ.d(var7, var9.BO().get(0)));
-                                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04254/lU.java:23: error: c has private access in lQ
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04254/lU.java:23: error: incompatible types: Object cannot be converted to c
       for (lQ.c var2 : this.Ee) {
-             ^
+                           ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04257/lX.java:9: error: incompatible types: void cannot be converted to zV
          .d(new zu[]{new zt().bT("center-insider-menu-container").d(new zu[]{this.Ew = new zV().bT("center-insider-menu-container-search").n(this.qW())})});
                                                                                                                                             ^
@@ -2868,15 +2649,6 @@ final class cl extends Recycler<ck> {
                      ^
   symbol:   method values()
   location: class dH
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04301/mO.java:18: error: FY has private access in mN
-         mF.a(this.FZ.FX).bid().remove(this.FZ.FY);
-                                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04301/mO.java:18: error: FX has private access in mN
-         mF.a(this.FZ.FX).bid().remove(this.FZ.FY);
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04301/mO.java:19: error: FX has private access in mN
-         this.FZ.FX.rR();
-                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04309/mW.java:118: error: constructor nv in class nv cannot be applied to given types;
                      this.Gg.add(new nv(var4));
                                  ^
@@ -2953,18 +2725,6 @@ public class ne extends nc {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04413/oU.java:334: error: incompatible types: Ay cannot be converted to IH
       this.FJ.st().y(var2 = new IH("center-igm-filter-tab", (String)null, var1.getName()).s(() -> var1 == Jy).f(() -> {
                                                                                                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04464/pS.java:13: error: KM has private access in pR
-      pL.b(this.KO.KM).Rx().m(this.KO.KN.getUuid());
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04464/pS.java:13: error: KN has private access in pR
-      pL.b(this.KO.KM).Rx().m(this.KO.KN.getUuid());
-                                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04466/pU.java:13: error: KM has private access in pT
-      pL.b(this.KP.KM).Rx().a(this.KP.KN.getUuid(), aHX.LEADER);
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04466/pU.java:13: error: KN has private access in pT
-      pL.b(this.KP.KM).Rx().a(this.KP.KN.getUuid(), aHX.LEADER);
-                                     ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04998/zW.java:17: error: constructor a in class a cannot be applied to given types;
          zW.a var6 = new zW.a(null);
                      ^
@@ -2980,15 +2740,6 @@ public class ne extends nc {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04493/pv.java:8: error: incompatible types: net.badlion.a.VJ.b cannot be converted to net.badlion.a.b
       return this.b((b)var1);
                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04526/qb.java:17: error: Lc has private access in qa
-      pY.a(this.Ld.Lc, var1, null);
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04528/qd.java:15: error: Lc has private access in qc
-         pY.a(this.Le.Lc, (String)var1.getA(), (String)var1.getB());
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04528/qd.java:17: error: Lc has private access in qc
-         pY.a(this.Le.Lc, null, null);
-                     ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04564/rM.java:47: error: no suitable method found for B(this::bq)
                      .d(new zu[]{this.BI = new EN().B(this::bq).bT("profile-search-modal-search"), new Dz<>(aHx.a.MOST_POPULAR, aHx.a.values(), var1 -> {
                                                    ^
@@ -3008,15 +2759,6 @@ public class ne extends nc {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04586/ri.java:39: error: incompatible types: ImmutableMap<Object,Object> cannot be converted to Map<String,gN>
       .build();
             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04601/rx.java:19: error: Mm has private access in rw
-      rq.d(this.Mp.Mm).fb(var1);
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04601/rx.java:20: error: Mm has private access in rw
-      rq.e(this.Mp.Mm).cb(var1);
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04601/rx.java:21: error: Mm has private access in rw
-      rq.f(this.Mp.Mm).Ft().cb(var1);
-                  ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04605/sA.java:386: error: cannot find symbol
       return new agw(var2.x(), var2.y(), var2.z(), var3, var4, ahU.aBC());
                          ^
@@ -3032,30 +2774,15 @@ public class ne extends nc {
                                              ^
   symbol:   method z()
   location: variable var2 of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04634/sd.java:17: error: MH has private access in sc
-      rQ.e(this.MK.MH);
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04635/se.java:17: error: MH has private access in sc
-      rQ.e(this.MK.MH);
-                  ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04682/tY.java:13: error: incompatible types: tX cannot be converted to int
       tX.a(this.Ov, true);
                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04691/th.java:8: error: incompatible types: net.badlion.a.aic.a cannot be converted to net.badlion.a.a
       return this.b((a)var1);
                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04699/tp.java:23: error: NY has private access in to
-         sZ.a(this.Oa.NY).ge(var2.getFile());
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04699/tp.java:25: error: NY has private access in to
-         sZ.b(this.Oa.NY).DD().Eg().cf(var2.getFile());
-                     ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04720/uJ.java:8: error: incompatible types: net.badlion.a.uT.a cannot be converted to net.badlion.a.a
       return this.c((a)var1);
                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04735/uY.java:19: error: PZ has private access in uX
-      File var2 = this.Qb.PZ.PK;
-                         ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04758/uv.java:82: error: cannot find symbol
       return new agw(var2.x(), var2.y(), var2.z(), var3, var4, ahU.aBC());
                          ^
@@ -3105,42 +2832,9 @@ public class un extends uv<aib> {
                 ^
   symbol:   method a(vP.a,boolean)
   location: class vP.a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04790/va.java:21: error: Qa has private access in uZ
-            FileUtils.deleteDirectory(this.Qc.Qa.FX());
-                                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04790/va.java:22: error: Qa has private access in uZ
-            uT.a(this.Qc.PZ).remove(this.Qc.Qa);
-                                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04790/va.java:22: error: PZ has private access in uZ
-            uT.a(this.Qc.PZ).remove(this.Qc.Qa);
-                        ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04798/vi.java:8: error: incompatible types: net.badlion.a.uT.a cannot be converted to net.badlion.a.a
       return this.c((a)var1);
                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04807/vr.java:19: error: PZ has private access in vq
-      if (!uT.i(this.Qe.PZ).containsKey(var1)) {
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04807/vr.java:20: error: PZ has private access in vq
-         uT.i(this.Qe.PZ).put(var1, new ArrayList());
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04807/vr.java:21: error: PZ has private access in vq
-         uT.b(this.Qe.PZ, var1);
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04836/wT.java:23: error: RF has private access in wS
-         wQ.a(this.RG.RF).DD().Eg().cf(var2.getFile());
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04838/wV.java:18: error: RF has private access in wU
-         File var1 = new File(wQ.a(this.RH.RF).DD().Eg().DU());
-                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04839/wW.java:19: error: RH has private access in wV
-      this.RI.RH.RF.e(var1);
-             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04839/wW.java:19: error: RF has private access in wU
-      this.RI.RH.RF.e(var1);
-                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04845/wc.java:18: error: QJ has private access in wb
-         vY.a(this.QK.QJ, var1);
-                     ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04859/wq.java:8: error: incompatible types: net.badlion.a.wf.a cannot be converted to net.badlion.a.a
       return this.b((a)var1);
                        ^
@@ -3178,24 +2872,6 @@ public class un extends uv<aib> {
                       ^
   symbol:   method update(boolean)
   location: class cx
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04883/xN.java:18: error: Sj has private access in xM
-         this.Sn.Sj.yl();
-                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04906/xk.java:13: error: RV has private access in xj
-      this.RW.RV.ya();
-             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04909/xn.java:15: error: RV has private access in xm
-      this.RZ.RV.BX.a(new zV.a(this.RY.getName(), this.RZ.RV.a(xa.f(this.RZ.RV), this.RY, false)));
-                                                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04909/xn.java:15: error: RV has private access in xm
-      this.RZ.RV.BX.a(new zV.a(this.RY.getName(), this.RZ.RV.a(xa.f(this.RZ.RV), this.RY, false)));
-                                                                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04909/xn.java:15: error: RV has private access in xm
-      this.RZ.RV.BX.a(new zV.a(this.RY.getName(), this.RZ.RV.a(xa.f(this.RZ.RV), this.RY, false)));
-             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04909/xn.java:16: error: RV has private access in xm
-      this.RZ.RV.BX.Bl();
-             ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04919/xx.java:14: error: cannot find symbol
       xw.a(this.Sf).update(false);
                    ^
@@ -3216,9 +2892,6 @@ public class un extends uv<aib> {
                 ^
   symbol:   class List
   location: class yI
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04950/yb.java:18: error: St has private access in ya
-         this.Su.St.yl();
-                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04951/yc.java:354: error: cannot find symbol
                         String string = ye2.bC("bottomright");
                                         ^
@@ -3340,9 +3013,6 @@ class c implements FileVisitor<Path> {
           ^
   symbol:   method access$000()
   location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05268/d.java:13: error: bRa has private access in c
-      a.a(this.bRb.bRa);
-                  ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05311/D.java:289: error: bad operand types for binary operator '+'
          this.cai.b(WY.BOLD + var3, this.blockNameColor);
                             ^
@@ -3566,18 +3236,12 @@ class _do
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05539/o.java:45: error: incompatible types: MutableBoolean cannot be converted to String
                         .ck(g.b.a(var3))
                                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05540/p.java:19: error: bZw has private access in o
-      this.bZA.bZw.refreshSettingsPage();
-              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05542/r.java:17: error: method a in class b cannot be applied to given types;
       g.b.a(this.bZz, var1);
          ^
   required: b
   found:    b,a
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05542/r.java:18: error: bZw has private access in o
-      this.bZA.bZw.refreshSettingsPage();
-              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05543/s.java:8: error: incompatible types: net.badlion.clientcommon.mods.render.g.a cannot be converted to net.badlion.clientcommon.mods.render.a
       return this.b((a)var1);
                        ^
@@ -4973,5 +4637,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-954 errors
+839 errors
 14 warnings

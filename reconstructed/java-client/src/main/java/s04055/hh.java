@@ -4,7 +4,7 @@ import mc.*;
 
 class hh implements At.a {
    private final gQ Af;
-   private final gn Ah;
+    final gn Ah;
    hh(gQ var1, gn var2) {
       this.Af = var1;
       this.Ah = var2;

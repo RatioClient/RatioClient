@@ -10,7 +10,7 @@ class abB implements adL<aHf, Float, List<zu<?>>> {
       return this.a(var1, var2);
    }
    
-   private final abq aUT;
+    final abq aUT;
    abB(abq var1) {
       this.aUT = var1;
    }

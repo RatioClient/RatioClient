@@ -219,7 +219,7 @@ public class im extends yM {
       }
    }
 
-   private void a(im.a var1) {
+    void a(im.a var1) {
       if (this.Ba != var1) {
          this.Ba = var1;
          if (this.Ba == im.a.FRIENDS) {
@@ -372,7 +372,7 @@ public class im extends yM {
       db.getInstance().fn().a(No.CLIENT_OPEN_MENU, new Ns("Friends").Qr());
    }
 
-   private static enum a {
+    static enum a {
       FRIENDS,
       REQUESTS;
    }

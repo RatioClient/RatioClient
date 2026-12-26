@@ -35,7 +35,7 @@ public class aMr {
       }
    }
 
-   private static class a {
+    static class a {
       private final UM.a cQE;
       private final aMj cQF;
 

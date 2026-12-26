@@ -213,7 +213,7 @@ public class arg extends aiQ {
       return this.bJW == 0L ? 0.0 : (double)(System.currentTimeMillis() - this.bJW) / var1.toMillis(1L);
    }
 
-   private long b(TimeUnit var1) {
+    long b(TimeUnit var1) {
       return this.bJW == 0L ? 0L : var1.convert(System.currentTimeMillis() - this.bJW, TimeUnit.MILLISECONDS);
    }
 
@@ -439,7 +439,7 @@ public class arg extends aiQ {
       }
    }
 
-   private static enum b {
+    static enum b {
       BAZAAR_INSTA_SELL(LC.cW("Bazaar Insta-Sell")),
       BAZAAR_SELL_OFFER(LC.cW("Bazaar Sell Offer")),
       NPC_SELL(LC.cW("Npc Sell"));

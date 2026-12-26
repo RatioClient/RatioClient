@@ -9,7 +9,7 @@ import java.net.URL;
 import javax.imageio.ImageIO;
 
 class aAk implements Runnable {
-   private final aAj cqe;
+    final aAj cqe;
    aAk(aAj var1) {
       this.cqe = var1;
    }

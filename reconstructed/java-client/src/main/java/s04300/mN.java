@@ -3,8 +3,8 @@ import mc.*;
 
 
 class mN implements At.a {
-   private final mF FX;
-   private final aud FY;
+    final mF FX;
+    final aud FY;
    mN(mF var1, aud var2) {
       this.FX = var1;
       this.FY = var2;

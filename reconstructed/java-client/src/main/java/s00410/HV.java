@@ -3,7 +3,7 @@ import mc.*;
 
 
 class HV implements At.a {
-   private final HT ajX;
+    final HT ajX;
    HV(HT var1) {
       this.ajX = var1;
    }

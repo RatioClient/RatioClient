@@ -12,8 +12,8 @@ class QZ implements Ui<String> {
 
 
    private final QX aIh;
-   private final Sf aIi;
-   private final AtomicReference aIj;
+    final Sf aIi;
+    final AtomicReference aIj;
    private final Uh aHG;
    QZ(QX var1, Sf var2, AtomicReference var3, Uh var4) {
       this.aIh = var1;

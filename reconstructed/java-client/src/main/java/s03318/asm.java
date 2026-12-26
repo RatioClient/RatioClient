@@ -364,7 +364,7 @@ public class asm {
       }
    }
 
-   private static enum e {
+    static enum e {
       NUMBER,
       GROUP,
       OPERATION;

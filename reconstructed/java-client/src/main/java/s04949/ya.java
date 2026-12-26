@@ -3,7 +3,7 @@ import mc.*;
 
 
 class ya implements At.a {
-   private final xU St;
+    final xU St;
    ya(xU var1) {
       this.St = var1;
    }

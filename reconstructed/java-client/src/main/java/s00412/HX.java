@@ -10,7 +10,7 @@ class HX implements net.badlion.clientcommon.util.cx<net.badlion.clientcommon.ty
 
 
 
-   private final HW aka;
+    final HW aka;
    private final aCX ajZ;
    HX(HW var1, aCX var2) {
       this.aka = var1;

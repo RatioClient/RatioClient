@@ -5,7 +5,7 @@ import mc.*;
 import java.util.Map.Entry;
 
 class Tj implements SZ.a<Entry<String, aNr>> {
-   private final SZ aJK;
+    final SZ aJK;
    private final Uh aHG;
    Tj(SZ var1, Uh var2) {
       this.aJK = var1;

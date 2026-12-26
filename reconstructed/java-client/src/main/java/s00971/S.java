@@ -5,7 +5,7 @@ import mc.axh;
 
 
 final class S implements Runnable {
-   private final axh dW;
+    final axh dW;
    S(axh var1) {
       this.dW = var1;
    }

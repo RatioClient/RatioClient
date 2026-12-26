@@ -5,10 +5,10 @@ import mc.*;
 import java.util.Collection;
 
 class Tl implements SZ.a<aNs> {
-   private final SZ aJK;
+    final SZ aJK;
    private final Collection aJT;
    private final aNn aJU;
-   private final Uh aHG;
+    final Uh aHG;
    Tl(SZ var1, Collection var2, aNn var3, Uh var4) {
       this.aJK = var1;
       this.aJT = var2;

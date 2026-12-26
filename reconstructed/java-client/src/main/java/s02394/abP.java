@@ -369,7 +369,7 @@ public class abP extends Ys implements Yt {
       }
    }
 
-   private class b extends aHF {
+   class b extends aHF {
       private final UUID aVi;
       private long tL = System.currentTimeMillis();
       private float opacity = 1.0F;

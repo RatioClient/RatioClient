@@ -8,7 +8,7 @@ class HW implements net.badlion.clientcommon.util.cx<Boolean> {
 
 
 
-   private final HV ajY;
+    final HV ajY;
    HW(HV var1) {
       this.ajY = var1;
    }

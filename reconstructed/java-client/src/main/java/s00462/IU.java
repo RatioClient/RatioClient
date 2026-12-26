@@ -3,7 +3,7 @@ import mc.*;
 
 
 class IU implements Runnable {
-   private final IS ame;
+    final IS ame;
    IU(IS var1) {
       this.ame = var1;
    }

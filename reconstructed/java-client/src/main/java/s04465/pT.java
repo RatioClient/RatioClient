@@ -3,8 +3,8 @@ import mc.*;
 
 
 class pT implements At.a {
-   private final pL KM;
-   private final aHW KN;
+    final pL KM;
+    final aHW KN;
    pT(pL var1, aHW var2) {
       this.KM = var1;
       this.KN = var2;

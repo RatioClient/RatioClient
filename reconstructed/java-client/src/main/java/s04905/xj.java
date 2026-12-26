@@ -6,7 +6,7 @@ import java.util.Collection;
 import java.util.LinkedHashSet;
 
 class xj implements Runnable {
-   private final xa RV;
+    final xa RV;
    xj(xa var1) {
       this.RV = var1;
    }

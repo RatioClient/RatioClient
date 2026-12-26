@@ -3,7 +3,7 @@ import mc.*;
 
 
 class HY implements Runnable {
-   private final HX akb;
+    final HX akb;
    HY(HX var1) {
       this.akb = var1;
    }

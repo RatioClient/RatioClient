@@ -4,7 +4,7 @@ import mc.*;
 
 class Bv implements At.a {
    private final Bu ZO;
-   private final net.badlion.clientcommon.util.cx ZN;
+    final net.badlion.clientcommon.util.cx ZN;
    Bv(Bu var1, net.badlion.clientcommon.util.cx var2) {
       this.ZO = var1;
       this.ZN = var2;

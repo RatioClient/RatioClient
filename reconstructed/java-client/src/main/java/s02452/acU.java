@@ -5,7 +5,7 @@ import mc.*;
 class acU implements Runnable {
    private final acT aWK;
    private final acK aWI;
-   private final aaN aWJ;
+    final aaN aWJ;
    acU(acT var1, acK var2, aaN var3) {
       this.aWK = var1;
       this.aWI = var2;

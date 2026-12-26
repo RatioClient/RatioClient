@@ -7,7 +7,7 @@ import java.io.File;
 import javax.imageio.ImageIO;
 
 class wV implements Runnable {
-   private final wU RH;
+    final wU RH;
    wV(wU var1) {
       this.RH = var1;
    }

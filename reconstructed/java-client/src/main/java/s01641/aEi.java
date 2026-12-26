@@ -8,9 +8,9 @@ import java.util.UUID;
 import javax.imageio.ImageIO;
 
 class aEi implements Runnable {
-   private final aEh cxs;
+    final aEh cxs;
    private final String cxr;
-   private final UUID eD;
+    final UUID eD;
    aEi(aEh var1, String var2, UUID var3) {
       this.cxs = var1;
       this.cxr = var2;
