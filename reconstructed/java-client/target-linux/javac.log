@@ -16,7 +16,7 @@
                                                ^
   symbol:   class axh
   location: class mc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03713/bJ.java:10: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03713/bJ.java:11: error: cannot find symbol
    public bJ(mc.adm var1, int var2, bfr var3, bR var4) {
                ^
   symbol:   class adm
@@ -26,7 +26,7 @@
                 ^
   symbol:   class xi
   location: class mc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02198/aPI.java:9: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02198/aPI.java:10: error: cannot find symbol
    aPI(mc.adm var1, GameProfile var2) {
          ^
   symbol:   class adm
@@ -56,12 +56,12 @@
           ^
   symbol:   class LinkedList
   location: class ava
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03710/bG.java:11: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03710/bG.java:12: error: cannot find symbol
    public bht a(adm var1, bfr var2, mc.cj var3, int var4) {
                                       ^
   symbol:   class cj
   location: class mc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03710/bG.java:16: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03710/bG.java:17: error: cannot find symbol
    public bS b(mc.adm var1, bfr var2, cj var3, int var4) {
                  ^
   symbol:   class adm
@@ -76,7 +76,7 @@
                ^
   symbol:   class adm
   location: class mc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03723/bT.java:10: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03723/bT.java:11: error: cannot find symbol
    public bT(mc.adm var1, bfr var2, cj var3, int var4) {
                ^
   symbol:   class adm
@@ -91,22 +91,22 @@
                                            ^
   symbol:   class adm
   location: class mc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03725/bV.java:7: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03725/bV.java:8: error: cannot find symbol
    public bV(mc.adm var1, bfr var2, cj var3, int var4) {
                ^
   symbol:   class adm
   location: class mc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03725/bV.java:38: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03725/bV.java:39: error: cannot find symbol
    protected bff createRegionRenderCache(mc.adm var1, cj var2, cj var3, int var4) {
                                            ^
   symbol:   class adm
   location: class mc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03729/bZ.java:14: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03729/bZ.java:15: error: cannot find symbol
    public static zx a(alz var0, mc.adm var1, cj var2) {
                                   ^
   symbol:   class adm
   location: class mc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03789/cg.java:8: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03789/cg.java:9: error: cannot find symbol
    cg(cf var1, mc.adm var2, int var3, int var4) {
                  ^
   symbol:   class adm
@@ -1349,7 +1349,7 @@ class aHa extends TypeAdapter<T> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01792/aHa.java:34: error: incompatible types: net.badlion.a.bF cannot be converted to net.badlion.clientcommon.mods.render.bF
             this.czP.a((net.badlion.clientcommon.mods.render.bF)var2, var5);
                                                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03713/bJ.java:25: error: incompatible types: mc.adm cannot be converted to net.badlion.a.adm
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03713/bJ.java:26: error: incompatible types: mc.adm cannot be converted to net.badlion.a.adm
                this.gx[var7] = var1.b(this.b, this.a, var8, var3++);
                                           ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03715/bL.java:12: error: method does not override or implement a method from a supertype
@@ -2014,21 +2014,6 @@ class amj implements FileVisitor<Path> {
       (argument mismatch; V cannot be converted to axQ)
   where V is a type-variable:
     V extends Object declared in class IB
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03620/ayW.java:28: error: cannot find symbol
-            return OdinCaptureType.PUSH_TO_TALK;
-                                  ^
-  symbol:   variable PUSH_TO_TALK
-  location: class OdinCaptureType
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03620/ayW.java:30: error: cannot find symbol
-            return OdinCaptureType.ALWAYS_ON;
-                                  ^
-  symbol:   variable ALWAYS_ON
-  location: class OdinCaptureType
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03620/ayW.java:32: error: cannot find symbol
-            return OdinCaptureType.VOICE_ACTIVATION;
-                                  ^
-  symbol:   variable VOICE_ACTIVATION
-  location: class OdinCaptureType
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03622/ayY.java:29: error: invalid method reference
          Optional var2 = var1.stream().filter(AudioDevice::isDefaultDevice).findFirst();
                                               ^
@@ -2096,9 +2081,6 @@ class bA implements bi {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03704/bA.java:11: error: method does not override or implement a method from a supertype
    @Override
    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03710/bG.java:5: error: bG is not abstract and does not override abstract method a(adm,bfr,cj,int) in bhu
-class bG implements bR {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03711/bH.java:5: error: bH is not abstract and does not override abstract method a(adm,bfr,cj,int) in bhu
 class bH implements bR {
 ^
@@ -2120,7 +2102,7 @@ class bH implements bR {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03724/bU.java:18: error: d has protected access in bht
             ce var6 = (ce)((bht)this).d;
                                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03729/bZ.java:19: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03729/bZ.java:20: error: cannot find symbol
          zw var5 = var3.c((mc.adm)var1, var2);
                              ^
   symbol:   class adm
@@ -2217,25 +2199,25 @@ class bH implements bR {
 final class cY extends AbstractIterator<cj.a> {
       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:26: error: cannot find symbol
-   private static final aiw.a[][] gM = new aiw.a[mc.cqNames.values().length][];
+   private static final aiw.a[][] gM = new aiw.a[mc.cq.a.values().length][];
                                                    ^
-  symbol:   variable cqNames
+  symbol:   variable cq
   location: class mc
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:224: error: cannot find symbol
-      gM[mc.cqNames.A.ordinal()] = new aiw.a[]{aiwNames.A, aiwNames.B, aiwNames.E, aiwNames.D, aiwNames.C};
-           ^
-  symbol:   variable cqNames
-  location: class mc
+      gM[cq.a.A.ordinal()] = new aiw.a[]{aiwNames.A, aiwNames.B, aiwNames.E, aiwNames.D, aiwNames.C};
+             ^
+  symbol:   variable A
+  location: variable a of type cq
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:225: error: cannot find symbol
-      gM[mc.cqNames.B.ordinal()] = new aiw.a[]{aiwNames.A, aiwNames.B, aiwNames.C, aiwNames.E, aiwNames.D};
-           ^
-  symbol:   variable cqNames
-  location: class mc
+      gM[cq.a.B.ordinal()] = new aiw.a[]{aiwNames.A, aiwNames.B, aiwNames.C, aiwNames.E, aiwNames.D};
+             ^
+  symbol:   variable B
+  location: variable a of type cq
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:226: error: cannot find symbol
-      gM[mc.cqNames.C.ordinal()] = new aiw.a[]{aiwNames.A, aiwNames.B, aiwNames.D, aiwNames.C, aiwNames.E};
-           ^
-  symbol:   variable cqNames
-  location: class mc
+      gM[cq.a.C.ordinal()] = new aiw.a[]{aiwNames.A, aiwNames.B, aiwNames.D, aiwNames.C, aiwNames.E};
+             ^
+  symbol:   variable C
+  location: variable a of type cq
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03790/ch.java:23: error: method does not override or implement a method from a supertype
    @Override
    ^
@@ -4233,5 +4215,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-738 errors
+734 errors
 14 warnings
