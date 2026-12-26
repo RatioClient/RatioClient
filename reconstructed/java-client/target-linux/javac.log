@@ -8,9 +8,6 @@
                                              ^
   symbol:   class Lp$b
   location: package net.badlion.a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00556/KI.java:22: error: method c(Supplier) is already defined in class KI
-   public KB c(java.util.function.Supplier var0) {
-             ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00918/R.java:482: error: cannot find symbol
    public static void startAutoReconnectTask(mc.axh var0) {
                                                ^
@@ -36,21 +33,6 @@
                    ^
   symbol:   class atp
   location: class mc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02329/aaD.java:12: error: method update(b) is already defined in class aaD
-   public void update(net.badlion.a.aaz.b var1) {
-               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02330/aaE.java:10: error: method apply(b) is already defined in class aaE
-   public String apply(net.badlion.a.aaz.b var1) {
-                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02386/abH.java:12: error: method update(b) is already defined in class abH
-   public void update(net.badlion.a.abF.b var1) {
-               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02387/abI.java:10: error: method apply(b) is already defined in class abI
-   public String apply(net.badlion.a.abF.b var1) {
-                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02389/abK.java:10: error: method apply(a) is already defined in class abK
-   public String apply(net.badlion.a.abF.a var1) {
-                 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02697/ahA.java:296: error: cannot find symbol
       b(double v0,  net.badlion.a.ahA$a[] v1,  net.badlion.a.ahB v2) {
                                  ^
@@ -71,12 +53,6 @@
           ^
   symbol:   class LinkedList
   location: class ava
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03467/avc.java:12: error: method update(b) is already defined in class avc
-   public void update(net.badlion.a.ava.b var1) {
-               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03559/axO.java:18: error: variable cng is already defined in class axO
-   private int cng = -1;
-               ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03710/bG.java:11: error: cannot find symbol
    public bht a(adm var1, bfr var2, mc.cj var3, int var4) {
                                       ^
@@ -132,27 +108,6 @@
                  ^
   symbol:   class adm
   location: class mc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04106/_if.java:32: error: method get() is already defined in class _if
-    public /* synthetic */ Object get() {
-                                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04492/pu.java:12: error: method update(b) is already defined in class pu
-   public void update(net.badlion.a.VJ.b var1) {
-               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04493/pv.java:10: error: method apply(b) is already defined in class pv
-   public String apply(net.badlion.a.VJ.b var1) {
-                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04691/th.java:10: error: method apply(a) is already defined in class th
-   public String apply(net.badlion.a.aic.a var1) {
-                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04720/uJ.java:10: error: method apply(a) is already defined in class uJ
-   public String apply(net.badlion.a.uT.a var1) {
-                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04798/vi.java:10: error: method apply(a) is already defined in class vi
-   public String apply(net.badlion.a.uT.a var1) {
-                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04859/wq.java:10: error: method apply(a) is already defined in class wq
-   public String apply(net.badlion.a.wf.a var1) {
-                 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05049/b.java:33: warning: FwDispatcher is internal proprietary API and may be removed in a future release
 import sun.awt.FwDispatcher;
               ^
@@ -162,29 +117,11 @@ import sun.awt.FwDispatcher;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05120/Launch.java:37: warning: Unsafe is internal proprietary API and may be removed in a future release
 import sun.misc.Unsafe;
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05441/cA.java:12: error: method update(b) is already defined in class cA
-   public void update(net.badlion.clientcommon.mods.render.cz.b var1) {
-               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05469/cc.java:12: error: method update(b) is already defined in class cc
-   public void update(net.badlion.clientcommon.mods.render.bY.b var1) {
-               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05470/cd.java:10: error: method apply(b) is already defined in class cd
-   public String apply(net.badlion.clientcommon.mods.render.bY.b var1) {
-                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05472/cf.java:10: error: method apply(a) is already defined in class cf
-   public String apply(net.badlion.clientcommon.mods.render.bY.a var1) {
-                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05474/ch.java:10: error: method apply(a) is already defined in class ch
-   public String apply(net.badlion.clientcommon.mods.render.bY.a var1) {
-                 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05537/f.java:8: error: cannot find symbol
    public void update(DotType var1) {
                       ^
   symbol:   class DotType
   location: class f
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05543/s.java:10: error: method apply(a) is already defined in class s
-   public String apply(net.badlion.clientcommon.mods.render.g.a var1) {
-                 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05607/Internals.java:9: warning: Unsafe is internal proprietary API and may be removed in a future release
 import sun.misc.Unsafe;
                ^
@@ -985,19 +922,6 @@ import sun.misc.Unsafe;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00494/J.java:8: error: J is not abstract and does not override abstract method a(cq) in boq
 public final class J implements boq {
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00556/KI.java:7: error: KI is not abstract and does not override abstract method bq(float) in KB
-public class KI extends Kx<KI> implements KB {
-       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00556/KI.java:23: error: cannot find symbol
-      return this.n(var1);
-                    ^
-  symbol:   variable var1
-  location: class KI
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00556/KI.java:33: error: cannot find symbol
-      return this.o(var1);
-                    ^
-  symbol:   variable var1
-  location: class KI
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00601/LA.java:16: error: cannot find symbol
          Ly.a.a(var1, Ly.a.a(var1).call());
                           ^
@@ -1870,12 +1794,6 @@ public class aQu extends Xl {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02377/aaz.java:37: error: incompatible types: net.badlion.clientcommon.util.cx<MutableBoolean> cannot be converted to net.badlion.a.cx
       return var0.refreshSettings;
                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02329/aaD.java:6: error: incompatible types: net.badlion.a.aaz.b cannot be converted to net.badlion.a.b
-      this.a((b)var1);
-                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02330/aaE.java:8: error: incompatible types: net.badlion.a.aaz.b cannot be converted to net.badlion.a.b
-      return this.b((b)var1);
-                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02334/aaI.java:17: error: cannot find symbol
       aaz.b(this.aTp.aTn).update(null);
                          ^
@@ -1931,21 +1849,12 @@ public class aQu extends Xl {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02421/abq.java:21: error: incompatible types: net.badlion.clientcommon.util.az cannot be converted to net.badlion.a.az
       return var0.customSky;
                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02386/abH.java:6: error: incompatible types: net.badlion.a.abF.b cannot be converted to net.badlion.a.b
-      this.a((b)var1);
-                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02387/abI.java:8: error: incompatible types: net.badlion.a.abF.b cannot be converted to net.badlion.a.b
-      return this.b((b)var1);
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02387/abI.java:19: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02387/abI.java:17: error: cannot find symbol
       return abF.b.access$100(var1);
                   ^
   symbol:   method access$100(b)
   location: class b
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02389/abK.java:8: error: incompatible types: net.badlion.a.abF.a cannot be converted to net.badlion.a.a
-      return this.b((a)var1);
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02389/abK.java:19: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02389/abK.java:17: error: cannot find symbol
       return abF.a.access$300(var1);
                   ^
   symbol:   method access$300(a)
@@ -2266,9 +2175,6 @@ class amj implements FileVisitor<Path> {
                        ^
   symbol:   method values()
   location: class avQ
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03467/avc.java:6: error: incompatible types: net.badlion.a.ava.b cannot be converted to net.badlion.a.b
-      this.a((b)var1);
-                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03569/axY.java:38: error: incompatible types: Object cannot be converted to axS
                axS var17 = var1.computeIfAbsent(var9, var0 -> {
                                                ^
@@ -2585,10 +2491,6 @@ final class cl extends Recycler<ck> {
                               ^
   symbol:   method a(ed)
   location: class ed
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04106/_if.java:33: error: cannot find symbol
-        return this.oX();
-                   ^
-  symbol: method oX()
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04137/jJ.java:91: error: no suitable method found for a(zN<CAP#1>,boolean)
                                           this.Ca = new zN<zN<?>>(30, 4, var2, var1x -> this.a(var1x, false))
                                                                                             ^
@@ -2734,12 +2636,6 @@ public class ne extends nc {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04472/pa.java:30: error: incompatible types: List<zu> cannot be converted to List<? extends zu<?>>
       return Arrays.asList(
                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04492/pu.java:6: error: incompatible types: net.badlion.a.VJ.b cannot be converted to net.badlion.a.b
-      this.a((b)var1);
-                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04493/pv.java:8: error: incompatible types: net.badlion.a.VJ.b cannot be converted to net.badlion.a.b
-      return this.b((b)var1);
-                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04564/rM.java:47: error: no suitable method found for B(this::bq)
                      .d(new zu[]{this.BI = new EN().B(this::bq).bT("profile-search-modal-search"), new Dz<>(aHx.a.MOST_POPULAR, aHx.a.values(), var1 -> {
                                                    ^
@@ -2777,12 +2673,6 @@ public class ne extends nc {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04682/tY.java:13: error: incompatible types: tX cannot be converted to int
       tX.a(this.Ov, true);
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04691/th.java:8: error: incompatible types: net.badlion.a.aic.a cannot be converted to net.badlion.a.a
-      return this.b((a)var1);
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04720/uJ.java:8: error: incompatible types: net.badlion.a.uT.a cannot be converted to net.badlion.a.a
-      return this.c((a)var1);
-                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04758/uv.java:82: error: cannot find symbol
       return new agw(var2.x(), var2.y(), var2.z(), var3, var4, ahU.aBC());
                          ^
@@ -2832,12 +2722,6 @@ public class un extends uv<aib> {
                 ^
   symbol:   method a(vP.a,boolean)
   location: class vP.a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04798/vi.java:8: error: incompatible types: net.badlion.a.uT.a cannot be converted to net.badlion.a.a
-      return this.c((a)var1);
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04859/wq.java:8: error: incompatible types: net.badlion.a.wf.a cannot be converted to net.badlion.a.a
-      return this.b((a)var1);
-                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04870/xA.java:35: error: cannot find symbol
             xw.a(this.Sf).update(true);
                          ^
@@ -3142,9 +3026,6 @@ class c implements FileVisitor<Path> {
                       ^
   symbol:   method values()
   location: class bh
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05441/cA.java:6: error: incompatible types: net.badlion.clientcommon.mods.render.cz.b cannot be converted to net.badlion.clientcommon.mods.render.b
-      this.a((b)var1);
-                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05442/cB.java:42: error: cannot find symbol
       ceg = new int[cz.values().length];
                       ^
@@ -3160,18 +3041,6 @@ class c implements FileVisitor<Path> {
                       ^
   symbol:   method values()
   location: class cJ
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05469/cc.java:6: error: incompatible types: net.badlion.clientcommon.mods.render.bY.b cannot be converted to net.badlion.clientcommon.mods.render.b
-      this.a((b)var1);
-                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05470/cd.java:8: error: incompatible types: net.badlion.clientcommon.mods.render.bY.b cannot be converted to net.badlion.clientcommon.mods.render.b
-      return this.b((b)var1);
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05472/cf.java:8: error: incompatible types: net.badlion.clientcommon.mods.render.bY.a cannot be converted to net.badlion.clientcommon.mods.render.a
-      return this.b((a)var1);
-                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05474/ch.java:8: error: incompatible types: net.badlion.clientcommon.mods.render.bY.a cannot be converted to net.badlion.clientcommon.mods.render.a
-      return this.b((a)var1);
-                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05507/dj.java:238: error: unexpected type
             for (long var35 : (Iterable<long>)(var27)) {
                                         ^
@@ -3242,9 +3111,6 @@ class _do
   required: b
   found:    b,a
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05543/s.java:8: error: incompatible types: net.badlion.clientcommon.mods.render.g.a cannot be converted to net.badlion.clientcommon.mods.render.a
-      return this.b((a)var1);
-                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05544/t.java:15: error: method a in class b cannot be applied to given types;
       g.b.a(this.bZz, var1.trim());
          ^
@@ -4637,5 +4503,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-839 errors
+796 errors
 14 warnings

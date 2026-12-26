@@ -9,6 +9,10 @@ public class KI extends Kx<KI> implements KB {
       return this.by(var1);
    }
 
+   public KB bq(float var1) {
+      return this.bx(var1);
+   }
+
 
    public KB b(java.util.function.Supplier var1) {
       return this.m(var1);
@@ -19,10 +23,6 @@ public class KI extends Kx<KI> implements KB {
       return this.n(var1);
    }
 
-   public KB c(java.util.function.Supplier var0) {
-      return this.n(var1);
-   }
-
 
    public KI bs(float var1) {
       return this.bz(var1);
@@ -30,7 +30,7 @@ public class KI extends Kx<KI> implements KB {
 
 
    public KB d(java.util.function.Supplier var0) {
-      return this.o(var1);
+      return this.o(var0);
    }
 
 

@@ -2,9 +2,7 @@ package net.badlion.a;
 import mc.*;
 
 
-class pu implements net.badlion.clientcommon.util.cx<VJ.b> {   public void update(VJ.b var1) {
-      this.a((b)var1);
-   }
+class pu implements net.badlion.clientcommon.util.cx<VJ.b> {
 
 
 

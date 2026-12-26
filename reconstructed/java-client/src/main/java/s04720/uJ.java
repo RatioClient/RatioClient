@@ -4,9 +4,7 @@ import mc.*;
 
 import com.google.common.base.Function;
 
-class uJ implements Function<uT.a, String> {   public String apply(uT.a var1) {
-      return this.c((a)var1);
-   }
+class uJ implements Function<uT.a, String> {
    public String apply(net.badlion.a.uT.a var1) {
       return this.c(var1);
    }

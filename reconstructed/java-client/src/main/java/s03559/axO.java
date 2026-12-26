@@ -7,7 +7,6 @@ import java.text.DecimalFormat;
 import java.util.Locale;
 
 public class axO {
-   private final int cng;
    public static final double cnd = Double.MIN_VALUE;
    public static final double cne = Double.MAX_VALUE;
    private static final DecimalFormat cnf = new DecimalFormat("###.##");

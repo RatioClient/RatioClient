@@ -4,9 +4,7 @@ import mc.*;
 
 import com.google.common.base.Function;
 
-class cf implements Function<bY.a, String> {   public String apply(bY.a var1) {
-      return this.b((a)var1);
-   }
+class cf implements Function<bY.a, String> {
    public String apply(net.badlion.clientcommon.mods.render.bY.a var1) {
       return this.b(var1);
    }

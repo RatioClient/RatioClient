@@ -4,9 +4,7 @@ import mc.*;
 
 import com.google.common.base.Function;
 
-class wq implements Function<wf.a, String> {   public String apply(wf.a var1) {
-      return this.b((a)var1);
-   }
+class wq implements Function<wf.a, String> {
    public String apply(net.badlion.a.wf.a var1) {
       return this.b(var1);
    }
