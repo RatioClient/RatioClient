@@ -109,6 +109,12 @@ public class bgl {
       return this.a(var1, new bgl.a(this));
    }
 
+   public void a(Map<jy, bgl> var1) {
+      if (this.e != null) {
+         this.d = var1.get(this.e);
+      }
+   }
+
    public String a(String var1, bgl.a var2) {
       if (this.d(var1)) {
          if (this == var2.b) {

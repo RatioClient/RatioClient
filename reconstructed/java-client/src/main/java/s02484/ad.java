@@ -23,7 +23,7 @@ public class ad {
       db.jp.l(new ae(var2, var0, var1, var3, var4));
    }
 
-   public static void a(Map<jy, bgl> var0, bot var1, net.badlion.a.jy var2, bov var3, Phaser var4) {
+   public static void a(Map<jy, bgl> var0, bot var1, jy var2, bov var3, Phaser var4) {
       var4.register();
       db.jp.l(new af(var0, var2, var1, var3, var4));
    }

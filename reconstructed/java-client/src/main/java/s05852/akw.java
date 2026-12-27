@@ -154,7 +154,7 @@ public abstract class akw {
    public void a(c var1) {
       var1.a("Name", new akw$1(this));
       if (this.b != null) {
-         c.a(var1, this.c, this.w(), this.u());
+         cDebugHelper.a(var1, this.c, this.w(), this.u());
          var1.a("Actual block type", new akw$2(this));
          var1.a("Actual block data value", new akw$3(this));
       }

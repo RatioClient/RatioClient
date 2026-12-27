@@ -480,6 +480,10 @@ public abstract class Xl implements Iterable<Xl.a> {
       return Iterators.concat(Iterators.singletonIterator(var1), a(var1, var1.ajr(), var2));
    }
 
+   static Iterator<Xl> b(Xl var0, Xl var1, boolean var2) {
+      return a(var0, var1, var2);
+   }
+
    private static Iterator<Xl> a(Xl var0, Iterable<Xl> var1, boolean var2) {
       return Iterators.concat(Iterators.transform(var1.iterator(), new Xs(var0, var2)));
    }
