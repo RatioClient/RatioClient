@@ -1,4 +1,6 @@
 package mc;
+
+import mc.bgr.b;
 public class bky implements blb<pr> {
    public final bjl<?> a;
 
@@ -37,7 +39,7 @@ public class bky implements blb<pr> {
             bfl.b(0.0F, 0.203125F, 0.0F);
          }
 
-         var11.ah().a(var1, var9, bgr.b.b);
+         var11.ah().a(var1, var9, b.b);
          bfl.F();
       }
    }

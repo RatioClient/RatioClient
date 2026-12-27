@@ -10,11 +10,11 @@ import org.apache.commons.lang3.mutable.MutableBoolean;
 
 public abstract class aak extends Ys {
    static org.apache.commons.lang3.mutable.MutableBoolean access$000(aak var0) {
-      return this.enableAllGlints;
+      return var0.enableAllGlints;
    }
 
    static java.util.List access$100(aak var0) {
-      return this.glintSettings;
+      return var0.glintSettings;
    }
 
 

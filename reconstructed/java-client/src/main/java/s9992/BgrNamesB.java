@@ -1,50 +1,52 @@
 package mc;
 
+import mc.bgr.b;
+
 
 final class BgrNamesB {
    private BgrNamesB() {
    }
 
    static int cb() {
-      return Enum.valueOf(bgr.b.class, "b").ordinal();
+      return Enum.valueOf(b.class, "b").ordinal();
    }
 
    static int cc() {
-      return Enum.valueOf(bgr.b.class, "c").ordinal();
+      return Enum.valueOf(b.class, "c").ordinal();
    }
 
    static int cd() {
-      return Enum.valueOf(bgr.b.class, "d").ordinal();
+      return Enum.valueOf(b.class, "d").ordinal();
    }
 
    static int ce() {
-      return Enum.valueOf(bgr.b.class, "e").ordinal();
+      return Enum.valueOf(b.class, "e").ordinal();
    }
 
    static int cf() {
-      return Enum.valueOf(bgr.b.class, "f").ordinal();
+      return Enum.valueOf(b.class, "f").ordinal();
    }
 
    static int cg() {
-      return Enum.valueOf(bgr.b.class, "g").ordinal();
+      return Enum.valueOf(b.class, "g").ordinal();
    }
 
    static bgr.b rb() {
-      return Enum.valueOf(bgr.b.class, "b");
+      return Enum.valueOf(b.class, "b");
    }
    static bgr.b rc() {
-      return Enum.valueOf(bgr.b.class, "c");
+      return Enum.valueOf(b.class, "c");
    }
    static bgr.b rd() {
-      return Enum.valueOf(bgr.b.class, "d");
+      return Enum.valueOf(b.class, "d");
    }
    static bgr.b re() {
-      return Enum.valueOf(bgr.b.class, "e");
+      return Enum.valueOf(b.class, "e");
    }
    static bgr.b rf() {
-      return Enum.valueOf(bgr.b.class, "f");
+      return Enum.valueOf(b.class, "f");
    }
    static bgr.b rg() {
-      return Enum.valueOf(bgr.b.class, "g");
+      return Enum.valueOf(b.class, "g");
    }
 }

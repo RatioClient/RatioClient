@@ -236,7 +236,7 @@ public class axd extends axu implements a, awg.b {
 
    public void a(String var1) {
       if (var1 != null && var1.length() != 0) {
-         this.F = ant.a.a(var1);
+         this.F = new ant.a().a(var1);
       } else {
          this.F = new ant.a();
       }

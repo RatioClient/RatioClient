@@ -1,5 +1,6 @@
 package net.badlion.client.mods.misc;
 import mc.*;
+import mc.auh.a;
 
 
 import net.badlion.a.Xi;
@@ -16,7 +17,7 @@ public class BlockOverlay extends aah {
 
    @aBP
    public static boolean drawSelectionBox(auh var0, int var1) {
-      if (var1 == 0 && var0.a == auh.a.b && !db.getInstance().eY().bsE().bwG()) {
+      if (var1 == 0 && var0.a == a.b && !db.getInstance().eY().bsE().bwG()) {
          cj var2 = var0.a();
          alz var3 = ave.A().f.p(var2);
          afh var4 = var3.c();

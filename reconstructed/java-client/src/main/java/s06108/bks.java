@@ -1,5 +1,6 @@
 package mc;
 import com.mojang.authlib.GameProfile;
+import mc.bgr.b;
 import java.util.UUID;
 
 public class bks implements blb<pr> {
@@ -38,7 +39,7 @@ public class bks implements blb<pr> {
                bfl.b(0.0F, 0.1875F, 0.0F);
             }
 
-            var11.ah().a(var1, var9, bgr.b.d);
+            var11.ah().a(var1, var9, b.d);
          } else if (var10 == zy.bX) {
             float var18 = 1.1875F;
             bfl.a(var18, -var18, -var18);

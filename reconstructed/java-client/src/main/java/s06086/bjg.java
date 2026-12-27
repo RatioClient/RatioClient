@@ -1,5 +1,6 @@
 package mc;
 import net.badlion.a.db;
+import mc.bgr.b;
 import org.lwjgl.opengl.GL11;
 
 public class bjg extends biv<uo> {
@@ -105,7 +106,7 @@ public class bjg extends biv<uo> {
 
             bfl.a();
             avc.b();
-            this.h.a(var3.l(), bgr.b.g);
+            this.h.a(var3.l(), b.g);
             avc.a();
             bfl.b();
             if (var6 != null && var6.k() > 0) {

@@ -317,7 +317,7 @@ public class auo {
       } else {
          if (var0.startsWith("sidebar.team.")) {
             String var1 = var0.substring("sidebar.team.".length());
-            a var2 = a.b(var1);
+            a var2 = mc.a.b(var1);
             if (var2 != null && var2.b() >= 0) {
                return var2.b() + 3;
             }

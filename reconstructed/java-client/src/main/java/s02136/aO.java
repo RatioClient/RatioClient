@@ -31,6 +31,7 @@ import mc.gp;
 import mc.gt;
 import mc.gx;
 import mc.gz;
+import mc.gz.a;
 import mc.ha;
 import mc.hd;
 import mc.hf;
@@ -166,7 +167,7 @@ public class aO extends afQ {
 
    public void dF() {
       if (ave.A().u() != null) {
-         gz var1 = new gz(gz.constA());
+         gz var1 = new gz(a.a);
 
          for (bdc var4 : ave.A().u().d()) {
             var1.b.add(new gz.b(var4.a(), var4.c(), var4.b(), var4.k()));

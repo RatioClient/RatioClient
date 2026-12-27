@@ -1,18 +1,19 @@
 package net.badlion.a;
 import mc.*;
+import mc.bgr.b;
 
 
 // $VF: synthetic class
 class cP {
-   static final int[] iz = new int[bgr.b.values().length];
+   static final int[] iz = new int[b.values().length];
    static {
       try {
-         iz[bgr.b.b.ordinal()] = 1;
+         iz[b.b.ordinal()] = 1;
       } catch (NoSuchFieldError var2) {
       }
 
       try {
-         iz[bgr.b.c.ordinal()] = 2;
+         iz[b.c.ordinal()] = 2;
       } catch (NoSuchFieldError var1) {
       }
    }

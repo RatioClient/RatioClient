@@ -1,5 +1,6 @@
 package net.badlion.a;
 import mc.*;
+import mc.bgr.b;
 import mc.aba;
 import mc.jy;
 import mc.ns;
@@ -86,12 +87,12 @@ public class G {
                String var12 = var8;
                switch (var8) {
                   case "fishing_rod":
-                     if (var2 == bgr.b.c) {
+                     if (var2 == b.c) {
                         var8 = var10 ? (var11 ? "7_opti_fishing_rod" : "7_fishing_rod") : var8;
                      }
                      break;
                   case "fishing_rod_cast":
-                     if (var2 == bgr.b.c) {
+                     if (var2 == b.c) {
                         var8 = var10 ? (var11 ? "7_opti_fishing_rod_cast" : "7_fishing_rod_cast") : var8;
                      }
                      break;
@@ -115,7 +116,7 @@ public class G {
                && Wrapper.getInstance().getActiveModProfile().getAnimations().bcG().isTrue();
             boolean var18 = Wrapper.getInstance().getActiveModProfile().getAnimations().isEnabled()
                && Wrapper.getInstance().getActiveModProfile().getAnimations().bcL().isTrue();
-            if (var2 == bgr.b.c) {
+            if (var2 == b.c) {
                if (var17 && var6 != null && var0.m() == aba.d && ((wn)var1).bR() > 0) {
                   db.iW.s(0.0F, 0.0F, 0.0035F);
                }
@@ -125,7 +126,7 @@ public class G {
                   && Wrapper.getInstance().getActiveModProfile().getAnimations().bcR().isTrue()) {
                   bfl.b(180.0F, 0.0F, 1.0F, 0.0F);
                }
-            } else if (var2 == bgr.b.b) {
+            } else if (var2 == b.b) {
                if (var17 && var6 != null && var0.m() == aba.d && ((wn)var1).bR() > 0) {
                   db.iW.A(-35.0F, 0.0F, 1.0F, 0.0F);
                   db.iW.A(-15.0F, 1.0F, 0.0F, 0.0F);

@@ -10,7 +10,7 @@ import net.badlion.clientcommon.main.Launch;
 
 public abstract class aCd {
    static void d(aCd var0) {
-      this.bqh();
+      var0.bqh();
    }
 
 

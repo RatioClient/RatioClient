@@ -1,5 +1,6 @@
 package net.badlion.client.mods.render;
 import mc.*;
+import mc.bgr.b;
 
 
 import java.util.Random;
@@ -98,14 +99,14 @@ public class ItemPhysic extends c {
 
                float var26 = db.getInstance().getWrapper().getActiveModProfile().getPackTweaks().u(var10.getBadlionItemStack());
                bfl.a(var26, var26, var26);
-               var12.f().a(bgr.b.f);
+               var12.f().a(b.f);
                mc.ag().a(var10, var12);
                db.iW.aet();
             } else {
                db.iW.aes();
                float var27 = db.getInstance().getWrapper().getActiveModProfile().getPackTweaks().v(var10.getBadlionItemStack());
                bfl.a(var27, var27, var27);
-               var12.f().a(bgr.b.f);
+               var12.f().a(b.f);
                mc.ag().a(var10, var12);
                db.iW.aet();
                db.iW.s(0.0F, 0.0F, 0.05375F);

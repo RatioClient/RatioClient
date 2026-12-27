@@ -1,4 +1,5 @@
 package mc;
+import mc.a;
 import mc.auh.a;
 import com.google.common.collect.Lists;
 import java.util.List;
@@ -203,7 +204,7 @@ public class awv extends axu {
          }
 
          cj var4 = null;
-         if (this.j.s != null && this.j.s.a == auh.a.b) {
+         if (this.j.s != null && this.j.s.a == a.b) {
             var4 = this.j.s.a();
          }
 

@@ -23,7 +23,7 @@ import org.apache.logging.log4j.Logger;
 
 public abstract class afR {
    static agW c(afR var0) {
-      return this.ayq();
+      return var0.ayq();
    }
 
 

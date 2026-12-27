@@ -7,21 +7,13 @@ import java.util.List;
 
 public class gz implements ff<fj> {
 
-   public static a constA() {
-      return a.a;
-   }
-
-   public static a constB() {
-      return a.b;
-   }
-
-   public gz.a a;
+   public a a;
    public final List<gz.b> b = Lists.newArrayList();
 
    public gz() {
    }
 
-   public gz(gz.a var1, lf... var2) {
+   public gz(a var1, lf... var2) {
       this.a = var1;
 
       for (lf var6 : var2) {
@@ -29,7 +21,7 @@ public class gz implements ff<fj> {
       }
    }
 
-   public gz(gz.a var1, Iterable<lf> var2) {
+   public gz(a var1, Iterable<lf> var2) {
       this.a = var1;
 
       for (lf var4 : var2) {
@@ -38,7 +30,7 @@ public class gz implements ff<fj> {
    }
 
    public void a(em var1) {
-      this.a = (gz.a)var1.a(gz.a.class);
+      this.a = (a)var1.a(a.class);
       int var2 = var1.e();
 
       for (int var3 = 0; var3 < var2; var3++) {
@@ -152,7 +144,7 @@ public class gz implements ff<fj> {
       return this.b;
    }
 
-   public gz.a b() {
+   public a b() {
       return this.a;
    }
 

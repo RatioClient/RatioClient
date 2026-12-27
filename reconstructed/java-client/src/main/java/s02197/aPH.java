@@ -1,5 +1,6 @@
 package net.badlion.a;
 import mc.*;
+import mc.bgr.b;
 import mc.adp;
 import mc.adr;
 import mc.avc;
@@ -58,7 +59,7 @@ public class aPH implements Wd {
          bfl.f();
       }
 
-      var7.f().a(bgr.b.e);
+      var7.f().a(b.e);
       aEq.setTransform(var5 ? net.badlion.clientcommon.util.aV.GUI : null);
       net.badlion.clientcommon.mods.render.cq var8 = Wrapper.getInstance().getActiveModProfile().getShinypots();
       var8.cdL = var4;

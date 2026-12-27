@@ -1,5 +1,6 @@
 package net.badlion.a;
 import mc.*;
+import mc.auh.a;
 import mc.adm;
 import mc.adp;
 import mc.afg;
@@ -310,7 +311,7 @@ public class aOu extends aOt implements UP {
    @Override
    public Vector3dc o(double var1) {
       auh var3 = this.cUe.a(var1, 0.0F);
-      return var3 != null && var3.a == auh.a.b ? new Vector3d(var3.c.a, var3.c.b, var3.c.c) : null;
+      return var3 != null && var3.a == a.b ? new Vector3d(var3.c.a, var3.c.b, var3.c.c) : null;
    }
 
    @Override

@@ -1,5 +1,6 @@
 package net.badlion.a;
 import mc.*;
+import mc.auh.a;
 import mc.adm;
 import mc.afh;
 import mc.alz;
@@ -19,7 +20,7 @@ public class ar extends aFH {
    @Override
    public aFK cZ() {
       auh var1 = ave.A().s;
-      if (var1 != null && var1.a == auh.a.b) {
+      if (var1 != null && var1.a == a.b) {
          cj var2 = var1.a();
          afh var3 = ave.A().f.p(var2).c();
          if (var3.t() == arm.a || !ave.A().f.af().a(var2)) {

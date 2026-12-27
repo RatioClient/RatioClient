@@ -1,5 +1,6 @@
 package mc;
 import net.badlion.client.Wrapper;
+import mc.bgr.b;
 import net.badlion.clientcommon.mods.render.f;
 
 public class bkc<T extends pk> extends biv<T> {
@@ -30,7 +31,7 @@ public class bkc<T extends pk> extends biv<T> {
 
       this.a(bmh.g);
       zx var12 = this.d((T)var1);
-      this.e.a(var12, bgr.b.f);
+      this.e.a(var12, b.f);
       bfl.C();
       bfl.F();
       super.a((T)var1, var2, var4, var6, var8, var9);

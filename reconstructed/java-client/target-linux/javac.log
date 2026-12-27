@@ -131,6 +131,9 @@ import sun.misc.Unsafe;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05674/av.java:9: warning: Unsafe is internal proprietary API and may be removed in a future release
 import sun.misc.Unsafe;
                ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05915/awv.java:3: error: a type with the same simple name is already defined by the single-type-import of a
+import mc.auh.a;
+^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05890/ave.java:2318: error: no suitable method found for a(bdb,mc.nb)
             this.h = this.c.a(var1, new nb());
                            ^
@@ -212,14 +215,11 @@ import sun.misc.Unsafe;
       (actual and formal argument lists differ in length)
     method cj.a(cj,cj) is not applicable
       (actual and formal argument lists differ in length)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05868/auo.java:320: error: non-static variable a cannot be referenced from a static context
-            a var2 = a.b(var1);
-                     ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05868/auo.java:320: error: cannot find symbol
-            a var2 = a.b(var1);
-                      ^
+            a var2 = mc.a.b(var1);
+                         ^
   symbol:   method b(String)
-  location: variable a of type Map<String,auk>
+  location: variable a of type Logger
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06019/bet.java:96: error: cannot find symbol
       return this.getName();
                  ^
@@ -291,12 +291,6 @@ import sun.misc.Unsafe;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06081/biu.java:297: error: 'void' type not allowed here
          var15.a("Location", c.a(var2, var4, var6));
                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06198/gz.java:11: error: non-static variable a cannot be referenced from a static context
-      return a.a;
-             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06198/gz.java:15: error: non-static variable a cannot be referenced from a static context
-      return a.b;
-             ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06121/bmh.java:162: error: no suitable method found for a(no arguments)
       h.info("Created: {}x{} {}-atlas", new Object[]{var3.a(), var3.b(), this.l});
                                                          ^
@@ -455,9 +449,6 @@ import sun.misc.Unsafe;
   where V,T are type-variables:
     V extends Object declared in method <V>immediateFuture(V)
     T extends Object declared in method <T>c(Callable<T>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02608/afR.java:26: error: non-static variable this cannot be referenced from a static context
-      return this.ayq();
-             ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00561/KN.java:476: error: no suitable method found for a(ML)
                      var7.a(var35);
                          ^
@@ -481,12 +472,6 @@ import sun.misc.Unsafe;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01989/aLL.java:479: error: incompatible types: net.badlion.a.U cannot be converted to net.badlion.clientcommon.util.U
             var4 = (U)(this.b(var3, "minecraft:" + var1));
                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02362/aak.java:13: error: non-static variable this cannot be referenced from a static context
-      return this.enableAllGlints;
-             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02362/aak.java:17: error: non-static variable this cannot be referenced from a static context
-      return this.glintSettings;
-             ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02359/aah.java:265: error: for-each not applicable to expression type
          for (aah.a var19 : var15) {
                             ^
@@ -570,9 +555,6 @@ import sun.misc.Unsafe;
       (actual and formal argument lists differ in length)
     method MP.a(int,int,float,boolean) is not applicable
       (actual and formal argument lists differ in length)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01530/aCd.java:13: error: non-static variable this cannot be referenced from a static context
-      this.bqh();
-      ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05659/ag.java:63: error: cannot infer type arguments for a<>
       this.a(new ag.a<>(var2, var1, null));
              ^
@@ -745,18 +727,6 @@ import sun.misc.Unsafe;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00285/FC.java:95: error: incompatible types: Pair<zt,Ab> cannot be converted to Pair<zt,? extends Ab<?>>
                this.agn = Pair.of(var11, var6);
                                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00335/G.java:89: error: float cannot be dereferenced
-                     if (var2 == bgr.b.c) {
-                                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00335/G.java:94: error: float cannot be dereferenced
-                     if (var2 == bgr.b.c) {
-                                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00335/G.java:118: error: float cannot be dereferenced
-            if (var2 == bgr.b.c) {
-                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00335/G.java:128: error: float cannot be dereferenced
-            } else if (var2 == bgr.b.b) {
-                                    ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00369/Gh.java:21: error: bad operand types for binary operator '+'
          var3 = acv.BOLD + var3;
                          ^
@@ -1420,15 +1390,9 @@ public class aNC implements aNE<Quaternionf> {
     method EI.A(cx) is not applicable
       (argument mismatch; invalid method reference
           incompatible types: Object cannot be converted to String)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02197/aPH.java:61: error: float cannot be dereferenced
-      var7.f().a(bgr.b.e);
-                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02183/aOu.java:45: error: incompatible types: aOv cannot be converted to Function<pf,Xy>
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02183/aOu.java:46: error: incompatible types: aOv cannot be converted to Function<pf,Xy>
    private static final Function<pf, Xy> cUd = new aOv();
                                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02183/aOu.java:313: error: non-static variable a cannot be referenced from a static context
-      return var3 != null && var3.a == auh.a.b ? new Vector3d(var3.c.a, var3.c.b, var3.c.c) : null;
-                                          ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02214/aPY.java:18: error: incompatible types: Collection<auu> cannot be converted to a[]
    private static final auu.a[] cWm = auu.a.values();
                                                   ^
@@ -1466,6 +1430,9 @@ class aPj implements bnp.a {
                    ^
   symbol:   variable bdeANames
   location: class aPs
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02242/aQ.java:137: error: incomparable types: mc.auh.a and mc.wn.a
+      if (var1 != null && var1.a == Enum.valueOf(a.class, "c") && var1.d != null && (var1.d instanceof wn || var1.d instanceof ps)) {
+                                 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02246/aQD.java:217: error: incompatible types: bdb cannot be converted to adm
          zw var3 = this.block.c((adm)ave.A().f, var2);
                                             ^
@@ -1846,9 +1813,6 @@ class amj implements FileVisitor<Path> {
             ^
   symbol:   method fU(boolean)
   location: class apQ
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03226/ar.java:22: error: non-static variable a cannot be referenced from a static context
-      if (var1 != null && var1.a == auh.a.b) {
-                                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03283/asD.java:36: error: incompatible types: Object[] cannot be converted to String[]
          return var5.toArray(new String[0]);
                             ^
@@ -2101,15 +2065,6 @@ class bH implements bR {
                              ^
   symbol:   method b()
   location: variable var3 of type gg
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03772/cP.java:7: error: float cannot be dereferenced
-   static final int[] iz = new int[bgr.b.values().length];
-                                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03772/cP.java:10: error: float cannot be dereferenced
-         iz[bgr.b.b.ordinal()] = 1;
-                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03772/cP.java:15: error: float cannot be dereferenced
-         iz[bgr.b.c.ordinal()] = 2;
-                 ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03781/cY.java:8: error: cY is not abstract and does not override abstract method computeNext() in AbstractIterator
 final class cY extends AbstractIterator<cj.a> {
       ^
@@ -2435,24 +2390,15 @@ public class un extends uv<aib> {
                                                 ^
   symbol:   class render
   location: package net.badlion.clientcommon.mods
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05033/BlockOverlay.java:19: error: non-static variable a cannot be referenced from a static context
-      if (var1 == 0 && var0.a == auh.a.b && !db.getInstance().eY().bsE().bwG()) {
-                                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05040/ItemPhysic.java:101: error: float cannot be dereferenced
-               var12.f().a(bgr.b.f);
-                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05040/ItemPhysic.java:108: error: float cannot be dereferenced
-               var12.f().a(bgr.b.f);
-                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06085/bjf.java:29: error: float cannot be dereferenced
-         float var16 = var9.f().b(bgr.b.f).d.y;
-                                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06085/bjf.java:105: error: float cannot be dereferenced
-               var13.f().a(bgr.b.f);
-                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06085/bjf.java:114: error: float cannot be dereferenced
-               var13.f().a(bgr.b.f);
-                                ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06085/bjf.java:30: error: incompatible types: float cannot be converted to b
+         float var16 = var9.f().b(b.f).d.y;
+                                   ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06085/bjf.java:106: error: incompatible types: float cannot be converted to b
+               var13.f().a(b.f);
+                            ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06085/bjf.java:115: error: incompatible types: float cannot be converted to b
+               var13.f().a(b.f);
+                            ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05049/b.java:57: error: cannot find symbol
          var1.getCefSettings().windowless_rendering_enabled = true;
                               ^
@@ -2899,7 +2845,7 @@ final class y extends aY<CloseableHttpClient> {
       (argument mismatch; ave cannot be converted to b)
     method ave.b(or) is not applicable
       (argument mismatch; ave cannot be converted to or)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05915/awv.java:201: error: no suitable method found for a(Object[])
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05915/awv.java:202: error: no suitable method found for a(Object[])
             this.a(var3.toArray(new String[0]));
                 ^
     method axu.a(eu) is not applicable
@@ -2910,18 +2856,12 @@ final class y extends aY<CloseableHttpClient> {
       (argument mismatch; Object[] cannot be converted to URI)
     method awv.a(String[]) is not applicable
       (argument mismatch; Object[] cannot be converted to String[])
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05915/awv.java:206: error: non-static variable a cannot be referenced from a static context
-         if (this.j.s != null && this.j.s.a == auh.a.b) {
-                                                  ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05915/awv.java:207: error: incomparable types: a and jy
+         if (this.j.s != null && this.j.s.a == a.b) {
+                                            ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05916/awz$1.java:41: error: incompatible types: int cannot be converted to GameProfile
          this.this$0.g.a(new jl(awz.access$400(this.this$0).L().e()));
                                                                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05920/axd.java:239: error: non-static variable a cannot be referenced from a static context
-         this.F = ant.a.a(var1);
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05920/axd.java:239: error: float cannot be dereferenced
-         this.F = ant.a.a(var1);
-                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05921/axe.java:96: error: int cannot be dereferenced
       this.a(this.q, bnq.a("deathScreen.score", new Object[0]) + ": " + a.o + this.j.h.bX(), this.l / 2, 100, 16777215);
                                                                          ^
@@ -3290,9 +3230,6 @@ final class y extends aY<CloseableHttpClient> {
       (argument mismatch; iu cannot be converted to boolean)
   where V is a type-variable:
     V extends Object declared in method <V>a(Callable<V>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05991/bcy$4.java:6: error: non-static variable a cannot be referenced from a static context
-   static final int[] $SwitchMap$net$minecraft$network$play$server$S38PacketPlayerListItem$Action = new int[gz.a.values().length];
-                                                                                                              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05995/bdb$1.java:11: error: no suitable method found for a(bdb)
       return bdb.a(this.this$0).size() + " total; " + bdb.a(this.this$0).toString();
                 ^
@@ -3612,33 +3549,55 @@ class bdg$2$1 extends SimpleChannelInboundHandler<ByteBuf> {
       (argument mismatch; bho cannot be converted to bht)
     method bho.a(bfg) is not applicable
       (argument mismatch; bho cannot be converted to bfg)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06109/bky.java:40: error: float cannot be dereferenced
-         var11.ah().a(var1, var9, bgr.b.b);
-                                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06108/bks.java:41: error: float cannot be dereferenced
-            var11.ah().a(var1, var9, bgr.b.d);
-                                          ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06235/vo.java:403: error: 'void' type not allowed here
                } else if (this.d.h(this.j) > 256.0 && this.i++ >= 30 && this.j.b(this.d)) {
                                                                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06086/bjg.java:56: error: b(uo) in bjg cannot override b(T) in biv
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06086/bjg.java:57: error: b(uo) in bjg cannot override b(T) in biv
    private void b(uo var1) {
                 ^
   attempting to assign weaker access privileges; was protected
   where T is a type-variable:
     T extends pk declared in class biv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06086/bjg.java:108: error: float cannot be dereferenced
-            this.h.a(var3.l(), bgr.b.g);
-                                    ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06086/bjg.java:109: error: no suitable method found for a(zx,avh)
+            this.h.a(var3.l(), b.g);
+                  ^
+    method bjh.a(afh,String) is not applicable
+      (argument mismatch; zx cannot be converted to afh)
+    method bjh.a(zw,String) is not applicable
+      (argument mismatch; zx cannot be converted to zw)
+    method bjh.a(boq,zx) is not applicable
+      (argument mismatch; zx cannot be converted to boq)
+    method bjh.a(boq,int) is not applicable
+      (argument mismatch; zx cannot be converted to boq)
+    method bjh.a(zx,boq) is not applicable
+      (argument mismatch; avh cannot be converted to boq)
+    method bjh.a(bfd,bgg) is not applicable
+      (argument mismatch; zx cannot be converted to bfd)
+    method bjh.a(zx,b) is not applicable
+      (argument mismatch; avh cannot be converted to b)
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06100/bjx.java:11: error: a(wa,float) in bjx cannot override a(T,float) in bjo
    protected void a(wa var1, float var2) {
                   ^
   attempting to assign weaker access privileges; was public
   where T is a type-variable:
     T extends ps declared in class bjo
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06101/bkc.java:33: error: float cannot be dereferenced
-      this.e.a(var12, bgr.b.f);
-                           ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06101/bkc.java:34: error: no suitable method found for a(zx,float)
+      this.e.a(var12, b.f);
+            ^
+    method bjh.a(afh,String) is not applicable
+      (argument mismatch; zx cannot be converted to afh)
+    method bjh.a(zw,String) is not applicable
+      (argument mismatch; zx cannot be converted to zw)
+    method bjh.a(boq,zx) is not applicable
+      (argument mismatch; zx cannot be converted to boq)
+    method bjh.a(boq,int) is not applicable
+      (argument mismatch; zx cannot be converted to boq)
+    method bjh.a(zx,boq) is not applicable
+      (argument mismatch; float cannot be converted to boq)
+    method bjh.a(bfd,bgg) is not applicable
+      (argument mismatch; zx cannot be converted to bfd)
+    method bjh.a(zx,b) is not applicable
+      (argument mismatch; float cannot be converted to b)
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06103/bkm.java:41: error: b(we) in bkm cannot override b(T) in bjo
    public void b(we var1) {
                ^
@@ -3811,9 +3770,6 @@ final class ek$3 extends no<LocalEventLoopGroup> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06186/eo.java:17: error: eo is not abstract and does not override abstract method encode(ChannelHandlerContext,ff,ByteBuf) in MessageToByteEncoder
 public class eo extends MessageToByteEncoder<ff> {
        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06197/gz$1.java:4: error: non-static variable a cannot be referenced from a static context
-   static final int[] $SwitchMap$net$minecraft$network$play$server$S38PacketPlayerListItem$Action = new int[gz.a.values().length];
-                                                                                                              ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06204/ll$1.java:5: error: ll$1 is not abstract and does not override abstract method b() in no
 final class ll$1 extends no<NioEventLoopGroup> {
       ^
@@ -3872,9 +3828,12 @@ final class ll$3 extends no<LocalEventLoopGroup> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06217/ne$1.java:16: error: incompatible types: ne cannot be converted to Class
       List var1 = (List)ne.a(this.this$0).get(this.this$0.b(this.val$localvar_getByClass_0));
                                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06243/yv.java:20: error: non-static variable a cannot be referenced from a static context
-         if (var5.a == auh.a.b) {
-                          ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06243/yv.java:21: error: b has private access in afh
+         if (var5.a == a.b) {
+                        ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06243/yv.java:21: error: incomparable types: a and yz
+         if (var5.a == a.b) {
+                    ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06259/zw$7.java:6: error: no suitable method found for a(int)
       return agi.b.a(var1.i()).c();
                   ^
@@ -4070,5 +4029,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-712 errors
+689 errors
 14 warnings

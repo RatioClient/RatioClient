@@ -1,13 +1,15 @@
 package mc;
 
+import mc.auh.a;
+
 final class auhNames {
    private auhNames() {}
 
-   public static final auh.a A = Enum.valueOf(auh.a.class, "a");
-   public static final auh.a B = Enum.valueOf(auh.a.class, "b");
-   public static final auh.a C = Enum.valueOf(auh.a.class, "c");
+   public static final a A = Enum.valueOf(a.class, "a");
+   public static final a B = Enum.valueOf(a.class, "b");
+   public static final a C = Enum.valueOf(a.class, "c");
 
-   public static auh.a[] values() {
-      return auh.a.class.getEnumConstants();
+   public static a[] values() {
+      return a.class.getEnumConstants();
    }
 }
