@@ -35,7 +35,7 @@ public final class MG {
       LOGGER.info("[FF] Processed feature flags: " + StringUtils.join(var0.Pr(), ","));
 
       for (String var2 : var0.Pr()) {
-         List var3 = mS.remove(var2);
+         List<Runnable> var3 = mS.remove(var2);
          if (var3 != null) {
             var3.forEach(var1 -> {
                try {

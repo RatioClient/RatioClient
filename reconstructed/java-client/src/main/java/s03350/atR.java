@@ -36,7 +36,7 @@ class atR {
    }
 
    public WJ bgZ() {
-      List var1 = db.minecraft.UY().acT();
+      List<VH> var1 = db.minecraft.UY().acT();
       return var1 == null ? db.jl.eN() : var1.stream().filter(var1x -> var1x.getId().equals(this.bXH)).findFirst().map(VH::acZ).orElse(db.jl.eN());
    }
 

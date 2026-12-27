@@ -42,7 +42,7 @@ public class aer {
          int var6 = var4.getScale();
          var4.setScale(var5);
          boolean var7 = this.aYL.b(db.minecraft.kA().ani().getId(), var3.auV().auT(), var3.auV().auU(), 10000L);
-         ArrayList var8 = new ArrayList();
+         ArrayList<aeA> var8 = new ArrayList<>();
          if (!var7) {
             for (int var9 = -2; var9 <= 2; var9++) {
                for (int var10 = -2; var10 <= 2; var10++) {

@@ -11,7 +11,7 @@ public class mn extends qH {
    public mn(axR var1) {
       super(false);
       axJ var2 = db.getInstance().getActiveModProfile().getWaypoints();
-      ArrayList var3 = new ArrayList<>(var2.blH());
+      ArrayList<axS> var3 = new ArrayList<>(var2.blH());
       var3.add(null);
       this.Fu = (axS)var3.get(0);
       this.Fv = false;

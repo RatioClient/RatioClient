@@ -89,7 +89,7 @@ public class OK {
    public static List<String> B(List<String> var0) {
       dE var1 = db.getInstance().fu();
       String var2 = var1.hh();
-      List var3 = var1.hg().get(var2);
+      List<String> var3 = var1.hg().get(var2);
       if (var3 != null && var3.size() != 0) {
          if (!db.getInstance().fr().is1_14AndUp()) {
             var3 = (List)(var3.stream().map(var0x -> var0x.replaceFirst("file/", "")).collect(Collectors.toList()));

@@ -69,8 +69,8 @@ public class aeF {
    }
 
    private List<adW> g(Vector3dc var1) {
-      ArrayList var2 = new ArrayList();
-      ArrayList var3 = new ArrayList();
+      ArrayList<adW> var2 = new ArrayList<>();
+      ArrayList<adW> var3 = new ArrayList<>();
       this.aYK.d(var3x -> {
          adW var4 = var3x.avx();
          int var5 = var4.a(this.aYL);

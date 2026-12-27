@@ -459,7 +459,7 @@ public class pJ extends yM implements pG {
    }
 
    private void vm() {
-      List var1 = db.getInstance().getWrapper().getBacServers();
+      List<aBK> var1 = db.getInstance().getWrapper().getBacServers();
       Collections.sort(var1, (var1x, var2) -> {
          boolean var3x = this.badlionSettings.K(var1x.getServerName());
          boolean var4x = this.badlionSettings.K(var2.getServerName());

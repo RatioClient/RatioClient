@@ -135,7 +135,7 @@ public class Ml implements Runnable {
       IntBuffer var61 = this.createIntBuffer(var59 * 2);
       Matrix3f var62 = new Matrix3f();
       Vector3f var63 = new Vector3f();
-      List var64 = this.a(var3);
+      List<Mq> var64 = this.a(var3);
       Vector3f var65 = new Vector3f();
       int[] var66 = null;
       if (this.atD != LZ.TRANSLUCENT) {

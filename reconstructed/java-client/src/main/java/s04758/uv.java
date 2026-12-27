@@ -5,6 +5,7 @@ import mc.*;
 import java.util.ArrayList;
 import java.util.Collection;
 import org.joml.Vector3d;
+import org.joml.Vector3dc;
 
 public abstract class uv<T extends aia> extends tX {
    private Collection<ahD> Pm = new ArrayList<>();
@@ -66,7 +67,7 @@ public abstract class uv<T extends aia> extends tX {
 
    protected agw wt() {
       UP var1 = db.minecraft.UP();
-      Object var2;
+      Vector3dc var2;
       float var3;
       float var4;
       if (var1 != null) {

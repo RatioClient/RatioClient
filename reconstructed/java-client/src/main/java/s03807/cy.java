@@ -201,7 +201,7 @@ public class cy {
             hU.put(var1, bot.r);
             return;
          default:
-            Object var3;
+            List<InputStreamReader> var3;
             if (var2.startsWith("builtin/")) {
                String var4 = var2.substring("builtin/".length());
                String var16 = bot.d.get(var4);
@@ -217,8 +217,8 @@ public class cy {
                for (bnh var6 : (Iterable<bnh>)(var14)) {
                   int var7 = var6.getResourcePackPosition();
 
-                  while (((List)var3).size() <= var7) {
-                     ((List)var3).add(null);
+                  while (var3.size() <= var7) {
+                     var3.add(null);
                   }
 
                   InputStreamReader var8 = new InputStreamReader(var6.b(), StandardCharsets.UTF_8);
@@ -227,10 +227,10 @@ public class cy {
             }
 
             List var15 = hU.get(var1);
-            var15.addAll(Collections.nCopies(((List)var3).size(), null));
+            var15.addAll(Collections.nCopies(var3.size(), null));
 
-            for (int var18 = 0; var18 < ((List)var3).size(); var18++) {
-               Reader var19 = (Reader)((Map)var3).get(var18);
+            for (int var18 = 0; var18 < var3.size(); var18++) {
+               Reader var19 = (Reader)var3.get(var18);
                if (var19 != null) {
                   try {
                      bgl var20 = bgl.a(var19);

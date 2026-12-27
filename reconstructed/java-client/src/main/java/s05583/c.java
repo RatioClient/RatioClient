@@ -26,7 +26,7 @@ public class c {
    }
 
    public List<aCU> bwT() {
-      ArrayList var1 = new ArrayList();
+      ArrayList<aCU> var1 = new ArrayList<>();
       if (!this.bwR()) {
          var1.add(this.bwS());
          var1.forEach(var0 -> var0.setActive(true));

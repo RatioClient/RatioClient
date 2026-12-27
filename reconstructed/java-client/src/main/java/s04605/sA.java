@@ -10,6 +10,7 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map.Entry;
 import org.joml.Vector3d;
+import org.joml.Vector3dc;
 
 public class sA extends yM {
    static He a(sA var0) {
@@ -370,7 +371,7 @@ public class sA extends yM {
 
    private agw wt() {
       UP var1 = db.minecraft.UP();
-      Object var2;
+      Vector3dc var2;
       float var3;
       float var4;
       if (var1 != null) {

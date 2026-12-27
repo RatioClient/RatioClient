@@ -15,7 +15,7 @@ public class aiY extends ajb {
             var1 = var0[0];
          }
 
-         Optional var2 = net.badlion.clientcommon.util.bq.mz(var1);
+         Optional<net.badlion.clientcommon.util.Pair<String, UUID>> var2 = net.badlion.clientcommon.util.bq.mz(var1);
          var2.ifPresent(var1x -> {
             UUID var2x = (UUID)var1x.getB();
             db.jp.b(new aiZ(var2x, var1), 0L);
