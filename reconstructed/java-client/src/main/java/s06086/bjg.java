@@ -3,7 +3,7 @@ import net.badlion.a.db;
 import mc.bgr.b;
 import org.lwjgl.opengl.GL11;
 
-public class bjg extends biv<uo> {
+public class bjg extends biv {  // raw: jar sig biv<uo>; javac-21 erasure-overload fix (void b(uo) vs boolean b(T), see bjl)
    private static final jy a = new jy("textures/map/map_background.png");
    private final ave e = ave.A();
    private final bov f = new bov("item_frame", "normal");
@@ -48,6 +48,10 @@ public class bjg extends biv<uo> {
          bfl.F();
          this.a(var1, var2 + var1.b.g() * 0.3F, var4 - 0.25, var6 + var1.b.i() * 0.3F);
       }
+   }
+
+   protected jy a(pk var1) {
+      return this.a((uo)var1);
    }
 
    protected jy a(uo var1) {
@@ -106,7 +110,7 @@ public class bjg extends biv<uo> {
 
             bfl.a();
             avc.b();
-            this.h.a(var3.l(), b.g);
+            this.h.a(var3.l(), eB.g);
             avc.a();
             bfl.b();
             if (var6 != null && var6.k() > 0) {

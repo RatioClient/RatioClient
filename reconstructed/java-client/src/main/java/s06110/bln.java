@@ -75,7 +75,7 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class bln
-extends bjl<bet> {
+extends bjl {  // raw: jar sig is bjl<bet>, but void b(bet)/c(bet) clash with boolean b(T)/c(T) when parameterized
     private static final Logger LOGGER = LogManager.getLogger(bln.class);
     private static boolean sentNotification = false;
     public boolean a;
@@ -192,11 +192,15 @@ extends bjl<bet> {
             Wr wr = db.minecraft.US();
             return wr == null || !wr.afJ().isInventoryType();
         }
-        return super.a(bet2);
+        return true;
     }
 
     public boolean canRenderName(bet bet2) {
         return this.canRenderName(bet2, false);
+    }
+
+    protected jy a(pk var1) {
+        return this.a((bet)var1);
     }
 
     protected jy a(bet bet2) {

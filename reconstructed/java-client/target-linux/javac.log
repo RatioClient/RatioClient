@@ -169,35 +169,6 @@ import mc.auh.a;
       return this.getName();
                  ^
   symbol: method getName()
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06098/bjl.java:422: error: b(pr) in bjl cannot override b(T) in biv
-   protected float b(pr var1) {
-                   ^
-  return type float is not compatible with boolean
-  where T is a type-variable:
-    T extends pk declared in class biv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06098/bjl.java:445: error: incompatible types: jy cannot be converted to boolean
-            if (this.a((T)var1)) {
-                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06110/bln.java:195: error: abstract method a(T) in biv cannot be accessed directly
-        return super.a(bet2);
-                    ^
-  where T is a type-variable:
-    T extends pk declared in class biv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06110/bln.java:195: error: incompatible types: jy cannot be converted to boolean
-        return super.a(bet2);
-                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06110/bln.java:231: error: b(bet) in bln cannot override b(T) in biv
-    public void b(bet bet2) {
-                ^
-  return type void is not compatible with boolean
-  where T is a type-variable:
-    T extends pk declared in class biv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06110/bln.java:252: error: c(bet) in bln cannot override c(T) in bjl
-    public void c(bet bet2) {
-                ^
-  return type void is not compatible with boolean
-  where T is a type-variable:
-    T extends pr declared in class bjl
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06081/biu.java:107: error: no suitable method found for a(Class<CAP#1>)
          var2 = this.a(var1.getSuperclass());
                     ^
@@ -221,18 +192,6 @@ import mc.auh.a;
     CAP#2 extends pk from capture of ? extends pk
     CAP#3 extends Object super: CAP#4 from capture of ? super CAP#4
     CAP#4 extends pk from capture of ? extends pk
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06081/biu.java:118: error: incompatible types: bad type in conditional expression
-         return var3 != null ? var3 : this.m;
-                               ^
-    bln cannot be converted to biv<T>
-  where T is a type-variable:
-    T extends pk declared in method <T>a(pk)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06081/biu.java:118: error: incompatible types: bad type in conditional expression
-         return var3 != null ? var3 : this.m;
-                                          ^
-    bln cannot be converted to biv<T>
-  where T is a type-variable:
-    T extends pk declared in method <T>a(pk)
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06081/biu.java:297: error: 'void' type not allowed here
          var15.a("Location", c.a(var2, var4, var6));
                                 ^
@@ -589,9 +548,6 @@ import mc.auh.a;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00022/AE.java:40: error: recursive constructor invocation
       this("", var1, (K[])var2, var3, var4);
       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00547/K.java:190: error: incompatible types: biv<pk> cannot be converted to bkm
-                  bkm var38 = (bkm)var15.a(var35);
-                                          ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00547/K.java:516: error: incompatible types: Class<bbz> cannot be converted to Class<bbi>
             var1 = bbz.class;
                       ^
@@ -1213,6 +1169,9 @@ public class aNC implements aNE<Quaternionf> {
     method EI.A(cx) is not applicable
       (argument mismatch; invalid method reference
           incompatible types: Object cannot be converted to String)
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02197/aPH.java:92: error: incompatible types: Object cannot be converted to blb
+      for (blb var5 : this.cVN.getLayerRenderers()) {
+                                                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02183/aOu.java:46: error: incompatible types: aOv cannot be converted to Function<pf,Xy>
    private static final Function<pf, Xy> cUd = new aOv();
                                                ^
@@ -2181,15 +2140,6 @@ public class un extends uv<aib> {
                                                 ^
   symbol:   class render
   location: package net.badlion.clientcommon.mods
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06085/bjf.java:30: error: incompatible types: float cannot be converted to b
-         float var16 = var9.f().b(b.f).d.y;
-                                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06085/bjf.java:106: error: incompatible types: float cannot be converted to b
-               var13.f().a(b.f);
-                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06085/bjf.java:115: error: incompatible types: float cannot be converted to b
-               var13.f().a(b.f);
-                            ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05049/b.java:57: error: cannot find symbol
          var1.getCefSettings().windowless_rendering_enabled = true;
                               ^
@@ -3324,55 +3274,36 @@ class bdg$2$1 extends SimpleChannelInboundHandler<ByteBuf> {
       (argument mismatch; bho cannot be converted to bht)
     method bho.a(bfg) is not applicable
       (argument mismatch; bho cannot be converted to bfg)
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06080/bis.java:6: error: bis is not abstract and does not override abstract method a(pk) in biv
+public class bis extends bjo<vo> {
+       ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06080/bis.java:30: error: a(vo) in bis cannot override a(T) in bjl
+   protected jy a(vo var1) {
+                ^
+  return type jy is not compatible with boolean
+  where T is a type-variable:
+    T extends pr declared in class bjl
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06235/vo.java:403: error: 'void' type not allowed here
                } else if (this.d.h(this.j) > 256.0 && this.i++ >= 30 && this.j.b(this.d)) {
                                                                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06086/bjg.java:57: error: b(uo) in bjg cannot override b(T) in biv
-   private void b(uo var1) {
-                ^
-  attempting to assign weaker access privileges; was protected
-  where T is a type-variable:
-    T extends pk declared in class biv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06086/bjg.java:109: error: no suitable method found for a(zx,avh)
-            this.h.a(var3.l(), b.g);
-                  ^
-    method bjh.a(afh,String) is not applicable
-      (argument mismatch; zx cannot be converted to afh)
-    method bjh.a(zw,String) is not applicable
-      (argument mismatch; zx cannot be converted to zw)
-    method bjh.a(boq,zx) is not applicable
-      (argument mismatch; zx cannot be converted to boq)
-    method bjh.a(boq,int) is not applicable
-      (argument mismatch; zx cannot be converted to boq)
-    method bjh.a(zx,boq) is not applicable
-      (argument mismatch; avh cannot be converted to boq)
-    method bjh.a(bfd,bgg) is not applicable
-      (argument mismatch; zx cannot be converted to bfd)
-    method bjh.a(zx,b) is not applicable
-      (argument mismatch; avh cannot be converted to b)
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06100/bjx.java:11: error: a(wa,float) in bjx cannot override a(T,float) in bjo
    protected void a(wa var1, float var2) {
                   ^
   attempting to assign weaker access privileges; was public
   where T is a type-variable:
     T extends ps declared in class bjo
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06101/bkc.java:34: error: no suitable method found for a(zx,float)
-      this.e.a(var12, b.f);
-            ^
-    method bjh.a(afh,String) is not applicable
-      (argument mismatch; zx cannot be converted to afh)
-    method bjh.a(zw,String) is not applicable
-      (argument mismatch; zx cannot be converted to zw)
-    method bjh.a(boq,zx) is not applicable
-      (argument mismatch; zx cannot be converted to boq)
-    method bjh.a(boq,int) is not applicable
-      (argument mismatch; zx cannot be converted to boq)
-    method bjh.a(zx,boq) is not applicable
-      (argument mismatch; float cannot be converted to boq)
-    method bjh.a(bfd,bgg) is not applicable
-      (argument mismatch; zx cannot be converted to bfd)
-    method bjh.a(zx,b) is not applicable
-      (argument mismatch; float cannot be converted to b)
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06100/bjx.java:21: error: a(wa) in bjx cannot override a(T) in bjl
+   protected jy a(wa var1) {
+                ^
+  return type jy is not compatible with boolean
+  where T is a type-variable:
+    T extends pr declared in class bjl
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06103/bkm.java:37: error: a(we) in bkm cannot override a(T) in bjl
+   protected jy a(we var1) {
+                ^
+  return type jy is not compatible with boolean
+  where T is a type-variable:
+    T extends pr declared in class bjl
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06103/bkm.java:41: error: b(we) in bkm cannot override b(T) in bjo
    public void b(we var1) {
                ^
@@ -3683,10 +3614,14 @@ public class aRv implements Ut {
                 ^
     method biv.a(jy) is not applicable
       (argument mismatch; PlayerItemsLayer cannot be converted to jy)
-    method bjl.<V,U>a(U) is not applicable
+    method bjl.a(blb) is not applicable
       (<V,U>a(U) has protected access in bjl)
+    method bjl.a(pr) is not applicable
+      (argument mismatch; PlayerItemsLayer cannot be converted to pr)
     method bjl.a(boolean) is not applicable
       (argument mismatch; PlayerItemsLayer cannot be converted to boolean)
+    method bln.a(pk) is not applicable
+      (argument mismatch; PlayerItemsLayer cannot be converted to pk)
     method bln.a(bet) is not applicable
       (argument mismatch; PlayerItemsLayer cannot be converted to bet)
   where V,U are type-variables:
@@ -3774,5 +3709,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-632 errors
+622 errors
 14 warnings

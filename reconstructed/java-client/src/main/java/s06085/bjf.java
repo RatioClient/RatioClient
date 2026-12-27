@@ -1,6 +1,6 @@
 package mc;
 import java.util.Random;
-import mc.bgr.b;
+import static mc.bgr.f;
 import net.badlion.a.db;
 import net.badlion.client.Wrapper;
 import net.badlion.client.mods.render.ItemPhysic;
@@ -27,7 +27,7 @@ public class bjf extends biv<uz> {
          int var13 = this.a(var10);
          float var14 = 0.25F;
          float var15 = ns.a((var1.o() + var8) / 10.0F + var1.a) * 0.1F + 0.1F;
-         float var16 = var9.f().b(b.f).d.y;
+         float var16 = var9.f().b(eB.f).d.y;
          bfl.b((float)var2, (float)var4 + var15 + 0.25F * var16, (float)var6);
          if (var12 || this.b.g != null) {
             f var17 = Wrapper.getInstance().getActiveModProfile().getAnimations();
@@ -103,7 +103,7 @@ public class bjf extends biv<uz> {
                float var23 = var21 == 0.5F ? 0.0F : 0.3F;
                bfl.a(var21, var21, var21);
                bfl.b(0.0F, var23, 0.0F);
-               var13.f().a(b.f);
+               var13.f().a(eB.f);
                this.a.a(var11, var13);
                bfl.F();
             } else {
@@ -112,7 +112,7 @@ public class bjf extends biv<uz> {
                float var24 = var22 == 1.0F ? 0.0F : 0.2F;
                bfl.a(var22, var22, var22);
                bfl.b(0.0F, var24, 0.0F);
-               var13.f().a(b.f);
+               var13.f().a(eB.f);
                this.a.a(var11, var13);
                bfl.F();
                float var25 = var13.f().o.d.x;

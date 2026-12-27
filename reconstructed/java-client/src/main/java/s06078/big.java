@@ -3,7 +3,7 @@ import net.badlion.a.ais;
 import net.badlion.a.db;
 import net.badlion.clientcommon.util.aF;
 
-public class big extends bjl<um> {
+public class big extends bjl {  // raw: jar sig bjl<um>; javac-21 erasure-overload fix (see bjl)
    public static final jy a = new jy("textures/entity/armorstand/wood.png");
    public bky heldItem;
    public bks getHead;
@@ -16,6 +16,10 @@ public class big extends bjl<um> {
       this.a(this.heldItem);
       this.getHead = new bks(this.a().e);
       this.a(this.getHead);
+   }
+
+   protected jy a(pk var1) {
+      return this.a((um)var1);
    }
 
    protected jy a(um var1) {
