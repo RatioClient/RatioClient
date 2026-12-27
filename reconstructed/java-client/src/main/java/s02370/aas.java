@@ -9,6 +9,16 @@ import net.badlion.clientcommon.event.Event;
 import org.apache.commons.lang3.mutable.MutableBoolean;
 
 public class aas extends Ys {
+   static boolean eC(boolean var0) {
+      aTe = var0;
+      return var0;
+   }
+
+   static boolean eD(boolean var0) {
+      aTd = var0;
+      return var0;
+   }
+
    static boolean apr() {
       return aTe;
    }
@@ -151,6 +161,10 @@ public class aas extends Ys {
    static class b  extends aHe {
       private b(String var1) {
          super(var1, true);
+      }
+
+      b(String var1, aat var2) {
+         this(var1);
       }
 
       @Override

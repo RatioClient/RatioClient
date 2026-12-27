@@ -47,7 +47,7 @@ public class y extends bF {
       return var0.romanNumerals;
    }
 
-   private static final ImmutableMap<String, y.b> bZL = ImmutableMap.builder()
+   private static final ImmutableMap<String, y.b> bZL = ImmutableMap.<String, y.b>builder()
       .put(y.b.SHARPENED_SWORDS.upgradeName, y.b.SHARPENED_SWORDS)
       .put(y.b.REINFORCED_ARMOR.upgradeName, y.b.REINFORCED_ARMOR)
       .put(y.b.MANIAC_MINER.upgradeName, y.b.MANIAC_MINER)
@@ -56,7 +56,7 @@ public class y extends bF {
       .put(y.b.DRAGON_BUFF.upgradeName, y.b.DRAGON_BUFF)
       .put(y.b.DEADSHOT.upgradeName, y.b.DEADSHOT)
       .build();
-   private static final ImmutableMap<String, int[]> bZM = ImmutableMap.builder()
+   private static final ImmutableMap<String, int[]> bZM = ImmutableMap.<String, int[]>builder()
       .put(y.b.SHARPENED_SWORDS.upgradeName, new int[]{4})
       .put(y.b.REINFORCED_ARMOR.upgradeName, new int[]{2, 4, 8, 16})
       .put(y.b.MANIAC_MINER.upgradeName, new int[]{2, 4})
@@ -65,7 +65,7 @@ public class y extends bF {
       .put(y.b.DRAGON_BUFF.upgradeName, new int[]{5})
       .put(y.b.DEADSHOT.upgradeName, new int[]{1, 3, 5, 7})
       .build();
-   private static final ImmutableMap<String, int[]> bZN = ImmutableMap.builder()
+   private static final ImmutableMap<String, int[]> bZN = ImmutableMap.<String, int[]>builder()
       .put(y.b.SHARPENED_SWORDS.upgradeName, new int[]{8})
       .put(y.b.REINFORCED_ARMOR.upgradeName, new int[]{5, 10, 20, 30})
       .put(y.b.MANIAC_MINER.upgradeName, new int[]{4, 6})
@@ -74,7 +74,7 @@ public class y extends bF {
       .put(y.b.DRAGON_BUFF.upgradeName, new int[]{5})
       .put(y.b.DEADSHOT.upgradeName, new int[]{3, 5, 7, 10})
       .build();
-   private static final ImmutableList<String> bZO = ImmutableList.builder().add(new String[]{"Iron", "Gold", "Emerald", "Molten"}).build();
+   private static final ImmutableList<String> bZO = ImmutableList.<String>builder().add(new String[]{"Iron", "Gold", "Emerald", "Molten"}).build();
    private static final Pattern bZP = Pattern.compile("(§r)?§a\\w{1,16} purchased §r§6(?<name>\\w+ \\w+)(?<level> \\w{0,3})?§r");
    private static final Pattern bZQ = Pattern.compile("(§r)?§a\\w{1,16} purchased §r§6(?<name>[\\w \\-'!]+)§r");
    private final transient auh aUF = new auh(this);

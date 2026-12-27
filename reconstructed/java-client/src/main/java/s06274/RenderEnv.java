@@ -5,7 +5,7 @@ import net.optifine.model.ListQuadsOverlay;
 
 public class RenderEnv {
    private bgg[] arrayQuadsCtm = null;
-   private bgg[][] arrayQuadsCtmMultipass = null;
+   private java.util.List arrayQuadsCtmMultipass = null;
    private boolean[] borderFlags = null;
    private boolean[] borderFlags2 = null;
    private boolean[] borderFlags3 = null;

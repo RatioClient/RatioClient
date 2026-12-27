@@ -48,7 +48,7 @@ public class g extends Ys {
       return var0.actionEntries;
    }
 
-   static List c(g var0) {
+   static List<g.d> c(g var0) {
       return var0.bZq;
    }
 
@@ -401,7 +401,7 @@ public class g extends Ys {
    }
 
    public static class c extends aHe {
-      static String f(c var0) {
+      static String e(c var0) {
          return var0.command;
       }
 

@@ -13,6 +13,11 @@ public class A {
    private static final Logger LOGGER = LogManager.getLogger(A.class);
    private static Map<String, WY> cDA;
 
+   static Map<String, WY> B(Map<String, WY> var0) {
+      cDA = var0;
+      return var0;
+   }
+
    public static WY mm(String var0) {
       if (cDA == null) {
          bAA();

@@ -13,7 +13,7 @@ import java.util.NoSuchElementException;
 
 public class cm {
    public static <T> Iterable<T[]> a(Class<T> var0, Iterable<? extends Iterable<? extends T>> var1) {
-      return new cm.b<>(var0, b(Iterable.class, var1), null);
+      return new cm.b<>(var0, cm.b(Iterable.class, var1));
    }
 
    public static <T> Iterable<List<T>> a(Iterable<? extends Iterable<? extends T>> var0) {
@@ -58,7 +58,7 @@ public class cm {
 
       @Override
       public Iterator<T[]> iterator() {
-         return (Iterator<T[]>)(this.b.length <= 0 ? Collections.singletonList(cm.b(this.a, 0)).iterator() : new cm.b.a(this.a, this.b, null));
+         return (Iterator<T[]>)(this.b.length <= 0 ? Collections.singletonList(cm.b(this.a, 0)).iterator() : new cm.b.a(this.a, this.b));
       }
 
       static class a<T> extends UnmodifiableIterator<T[]> {
@@ -67,7 +67,7 @@ public class cm {
          private final Iterator<? extends T>[] c;
          private final T[] d;
 
-         private a(Class<T> var1, Iterable<? extends T>[] var2) {
+         a(Class<T> var1, Iterable<? extends T>[] var2) {
             this.b = var2;
             this.c = cm.b(Iterator.class, this.b.length);
 
@@ -135,7 +135,7 @@ public class cm {
             }
          }
 
-         public Object next() {
+         public T[] next() {
             return this.a();
          }
       }
