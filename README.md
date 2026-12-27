@@ -19,6 +19,7 @@ Java client recompile — current state: **5,787 / 6,360 staged sources compile 
 | S25 | 613 | 1,017 |
 | S26 | 573 | 954 |
 | S27 | 438 | 734 |
+| S28 | 403 | 671 |
 
 - Rate: ~30–100 sources per session while error families dominate (S25 −63 incl. the 48-file ambiguous-null family; S26 −40 incl. four decompiler-rename override families; S27 −135 incl. private-access/already-defined/access$NNN/values() families).
 - Remaining estimate: **~6–9 sessions** to a clean full recompile of the Java client.
