@@ -14,7 +14,7 @@ class bG implements bR {
    }
 
    @Override
-   public bS b(mc.adm var1, bfr var2, cj var3, int var4) {
+   public bS b(adm var1, bfr var2, cj var3, int var4) {
       return new bS(var1, var2, var3, var4);
    }
 }

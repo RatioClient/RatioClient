@@ -7,6 +7,10 @@ import java.util.List;
 
 public abstract class Up {
    private final boolean aKY;
+   // jar marks these final, but subclasses putfield them in their own
+   // ctors (legal in bytecode, illegal for javac on final super fields)
+   String[] aLc;
+   String[] aHe;
 
    public Up(boolean var1) {
       this.aKY = var1;

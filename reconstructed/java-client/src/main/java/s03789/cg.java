@@ -6,7 +6,7 @@ import mc.amx;
 
 class cg extends amx {
    private final cf gV;
-   cg(cf var1, mc.adm var2, int var3, int var4) {
+   cg(cf var1, adm var2, int var3, int var4) {
       super(var2, var3, var4);
       this.gV = var1;
    }

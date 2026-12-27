@@ -5,7 +5,7 @@ import mc.cj;
 
 
 public class bV extends bht {
-   public bV(mc.adm var1, bfr var2, cj var3, int var4) {
+   public bV(adm var1, bfr var2, cj var3, int var4) {
       super(var1, var2, var3, var4);
    }
 
@@ -36,7 +36,7 @@ public class bV extends bht {
    }
 
    @Override
-   protected bff createRegionRenderCache(mc.adm var1, cj var2, cj var3, int var4) {
+   protected bff createRegionRenderCache(adm var1, cj var2, cj var3, int var4) {
       return new bI(var1, var2, var3, var4);
    }
 }

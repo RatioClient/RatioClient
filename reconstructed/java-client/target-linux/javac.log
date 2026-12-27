@@ -16,20 +16,10 @@
                                                ^
   symbol:   class axh
   location: class mc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03713/bJ.java:11: error: cannot find symbol
-   public bJ(mc.adm var1, int var2, bfr var3, bR var4) {
-               ^
-  symbol:   class adm
-  location: class mc
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02152/aOP.java:6: error: cannot find symbol
    public aOP(mc.xi var1) {
                 ^
   symbol:   class xi
-  location: class mc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02198/aPI.java:10: error: cannot find symbol
-   aPI(mc.adm var1, GameProfile var2) {
-         ^
-  symbol:   class adm
   location: class mc
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02255/aQM.java:8: error: cannot find symbol
    aQM(aQJ var1, mc.atp var2, ato var3, anm var4, nt var5, boolean var6) {
@@ -61,55 +51,10 @@
                                       ^
   symbol:   class cj
   location: class mc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03710/bG.java:17: error: cannot find symbol
-   public bS b(mc.adm var1, bfr var2, cj var3, int var4) {
-                 ^
-  symbol:   class adm
-  location: class mc
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03711/bH.java:11: error: cannot find symbol
    public bht a(adm var1, bfr var2, mc.cj var3, int var4) {
                                       ^
   symbol:   class cj
-  location: class mc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03712/bI.java:13: error: cannot find symbol
-   public bI(mc.adm var1, cj var2, cj var3, int var4) {
-               ^
-  symbol:   class adm
-  location: class mc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03723/bT.java:11: error: cannot find symbol
-   public bT(mc.adm var1, bfr var2, cj var3, int var4) {
-               ^
-  symbol:   class adm
-  location: class mc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03724/bU.java:8: error: cannot find symbol
-   public bU(mc.adm var1, bfr var2, cj var3, int var4) {
-               ^
-  symbol:   class adm
-  location: class mc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03724/bU.java:35: error: cannot find symbol
-   protected bff createRegionRenderCache(mc.adm var1, cj var2, cj var3, int var4) {
-                                           ^
-  symbol:   class adm
-  location: class mc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03725/bV.java:8: error: cannot find symbol
-   public bV(mc.adm var1, bfr var2, cj var3, int var4) {
-               ^
-  symbol:   class adm
-  location: class mc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03725/bV.java:39: error: cannot find symbol
-   protected bff createRegionRenderCache(mc.adm var1, cj var2, cj var3, int var4) {
-                                           ^
-  symbol:   class adm
-  location: class mc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03729/bZ.java:15: error: cannot find symbol
-   public static zx a(alz var0, mc.adm var1, cj var2) {
-                                  ^
-  symbol:   class adm
-  location: class mc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03789/cg.java:9: error: cannot find symbol
-   cg(cf var1, mc.adm var2, int var3, int var4) {
-                 ^
-  symbol:   class adm
   location: class mc
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05049/b.java:33: warning: FwDispatcher is internal proprietary API and may be removed in a future release
 import sun.awt.FwDispatcher;
@@ -862,26 +807,6 @@ final class ND implements Xg<NB> {
                                                           ^
   symbol:   method replaceFirst(String,String)
   location: variable var0x of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00834/PV.java:12: error: cannot find symbol
-      this.aGF = var2;
-          ^
-  symbol: variable aGF
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00834/PV.java:18: error: cannot find symbol
-      return this.aGF != null && this.aGF.length != 0 && var1 != null ? this.aGE + var1 : this.aGE;
-                 ^
-  symbol: variable aGF
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00834/PV.java:18: error: cannot find symbol
-      return this.aGF != null && this.aGF.length != 0 && var1 != null ? this.aGE + var1 : this.aGE;
-                                     ^
-  symbol: variable aGF
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00838/PZ.java:10: error: cannot find symbol
-      this.aHe = var3;
-          ^
-  symbol: variable aHe
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00838/PZ.java:15: error: cannot find symbol
-      return this.aHe;
-                 ^
-  symbol: variable aHe
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00852/Pn.java:25: error: cannot find symbol
          this.aFC[var3].a(var1, var2[var3]);
                        ^
@@ -906,14 +831,6 @@ final class ND implements Xg<NB> {
   required: int,Float,Float,Float,Float
   found:    int,Vector4f
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00866/QA.java:18: error: cannot find symbol
-      this.aHP = var4;
-          ^
-  symbol: variable aHP
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00866/QA.java:22: error: cannot find symbol
-      return this.aHG.c(this.aHO, this.aHP[var1]);
-                                      ^
-  symbol: variable aHP
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00991/ST.java:42: error: incompatible types: SU cannot be converted to Ui<V>
             var5 = new SU(this);
                    ^
@@ -976,74 +893,6 @@ final class ND implements Xg<NB> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00914/Qw.java:75: error: incompatible types: Object[] cannot be converted to Float[]
       Float[] var31 = var26.toArray(new Float[0]);
                                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00867/QB.java:17: error: cannot find symbol
-      this.aHP = var3;
-          ^
-  symbol: variable aHP
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00867/QB.java:22: error: cannot find symbol
-      boolean var2 = this.aHQ.equals(this.aHP[var1]);
-                                         ^
-  symbol: variable aHP
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00875/QJ.java:18: error: cannot find symbol
-      this.aHV = var4;
-          ^
-  symbol: variable aHV
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00875/QJ.java:22: error: cannot find symbol
-      return this.aHG.c(this.aHU, this.aHV[var1]);
-                                      ^
-  symbol: variable aHV
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00879/QN.java:14: error: cannot find symbol
-      this.aHX = var2;
-          ^
-  symbol: variable aHX
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00879/QN.java:18: error: cannot find symbol
-      for (int var2 = 0; var2 < this.aHX.length; var2++) {
-                                    ^
-  symbol: variable aHX
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00879/QN.java:19: error: cannot find symbol
-         if (this.aHX[var2].equalsIgnoreCase(var1)) {
-                 ^
-  symbol: variable aHX
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00883/QR.java:18: error: cannot find symbol
-      this.aHZ = var4;
-          ^
-  symbol: variable aHZ
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00883/QR.java:22: error: cannot find symbol
-      return this.aHG.c(this.aHY, this.aHZ[var1]);
-                                      ^
-  symbol: variable aHZ
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00885/QT.java:18: error: cannot find symbol
-      this.aIb = var4;
-          ^
-  symbol: variable aIb
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00885/QT.java:22: error: cannot find symbol
-      return this.aHG.c(this.aIa, this.aIb[var1]);
-                                      ^
-  symbol: variable aIb
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00908/Qq.java:16: error: cannot find symbol
-      this.aHH = var2;
-          ^
-  symbol: variable aHH
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00908/Qq.java:20: error: cannot find symbol
-      for (int var2 = 0; var2 < this.aHH.length; var2++) {
-                                    ^
-  symbol: variable aHH
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00908/Qq.java:21: error: cannot find symbol
-         if (this.aHH[var2].equals(var1)) {
-                 ^
-  symbol: variable aHH
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00915/Qx.java:17: error: cannot find symbol
-      this.aHL = var2;
-          ^
-  symbol: variable aHL
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00915/Qx.java:24: error: cannot find symbol
-      for (int var3 = 0; var3 < this.aHL.length; var3++) {
-                                    ^
-  symbol: variable aHL
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00915/Qx.java:25: error: cannot find symbol
-         if (this.aHL[var3].equals(var1)) {
-                 ^
-  symbol: variable aHL
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05844/ahv.java:124: error: for-each not applicable to expression type
       for (cq var6 : cq.c.a) {
                          ^
@@ -1064,18 +913,6 @@ final class ND implements Xg<NB> {
                                  ^
   required: array or java.lang.Iterable
   found:    int
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00920/RB.java:16: error: cannot find symbol
-      this.aIo = var2;
-          ^
-  symbol: variable aIo
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00920/RB.java:20: error: cannot find symbol
-      for (int var2 = 0; var2 < this.aIo.length; var2++) {
-                                    ^
-  symbol: variable aIo
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00920/RB.java:21: error: cannot find symbol
-         String var3 = this.aIo[var2];
-                           ^
-  symbol: variable aIo
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00973/SB.java:24: error: cannot find symbol
             Integer[] var5 = Sf.Uf();
                                ^
@@ -1123,14 +960,6 @@ final class ND implements Xg<NB> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01120/Uq.java:27: error: incompatible types: Object[] cannot be converted to String[]
             this.aLa = var2.toArray(new String[0]);
                                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01121/Ur.java:8: error: cannot find symbol
-      this.aLc = var2;
-          ^
-  symbol: variable aLc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01121/Ur.java:13: error: cannot find symbol
-      return this.aLc;
-                 ^
-  symbol: variable aLc
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01249/XM.java:18: error: method a in class XK cannot be applied to given types;
       JsonElement var1 = XK.a(this.aPL, this.acT);
                            ^
@@ -1663,18 +1492,6 @@ public class adc extends acY<acf> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02513/adc.java:10: error: incompatible types: acf cannot be converted to JsonElement
       return this.d((JsonElement)var1);
                                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02562/aeY.java:11: error: cannot find symbol
-      this.baP = var2;
-          ^
-  symbol: variable baP
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02562/aeY.java:16: error: cannot find symbol
-      ArrayList var1 = db.getInstance().fd().fJ(this.baP[0]);
-                                                    ^
-  symbol: variable baP
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02562/aeY.java:17: error: cannot find symbol
-      this.baQ.nameHistory.a(var1, this.baP[0]);
-                                       ^
-  symbol: variable baP
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02566/aec.java:42: error: cannot find symbol
       var6.removeIf(var0 -> var0.removed);
                                 ^
@@ -1951,9 +1768,21 @@ class bA implements bi {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03704/bA.java:11: error: method does not override or implement a method from a supertype
    @Override
    ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03710/bG.java:6: error: bG is not abstract and does not override abstract method b(adm,bfr,cj,int) in bR
+class bG implements bR {
+^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03710/bG.java:16: error: method does not override or implement a method from a supertype
+   @Override
+   ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03710/bG.java:18: error: incompatible types: net.badlion.a.cj cannot be converted to mc.cj
+      return new bS(var1, var2, var3, var4);
+                                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03711/bH.java:5: error: bH is not abstract and does not override abstract method a(adm,bfr,cj,int) in bhu
 class bH implements bR {
 ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03711/bH.java:17: error: incompatible types: net.badlion.a.adm cannot be converted to mc.adm
+      return new bT(var1, var2, var3, var4);
+                    ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03712/bI.java:17: error: p(cj) in bI cannot implement p(cj) in adq
    public alz p(cj var1) {
               ^
@@ -1969,14 +1798,12 @@ class bH implements bR {
          return !var5.d(var4) ? afi.a.Q() : super.p(var1);
                                                    ^
     mc.alz cannot be converted to net.badlion.a.alz
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03723/bT.java:12: error: incompatible types: net.badlion.a.cj cannot be converted to mc.cj
+      super(var1, var2, var3, var4);
+                        ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03724/bU.java:18: error: d has protected access in bht
             ce var6 = (ce)((bht)this).d;
                                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03729/bZ.java:20: error: cannot find symbol
-         zw var5 = var3.c((mc.adm)var1, var2);
-                             ^
-  symbol:   class adm
-  location: class mc
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03743/bn.java:23: error: no suitable method found for a(mc.cq.a)
          if (var4 == ahw.a.a(var6.k())) {
                           ^
@@ -3947,5 +3774,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-671 errors
+632 errors
 14 warnings

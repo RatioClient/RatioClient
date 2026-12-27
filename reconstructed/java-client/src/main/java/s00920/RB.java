@@ -11,6 +11,7 @@ class RB implements Ui<String> {
 
 
    private final Rq aIn;
+   private final String[] aIo;
    RB(Rq var1, String[] var2) {
       this.aIn = var1;
       this.aIo = var2;

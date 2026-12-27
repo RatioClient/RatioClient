@@ -12,12 +12,12 @@ import mc.zx;
 import org.apache.logging.log4j.LogManager;
 
 public class bZ {
-   public static zx a(alz var0, mc.adm var1, cj var2) {
+   public static zx a(alz var0, adm var1, cj var2) {
       afh var3 = var0.c();
 
       try {
          zx var4 = null;
-         zw var5 = var3.c((mc.adm)var1, var2);
+         zw var5 = var3.c((adm)var1, var2);
          if (var5 != null) {
             afh var6 = var5 instanceof yo && !var3.M() ? afh.a(var5) : var3;
             var4 = new zx(var5, 1, var6.j(var1, var2));

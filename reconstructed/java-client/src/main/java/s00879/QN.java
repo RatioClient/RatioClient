@@ -9,6 +9,7 @@ class QN implements Ui<String> {
 
 
    private final Qw aHM;
+   private final String[] aHX;
    QN(Qw var1, String[] var2) {
       this.aHM = var1;
       this.aHX = var2;

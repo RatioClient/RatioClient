@@ -11,6 +11,7 @@ class Qq implements Ui<String> {
 
 
    private final Qm aHE;
+   private final String[] aHH;
    Qq(Qm var1, String[] var2) {
       this.aHE = var1;
       this.aHH = var2;
