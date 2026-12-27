@@ -3661,36 +3661,6 @@ class bpz$2 implements bqb<bpw> {
              ^
   where T is a type-variable:
     T extends Object declared in class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06169/cq$1.java:4: error: cannot find symbol
-   static final int[] $SwitchMap$net$minecraft$util$EnumFacing$Plane = new int[mc.cq.c.values().length];
-                                                                                 ^
-  symbol:   variable cq
-  location: class mc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06169/cq$1.java:7: error: cannot find symbol
-         $SwitchMap$net$minecraft$util$EnumFacing$Plane[cq.c.PA.ordinal()] = 1;
-                                                            ^
-  symbol:   variable PA
-  location: variable c of type cq
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06169/cq$1.java:12: error: cannot find symbol
-         $SwitchMap$net$minecraft$util$EnumFacing$Plane[cq.c.PB.ordinal()] = 2;
-                                                            ^
-  symbol:   variable PB
-  location: variable c of type cq
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06169/cq$1.java:51: error: cannot find symbol
-         $SwitchMap$net$minecraft$util$EnumFacing$Axis[cq.a.A.ordinal()] = 1;
-                                                           ^
-  symbol:   variable A
-  location: variable a of type cq
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06169/cq$1.java:56: error: cannot find symbol
-         $SwitchMap$net$minecraft$util$EnumFacing$Axis[cq.a.B.ordinal()] = 2;
-                                                           ^
-  symbol:   variable B
-  location: variable a of type cq
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06169/cq$1.java:61: error: cannot find symbol
-         $SwitchMap$net$minecraft$util$EnumFacing$Axis[cq.a.C.ordinal()] = 3;
-                                                           ^
-  symbol:   variable C
-  location: variable a of type cq
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06171/dn$1.java:13: error: incompatible types: dn cannot be converted to String
       return eb.a[((eb)dn.b(this.this$0).get(this.val$key)).a()];
                                 ^
@@ -3977,5 +3947,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-677 errors
+671 errors
 14 warnings
