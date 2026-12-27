@@ -58,7 +58,7 @@ public class Launch {
    @aBP
    public static void main(String[] var0) {
       Class.forName(EncryptionHooks.class.getName());
-      ArrayList var1 = new ArrayList<>(Arrays.asList(var0));
+      ArrayList<String> var1 = new ArrayList<>(Arrays.asList(var0));
       if (var1.contains("--generate-profile")) {
          try {
             int var9 = var1.indexOf("--generate-profile");

@@ -121,7 +121,7 @@ public abstract class ahv extends afh {
       aui var3 = new aui(0.0, 0.0, 0.0);
       int var4 = this.f(var1, var2);
 
-      for (cq var6 : cq.c.a) {
+      for (cq var6 : cqPlaneHelper.a()) {
          cj var7 = var2.a(var6);
          int var8 = this.f(var1, var7);
          if (var8 < 0) {
@@ -139,7 +139,7 @@ public abstract class ahv extends afh {
       }
 
       if ((Integer)var1.p(var2).b(b) >= 8) {
-         for (cq var11 : cq.c.a) {
+         for (cq var11 : cqPlaneHelper.a()) {
             cj var12 = var2.a(var11);
             if (this.b(var1, var12, var11) || this.b(var1, var12.a(), var11)) {
                var3 = var3.normalizeThis().addThis(0.0, -6.0, 0.0);
@@ -160,7 +160,7 @@ public abstract class ahv extends afh {
       double var11 = 0.0;
       int var13 = this.getEffectiveFlowDecay(var1, var4, var5, var6);
 
-      for (cq var17 : cq.c.a.a()) {
+      for (cq var17 : cqPlaneHelper.b()) {
          int var18 = var4 + var17.g();
          int var19 = var5 + var17.h();
          int var20 = var6 + var17.i();
@@ -186,7 +186,7 @@ public abstract class ahv extends afh {
       if ((Integer)var1.p(var2).b(b) >= 8) {
          cj.a var28 = aQG.av(0, 0, 0);
 
-         for (cq var33 : cq.c.a.a()) {
+         for (cq var33 : cqPlaneHelper.b()) {
             int var34 = var4 + var33.g();
             int var35 = var5 + var33.h();
             int var37 = var6 + var33.i();

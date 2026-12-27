@@ -16,7 +16,7 @@ public class Az extends AC<Az> {
    }
 
    public Az(String var1, String var2) {
-      this(var1, var2);
+      this(var1, var2, (String[])null);
    }
 
    public Az(gN var1) {
@@ -24,7 +24,7 @@ public class Az extends AC<Az> {
    }
 
    public Az(String var1, gN var2) {
-      this(var1, var2);
+      this(var1, var2, (String[])null);
    }
 
    public Az(String var1, gN var2, String... var3) {

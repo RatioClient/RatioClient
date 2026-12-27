@@ -22,7 +22,7 @@ public class ayk extends axT {
       if (var3 != 1) {
          throw new IOException();
       } else {
-         HashMap var4 = new HashMap();
+         HashMap<String, axS> var4 = new HashMap<>();
          int var5 = var2.readInt();
 
          for (int var6 = 0; var6 < var5; var6++) {

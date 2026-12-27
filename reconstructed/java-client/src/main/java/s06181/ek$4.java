@@ -8,6 +8,7 @@ class ek$4 implements Runnable {
    private final el val$enumconnectionstate1;
    private final el val$enumconnectionstate;
    private final ek this$0;
+   private final GenericFutureListener[] val$futureListeners;
    ek$4(ek var1, el var2, el var3, ff var4, GenericFutureListener[] var5) {
       this.this$0 = var1;
       this.val$enumconnectionstate = var2;

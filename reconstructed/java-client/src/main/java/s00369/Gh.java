@@ -16,7 +16,7 @@ public class Gh extends zt {
       this.ahv = var1;
       this.bT("ts-menu-user");
       this.CF = new Ae<Ae<Ae<Ae<Ae<?>>>>>(ahu).bT("ts-menu-user-icon").bx(true).a(Ae.a.BOTH).a(this.color);
-      Object var3 = var1.name;
+      String var3 = var1.name;
       if (var1.id == db.jJ.SU()) {
          var3 = acv.BOLD + var3;
       }
@@ -24,7 +24,7 @@ public class Gh extends zt {
       this.d(
          new zu[]{
             this.CF,
-            this.YP = new Ah<Ah<?>>((String)var3).bT("ts-menu-user-name"),
+            this.YP = new Ah<Ah<?>>(var3).bT("ts-menu-user-name"),
             this.ahw = new Ae<Ae<?>>(var1.userTalkPower < var2.aGp && !var1.aGt ? pm.JV : pm.JU).bT("ts-menu-user-mic-icon")
          }
       );
@@ -34,12 +34,12 @@ public class Gh extends zt {
    @Override
    public void tick() {
       super.tick();
-      Object var1 = this.ahv.name;
+      String var1 = this.ahv.name;
       if (this.ahv.id == db.jJ.SU()) {
          var1 = acv.BOLD + var1;
       }
 
-      this.YP.ca((String)var1);
+      this.YP.ca(var1);
       aCN var2 = this.Hv.zs().HH().getColor();
       if (this.ahv.soundMuted) {
          this.CF.cb(pm.JW);

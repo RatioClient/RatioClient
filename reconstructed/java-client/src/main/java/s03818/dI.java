@@ -205,7 +205,7 @@ public class dI implements dP, gl {
             }
          }
 
-         ArrayList var6 = new ArrayList();
+         ArrayList<gn> var6 = new ArrayList<>();
 
          for (Entry var8 : this.emoteKeybindConfigs.entrySet()) {
             if (ej.V((String)var8.getKey())) {

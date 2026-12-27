@@ -18,6 +18,10 @@ public class bnp {
    private final bmj b;
    private final File c;
    private final MinecraftSessionService d;
+
+   static MinecraftSessionService a(bnp var0) {
+      return var0.d;
+   }
    private final LoadingCache<GameProfile, Map<Type, MinecraftProfileTexture>> e;
 
    public bnp(bmj var1, File var2, MinecraftSessionService var3) {

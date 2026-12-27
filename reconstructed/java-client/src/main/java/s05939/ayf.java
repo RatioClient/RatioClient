@@ -17,6 +17,10 @@ public class ayf extends axu implements ayg {
    private nb s;
    private awi t;
    private boolean u = true;
+
+   static nb b(ayf var0) {
+      return var0.s;
+   }
    private avw searchField;
 
    public ayf(axu var1, nb var2) {

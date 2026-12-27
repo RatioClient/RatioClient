@@ -511,7 +511,7 @@ public class K {
       if (var0.v.s.get(0) != var0) {
          return null;
       } else {
-         Class<bbz> var1 = bbz.class;
+         Class<? extends bbz> var1 = bbz.class;
          if (var0.b != 32.0F) {
             var1 = bbi.class;
          }

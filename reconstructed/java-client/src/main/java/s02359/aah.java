@@ -231,7 +231,7 @@ public class aah extends Ys {
 
       Object var13 = var10 == null ? db.minecraft.a(var1, db.minecraft.kA(), var2).getModel() : var10;
       boolean var14 = false;
-      Object var15;
+      List var15;
       if (var9 && var12) {
          var15 = new ArrayList();
          List var16 = (List)this.modelToProcessedLinesCache.getIfPresent(var13);
@@ -744,13 +744,13 @@ public class aah extends Ys {
    }
 
    private List<VD> buildQuadList(XX var1, Xk var2, Xi var3) {
-      Object var4;
+      List<VD> var4;
       if (var3 == null) {
          VC var5 = db.minecraft.a(var1, db.minecraft.kA(), var2);
          var4 = new ArrayList<>(var5.a(var1, null, 0L));
 
          for (Xe var9 : Xe.values()) {
-            ((List)var4).addAll(var5.a(var1, var9, 0L));
+            var4.addAll(var5.a(var1, var9, 0L));
          }
       } else {
          var4 = aah.b.d(var3);

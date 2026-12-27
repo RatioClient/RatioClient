@@ -83,7 +83,7 @@ public class et implements JsonDeserializer<net.badlion.a.ex> {
    }
 
    public static String[] a(JsonArray var0) {
-      ArrayList var1 = new ArrayList(var0.size());
+      ArrayList<String> var1 = new ArrayList<>(var0.size());
       int var2 = 0;
 
       for (int var3 = var0.size(); var2 < var3; var2++) {

@@ -40,9 +40,9 @@ public class alc {
             alv var28 = var3.aLA() == alL.PUZZLE ? (alv)var1.tickStylePuzzle.getValue() : (alv)var1.tickStyle.getValue();
             WY var21 = var3.aLG().asColor();
             String[] var22 = this.a(var3, var28);
-            Object var23 = var22[0];
-            Object var24 = var22[1];
-            Object var25 = var22[2];
+            String var23 = var22[0];
+            String var24 = var22[1];
+            String var25 = var22[2];
             db.iW.z(var13 * this.bsC.btY, var15 * this.bsC.btY, 0.0);
             db.iW.A((float)var18, 0.0F, 0.0F, 1.0F);
             if (var23 != null) {

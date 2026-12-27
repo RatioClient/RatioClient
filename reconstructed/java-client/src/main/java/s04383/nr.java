@@ -19,7 +19,7 @@ public class nr extends wD {
    protected Es<?> sN() {
       String var1 = "center-blcs-menu-container";
       Es var2 = this.sM();
-      return (Es<?>)var2.d(new zu[]{new zt().bT(var1).d(new zu[]{this.Ew = new zV().bT("lite-settings-center-blcs-menu-container-search").n(this.c(this.Rk))})});
+      return (Es<?>)var2.d(new zu[]{new zt().bT(var1).d(new zu[]{this.Ew = new zV().bT("lite-settings-center-blcs-menu-container-search").n((java.util.Collection<zV.a>)this.c(this.Rk))})});
    }
 
    @Override

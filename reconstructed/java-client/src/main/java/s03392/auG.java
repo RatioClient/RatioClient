@@ -28,7 +28,7 @@ public class auG extends net.badlion.clientcommon.mods.render.aO<auV> {
       var0.biJ();
    }
 
-   static LinkedList e(auG var0) {
+   static LinkedList<auV> e(auG var0) {
       return var0.childMods;
    }
 

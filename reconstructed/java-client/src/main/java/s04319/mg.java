@@ -6,7 +6,7 @@ public class mg extends lV {
    public mg() {
       super("sidebar-insider-menu");
       Ew var1 = (Ew)new Ew()
-         .d(new zu[]{new zt().bT("sidebar-insider-menu-container").y(this.Ew = new zV().bT("sidebar-insider-menu-container-search").n(this.qW()))});
+         .d(new zu[]{new zt().bT("sidebar-insider-menu-container").y(this.Ew = new zV().bT("sidebar-insider-menu-container-search").n((java.util.Collection<zV.a>)this.qW()))});
       var1.a(aHj.PREMIUM);
       this.BI = var1.sk();
       this.BI.a(new Kg());

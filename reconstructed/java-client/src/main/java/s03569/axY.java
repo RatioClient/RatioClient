@@ -16,7 +16,7 @@ public class axY extends axT {
 
    @Override
    public Collection<axS> bmA() {
-      HashMap var1 = new HashMap();
+      HashMap<String, axS> var1 = new HashMap<>();
       String[] var2 = this.data.split("\n");
       if (var2.length <= 1) {
          throw new IOException();

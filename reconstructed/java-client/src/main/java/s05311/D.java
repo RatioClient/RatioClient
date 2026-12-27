@@ -285,7 +285,7 @@ public class D extends bF {
       boolean var2 = var1 != null && (net.badlion.a.db.getInstance().fr().is1_14AndUp() || !var1.f(this.bHk).isEmpty());
       this.cai.clear();
       if (var2) {
-         Object var3 = WY.getTextWithoutFormattingCodes(var1.e(this.bHk));
+         String var3 = WY.getTextWithoutFormattingCodes(var1.e(this.bHk));
          this.cai.b(WY.BOLD + var3, this.blockNameColor);
          if (this.showCoords.booleanValue()) {
             this.cai.b("(" + this.bHk.getX() + ", " + this.bHk.getY() + ", " + this.bHk.getZ() + ")", this.coordsColor);

@@ -123,14 +123,14 @@ public class Im extends Ab<Im> {
             this.akF = new AS();
          }
 
-         Object var6;
+         List var6;
          if (this.akG == null) {
             var6 = this.itemStack.dB(false);
          } else {
             String var3 = this.akG.get();
             var6 = new ArrayList();
             if (var3 != null) {
-               ((List)var6).addAll(Arrays.asList(var3.split("\n")));
+               var6.addAll(Arrays.asList(var3.split("\n")));
             }
          }
 

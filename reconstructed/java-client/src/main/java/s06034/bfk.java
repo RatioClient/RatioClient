@@ -54,6 +54,10 @@ public class bfk implements bnj {
    public static boolean a;
    public static int b;
    private ave h;
+
+   static ave a(bfk var0) {
+      return var0.h;
+   }
    private final bni i;
    private Random j = new Random();
    private float k;

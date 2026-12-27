@@ -150,7 +150,7 @@ public class aMY {
                   var23 = var33;
                }
 
-               ArrayList var34 = new ArrayList();
+               ArrayList<String> var34 = new ArrayList<>();
 
                for (String var41 : var23) {
                   if (!var34.contains(var41)) {

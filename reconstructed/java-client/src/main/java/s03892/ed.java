@@ -200,7 +200,7 @@ public class ed implements dP, gl {
             }
          }
 
-         ArrayList var5 = new ArrayList();
+         ArrayList<gn> var5 = new ArrayList<>();
 
          for (Entry var7 : this.sprayKeybindConfigs.entrySet()) {
             var5.add(new gn(LC.b("Sprays"), (String)var7.getKey(), (gm)var7.getValue(), new eg(this, var7), false));

@@ -384,7 +384,7 @@ public class aza extends net.badlion.clientcommon.mods.render.bF {
    }
 
    public ayY[] bnu() {
-      ArrayList var1 = new ArrayList();
+      ArrayList<ayY> var1 = new ArrayList<>();
       var1.add(azi.coU);
       if (bnx().boa()) {
          bnx().bod().getInputDevices().stream().map(var0 -> new ayY(var0.getDeviceName())).forEach(var1::add);
@@ -394,7 +394,7 @@ public class aza extends net.badlion.clientcommon.mods.render.bF {
    }
 
    public ayY[] bnv() {
-      ArrayList var1 = new ArrayList();
+      ArrayList<ayY> var1 = new ArrayList<>();
       var1.add(azi.coU);
       if (bnx().boa()) {
          bnx().bod().getOutputDevices().stream().map(var0 -> new ayY(var0.getDeviceName())).forEach(var1::add);

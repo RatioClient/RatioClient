@@ -16,7 +16,7 @@ public class asD {
             var4 = var3[1];
          }
 
-         ArrayList var5 = new ArrayList();
+         ArrayList<String> var5 = new ArrayList<>();
          if (var4 == null) {
             for (apt var9 : apt.values()) {
                var5.add(var9.getWarpName());

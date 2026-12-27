@@ -102,7 +102,7 @@ public class afo {
             }
          }
 
-         HashSet var10 = Sets.newHashSet(var1);
+         HashSet<String> var10 = Sets.<String>newHashSet(var1);
          var10.addAll(var6);
          return var10.toArray(new String[0]);
       } else {

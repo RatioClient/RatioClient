@@ -3,6 +3,8 @@ import com.mojang.authlib.GameProfile;
 import com.mojang.authlib.ProfileLookupCallback;
 
 final class lt$2 implements ProfileLookupCallback {
+   private final GameProfile[] val$agameprofile;
+
    lt$2(GameProfile[] var1) {
       this.val$agameprofile = var1;
    }

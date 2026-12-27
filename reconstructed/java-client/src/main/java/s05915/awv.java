@@ -196,7 +196,7 @@ public class awv extends axu {
 
    private void a(String var1, String var2) {
       if (var1.length() >= 1) {
-         List var3 = db.minecraft.Vl().dT(var1);
+         List<String> var3 = db.minecraft.Vl().dT(var1);
          if (!var3.isEmpty()) {
             this.r = true;
             this.a(var3.toArray(new String[0]));

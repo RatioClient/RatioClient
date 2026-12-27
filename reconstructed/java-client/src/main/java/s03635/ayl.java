@@ -18,7 +18,7 @@ public class ayl extends axT {
 
    @Override
    protected Collection<axS> bmA() {
-      HashMap var1 = new HashMap();
+      HashMap<String, axS> var1 = new HashMap<>();
 
       for (net.badlion.a.ayl.a var3 : this.bmK()) {
          String var4 = var3.area != null && !var3.area.isEmpty() ? var3.area : "Imported Waypoints";

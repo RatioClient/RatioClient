@@ -10,6 +10,10 @@ final class AuhNames {
       return var0 == a.b;
    }
 
+   static a cb() {
+      return a.b;
+   }
+
 
 
 

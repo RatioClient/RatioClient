@@ -374,7 +374,7 @@ public class aaR extends Ys {
       } else if (var1.enableGlassBorders.isFalse()) {
          return var0;
       } else {
-         ArrayList var2 = new ArrayList<>(Arrays.asList(var0));
+         ArrayList<String> var2 = new ArrayList<>(Arrays.asList(var0));
          boolean var3 = !var1.enableGlassBlockConnectedTextures.getValue();
          boolean var4 = !var1.enableGlassPaneConnectedTextures.getValue();
          Iterator var5 = var2.iterator();

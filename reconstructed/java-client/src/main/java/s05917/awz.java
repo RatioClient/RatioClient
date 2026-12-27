@@ -139,7 +139,7 @@ public class awz extends axu {
       }
 
       aOX var8 = ave.A().getLoadingScreenManager();
-      Object var7;
+      String var7;
       if (this.message != null) {
          var7 = this.message;
       } else if (this.g == null) {

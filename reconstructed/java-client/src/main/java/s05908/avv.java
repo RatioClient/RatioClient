@@ -180,7 +180,7 @@ public class avv extends avp {
 
             while (var12.hasNext()) {
                Entry var13 = (Entry)var12.next();
-               Object var14 = ((Comparable)var13.getValue()).toString();
+               String var14 = ((Comparable)var13.getValue()).toString();
                if (var13.getValue() == Boolean.TRUE) {
                   var14 = "" + ANames.kEnum() + var14;
                } else if (var13.getValue() == Boolean.FALSE) {

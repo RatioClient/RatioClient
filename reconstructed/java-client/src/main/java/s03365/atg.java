@@ -437,8 +437,8 @@ public class atg extends Ys {
          bYA.h(var5.x + 0.5F, var5.y + 0.5F, var5.z + 0.5F, var3.x + 0.5F, var3.y + 0.5F, var3.z + 0.5F, this.polyhedronLine);
       }
 
-      for (Entry var7 : bYy.entrySet()) {
-         this.a((atg.c)var7.getValue(), var7.getKey() == 0 ? this.polyhedronFirstMarker : this.polyhedronSecondaryMarker);
+      for (Entry<Integer, atg.c> var7 : bYy.entrySet()) {
+         this.a(var7.getValue(), var7.getKey() == 0 ? this.polyhedronFirstMarker : this.polyhedronSecondaryMarker);
       }
    }
 

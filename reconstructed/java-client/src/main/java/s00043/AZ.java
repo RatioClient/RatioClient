@@ -144,7 +144,7 @@ public class AZ extends Ab<AZ> implements Bb {
                   }
                ),
             !var4 ? null : new Ah(LC.b("Order:")).bT("color-picker-popup-effect-title"),
-            !var4 ? null : new IB(this.color.bqX(), aCN.c.values(), this.color::a).bT("color-picker-popup-effect-swipe"),
+            !var4 ? null : new IB<>(this.color.bqX(), aCN.c.values(), this.color::a).bT("color-picker-popup-effect-swipe"),
             !var4
                ? null
                : new zt()

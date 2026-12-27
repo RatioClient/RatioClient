@@ -66,7 +66,7 @@ public class wD extends wz {
                      this.Rr = new Ab<Ab<Ab<?>>>()
                         .bT("lite-settings-center-blcs-menu-container-header")
                         .y(this.Rs = new Ah<Ah<?>>(LC.b(this.Rk.getName())).bT("lite-cmm-mod-options-header-title")),
-                     this.Ew = new zV().bT("lite-settings-center-blcs-menu-container-search").n(this.c(this.Rk))
+                     this.Ew = new zV().bT("lite-settings-center-blcs-menu-container-search").n((java.util.Collection<zV.a>)this.c(this.Rk))
                   }
                )
          }
