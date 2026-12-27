@@ -7,7 +7,7 @@ import org.jetbrains.annotations.NotNull;
 import org.joml.Vector3i;
 
 public class Ms<T> implements Iterable<T> {
-   public Ms iterator() {
+   public Iterator<T> iterator() {
       return this.NW();
    }
 

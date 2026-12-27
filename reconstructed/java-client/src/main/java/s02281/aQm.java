@@ -97,7 +97,7 @@ public class aQm implements WK {
 
    @Override
    public InputStream s(WJ var1) {
-      jy var2 = ((aQl)var1).getResourceLocation();
+      mc.jy var2 = ((aQl)var1).getResourceLocation();
       return this.cXc.c().a(var2);
    }
 

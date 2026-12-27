@@ -314,6 +314,39 @@ public class MP {
       return this.azj;
    }
 
+   public void a(ML var1) {
+      if (var1.isLoaded()) {
+         return;
+      }
+
+      MR var2 = this.Px();
+      if (!var2.b(var1)) {
+         var2.release();
+         int var3 = var2.getSize();
+         boolean var4 = var2 == db.customFontManager.Lw();
+         var2 = new MR(var2);
+         if (var4) {
+            db.customFontManager.a(var3, var2);
+         } else {
+            this.azi = var2;
+            Iterator var5 = db.customFontManager.aqi.values().iterator();
+
+            while (var5.hasNext()) {
+               Na var6 = (Na)var5.next();
+               var6.aq(var3, var2.getSize());
+            }
+
+            db.customFontManager.aql = true;
+         }
+
+         if (!var2.b(var1)) {
+            var1.setEmpty(true);
+         }
+      }
+
+      var1.dk(true);
+   }
+
    public class a {
       private final float size;
       private final float ascent;

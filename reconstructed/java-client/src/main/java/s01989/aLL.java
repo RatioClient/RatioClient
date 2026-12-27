@@ -474,9 +474,9 @@ public class aLL {
          return null;
       } else {
          Map var3 = (var2 == 0 ? this.cOK.cOj : this.cOK.cOk).get();
-         net.badlion.clientcommon.util.U var4 = (U) this.b(var3, var1);
+         net.badlion.clientcommon.util.U var4 = (net.badlion.clientcommon.util.U) this.b(var3, var1);
          if (var4 == null) {
-            var4 = (U)(this.b(var3, "minecraft:" + var1));
+            var4 = (net.badlion.clientcommon.util.U)(this.b(var3, "minecraft:" + var1));
          }
 
          return var4;

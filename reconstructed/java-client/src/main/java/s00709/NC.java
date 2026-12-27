@@ -8,11 +8,7 @@ final class NC implements Xg<NB> {
 
 
 
-   public void n(NB var1) {
-      this.j(var1);
-   }
-
-   public void i(NB var1) {
+   public void o(NB var1) {
    }
 
    public boolean a(int var1, Xu var2, NB var3) {
@@ -42,6 +38,6 @@ final class NC implements Xg<NB> {
       return true;
    }
 
-   public void j(NB var1) {
+   public void n(NB var1) {
    }
 }

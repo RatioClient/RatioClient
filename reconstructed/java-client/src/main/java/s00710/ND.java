@@ -7,7 +7,7 @@ final class ND implements Xg<NB> {
 
 
 
-   public void i(NB var1) {
+   public void o(NB var1) {
       var1.aBQ = false;
       var1.aBR = 0.0F;
       var1.aBS = false;
@@ -132,7 +132,7 @@ final class ND implements Xg<NB> {
       return true;
    }
 
-   public void j(NB var1) {
+   public void n(NB var1) {
       if (var1.aBQ) {
          NB.a(var1, var1.aBR, var1.aBW, (int)NB.f(var1), NB.c(var1));
       }

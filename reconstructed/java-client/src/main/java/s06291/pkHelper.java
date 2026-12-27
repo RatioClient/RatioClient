@@ -8,7 +8,7 @@ public final class pkHelper {
    private pkHelper() {
    }
 
-   static pk a(bpo var0, java.util.UUID var1) {
+   public static pk a(bpo var0, java.util.UUID var1) {
       return var0.a(var1);
    }
 }

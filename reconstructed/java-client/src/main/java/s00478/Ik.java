@@ -100,6 +100,10 @@ public class Ik extends zu<Ik> {
          this(var2.nz(), var3);
       }
 
+      private b(gN var2, int var3, Il var4) {
+         this(var2, var3);
+      }
+
       @Override
       public void a(IR var1) {
          if (this.akz && db.jl.lZ(this.resource)) {
