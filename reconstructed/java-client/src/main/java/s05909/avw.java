@@ -73,7 +73,7 @@ public class avw extends avp {
 
    public void b(String var1) {
       String var2 = "";
-      String var3 = f.a(var1);
+      String var3 = fHelper.fa(var1);
       int var4 = this.s < this.t ? this.s : this.t;
       int var5 = this.s < this.t ? this.t : this.s;
       int var6 = this.l - this.k.length() - (var4 - var5);
@@ -295,7 +295,7 @@ public class avw extends avp {
 
                return true;
             default:
-               if (f.a(var1)) {
+               if (fHelper.fa(var1)) {
                   if (this.q) {
                      this.b(Character.toString(var1));
                   }

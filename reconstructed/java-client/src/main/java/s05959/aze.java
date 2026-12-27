@@ -75,7 +75,7 @@ public class aze extends axu {
 
       boolean var4 = net.badlion.clientcommon.util.h.cCx;
       net.badlion.clientcommon.util.h.cCx = db.getInstance().getWrapper().getActiveModProfile().getBetterframesConfig().hasSignOptimizations();
-      if (f.a(var1) && this.q.a(var3 + var1) <= 90) {
+      if (fHelper.fa(var1) && this.q.a(var3 + var1) <= 90) {
          var3 = var3 + var1;
       }
 

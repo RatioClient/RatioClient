@@ -385,12 +385,6 @@ import mc.auh.a;
                              ^
   first type:  Object
   second type: StringBuilder
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05909/avw.java:76: error: int cannot be dereferenced
-      String var3 = f.a(var1);
-                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05909/avw.java:298: error: int cannot be dereferenced
-               if (f.a(var1)) {
-                    ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06070/bhn.java:62: error: cannot find symbol
          if (this.d == bhnBNames.a && this.g != bhnANames.d) {
                                                          ^
@@ -1396,9 +1390,6 @@ public class aNC implements aNE<Quaternionf> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02214/aPY.java:18: error: incompatible types: Collection<auu> cannot be converted to a[]
    private static final auu.a[] cWm = auu.a.values();
                                                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05959/aze.java:78: error: int cannot be dereferenced
-      if (f.a(var1) && this.q.a(var3 + var1) <= 90) {
-           ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02209/aPT.java:5: error: aPT is not abstract and does not override abstract method afV() in Wr
 public class aPT extends aPQ implements Ws {
        ^
@@ -2163,33 +2154,6 @@ final class cl extends Recycler<ck> {
                 ^
   symbol:   class List
   location: class jd
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04216/kj.java:196: error: cannot find symbol
-               Optional var9 = var1.stream().filter(var1x -> var1x.bru() == var8).findFirst();
-                                                                  ^
-  symbol:   method bru()
-  location: variable var1x of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04217/kk.java:13: error: incompatible types: kj cannot be converted to int
-      kj.a(this.CK, "");
-               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04221/ko.java:17: error: no suitable method found for a(kj)
-      kj.a(this.CK).aK(var1);
-        ^
-    method yM.a(zj) is not applicable
-      (argument mismatch; kj cannot be converted to zj)
-    method yM.a(yV) is not applicable
-      (argument mismatch; kj cannot be converted to yV)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04222/kp.java:17: error: non-static method b(yM) cannot be referenced from a static context
-      String var2 = kj.b(this.CK).U(var1);
-                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04222/kp.java:17: error: void cannot be dereferenced
-      String var2 = kj.b(this.CK).U(var1);
-                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04222/kp.java:18: error: incompatible types: kj cannot be converted to int
-      kj.a(this.CK, var1);
-               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04222/kp.java:19: error: incompatible types: kj cannot be converted to int
-      kj.a(this.CK, var2);
-               ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04254/lU.java:23: error: incompatible types: Object cannot be converted to c
       for (lQ.c var2 : this.Ee) {
                            ^
@@ -2862,9 +2826,11 @@ final class y extends aY<CloseableHttpClient> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05916/awz$1.java:41: error: incompatible types: int cannot be converted to GameProfile
          this.this$0.g.a(new jl(awz.access$400(this.this$0).L().e()));
                                                                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05921/axe.java:96: error: int cannot be dereferenced
-      this.a(this.q, bnq.a("deathScreen.score", new Object[0]) + ": " + a.o + this.j.h.bX(), this.l / 2, 100, 16777215);
-                                                                         ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05921/axe.java:96: error: cannot find symbol
+      this.a(this.q, bnq.a("deathScreen.score", new Object[0]) + ": " + mc.a.o + this.j.h.bX(), this.l / 2, 100, 16777215);
+                                                                            ^
+  symbol:   variable o
+  location: variable a of type Logger
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05937/ayf$a$1.java:37: error: cannot find symbol
          int var7 = ayf.b(this.this$1.this$0).a(var5);
                                      ^
@@ -3513,24 +3479,6 @@ class bdg$2$1 extends SimpleChannelInboundHandler<ByteBuf> {
                          ^
   where CAP#1 is a fresh type-variable:
     CAP#1 extends Comparable<CAP#1> from capture of ?
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06064/bhc.java:46: error: no suitable method found for a(Class<CAP#1>)
-         var2 = this.a(var1.getSuperclass());
-                    ^
-    method bhc.<T>a(Class<? extends akw>) is not applicable
-      (cannot infer type-variable(s) T
-        (argument mismatch; Class<CAP#3> cannot be converted to Class<? extends akw>))
-    method bhc.a(adm) is not applicable
-      (argument mismatch; Class<CAP#3> cannot be converted to adm)
-  where T is a type-variable:
-    T extends akw declared in method <T>a(Class<? extends akw>)
-  where CAP#1,CAP#2,CAP#3,CAP#4 are fresh type-variables:
-    CAP#1 extends Object super: CAP#2 from capture of ? super CAP#2
-    CAP#2 extends akw from capture of ? extends akw
-    CAP#3 extends Object super: CAP#4 from capture of ? super CAP#4
-    CAP#4 extends akw from capture of ? extends akw
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06064/bhc.java:94: error: double cannot be dereferenced
-            b var12 = b.a(var14, "Rendering Block Entity");
-                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06071/bho$1.java:12: error: no suitable method found for a(bho)
       bho.a(this.this$0).remove(this.val$chunkcompiletaskgenerator);
          ^
@@ -4029,5 +3977,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-689 errors
+677 errors
 14 warnings

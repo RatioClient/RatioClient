@@ -10,6 +10,23 @@ import java.util.Set;
 
 public abstract class kj extends yM {
    private dP Cy;
+
+   // package-private synthetic accessors (present in jar; Vineflower dropped them)
+   static void a(kj var0, int var1) {
+      var0.al(var1);
+   }
+
+   static void a(kj var0, String var1) {
+      var0.aF(var1);
+   }
+
+   static dP b(kj var0) {
+      return var0.Cy;
+   }
+
+   static zV a(kj var0) {
+      return var0.BX;
+   }
    private zV BX;
    private final List<Cj> Cz = new ArrayList<>();
    private int CA;
@@ -193,7 +210,7 @@ public abstract class kj extends yM {
             boolean var7 = false;
             if (this.type == aNH.EMOTE) {
                int var8 = db.getInstance().fk().ac(var4);
-               Optional var9 = var1.stream().filter(var1x -> var1x.bru() == var8).findFirst();
+               Optional var9 = var1.stream().filter(var1x -> ((net.badlion.a.aCU)var1x).bru() == var8).findFirst();
                if (!var9.isPresent()) {
                   continue;
                }

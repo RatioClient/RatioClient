@@ -1,5 +1,6 @@
 package net.badlion.a;
 import mc.*;
+import net.badlion.a.kj;
 
 
 class kp implements net.badlion.clientcommon.util.cx<Integer> {

@@ -43,7 +43,7 @@ public class bhc {
    public <T extends akw> bhd<T> a(Class<? extends akw> var1) {
       bhd var2 = this.m.get(var1);
       if (var2 == null && var1 != akw.class) {
-         var2 = this.a(var1.getSuperclass());
+         var2 = this.a((Class<? extends akw>)var1.getSuperclass());
          this.m.put(var1, var2);
       }
 
@@ -91,7 +91,7 @@ public class bhc {
          try {
             var10.a(var1, var2, var4, var6, var8, var9);
          } catch (Throwable var14) {
-            b var12 = b.a(var14, "Rendering Block Entity");
+            b var12 = bHelper.ba(var14, "Rendering Block Entity");
             c var13 = var12.a("Block Entity Details");
             var1.a(var13);
             throw new e(var12);
