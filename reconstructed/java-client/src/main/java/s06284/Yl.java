@@ -717,7 +717,7 @@ public class Yl {
      * WARNING - void declaration
      */
     public void activate() {
-        Object var4_8;
+        int var4_8;
         Iterator<f> iterator = this.boxes.iterator();
         while (iterator.hasNext()) {
             if (iterator.next() != null) continue;
@@ -768,9 +768,9 @@ public class Yl {
         for (Yq yq : this.allMods) {
             bF bF2;
             if (!yq.isEnabled() || !(yq instanceof bF) || !(bF2 = (bF)yq).apH()) continue;
-            Yq yq2 = bF2.mz();
+            Yq yq2 = (Yq)bF2.mz();
             if (yq2 instanceof i) {
-                yq2 = ((i)yq2).getParent();
+                yq2 = (Yq)((i)yq2).getParent();
             }
             if (yq2 == null) continue;
             this.registerBox((f)yq2);
@@ -788,8 +788,8 @@ public class Yl {
                 continue;
             }
             boolean bl2 = false;
-            for (Yq yq : (Yq)YK.class.getEnumConstants()) {
-                if (!yq.getInternalName().equals(string)) continue;
+            for (YK yk : YK.values()) {
+                if (!yk.getInternalName().equals(string)) continue;
                 bl2 = true;
                 break;
             }
@@ -894,21 +894,21 @@ public class Yl {
     @aBP
     public void passEvent(Event event) {
         boolean bl;
-        eV eV2;
         if (event instanceof fy) {
             fy fy2 = (fy)event;
             if (fy2.kw().equals(db.minecraft.Vj())) {
-                List list = eV2 = db.minecraft.kA() != null ? db.minecraft.kA().getEntities() : null;
-                if (eV2 != null) {
-                    for (String string : eV2) {
-                        if (string.XG() == null) continue;
-                        string.XG().invalidate();
+                List<?> entities = db.minecraft.kA() != null ? db.minecraft.kA().getEntities() : null;
+                if (entities != null) {
+                    for (Object entity : entities) {
+                        MC mc3 = ((UI)entity).XG();
+                        if (mc3 == null) continue;
+                        mc3.invalidate();
                     }
                 }
             } else {
-                eV2 = fy2.kw().XG();
-                if (eV2 != null) {
-                    eV2.invalidate();
+                MC mc4 = fy2.kw().XG();
+                if (mc4 != null) {
+                    mc4.invalidate();
                 }
             }
         }
@@ -918,7 +918,7 @@ public class Yl {
         try {
             if (event instanceof eV) {
                 String string;
-                eV2 = (eV)event;
+                eV eV2 = (eV)event;
                 afR afR2 = db.getInstance().fC();
                 if (afR2.ayv() && !(string = afR2.ayt().azd()).equals("") && string.equals(eV2.kw().WI().toString())) {
                     afR2.wr().q(eV2.kw());
@@ -1010,7 +1010,7 @@ public class Yl {
                     return;
                 }
                 if (event instanceof fM || event instanceof fJ || event instanceof fI || event instanceof fo && ((fo)event).kw().lb()) {
-                    db.getInstance().eY().bsE().a(null);
+                    db.getInstance().eY().bsE().a((aFJ)null);
                     by.update();
                     if (!(event instanceof fI)) {
                         this.getNewMiniMap().bjz();

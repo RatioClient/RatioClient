@@ -1,10 +1,10 @@
 {
   "java_sources": 6374,
-  "source_files_with_errors": 208,
-  "source_files_clean": 6166,
+  "source_files_with_errors": 206,
+  "source_files_clean": 6168,
   "classpath_entries": 55,
   "javac_exit": 1,
-  "error_lines": 304,
+  "error_lines": 288,
   "failed_files": {
     "s00022/AE.java": 2,
     "s00128/CE.java": 3,
@@ -208,8 +208,6 @@
     "s06274/RenderEnv.java": 2,
     "s06281/PlayerConfigurations.java": 4,
     "s06282/PlayerItemsLayer.java": 1,
-    "s06284/Yl.java": 14,
-    "s06284/auX.java": 2,
     "s9987/GzNames.java": 2,
     "s9988/GyNames.java": 2,
     "s9996/AvhNames.java": 1,

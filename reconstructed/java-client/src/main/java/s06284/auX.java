@@ -66,7 +66,7 @@ public class auX extends net.badlion.clientcommon.mods.render.bF {
    @Override
    public void onEvent(Event var1) {
       if (cin && var1 instanceof fq) {
-         List var2 = biP();
+         List<auW> var2 = biP();
          if (cim != null) {
             for (auW var5 : a(cim, var2)) {
                auW var6 = a(cik, var5);
@@ -206,7 +206,7 @@ public class auX extends net.badlion.clientcommon.mods.render.bF {
       while (var3 != -1 && var4 != -1) {
          auW var5 = (auW)var0.get(var3);
          auW var6 = (auW)var1.get(var4);
-         int var7 = var5.a(var6);
+         int var7 = var5.compareTo(var6);
          if (var7 > 0) {
             a(var2, new auW(var5.biO(), -var5.getCount()));
             var3--;

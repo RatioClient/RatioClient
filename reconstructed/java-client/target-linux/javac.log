@@ -73,62 +73,6 @@ import mc.auh.a;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s99993/AioEnumNames.java:39: error: method cf() is already defined in class AioEnumNames
    static int cf() {
               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06284/Yl.java:757: error: bad operand types for binary operator '<'
-        while (var4_8 < this.allMods.size()) {
-                      ^
-  first type:  Object
-  second type: int
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06284/Yl.java:766: error: bad operand type Object for unary operator '++'
-            ++var4_8;
-            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06284/Yl.java:771: error: incompatible types: f cannot be converted to Yq
-            Yq yq2 = bF2.mz();
-                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06284/Yl.java:773: error: incompatible types: h cannot be converted to Yq
-                yq2 = ((i)yq2).getParent();
-                                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06284/Yl.java:791: error: incompatible types: YK[] cannot be converted to Yq
-            for (Yq yq : (Yq)YK.class.getEnumConstants()) {
-                                                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06284/Yl.java:792: error: cannot find symbol
-                if (!yq.getInternalName().equals(string)) continue;
-                       ^
-  symbol:   method getInternalName()
-  location: variable yq of type Yq
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06284/Yl.java:901: error: incompatible types: bad type in conditional expression
-                List list = eV2 = db.minecraft.kA() != null ? db.minecraft.kA().getEntities() : null;
-                                                                                           ^
-    List<UI> cannot be converted to eV
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06284/Yl.java:901: error: incompatible types: eV cannot be converted to List
-                List list = eV2 = db.minecraft.kA() != null ? db.minecraft.kA().getEntities() : null;
-                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06284/Yl.java:903: error: for-each not applicable to expression type
-                    for (String string : eV2) {
-                                         ^
-  required: array or java.lang.Iterable
-  found:    eV
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06284/Yl.java:904: error: cannot find symbol
-                        if (string.XG() == null) continue;
-                                  ^
-  symbol:   method XG()
-  location: variable string of type String
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06284/Yl.java:905: error: cannot find symbol
-                        string.XG().invalidate();
-                              ^
-  symbol:   method XG()
-  location: variable string of type String
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06284/Yl.java:909: error: incompatible types: MC cannot be converted to eV
-                eV2 = fy2.kw().XG();
-                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06284/Yl.java:911: error: cannot find symbol
-                    eV2.invalidate();
-                       ^
-  symbol:   method invalidate()
-  location: variable eV2 of type eV
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06284/Yl.java:1013: error: reference to a is ambiguous
-                    db.getInstance().eY().bsE().a(null);
-                                               ^
-  both method a(aFJ) in aFL and method a(aFH) in aFL match
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06263/zx.java:478: error: incompatible types: Multimap<String,qd> cannot be converted to Multimap<String,String>
       Multimap<String, String> var18 = this.B();
                                              ^
@@ -260,14 +204,6 @@ import mc.auh.a;
                                         ^
   required: reference
   found:    long
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06284/auX.java:71: error: incompatible types: Object cannot be converted to auW
-            for (auW var5 : a(cim, var2)) {
-                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06284/auX.java:209: error: cannot find symbol
-         int var7 = var5.a(var6);
-                        ^
-  symbol:   method a(auW)
-  location: variable var5 of type auW
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02412/abh.java:256: error: incompatible types: invalid method reference
                return var3.map(abh.a::aqu).orElseGet(this::aqu);
                                ^
@@ -1990,5 +1926,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-304 errors
+288 errors
 14 warnings
