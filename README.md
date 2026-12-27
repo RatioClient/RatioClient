@@ -22,9 +22,14 @@ Java client recompile — current state: **5,787 / 6,360 staged sources compile 
 | S28 | 403 | 671 |
 | S29 | 380 | 612 |
 | S30 | 375 | 600 |
+| S31 | ~350 | ~575 |
+| S32 | 335 | 548 |
+| S33 | 304 | 470 |
+| S34 | 259 | 393 |
+| S35 | 229 | 328 |
 
-- Rate: ~30–100 sources per session while error families dominate (S25 −63 incl. the 48-file ambiguous-null family; S26 −40 incl. four decompiler-rename override families; S27 −135 incl. private-access/already-defined/access$NNN/values() families).
-- Remaining estimate: **~6–9 sessions** to a clean full recompile of the Java client.
+- Rate: ~30–100 sources per session while error families dominate (S23 −732; S27 −135; S34 −45 incl. the 1,212-namesake-import rules; S35 −30 incl. raw-Object lambda typing and the cq.a constant-vs-nested-class collision).
+- Remaining estimate: **~5–8 sessions** to a clean full recompile of the Java client.
 - After that: packaging the jar, then runtime/behavior verification against the original, then the Wing transformation phase.
 
 Already done: launcher shell, renderer app, gRPC protocol layer, native-core bridge and cross-package contract suite are reconstructed and tested; CI gates every push. Still open: the 665 Java sources above, plus flows that depend on them (token exchange, launch execution, backend transport) — see [LIMITATIONS.md](documentation/LIMITATIONS.md).
