@@ -23,13 +23,13 @@ public class aH extends TypeAdapter<bgm> {
    }
 
    public bgm o(JsonReader var1) {
-      ArrayList var2 = null;
+      ArrayList<bgm.d> var2 = null;
       var1.beginObject();
 
       while (var1.hasNext()) {
          String var3 = var1.nextName();
          if ("variants".equals(var3)) {
-            var2 = new ArrayList();
+            var2 = new ArrayList<>();
             var1.beginObject();
 
             while (var1.hasNext()) {

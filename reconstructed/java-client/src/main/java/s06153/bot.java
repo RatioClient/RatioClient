@@ -126,7 +126,7 @@ public class bot {
       jy var2 = this.b(var1);
       bgm var3 = this.t.get(var2);
       if (var3 == null) {
-         List var4;
+         List<bgm> var4;
          try {
             var4 = this.f.getAllBlockDefinitions(var2);
          } catch (IOException var6) {
