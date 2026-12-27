@@ -226,7 +226,7 @@ public class aPs implements VK {
          if (var6.b.equals(var1.Vy())) {
             var6.a = var2;
             var6.b = var3;
-            var6.a(bdeANames.valueOf(var4.name()));
+            var6.a(VJ.b.valueOf(var4.name()));
          }
       }
 

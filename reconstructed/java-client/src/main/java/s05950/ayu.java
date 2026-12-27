@@ -458,14 +458,14 @@ public class ayu extends ayw {
          }
 
          if (var5 != null) {
-            var4.add(1, "" + a.r + a.j + bnq.a(var5.c(), new Object[0]));
+            var4.add(1, "" + ANames.rEnum() + ANames.jEnum() + bnq.a(var5.c(), new Object[0]));
          }
 
          for (int var12 = 0; var12 < var4.size(); var12++) {
             if (var12 == 0) {
                var4.set(var12, var1.u().e + (String)var4.get(var12));
             } else {
-               var4.set(var12, a.h + (String)var4.get(var12));
+               var4.set(var12, ANames.hEnum() + (String)var4.get(var12));
             }
          }
 

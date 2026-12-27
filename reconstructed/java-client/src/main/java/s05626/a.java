@@ -6,6 +6,8 @@ import java.io.File;
 import javax.swing.filechooser.FileFilter;
 
 final class a extends FileFilter {
+   private final String[] cCc;
+   private final String[] baP;
    a(String[] var1, String[] var2) {
       this.cCc = var1;
       this.baP = var2;

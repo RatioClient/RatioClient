@@ -351,7 +351,7 @@ extends yM {
             for (ye n2 : yk.imagePanels.bottomRightPanels) {
                 this.SD.a(n2.getTextureKey().nz(), () -> {
                     try {
-                        String string = ye2.bC("bottomright");
+                        String string = n2.bC("bottomright");
                         if (string != null && !string.isEmpty()) {
                             db.minecraft.dI(string);
                         }

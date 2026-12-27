@@ -2,20 +2,20 @@ package mc;
 import mc.cq;
 // $VF: synthetic class
 class bgo$1 {
-   static final int[] $SwitchMap$net$minecraft$util$EnumFacing$Axis = new int[cq.a.values().length];
+   static final int[] $SwitchMap$net$minecraft$util$EnumFacing$Axis = new int[cqAxisHelper.values().length];
    static {
       try {
-         $SwitchMap$net$minecraft$util$EnumFacing$Axis[cq.a.A.ordinal()] = 1;
+         $SwitchMap$net$minecraft$util$EnumFacing$Axis[cqAxisHelper.a().ordinal()] = 1;
       } catch (NoSuchFieldError var9) {
       }
 
       try {
-         $SwitchMap$net$minecraft$util$EnumFacing$Axis[cq.a.B.ordinal()] = 2;
+         $SwitchMap$net$minecraft$util$EnumFacing$Axis[cqAxisHelper.b().ordinal()] = 2;
       } catch (NoSuchFieldError var8) {
       }
 
       try {
-         $SwitchMap$net$minecraft$util$EnumFacing$Axis[cq.a.C.ordinal()] = 3;
+         $SwitchMap$net$minecraft$util$EnumFacing$Axis[cqAxisHelper.c().ordinal()] = 3;
       } catch (NoSuchFieldError var7) {
       }
 

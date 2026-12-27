@@ -33,6 +33,14 @@ public final class ANames {
       return a.m;
    }
 
+   static a rEnum() {
+      return a.r;
+   }
+
+   static a eEnum() {
+      return a.e;
+   }
+
 
    static a aByInt(int var0) {
       return a.a(var0);

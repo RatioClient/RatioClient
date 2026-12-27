@@ -260,7 +260,7 @@ public class bfk implements bnj {
       this.T = this.U;
       this.r = this.q;
       if (this.h.t.aG) {
-         float var1 = this.h.t.a * 0.6F + 0.2F;
+         float var1 = this.h.t.aVolume * 0.6F + 0.2F;
          float var2 = var1 * var1 * var1 * 8.0F;
          this.u = this.o.a(this.s, 0.05F * var2);
          this.v = this.p.a(this.t, 0.05F * var2);
@@ -898,7 +898,7 @@ public class bfk implements bnj {
 
       if (this.h.w && var4) {
          this.h.u.c();
-         float var5 = this.h.t.a * 0.6F + 0.2F;
+         float var5 = this.h.t.aVolume * 0.6F + 0.2F;
          float var6 = var5 * var5 * var5 * 8.0F;
          float var7 = this.h.u.a * var6;
          float var8 = this.h.u.b * var6;

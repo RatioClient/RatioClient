@@ -8,6 +8,7 @@ import org.objectweb.asm.signature.SignatureVisitor;
 final class g extends SignatureVisitor {
    private final List cBU;
    boolean cBT;
+   final String[] cBV;
 
    g(int var1, List var2, String[] var3) {
       super(var1);

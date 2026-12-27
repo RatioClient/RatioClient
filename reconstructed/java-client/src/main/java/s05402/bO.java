@@ -7,6 +7,7 @@ import net.badlion.a.gb;
 class bO implements net.badlion.clientcommon.util.cx<gb> {
 
    private final bF cdg;
+   private final bF[] cdm;
    bO(bF var1, bF[] var2) {
       this.cdg = var1;
       this.cdm = var2;

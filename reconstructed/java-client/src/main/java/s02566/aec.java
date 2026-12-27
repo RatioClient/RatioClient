@@ -24,7 +24,7 @@ public class aec {
       this.aYh = var5;
       this.aaf = var5 == UA.DOWN || var5 == UA.EAST || var5 == UA.SOUTH;
       Arrays.fill(this.aYg, null);
-      ArrayList var6 = new ArrayList();
+      ArrayList<aed> var6 = new ArrayList<>();
 
       for (int var7 = 0; var7 < var1; var7++) {
          int var8 = var7 + var2;

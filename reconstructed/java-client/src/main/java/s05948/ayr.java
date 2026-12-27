@@ -228,7 +228,7 @@ public class ayr extends ayl {
 
             for (zx var11 : var15) {
                if (var11 != null && var11.s()) {
-                  if (var11.q().startsWith(a.k + "Enchant Item")) {
+                  if (var11.q().startsWith(ANames.kEnum() + "Enchant Item")) {
                      List var12 = var11.a(this.j.h, false);
                      if (var12.size() > 2) {
                         String var13 = ((String)var12.get(2)).split(Pattern.quote("* "))[1];
@@ -237,7 +237,7 @@ public class ayr extends ayl {
                            return;
                         }
                      }
-                  } else if (var11.q().startsWith(a.m + "Enchant Item")) {
+                  } else if (var11.q().startsWith(ANames.mEnum() + "Enchant Item")) {
                      return;
                   }
                }

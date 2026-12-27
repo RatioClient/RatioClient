@@ -79,7 +79,7 @@ public class aja implements Vq.a {
                var5 = net.badlion.clientcommon.util.ab.a(
                   WY.LIGHT_PURPLE + asA.kg(var20.name()) + WY.GRAY + ": $" + WY.GOLD + String.format(Locale.ROOT, "%,.0f", var8.get(var20)), WY.WHITE
                );
-               List var21 = var4.cZe.get(var20);
+               List<aRh.a> var21 = var4.cZe.get(var20);
                var21.sort((var0, var1x) -> Double.compare(var1x.cZh, var0.cZh));
                StringBuilder var12 = new StringBuilder();
 

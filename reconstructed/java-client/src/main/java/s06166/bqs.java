@@ -3,6 +3,7 @@ import java.nio.ByteBuffer;
 import java.nio.FloatBuffer;
 import java.nio.IntBuffer;
 import org.lwjgl.opengl.ARBFramebufferObject;
+import org.lwjgl.opengl.GL31;
 import org.lwjgl.opengl.ARBMultitexture;
 import org.lwjgl.opengl.ARBShaderObjects;
 import org.lwjgl.opengl.ARBVertexBufferObject;
@@ -670,8 +671,8 @@ public class bqs {
    public static String j() {
       return aa == null ? "<unknown>" : aa;
    }
-   public static int GL_COPY_READ_BUFFER = GL15.GL_COPY_READ_BUFFER;
-   public static int GL_COPY_WRITE_BUFFER = GL15.GL_COPY_WRITE_BUFFER;
+   public static int GL_COPY_READ_BUFFER = GL31.GL_COPY_READ_BUFFER;
+   public static int GL_COPY_WRITE_BUFFER = GL31.GL_COPY_WRITE_BUFFER;
 
    public static void glBufferData(int var0, long var1, int var2) {
       if (ab) {

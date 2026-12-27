@@ -13,6 +13,8 @@ class bN implements gc.a {
    private final int cdh;
    private final boolean cdi;
    private final boolean cdj;
+   private final MutableInt[] cdk;
+   private final int[] cdl;
    bN(bF var1, boolean var2, int var3, boolean var4, boolean var5, MutableInt[] var6, int[] var7) {
       this.cdg = var1;
       this.cdd = var2;

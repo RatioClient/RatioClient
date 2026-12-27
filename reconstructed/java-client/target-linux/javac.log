@@ -44,6 +44,26 @@ import sun.misc.Unsafe;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05915/awv.java:3: error: a type with the same simple name is already defined by the single-type-import of a
 import mc.auh.a;
 ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06055/cqAxisHelper.java:12: error: cannot find symbol
+   static mc.cq.a[] values() {
+            ^
+  symbol:   class cq
+  location: class mc
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06055/cqAxisHelper.java:16: error: cannot find symbol
+   static mc.cq.a a() {
+            ^
+  symbol:   class cq
+  location: class mc
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06055/cqAxisHelper.java:20: error: cannot find symbol
+   static mc.cq.a b() {
+            ^
+  symbol:   class cq
+  location: class mc
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06055/cqAxisHelper.java:24: error: cannot find symbol
+   static mc.cq.a c() {
+            ^
+  symbol:   class cq
+  location: class mc
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s99993/AioEnumNames.java:31: error: method cd() is already defined in class AioEnumNames
    static int cd() {
               ^
@@ -129,16 +149,12 @@ import mc.auh.a;
       (argument mismatch; Map<jy,bgl> cannot be converted to String)
     method bgl.a(b) is not applicable
       (argument mismatch; Map<jy,bgl> cannot be converted to b)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06038/bfn.java:32: error: cannot find symbol
-      if (var3 != b.c || !agf.D(var1)) {
-                   ^
-  symbol:   variable c
-  location: variable b of type jy
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06038/bfn.java:294: error: cannot find symbol
-            this.a((pr)var5, this.d, b.c);
-                                      ^
-  symbol:   variable c
-  location: variable b of type jy
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06038/bfn.java:32: error: float cannot be dereferenced
+      if (var3 != bgr.b.c || !agf.D(var1)) {
+                       ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06038/bfn.java:294: error: float cannot be dereferenced
+            this.a((pr)var5, this.d, bgr.b.c);
+                                          ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06038/bfn.java:297: error: no suitable method found for a(pr,zx,int)
             this.a((pr)var5, this.d, BgrNamesB.cc());
                 ^
@@ -146,16 +162,6 @@ import mc.auh.a;
       (argument mismatch; int cannot be converted to b)
     method bfn.a(bet,float,float) is not applicable
       (argument mismatch; pr cannot be converted to bet)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06034/bfk.java:263: error: cannot find symbol
-         float var1 = this.h.t.a * 0.6F + 0.2F;
-                              ^
-  symbol:   variable a
-  location: variable t of type avh
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06034/bfk.java:901: error: cannot find symbol
-         float var5 = this.h.t.a * 0.6F + 0.2F;
-                              ^
-  symbol:   variable a
-  location: variable t of type avh
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06048/bgd.java:63: error: incompatible types: c cannot be converted to boq
          c.a(var7, var2, var1.c(), var1.c().c(var1));
              ^
@@ -177,16 +183,6 @@ import mc.auh.a;
                          ^
   symbol:   method l()
   location: variable var1 of type aul
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06070/bhn.java:62: error: cannot find symbol
-         if (this.d == bhnBNames.a && this.g != bhnANames.d) {
-                                                         ^
-  symbol:   variable d
-  location: class bhnANames
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06070/bhn.java:71: error: cannot find symbol
-         this.g = bhnANames.d;
-                           ^
-  symbol:   variable d
-  location: class bhnANames
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05858/ama.java:55: error: incompatible types: List<mc.amo> cannot be converted to List<net.badlion.a.amo>
       return cG.c(this.properties);
                       ^
@@ -651,11 +647,17 @@ public class aPT extends aPQ implements Ws {
     lower bounds: Pair<aQt,Integer>
   where T is a type-variable:
     T extends Object declared in method <T>toList()
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02234/aPs.java:229: error: cannot find symbol
-            var6.a(bdeANames.valueOf(var4.name()));
-                   ^
-  symbol:   variable bdeANames
-  location: class aPs
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02234/aPs.java:229: error: no suitable method found for a(b)
+            var6.a(VJ.b.valueOf(var4.name()));
+                ^
+    method bde.a(a) is not applicable
+      (argument mismatch; b cannot be converted to a)
+    method bde.a(dn) is not applicable
+      (argument mismatch; b cannot be converted to dn)
+    method bde.a(String) is not applicable
+      (argument mismatch; b cannot be converted to String)
+    method bde.a(bde) is not applicable
+      (argument mismatch; b cannot be converted to bde)
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02242/aQ.java:137: error: incomparable types: mc.auh.a and mc.wn.a
       if (var1 != null && var1.a == Enum.valueOf(a.class, "c") && var1.d != null && (var1.d instanceof wn || var1.d instanceof ps)) {
                                  ^
@@ -678,16 +680,6 @@ public class aPT extends aPQ implements Ws {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02269/aQa.java:46: error: chFromName(String) is not public in ANames; cannot be accessed from outside package
       return WY.fromMinecraftEnum(ANames.chFromName(((aul)this.cWo).lName()));
                                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02271/aQc.java:635: error: cannot find symbol
-      return this.cWq.a;
-                     ^
-  symbol:   variable a
-  location: variable cWq of type avh
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02271/aQc.java:640: error: cannot find symbol
-      this.cWq.a = var1;
-              ^
-  symbol:   variable a
-  location: variable cWq of type avh
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02281/aQm.java:100: error: cannot find symbol
       mc.jy var2 = ((aQl)var1).getResourceLocation();
         ^
@@ -773,11 +765,6 @@ public class acZ extends acY<Date> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06117/bmf.java:162: error: a is not abstract and does not override abstract method compareTo(a) in Comparable
    public static class a implements Comparable<bmf.a> {
                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02566/aec.java:42: error: cannot find symbol
-      var6.removeIf(var0 -> var0.removed);
-                                ^
-  symbol:   variable removed
-  location: variable var0 of type Object
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02590/af.java:25: error: no suitable method found for c(net.badlion.a.jy)
          this.er.put(this.es, this.et.c(this.es));
                                      ^
@@ -824,16 +811,6 @@ public class acZ extends acY<Date> {
     Enum[] cannot be converted to T[]
   where T is a type-variable:
     T extends Enum<T> declared in class d
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02829/aja.java:83: error: cannot find symbol
-               var21.sort((var0, var1x) -> Double.compare(var1x.cZh, var0.cZh));
-                                                               ^
-  symbol:   variable cZh
-  location: variable var1x of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02829/aja.java:83: error: cannot find symbol
-               var21.sort((var0, var1x) -> Double.compare(var1x.cZh, var0.cZh));
-                                                                         ^
-  symbol:   variable cZh
-  location: variable var0 of type Object
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03017/anC.java:44: error: a(anC) in anC cannot implement a(Point) in anA
    public void a(anC var1) {
                ^
@@ -989,21 +966,39 @@ final class cY extends AbstractIterator<cj.a> {
   return type Object is not compatible with a
   where T is a type-variable:
     T extends Object declared in class AbstractIterator
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:224: error: cannot find symbol
-      gM[cq.a.A.ordinal()] = new aiw.a[]{aiwNames.A, aiwNames.B, aiwNames.E, aiwNames.D, aiwNames.C};
-             ^
-  symbol:   variable A
-  location: variable a of type cq
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:225: error: cannot find symbol
-      gM[cq.a.B.ordinal()] = new aiw.a[]{aiwNames.A, aiwNames.B, aiwNames.C, aiwNames.E, aiwNames.D};
-             ^
-  symbol:   variable B
-  location: variable a of type cq
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:226: error: cannot find symbol
-      gM[cq.a.C.ordinal()] = new aiw.a[]{aiwNames.A, aiwNames.B, aiwNames.D, aiwNames.C, aiwNames.E};
-             ^
-  symbol:   variable C
-  location: variable a of type cq
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:228: error: no suitable method found for a(no arguments)
+      gM[a().ordinal()] = new aiw.a[]{aiwNames.A, aiwNames.B, aiwNames.E, aiwNames.D, aiwNames.C};
+         ^
+    method cc.a(awP,cq) is not applicable
+      (actual and formal argument lists differ in length)
+    method cc.a(cq,int,int,int) is not applicable
+      (actual and formal argument lists differ in length)
+    method cc.a(cq,mc.cq.a) is not applicable
+      (actual and formal argument lists differ in length)
+    method cc.a(cq,mc.ahw.a) is not applicable
+      (actual and formal argument lists differ in length)
+    method cc.a(cq,mc.aiw.a) is not applicable
+      (actual and formal argument lists differ in length)
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:229: error: no suitable method found for b(no arguments)
+      gM[b().ordinal()] = new aiw.a[]{aiwNames.A, aiwNames.B, aiwNames.C, aiwNames.E, aiwNames.D};
+         ^
+    method cc.b(awP,cq,boolean) is not applicable
+      (actual and formal argument lists differ in length)
+    method cc.b(awF,cq,boolean) is not applicable
+      (actual and formal argument lists differ in length)
+    method cc.b(Xk,cq,df,XH) is not applicable
+      (actual and formal argument lists differ in length)
+    method cc.b(alz,cq,boolean) is not applicable
+      (actual and formal argument lists differ in length)
+    method cc.b(cq,cq) is not applicable
+      (actual and formal argument lists differ in length)
+    method cc.b(cq,a) is not applicable
+      (actual and formal argument lists differ in length)
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:230: error: cannot find symbol
+      gM[c().ordinal()] = new aiw.a[]{aiwNames.A, aiwNames.B, aiwNames.D, aiwNames.C, aiwNames.E};
+         ^
+  symbol:   method c()
+  location: class cc
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03800/cr.java:23: error: no suitable method found for a(net.badlion.a.jy)
          var1.P().a(this.hj);
                  ^
@@ -1174,11 +1169,6 @@ public class un extends uv<aib> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04918/xw.java:53: error: incompatible types: Dz<Object> cannot be converted to Dz<String>
                         this.Iq = new Dz<>(var3.get(0), var3.toArray(new String[0])).bT("create-theme-dropdown")
                                                                                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04951/yc.java:354: error: cannot find symbol
-                        String string = ye2.bC("bottomright");
-                                        ^
-  symbol:   variable ye2
-  location: class yc
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04967/ys.java:69: error: method r in class yQ cannot be applied to given types;
       yc var3 = db.getInstance().fI().r(var2);
                                      ^
@@ -1246,11 +1236,6 @@ class e implements FwDispatcher {
       if (net.badlion.clientcommon.mods.importer.b.a(this.aSP).equals(var1.getFileName().toString())) {
                                                   ^
   symbol:   method a(b)
-  location: class b
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05157/c.java:7: error: cannot find symbol
-   static final int[] bjA = new int[net.badlion.clientcommon.mods.misc.skyblockaddons.manager.b.b.values().length];
-                                                                                               ^
-  symbol:   variable b
   location: class b
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05321/N.java:15: error: cannot find symbol
       return M.bdM().format(new Date());
@@ -1327,30 +1312,6 @@ class e implements FwDispatcher {
       (argument mismatch; boolean cannot be converted to Wm)
     method bs.a(Xy,Vj,awx) is not applicable
       (argument mismatch; boolean cannot be converted to Xy)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05401/bN.java:22: error: cannot find symbol
-      this.cdk = var6;
-          ^
-  symbol: variable cdk
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05401/bN.java:23: error: cannot find symbol
-      this.cdl = var7;
-          ^
-  symbol: variable cdl
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05401/bN.java:54: error: cannot find symbol
-            net.badlion.a.db.jn.a(this.cdk[this.cdl[0]++], var1, this.cdh + var2, 2, var3, this.cdi);
-                                      ^
-  symbol: variable cdk
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05401/bN.java:54: error: cannot find symbol
-            net.badlion.a.db.jn.a(this.cdk[this.cdl[0]++], var1, this.cdh + var2, 2, var3, this.cdi);
-                                               ^
-  symbol: variable cdl
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05402/bO.java:12: error: cannot find symbol
-      this.cdm = var2;
-          ^
-  symbol: variable cdm
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05402/bO.java:16: error: cannot find symbol
-      for (bF var5 : this.cdm) {
-                         ^
-  symbol: variable cdm
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05507/dj.java:238: error: unexpected type
             for (long var35 : (Iterable<long>)(var27)) {
                                         ^
@@ -1359,19 +1320,16 @@ class e implements FwDispatcher {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05512/_do.java:19: error: _do is not abstract and does not override abstract method update(a) in cx
 class _do
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05517/g.java:405: error: cannot find symbol
-         return var0.action;
-                    ^
-  symbol:   variable action
-  location: variable var0 of type c
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05520/j.java:43: error: cannot find symbol
                         .ck(g.c.d(var3))
                                ^
   symbol:   method d(c)
   location: class c
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05520/j.java:58: error: incompatible types: a cannot be converted to String
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05520/j.java:58: error: cannot find symbol
                         .ck(g.c.e(var3))
-                                 ^
+                               ^
+  symbol:   method e(c)
+  location: class c
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05521/k.java:15: error: cannot find symbol
       g.c.a(this.bZx, var1);
          ^
@@ -1412,20 +1370,27 @@ class _do
   location: class c
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05546/v.java:19: error: cannot find symbol
       if (var1 && var2.isEnabled() && this.bZB.isEnabled() && g.c.e(this.bZB) != null && !g.c.e(this.bZB).isEmpty() && net.badlion.a.db.minecraft.UP() != null) {
-                                                                                                         ^
-  symbol:   method isEmpty()
-  location: class a
+                                                                 ^
+  symbol:   method e(c)
+  location: class c
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05546/v.java:19: error: cannot find symbol
+      if (var1 && var2.isEnabled() && this.bZB.isEnabled() && g.c.e(this.bZB) != null && !g.c.e(this.bZB).isEmpty() && net.badlion.a.db.minecraft.UP() != null) {
+                                                                                             ^
+  symbol:   method e(c)
+  location: class c
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05546/v.java:24: error: incompatible types: Object cannot be converted to d
             for (g.d var5 : g.c(var2)) {
                                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05546/v.java:25: error: cannot find symbol
                if (g.d.a(var5, g.c.e(this.bZB))) {
-                      ^
-  symbol:   method a(d,a)
-  location: class d
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05546/v.java:40: error: incompatible types: a cannot be converted to String
+                                  ^
+  symbol:   method e(c)
+  location: class c
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05546/v.java:40: error: cannot find symbol
             net.badlion.a.db.minecraft.UP().dP(g.c.e(this.bZB));
-                                                    ^
+                                                  ^
+  symbol:   method e(c)
+  location: class c
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05549/y.java:58: error: incompatible types: ImmutableMap<Object,Object> cannot be converted to ImmutableMap<String,b>
       .build();
             ^
@@ -1438,20 +1403,6 @@ class _do
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05549/y.java:77: error: incompatible types: ImmutableList<Object> cannot be converted to ImmutableList<String>
    private static final ImmutableList<String> bZO = ImmutableList.builder().add(new String[]{"Iron", "Gold", "Emerald", "Molten"}).build();
                                                                                                                                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05595/g.java:15: error: cannot find symbol
-      this.cBV = var3;
-          ^
-  symbol: variable cBV
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05596/h.java:15: error: cannot find symbol
-      this.cBW.cBV[0] = String.valueOf(var1);
-              ^
-  symbol:   variable cBV
-  location: variable cBW of type g
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05596/h.java:20: error: cannot find symbol
-      this.cBW.cBV[0] = var1;
-              ^
-  symbol:   variable cBV
-  location: variable cBW of type g
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05599/B.java:17: error: cannot find symbol
          A.B((Map)db.iR.fromJson(var2, new C(this).getType()));
           ^
@@ -1481,22 +1432,6 @@ class _do
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05607/Internals.java:20: warning: Unsafe is internal proprietary API and may be removed in a future release
          UNSAFE = (Unsafe)var0.get(null);
                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05626/a.java:10: error: cannot find symbol
-      this.cCc = var1;
-          ^
-  symbol: variable cCc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05626/a.java:11: error: cannot find symbol
-      this.baP = var2;
-          ^
-  symbol: variable baP
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05626/a.java:19: error: cannot find symbol
-         for (String var5 : this.cCc) {
-                                ^
-  symbol: variable cCc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05626/a.java:31: error: cannot find symbol
-      return this.baP[2];
-                 ^
-  symbol: variable baP
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05629/aC.java:17: error: incompatible types: aE cannot be converted to aB<V>
       return new aE(var0);
              ^
@@ -1606,16 +1541,6 @@ final class y extends aY<CloseableHttpClient> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05941/ayi.java:55: error: incompatible types: Object[] cannot be converted to a[]
       this.w = var5.toArray(new awd.a[0]);
                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05948/ayr.java:231: error: cannot find symbol
-                  if (var11.q().startsWith(a.k + "Enchant Item")) {
-                                            ^
-  symbol:   variable k
-  location: variable a of type jy
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05948/ayr.java:240: error: cannot find symbol
-                  } else if (var11.q().startsWith(a.m + "Enchant Item")) {
-                                                   ^
-  symbol:   variable m
-  location: variable a of type jy
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05952/ayw.java:25: error: method does not override or implement a method from a supertype
    @Override
    ^
@@ -1624,46 +1549,16 @@ final class y extends aY<CloseableHttpClient> {
                          ^
   symbol:   method toLowerCase()
   location: class String[]
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05950/ayu.java:461: error: cannot find symbol
-            var4.add(1, "" + a.r + a.j + bnq.a(var5.c(), new Object[0]));
-                              ^
-  symbol:   variable r
-  location: variable a of type jy
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05950/ayu.java:461: error: cannot find symbol
-            var4.add(1, "" + a.r + a.j + bnq.a(var5.c(), new Object[0]));
-                                    ^
-  symbol:   variable j
-  location: variable a of type jy
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05950/ayu.java:468: error: cannot find symbol
-               var4.set(var12, a.h + (String)var4.get(var12));
-                                ^
-  symbol:   variable h
-  location: variable a of type jy
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05963/azk.java:67: error: cannot find symbol
-      String var23 = var11 ? a.e + this.g.g : this.g.c;
-                              ^
-  symbol:   variable e
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05965/azo.java:88: error: cannot find symbol
+            if (a() == a.d) {
+                        ^
+  symbol:   variable d
   location: variable a of type Logger
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05965/azo.java:88: error: cannot find symbol
-            if (mc.g.a() == mc.g.a.d) {
-                  ^
-  symbol:   variable g
-  location: class mc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05965/azo.java:88: error: cannot find symbol
-            if (mc.g.a() == mc.g.a.d) {
-                              ^
-  symbol:   variable g
-  location: class mc
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05965/azo.java:96: error: cannot find symbol
-            } else if (mc.g.a() == mc.g.a.c) {
-                         ^
-  symbol:   variable g
-  location: class mc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05965/azo.java:96: error: cannot find symbol
-            } else if (mc.g.a() == mc.g.a.c) {
-                                     ^
-  symbol:   variable g
-  location: class mc
+            } else if (a() == a.c) {
+                               ^
+  symbol:   variable c
+  location: variable a of type Logger
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05984/bcx$1.java:15: error: no suitable method found for a(bcx)
       bcx.a(this.this$0).a(this.val$secretkey);
          ^
@@ -1885,21 +1780,6 @@ final class y extends aY<CloseableHttpClient> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06007/bdg$2$1.java:10: error: bdg$2$1 is not abstract and does not override abstract method channelRead0(ChannelHandlerContext,ByteBuf) in SimpleChannelInboundHandler
 class bdg$2$1 extends SimpleChannelInboundHandler<ByteBuf> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06055/bgo$1.java:8: error: cannot find symbol
-         $SwitchMap$net$minecraft$util$EnumFacing$Axis[cq.a.A.ordinal()] = 1;
-                                                           ^
-  symbol:   variable A
-  location: variable a of type cq
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06055/bgo$1.java:13: error: cannot find symbol
-         $SwitchMap$net$minecraft$util$EnumFacing$Axis[cq.a.B.ordinal()] = 2;
-                                                           ^
-  symbol:   variable B
-  location: variable a of type cq
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06055/bgo$1.java:18: error: cannot find symbol
-         $SwitchMap$net$minecraft$util$EnumFacing$Axis[cq.a.C.ordinal()] = 3;
-                                                           ^
-  symbol:   variable C
-  location: variable a of type cq
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06060/bgv.java:34: error: cannot find symbol
                   var1.putAll(var5.a(var4));
                       ^
@@ -2007,22 +1887,12 @@ public class bis extends bjo<vo> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06162/bpz$2.java:4: error: bpz$2 is not abstract and does not override abstract method g() in bqb
 class bpz$2 implements bqb<bpw> {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06166/bqs.java:673: error: cannot find symbol
-   public static int GL_COPY_READ_BUFFER = GL15.GL_COPY_READ_BUFFER;
-                                               ^
-  symbol:   variable GL_COPY_READ_BUFFER
-  location: class GL15
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06166/bqs.java:674: error: cannot find symbol
-   public static int GL_COPY_WRITE_BUFFER = GL15.GL_COPY_WRITE_BUFFER;
-                                                ^
-  symbol:   variable GL_COPY_WRITE_BUFFER
-  location: class GL15
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06166/bqs.java:693: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06166/bqs.java:694: error: cannot find symbol
       GL15.glCopyBufferSubData(var0, var1, var2, var3);
           ^
   symbol:   method glCopyBufferSubData(int,int,long,long)
   location: class GL15
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06166/bqs.java:698: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06166/bqs.java:699: error: cannot find symbol
       GL15.glCopyBufferSubData(var0, var1, var2, var3, var4);
           ^
   symbol:   method glCopyBufferSubData(int,int,long,long,long)
@@ -2303,5 +2173,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-363 errors
+330 errors
 14 warnings

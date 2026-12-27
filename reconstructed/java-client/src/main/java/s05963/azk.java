@@ -64,7 +64,7 @@ public class azk implements a {
          this.f.k.a((String)var12.get(var13), var2 + 32 + 3, var3 + 12 + this.f.k.a * var13, 8421504);
       }
 
-      String var23 = var11 ? a.e + this.g.g : this.g.c;
+      String var23 = var11 ? ANames.eEnum() + this.g.g : this.g.c;
       int var14 = this.f.k.a(var23);
       this.f.k.a(var23, var2 + var4 - var14 - 15 - 2, var3 + 1, 8421504);
       byte var15 = 0;

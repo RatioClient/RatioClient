@@ -632,12 +632,12 @@ public class aQc implements WC {
 
    @Override
    public float ahx() {
-      return this.cWq.a;
+      return this.cWq.aVolume;
    }
 
    @Override
    public void ct(float var1) {
-      this.cWq.a = var1;
+      this.cWq.aVolume = var1;
    }
 
    @Override
