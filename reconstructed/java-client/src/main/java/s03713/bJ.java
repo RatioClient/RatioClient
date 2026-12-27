@@ -8,7 +8,7 @@ import mc.ns;
 public class bJ extends bga {
    public bS[] gx;
 
-   public bJ(adm var1, int var2, bfr var3, bR var4) {
+   public bJ(mc.adm var1, int var2, mc.bfr var3, bR var4) {
       super(var1, var2, var3, var4);
       this.a(var4);
    }

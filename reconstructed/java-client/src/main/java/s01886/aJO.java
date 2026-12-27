@@ -6,7 +6,7 @@ import java.util.Objects;
 import java.util.Stack;
 
 public class aJO extends aKd<aJO.a, aJQ> {
-   protected java.lang.Object getResult() {
+   protected aJO.a getResult() {
       return this.bDD();
    }
 

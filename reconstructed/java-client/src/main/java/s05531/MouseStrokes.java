@@ -39,21 +39,21 @@ import org.apache.commons.lang3.mutable.MutableDouble;
    bpW = "3.6"
 )
 public class MouseStrokes extends aO<net.badlion.clientcommon.mods.render.mousestrokes.a> {
-   static f a(MouseStrokes var0) {
+   static net.badlion.a.f a(MouseStrokes var0) {
       return var0.box;
    }
 
-   static f a(MouseStrokes var0, net.badlion.a.f var1) {
+   static net.badlion.a.f a(MouseStrokes var0, net.badlion.a.f var1) {
       var0.ckM = var1;
       return var1;
    }
 
-   static f b(MouseStrokes var0, net.badlion.a.f var1) {
+   static net.badlion.a.f b(MouseStrokes var0, net.badlion.a.f var1) {
       var0.box = var1;
       return var1;
    }
 
-   static f b(MouseStrokes var0) {
+   static net.badlion.a.f b(MouseStrokes var0) {
       return var0.box;
    }
 

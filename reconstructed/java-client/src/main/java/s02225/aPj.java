@@ -14,7 +14,7 @@ class aPj implements bnp.a {
    }
 
    @Override
-   public void a(Type var1, jy var2, MinecraftProfileTexture var3) {
+   public void a(Type var1, mc.jy var2, MinecraftProfileTexture var3) {
       this.cUY.a(VA.b.values()[var1.ordinal()], new aQl(var2), aPi.a(this.cUZ, var3));
    }
 }

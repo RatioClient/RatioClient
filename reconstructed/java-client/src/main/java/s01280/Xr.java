@@ -6,7 +6,7 @@ import java.util.Iterator;
 import java.util.NoSuchElementException;
 
 class Xr implements Iterator<Xl.a> {
-   public a next() {
+   public Xl.a next() {
       return this.ajH();
    }
 

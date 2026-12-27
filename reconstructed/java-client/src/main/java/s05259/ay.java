@@ -29,7 +29,7 @@ import org.joml.Vector3d;
 import org.joml.Vector3dc;
 
 public class ay extends ait {
-   static eh a(ay var0) {
+   static net.badlion.a.eh a(ay var0) {
       return var0.textModeSettings;
    }
 

@@ -75,4 +75,8 @@ public class aPT extends aPQ implements Ws {
       super.m();
       db.getInstance().fI().zV();
    }
+
+   public void afV() {
+      this.m();
+   }
 }

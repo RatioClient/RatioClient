@@ -12,7 +12,7 @@ import mc.cq;
 public class bS extends bht {
    private final bmt gE = bqs.f() ? new bmt(bms.f) : null;
 
-   public bS(adm var1, bfr var2, cj var3, int var4) {
+   public bS(mc.adm var1, mc.bfr var2, mc.cj var3, int var4) {
       super(var1, var2, var3, var4);
    }
 

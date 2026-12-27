@@ -9,4 +9,8 @@ final class ek$2 extends no<EpollEventLoopGroup> {
          1, new ThreadFactoryBuilder().setThreadFactory(new ax()).setNameFormat("Netty Epoll Client IO #%d").setDaemon(true).build()
       );
    }
+
+   protected java.lang.Object b() {
+      return this.a();
+   }
 }

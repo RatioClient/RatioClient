@@ -151,6 +151,10 @@ public class bgm {
       }
 
       public static class a implements JsonDeserializer<bgm.c> {
+         public bgm.c deserialize(JsonElement var1, Type var2, JsonDeserializationContext var3) {
+            return this.a(var1, var2, var3);
+         }
+
          public bgm.c a(JsonElement var1, Type var2, JsonDeserializationContext var3) {
             JsonObject var4 = var1.getAsJsonObject();
             String var5 = this.b(var4);

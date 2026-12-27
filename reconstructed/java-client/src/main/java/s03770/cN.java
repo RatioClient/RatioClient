@@ -50,7 +50,7 @@ public class cN extends aKx {
    private static class a extends SimpleChannelInboundHandler<ff> {
       private static final cN.a iy = new cN.a();
 
-      protected void b(ChannelHandlerContext var1, gg var2) {
+      protected void channelRead0(ChannelHandlerContext var1, gg var2) {
          var1.fireChannelRead(var2);
          if (var2 instanceof gg) {
             gg var3 = (gg)var2;

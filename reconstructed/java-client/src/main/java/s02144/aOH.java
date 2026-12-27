@@ -43,6 +43,10 @@ public class aOH implements Vd {
          return var2 == null ? aOE.cUp : var2.getBadlionItemStack();
       }
 
+      public Vg get(int var1) {
+         return this.jv(var1);
+      }
+
       @Override
       public int size() {
          return aOH.this.cUr.o_();

@@ -5,7 +5,7 @@ import mc.adm;
 
 
 public class bU extends bhs {
-   public bU(adm var1, bfr var2, cj var3, int var4) {
+   public bU(mc.adm var1, mc.bfr var2, mc.cj var3, int var4) {
       super(var1, var2, var3, var4);
    }
 

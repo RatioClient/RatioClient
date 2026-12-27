@@ -20,11 +20,11 @@ public class aQq extends akw {
    }
 
    @Override
-   public void a(dn var1) {
+   public void a(mc.dn var1) {
    }
 
    @Override
-   public void b(dn var1) {
+   public void b(mc.dn var1) {
    }
 
    public zd bJE() {

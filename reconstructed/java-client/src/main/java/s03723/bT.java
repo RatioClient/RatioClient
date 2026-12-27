@@ -8,7 +8,7 @@ import mc.avd;
 public class bT extends bS {
    private final int gF = avd.a(1);
 
-   public bT(adm var1, bfr var2, cj var3, int var4) {
+   public bT(mc.adm var1, mc.bfr var2, mc.cj var3, int var4) {
       super(var1, var2, var3, var4);
    }
 

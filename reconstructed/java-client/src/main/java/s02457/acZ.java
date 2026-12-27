@@ -14,9 +14,17 @@ public class acZ extends acY<Date> {
 
 
 
+   protected Date d(JsonElement var1) {
+      return this.e(var1);
+   }
+
    protected Date e(JsonElement var1) {
       JsonObject var2 = var1.getAsJsonObject();
       return new Date(var2.get("year").getAsInt(), var2.get("month").getAsInt(), var2.get("day").getAsInt());
+   }
+
+   protected JsonElement serialize(Object var1) {
+      return this.d((Date)var1);
    }
 
    protected JsonElement d(Date var1) {

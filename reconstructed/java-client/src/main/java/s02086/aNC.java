@@ -15,6 +15,9 @@ public class aNC implements aNE<Quaternionf> {
 
 
    public void ab(Quaternionf var1) {
+   }
+
+   public void setTarget(Quaternionf var1) {
       this.c(var1);
    }
 

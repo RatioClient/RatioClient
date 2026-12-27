@@ -17,7 +17,7 @@ import org.apache.commons.lang3.mutable.MutableDouble;
 import org.jetbrains.annotations.NotNull;
 
 public class abq extends Ys {
-   static az a(abq var0) {
+   static net.badlion.clientcommon.util.az a(abq var0) {
       return var0.customSky;
    }
 

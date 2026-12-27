@@ -13,7 +13,7 @@ public class aM extends SimpleChannelInboundHandler<ff> {
       this.fc = var1;
    }
 
-   protected void b(ChannelHandlerContext var1, ff var2) {
+   protected void channelRead0(ChannelHandlerContext var1, ff var2) {
       afR var3 = db.getInstance().fC();
       if (var3.isRecording()) {
          if (this.fc.equals("client")) {

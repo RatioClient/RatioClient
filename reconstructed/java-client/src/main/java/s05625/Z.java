@@ -104,7 +104,7 @@ public class Z {
       private a() {
       }
 
-      public void c(MutableInt var1) {
+      public void o(MutableInt var1) {
       }
 
       public boolean a(int var1, Xu var2, MutableInt var3) {
@@ -117,7 +117,7 @@ public class Z {
          return true;
       }
 
-      public void d(MutableInt var1) {
+      public void n(MutableInt var1) {
       }
    }
 }

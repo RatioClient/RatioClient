@@ -13,7 +13,7 @@ final class bX implements Xg<bV> {
       this.h(var1);
    }
 
-   public void g(bV var1) {
+   public void o(bV var1) {
       var1.aBQ = false;
       var1.aBR = 0.0F;
       var1.aBS = false;

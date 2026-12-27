@@ -20,7 +20,7 @@ class aHa extends TypeAdapter<T> {
       this.czK = var2;
    }
 
-   public void write(JsonWriter var1, bF var2) {
+   public void write(JsonWriter var1, T var2) {
       if (var2 == null) {
          this.czK.write(var1, var2);
       } else {

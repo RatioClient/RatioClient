@@ -9,4 +9,8 @@ final class ek$3 extends no<LocalEventLoopGroup> {
          1, new ThreadFactoryBuilder().setThreadFactory(new ax()).setNameFormat("Netty Local Client IO #%d").setDaemon(true).build()
       );
    }
+
+   protected java.lang.Object b() {
+      return this.a();
+   }
 }

@@ -38,7 +38,7 @@ public abstract class agE extends ahI<Integer> {
          super(var1, var2, var3, var4);
       }
 
-      public void a(Integer var1, Object var2) {
+      public void b(Integer var1, Object var2) {
       }
    }
 
@@ -47,7 +47,7 @@ public abstract class agE extends ahI<Integer> {
          super(var1, var2, var3, var4);
       }
 
-      public void a(Integer var1, Object var2) {
+      public void b(Integer var1, Object var2) {
          if (var2 instanceof agz) {
             ((agz)var2).eV(var1);
          }
@@ -60,7 +60,7 @@ public abstract class agE extends ahI<Integer> {
          this.bea = new ahO.c(this, true);
       }
 
-      public void a(Integer var1, Object var2) {
+      public void b(Integer var1, Object var2) {
          if (var2 instanceof agA) {
             ((agA)var2).setTime(var1.intValue());
          }

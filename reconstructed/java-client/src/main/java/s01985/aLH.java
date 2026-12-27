@@ -3,7 +3,7 @@ import mc.*;
 
 
 class aLH implements net.badlion.clientcommon.util.co<net.badlion.clientcommon.util.U> {
-   public net.badlion.clientcommon.util.U ge() {
+   public net.badlion.clientcommon.util.U get() {
       return this.bFK();
    }
 

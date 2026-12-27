@@ -9,7 +9,7 @@ class bA implements bi {
    }
 
    @Override
-   public boolean a(alz var1, wn var2, cj var3, adm var4) {
+   public boolean a(mc.alz var1, mc.wn var2, mc.cj var3, mc.adm var4) {
       return false;
    }
 }

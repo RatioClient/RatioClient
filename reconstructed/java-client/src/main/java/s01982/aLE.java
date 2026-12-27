@@ -3,7 +3,7 @@ import mc.*;
 
 
 class aLE implements net.badlion.clientcommon.util.co<aLD.a> {
-   public aLD.a ge() {
+   public aLD.a get() {
       return this.bFJ();
    }
 

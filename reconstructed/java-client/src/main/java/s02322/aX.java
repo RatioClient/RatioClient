@@ -23,7 +23,7 @@ public class aX extends beb {
    }
 
    @Override
-   public void a(@Nonnull bfd var1, @Nonnull pk var2, float var3, float var4, float var5, float var6, float var7, float var8) {
+   public void a(@Nonnull mc.bfd var1, @Nonnull mc.pk var2, float var3, float var4, float var5, float var6, float var7, float var8) {
       ave.A().P().a(fp);
       this.ar = this.modColor.bqZ();
       this.as = this.modColor.bra();

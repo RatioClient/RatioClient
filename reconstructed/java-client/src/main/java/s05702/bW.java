@@ -11,7 +11,7 @@ final class bW implements Xg<bV> {
       this.h(var1);
    }
 
-   public void g(bV var1) {
+   public void o(bV var1) {
    }
 
    public boolean a(int var1, Xu var2, bV var3) {

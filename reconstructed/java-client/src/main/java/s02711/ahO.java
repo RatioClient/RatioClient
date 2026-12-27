@@ -21,7 +21,7 @@ public class ahO {
 
       // $VF: Unable to simplify switch on enum
       // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
-      public double a(net.badlion.clientcommon.util.cv<Double, Double, Double> var1) {
+      public double E(net.badlion.clientcommon.util.cv<Double, Double, Double> var1) {
          switch (this.bfQ) {
             case LEFT:
                return (Double)var1.getLeft();
@@ -65,7 +65,7 @@ public class ahO {
 
       // $VF: Unable to simplify switch on enum
       // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
-      public double a(net.badlion.clientcommon.util.cv<Float, Float, Float> var1) {
+      public double E(net.badlion.clientcommon.util.cv<Float, Float, Float> var1) {
          switch (ahP.bfP[this.bfQ.ordinal()]) {
             case 1:
                return ((Float)var1.getLeft()).floatValue();

@@ -73,4 +73,8 @@ public class ne extends nc {
    protected CY rN() {
       return null;
    }
+
+   protected zu<?> rK() {
+      return this.rN();
+   }
 }

@@ -56,4 +56,12 @@ class acJ implements FileVisitor<Path> {
    public FileVisitResult b(Path var1, IOException var2) {
       return FileVisitResult.CONTINUE;
    }
+
+   public FileVisitResult preVisitDirectory(Path var1, BasicFileAttributes var2) {
+      return this.a(var1, var2);
+   }
+
+   public FileVisitResult postVisitDirectory(Path var1, IOException var2) {
+      return this.b(var1, var2);
+   }
 }

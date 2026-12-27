@@ -18,8 +18,8 @@ import java.util.List;
 import java.util.Objects;
 
 public class aQu extends Xl {
-   public void a(java.lang.String var0, Xu var1) {
-      this.b(var1, var2);
+   public Xl a(String var1, Xu var2) {
+      return this.b(var1, var2);
    }
 
 
@@ -190,5 +190,9 @@ public class aQu extends Xl {
    @Override
    public Iterator<Xl> ajD() {
       return Iterators.transform(this.cXl.iterator(), ik);
+   }
+
+   public Object ajt() {
+      return this.bJH();
    }
 }

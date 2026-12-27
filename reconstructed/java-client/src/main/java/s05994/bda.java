@@ -348,7 +348,7 @@ public class bda {
       }
    }
 
-   public bew a(adm var1, net.badlion.a.nb var2) {
+   public bew a(adm var1, nb var2) {
       return (bew)(db.getInstance().fC().ayv() ? new aQ(this.a, var1, this.b, var2) : new bew(this.a, var1, this.b, var2));
    }
 
