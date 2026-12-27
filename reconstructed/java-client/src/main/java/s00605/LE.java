@@ -33,7 +33,7 @@ public final class LE {
       if (!db.iW.aeF()) {
          lF = false;
       } else {
-         this.asg = new net.badlion.clientcommon.manager.buffer.c("item-batch-manager", true, 128000, new LE.b(null));
+         this.asg = new net.badlion.clientcommon.manager.buffer.c("item-batch-manager", true, 128000, new LE.b());
          this.asg.bind();
          this.asp = GL15.glGenBuffers();
          GL15.glBindBuffer(34962, this.asp);

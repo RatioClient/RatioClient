@@ -12,7 +12,7 @@ class m implements At.a {
 
    @Override
    public void onClick() {
-      g.b(this.bZw).add(new g.b(null));
+      g.b(this.bZw).add(new g.b());
       this.bZw.refreshSettingsPage();
    }
 }

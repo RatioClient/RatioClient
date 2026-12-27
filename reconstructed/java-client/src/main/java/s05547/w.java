@@ -164,7 +164,7 @@ public class w extends Ys {
                w.b[] var1 = (w.b[])net.badlion.a.db.iQ.fromJson(var0.getContent(), w.b[].class);
 
                for (w.b var5 : var1) {
-                  w.a var6 = new w.a(null);
+                  w.a var6 = new w.a();
                   byte var7 = 0;
                   byte var8 = 0;
                   a(var5, var8, var6, var7);

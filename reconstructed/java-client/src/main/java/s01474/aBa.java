@@ -36,7 +36,7 @@ public class aBa {
          this.crb = db.iW.aeC() && var1;
          this.awR = new OP(aBg.C(this.crb), aBg.D(this.crb), false, false);
          this.cra = this.crb
-            ? new net.badlion.clientcommon.manager.buffer.c("skin-overlay", new aBa.a(null))
+            ? new net.badlion.clientcommon.manager.buffer.c("skin-overlay", new aBa.a())
             : new net.badlion.clientcommon.manager.buffer.c("skin-overlay", false);
          if (this.awR.getProgram() == -1) {
             LOGGER.error("Quad Renderer Failed to create program");

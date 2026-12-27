@@ -35,7 +35,7 @@ public class ama {
 
       for (List var6 : cm.a(this.e())) {
          Map var7 = cw.b(this.properties, var6);
-         ama.a var8 = new ama.a(var1, var7, null);
+         ama.a var8 = new ama.a(var1, var7);
          var3.put(var7, var8);
          var4.add(var8);
       }

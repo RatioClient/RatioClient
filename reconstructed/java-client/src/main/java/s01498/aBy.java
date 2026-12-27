@@ -32,7 +32,7 @@ public class aBy extends Thread {
                UP var2 = db.minecraft.UP();
                UUID var3 = var2.WI();
                String var4 = var2.getName();
-               aBy.a var5 = new aBy.a(null);
+               aBy.a var5 = new aBy.a();
                var5.uuid = var3;
                String var6 = db.getInstance().getWrapper().getHypixelData(db.iR.toJson(var5));
                aBy.b var7 = (aBy.b)db.iR.fromJson(var6, aBy.b.class);

@@ -8,7 +8,7 @@ public class ayb extends axu {
    private avh g;
    private awd h;
    private static final avh.a[] i = new avh.a[]{
-      avhANames.l, avhANames.f, avhANames.m, avhANames.i, avhANames.h, avhANames.g, avhANames.n, avhANames.d, avhANames.k, avhANames.o, avhANames.v, avhANames.w, avhANames.D, avhANames.P, avhANames.x, avhANames.R
+      avh.a.l, avh.a.f, avh.a.m, avh.a.i, avh.a.h, avh.a.g, avh.a.n, avh.a.d, avh.a.k, avh.a.o, avh.a.v, avh.a.w, avh.a.D, avh.a.P, avh.a.x, avh.a.R
    };
    private avs fullscreenButton = null;
    private final Up fullscreenTooltip = Up.dF("This button is disabled on Mac OS due to graphics driver instability.");
@@ -28,7 +28,7 @@ public class ayb extends axu {
          int var2 = 0;
 
          for (avh.a var6 : i) {
-            if (var6 == avhANames.x) {
+            if (var6 == avh.a.x) {
                break;
             }
 
@@ -44,10 +44,10 @@ public class ayb extends axu {
       if (ave.a) {
          for (int var7 = 0; var7 < this.h.b(); var7++) {
             awf.a var8 = (awf.a)this.h.b(var7);
-            if (var8.b instanceof awe && ((awe)var8.b).c() == avhANames.v) {
+            if (var8.b instanceof awe && ((awe)var8.b).c() == avh.a.v) {
                var8.b.l = false;
                this.fullscreenButton = var8.b;
-            } else if (var8.c instanceof awe && ((awe)var8.c).c() == avhANames.v) {
+            } else if (var8.c instanceof awe && ((awe)var8.c).c() == avh.a.v) {
                var8.c.l = false;
                this.fullscreenButton = var8.c;
             }

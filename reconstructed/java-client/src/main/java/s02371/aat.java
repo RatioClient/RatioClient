@@ -10,7 +10,7 @@ class aat implements At.a {
 
    @Override
    public void onClick() {
-      aas.a var1 = new aas.a("XXXX", "XXXX", null);
+      aas.a var1 = new aas.a("XXXX", "XXXX");
       aas.a(this.aTf).add(var1);
       yM var2 = db.getInstance().fI().r(nc.rb());
       if (var2 != null) {

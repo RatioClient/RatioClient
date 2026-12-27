@@ -5,8 +5,8 @@ import mc.*;
 import java.util.concurrent.atomic.AtomicBoolean;
 
 public final class afX {
-   private static final afX.a bcG = new afX.a(null);
-   private static final afX.a bcH = new afX.a(null);
+   private static final afX.a bcG = new afX.a();
+   private static final afX.a bcH = new afX.a();
 
    private afX() {
    }

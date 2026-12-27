@@ -193,12 +193,6 @@ import sun.misc.Unsafe;
             bor var4 = bor.a(var2, var3);
                           ^
   class file for net.minecraftforge.client.model.ITransformation not found
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06053/bgl.java:109: error: constructor a in class a cannot be applied to given types;
-      return this.a(var1, new bgl.a(this, null));
-                          ^
-  required: bgl
-  found:    bgl,<null>
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05852/akw.java:157: error: no suitable method found for a(c,cj,afh,int)
          c.a(var1, this.c, this.w(), this.u());
           ^
@@ -361,6 +355,16 @@ import sun.misc.Unsafe;
       (argument mismatch; int cannot be converted to b)
     method bfn.a(bet,float,float) is not applicable
       (argument mismatch; pr cannot be converted to bet)
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06034/bfk.java:259: error: cannot find symbol
+         float var1 = this.h.t.a * 0.6F + 0.2F;
+                              ^
+  symbol:   variable a
+  location: variable t of type avh
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06034/bfk.java:897: error: cannot find symbol
+         float var5 = this.h.t.a * 0.6F + 0.2F;
+                              ^
+  symbol:   variable a
+  location: variable t of type avh
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06048/bgd.java:63: error: incompatible types: c cannot be converted to boq
          c.a(var7, var2, var1.c(), var1.c().c(var1));
              ^
@@ -403,12 +407,6 @@ import sun.misc.Unsafe;
                            ^
   symbol:   variable d
   location: class bhnANames
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04367/nb.java:69: error: constructor nx in class nx cannot be applied to given types;
-                     this.Gg.add(new nx(var4));
-                                 ^
-  required: ayS,boolean
-  found:    ayS
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04367/nb.java:168: error: incompatible types: invalid method reference
       }, Yv::getName).d(new zu[]{this.Gw = new zt().bT("smm-mods-container")});
          ^
@@ -429,18 +427,6 @@ import sun.misc.Unsafe;
                       ^
   symbol:   method values()
   location: interface Kd
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04304/mR.java:80: error: constructor nv in class nv cannot be applied to given types;
-                  var2.add(new nv(var5));
-                           ^
-  required: ayS,boolean
-  found:    ayS
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05858/ama.java:38: error: constructor a in class a cannot be applied to given types;
-         ama.a var8 = new ama.a(var1, var7, null);
-                      ^
-  required: afh,Map<amo,Comparable>
-  found:    afh,Map,<null>
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05858/ama.java:55: error: incompatible types: List<mc.amo> cannot be converted to List<net.badlion.a.amo>
       return cG.c(this.properties);
                       ^
@@ -495,12 +481,6 @@ import sun.misc.Unsafe;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01989/aLL.java:479: error: incompatible types: net.badlion.a.U cannot be converted to net.badlion.clientcommon.util.U
             var4 = (U)(this.b(var3, "minecraft:" + var1));
                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00605/LE.java:36: error: constructor b in class b cannot be applied to given types;
-         this.asg = new net.badlion.clientcommon.manager.buffer.c("item-batch-manager", true, 128000, new LE.b(null));
-                                                                                                      ^
-  required: no arguments
-  found:    <null>
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02362/aak.java:13: error: non-static variable this cannot be referenced from a static context
       return this.enableAllGlints;
              ^
@@ -542,18 +522,6 @@ import sun.misc.Unsafe;
                             ^
   required: array or java.lang.Iterable
   found:    Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01474/aBa.java:39: error: constructor a in class a cannot be applied to given types;
-            ? new net.badlion.clientcommon.manager.buffer.c("skin-overlay", new aBa.a(null))
-                                                                            ^
-  required: no arguments
-  found:    <null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01498/aBy.java:35: error: constructor a in class a cannot be applied to given types;
-               aBy.a var5 = new aBy.a(null);
-                            ^
-  required: no arguments
-  found:    <null>
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01987/aLJ.java:70: error: incompatible types: aLK cannot be converted to aMo<Map<K,V>>
       return new aLK(this, var1, var2);
              ^
@@ -789,18 +757,6 @@ import sun.misc.Unsafe;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00335/G.java:128: error: float cannot be dereferenced
             } else if (var2 == bgr.b.b) {
                                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00364/Gc.java:231: error: constructor a in class a cannot be applied to given types;
-      Gc.a var2 = new Gc.a(null);
-                  ^
-  required: no arguments
-  found:    <null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00364/Gc.java:242: error: constructor b in class b cannot be applied to given types;
-      Gc.b var4 = new Gc.b(null);
-                  ^
-  required: no arguments
-  found:    <null>
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00369/Gh.java:21: error: bad operand types for binary operator '+'
          var3 = acv.BOLD + var3;
                          ^
@@ -1378,12 +1334,6 @@ class aHa extends TypeAdapter<T> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02501/adQ.java:9: error: incompatible types: String cannot be converted to int
       return this.get();
                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02419/abo.java:433: error: constructor c in class c cannot be applied to given types;
-         this.aUN = new abo.c(null);
-                    ^
-  required: no arguments
-  found:    <null>
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01886/aJO.java:8: error: aJO is not abstract and does not override abstract method getResult() in aKd
 public class aJO extends aKd<aJO.a, aJQ> {
        ^
@@ -1586,6 +1536,16 @@ class aQM extends adm {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02270/aQb.java:19: error: incompatible types: pk cannot be converted to mc.pk
          pk var3 = var2.a(var1);
                          ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02271/aQc.java:635: error: cannot find symbol
+      return this.cWq.a;
+                     ^
+  symbol:   variable a
+  location: variable cWq of type avh
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02271/aQc.java:640: error: cannot find symbol
+      this.cWq.a = var1;
+              ^
+  symbol:   variable a
+  location: variable cWq of type avh
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02281/aQm.java:100: error: incompatible types: mc.jy cannot be converted to net.badlion.a.jy
       jy var2 = ((aQl)var1).getResourceLocation();
                                                ^
@@ -1640,12 +1600,9 @@ public class aQu extends Xl {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02343/aaR.java:398: error: incompatible types: Object[] cannot be converted to String[]
          return var2.toArray(new String[0]);
                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02371/aat.java:13: error: constructor a in class a cannot be applied to given types;
-      aas.a var1 = new aas.a("XXXX", "XXXX", null);
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02371/aat.java:13: error: a(String,String) has private access in a
+      aas.a var1 = new aas.a("XXXX", "XXXX");
                    ^
-  required: String,String
-  found:    String,String,<null>
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02373/aav.java:34: error: cannot find symbol
                         .ck(aas.a.a(var3))
                                  ^
@@ -1661,12 +1618,9 @@ public class aQu extends Xl {
          ^
   symbol:   method eC(boolean)
   location: class aas
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02375/aax.java:20: error: constructor b in class b cannot be applied to given types;
-            aas.aps().add(new aas.b(var3, null));
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02375/aax.java:20: error: b(String) has private access in b
+            aas.aps().add(new aas.b(var3));
                           ^
-  required: String
-  found:    String,<null>
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02375/aax.java:23: error: cannot find symbol
          aas.eD(true);
             ^
@@ -1697,12 +1651,9 @@ public class aQu extends Xl {
       required: no arguments
       found:    Object
       reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02423/abs.java:13: error: constructor a in class a cannot be applied to given types;
-      abq.d(this.aUT).add(new abq.a(null));
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02423/abs.java:13: error: a() has private access in a
+      abq.d(this.aUT).add(new abq.a());
                           ^
-  required: no arguments
-  found:    <null>
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02425/abu.java:19: error: cannot find symbol
       abq.a(this.aUT).setValue(var1.getValue());
                      ^
@@ -1800,18 +1751,6 @@ public class adc extends acY<acf> {
          this.bcC.bcp.aAD().c(this.val$hash, this.bcD);
                                                  ^
   symbol: variable bcD
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02614/afX.java:8: error: constructor a in class a cannot be applied to given types;
-   private static final afX.a bcG = new afX.a(null);
-                                    ^
-  required: no arguments
-  found:    <null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02614/afX.java:9: error: constructor a in class a cannot be applied to given types;
-   private static final afX.a bcH = new afX.a(null);
-                                    ^
-  required: no arguments
-  found:    <null>
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02991/amd.java:353: error: cannot find symbol
          var4.removeIf(var1x -> var1x.aMm().equals(var2));
                                      ^
@@ -1910,12 +1849,6 @@ class amj implements FileVisitor<Path> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03226/ar.java:22: error: non-static variable a cannot be referenced from a static context
       if (var1 != null && var1.a == auh.a.b) {
                                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03279/as.java:53: error: constructor a in class a cannot be applied to given types;
-         var2 = new as.a(null);
-                ^
-  required: no arguments
-  found:    <null>
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03283/asD.java:36: error: incompatible types: Object[] cannot be converted to String[]
          return var5.toArray(new String[0]);
                             ^
@@ -1929,12 +1862,6 @@ class amj implements FileVisitor<Path> {
              ^
   where T is a type-variable:
     T extends Object declared in method <T>v(co<T>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03318/asm.java:231: error: constructor b in class b cannot be applied to given types;
-               asm.b var2 = new asm.b(null);
-                            ^
-  required: no arguments
-  found:    <null>
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03337/atE.java:297: error: incompatible types: a<atO> cannot be converted to a<bF>
          this.lock(this.cfn);
                        ^
@@ -1969,18 +1896,6 @@ class amj implements FileVisitor<Path> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03406/auU.java:21: error: incompatible types: Object cannot be converted to auV
       for (auV var3 : auG.e(this.cie)) {
                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03525/awh.java:45: error: constructor b in class b cannot be applied to given types;
-      net.badlion.a.awh.b var4 = new net.badlion.a.awh.b(var1, null);
-                                 ^
-  required: awj
-  found:    awj,<null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03525/awh.java:53: error: constructor a in class a cannot be applied to given types;
-            var4.a(var7, var6, new net.badlion.a.awh.a(var7, var6, var10.bjN(), null));
-                               ^
-  required: int,int,int[]
-  found:    int,int,int[],<null>
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03569/axY.java:38: error: incompatible types: Object cannot be converted to axS
                axS var17 = var1.computeIfAbsent(var9, var0 -> {
                                                ^
@@ -2329,12 +2244,6 @@ final class cl extends Recycler<ck> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04259/lZ.java:14: error: incompatible types: void cannot be converted to zV
             var2 = new zt().bT("lite-center-insider-menu-container").d(new zu[]{this.Ew = new zV().bT("center-insider-menu-container-search").n(this.qW())})
                                                                                                                                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04309/mW.java:118: error: constructor nv in class nv cannot be applied to given types;
-                     this.Gg.add(new nv(var4));
-                                 ^
-  required: ayS,boolean
-  found:    ayS
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04319/mg.java:9: error: incompatible types: void cannot be converted to zV
          .d(new zu[]{new zt().bT("sidebar-insider-menu-container").y(this.Ew = new zV().bT("sidebar-insider-menu-container-search").n(this.qW()))});
                                                                                                                                      ^
@@ -2405,12 +2314,6 @@ public class ne extends nc {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04413/oU.java:334: error: incompatible types: Ay cannot be converted to IH
       this.FJ.st().y(var2 = new IH("center-igm-filter-tab", (String)null, var1.getName()).s(() -> var1 == Jy).f(() -> {
                                                                                                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04998/zW.java:17: error: constructor a in class a cannot be applied to given types;
-         zW.a var6 = new zW.a(null);
-                     ^
-  required: no arguments
-  found:    <null>
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04472/pa.java:30: error: incompatible types: List<zu> cannot be converted to List<? extends zu<?>>
       return Arrays.asList(
                           ^
@@ -2731,12 +2634,6 @@ class c implements FileVisitor<Path> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05512/_do.java:19: error: _do is not abstract and does not override abstract method update(a) in cx
 class _do
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05517/g.java:237: error: constructor u in class u cannot be applied to given types;
-      Collections.sort(this.entries, new u(this));
-                                     ^
-  required: no arguments
-  found:    g
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05517/g.java:405: error: cannot find symbol
          return var0.action;
                     ^
@@ -2760,12 +2657,9 @@ class _do
          ^
   symbol:   method b(c,String)
   location: class c
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05530/m.java:15: error: constructor b in class b cannot be applied to given types;
-      g.b(this.bZw).add(new g.b(null));
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05530/m.java:15: error: b() has private access in b
+      g.b(this.bZw).add(new g.b());
                         ^
-  required: no arguments
-  found:    <null>
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05531/MouseStrokes.java:43: error: incompatible types: net.badlion.a.f cannot be converted to net.badlion.clientcommon.mods.render.mousestrokes.f
       return var0.box;
                  ^
@@ -2799,12 +2693,12 @@ class _do
   required: b
   found:    b,String
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05545/u.java:14: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05545/u.java:15: error: cannot find symbol
       return g.c.d(var1).compareTo(g.c.d(var2));
                 ^
   symbol:   method d(c)
   location: class c
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05545/u.java:14: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05545/u.java:15: error: cannot find symbol
       return g.c.d(var1).compareTo(g.c.d(var2));
                                       ^
   symbol:   method d(c)
@@ -2825,12 +2719,6 @@ class _do
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05546/v.java:40: error: incompatible types: a cannot be converted to String
             net.badlion.a.db.minecraft.UP().dP(g.c.e(this.bZB));
                                                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05547/w.java:167: error: constructor a in class a cannot be applied to given types;
-                  w.a var6 = new w.a(null);
-                             ^
-  required: no arguments
-  found:    <null>
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05549/y.java:58: error: incompatible types: ImmutableMap<Object,Object> cannot be converted to ImmutableMap<String,b>
       .build();
             ^
@@ -2886,12 +2774,6 @@ class _do
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05607/Internals.java:20: warning: Unsafe is internal proprietary API and may be removed in a future release
          UNSAFE = (Unsafe)var0.get(null);
                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05625/Z.java:15: error: constructor a in class a cannot be applied to given types;
-   private static final Xg<MutableInt> cEq = db.jd.a(new Z.a(null));
-                                                     ^
-  required: no arguments
-  found:    <null>
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05625/Z.java:101: error: a is not abstract and does not override abstract method n(MutableInt) in Xg
    private static final class a implements Xg<MutableInt> {
                         ^
@@ -3017,13 +2899,6 @@ final class y extends aY<CloseableHttpClient> {
       (argument mismatch; ave cannot be converted to b)
     method ave.b(or) is not applicable
       (argument mismatch; ave cannot be converted to or)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05911/awf.java:17: error: incompatible types: avhANames cannot be converted to a
-         avh.a var9 = var7[var8];
-                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05911/awf.java:18: error: incompatible types: bad type in conditional expression
-         avh.a var10 = var8 < var7.length - 1 ? var7[var8 + 1] : null;
-                                                    ^
-    avhANames cannot be converted to a
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05915/awv.java:201: error: no suitable method found for a(Object[])
             this.a(var3.toArray(new String[0]));
                 ^
@@ -3050,18 +2925,6 @@ final class y extends aY<CloseableHttpClient> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05921/axe.java:96: error: int cannot be dereferenced
       this.a(this.q, bnq.a("deathScreen.score", new Object[0]) + ": " + a.o + this.j.h.bX(), this.l / 2, 100, 16777215);
                                                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05935/ayb.java:39: error: constructor awf in class awf cannot be applied to given types;
-         this.h = new awf(this.j, this.l, this.m, 32, this.m - 32, 25, var1);
-                  ^
-  required: ave,int,int,int,int,int,avhANames[]
-  found:    ave,int,int,int,int,int,a[]
-  reason: varargs mismatch; a[] cannot be converted to avhANames
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05935/ayb.java:41: error: constructor awf in class awf cannot be applied to given types;
-         this.h = new awf(this.j, this.l, this.m, 32, this.m - 32, 25, i);
-                  ^
-  required: ave,int,int,int,int,int,avhANames[]
-  found:    ave,int,int,int,int,int,a[]
-  reason: varargs mismatch; a[] cannot be converted to avhANames
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05937/ayf$a$1.java:37: error: cannot find symbol
          int var7 = ayf.b(this.this$1.this$0).a(var5);
                                      ^
@@ -3713,14 +3576,6 @@ class bdg$2$1 extends SimpleChannelInboundHandler<ByteBuf> {
                          ^
   where CAP#1 is a fresh type-variable:
     CAP#1 extends Comparable<CAP#1> from capture of ?
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06063/bgx.java:58: error: constructor bgx in class bgx cannot be applied to given types;
-         return new bgx(this.a, this.b, this.c, null);
-                ^
-  required: amo<?>,String,List<amo<?>>
-  found:    amo<CAP#1>,String,List<amo<?>>,<null>
-  reason: actual and formal argument lists differ in length
-  where CAP#1 is a fresh type-variable:
-    CAP#1 extends Comparable<CAP#1> from capture of ?
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06064/bhc.java:46: error: no suitable method found for a(Class<CAP#1>)
          var2 = this.a(var1.getSuperclass());
                     ^
@@ -4054,14 +3909,14 @@ final class ll$3 extends no<LocalEventLoopGroup> {
   required: Object
   found:    no arguments
   reason: actual and formal argument lists differ in length
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06266/Config.java:1638: error: cannot find symbol
+         gameSettings.saveOfOptions();
+                     ^
+  symbol:   method saveOfOptions()
+  location: variable gameSettings of type avh
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06267/aRv.java:11: error: aRv is not abstract and does not override abstract method Wg() in Ut
 public class aRv implements Ut {
        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06267/aRv.java:15: error: cannot find symbol
-      ave.A().t.a(avhANames.FAST_RENDER, 0);
-                           ^
-  symbol:   variable FAST_RENDER
-  location: class avhANames
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06269/aRx.java:14: error: incompatible types: net.badlion.a.jy cannot be converted to mc.jy
       db.jp.l(new aRy(var2, var1, var4, var0, var7, var5, var3, var6));
                                   ^
@@ -4215,5 +4070,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-734 errors
+712 errors
 14 warnings

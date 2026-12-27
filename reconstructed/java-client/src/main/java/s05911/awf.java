@@ -9,7 +9,7 @@ public class awf extends awd {
 
    private final List<awf.a> u = Lists.newArrayList();
 
-   public awf(ave var1, int var2, int var3, int var4, int var5, int var6, avhANames... var7) {
+   public awf(ave var1, int var2, int var3, int var4, int var5, int var6, avh.a... var7) {
       super(var1, var2, var3, var4, var5, var6);
       this.k = false;
 
@@ -73,14 +73,14 @@ public class awf extends awd {
          if (this.b.c(this.a, var2, var3)) {
             if (this.b instanceof awe) {
                this.a.t.a(((awe)this.b).c(), 1);
-               this.b.j = this.a.t.c(avhANames.a(this.b.k));
+               this.b.j = this.a.t.c(avh.a.a(this.b.k));
             }
 
             return true;
          } else if (this.c != null && this.c.c(this.a, var2, var3)) {
             if (this.c instanceof awe) {
                this.a.t.a(((awe)this.c).c(), 1);
-               this.c.j = this.a.t.c(avhANames.a(this.c.k));
+               this.c.j = this.a.t.c(avh.a.a(this.c.k));
             }
 
             return true;

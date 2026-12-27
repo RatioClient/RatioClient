@@ -7,7 +7,7 @@ import net.badlion.a.gQ;
 import net.badlion.a.yQ;
 
 public class axn extends axu implements awx {
-   private static final avh.a[] f = new avh.a[]{avhANames.c};
+   private static final avh.a[] f = new avh.a[]{avh.a.c};
    private final axu g;
    private final avh h;
    private avs i;
@@ -50,7 +50,7 @@ public class axn extends axu implements awx {
             this.i.l = false;
          }
       } else {
-         awe var8 = new awe(avhANames.S.c(), this.l / 2 - 155 + var1 % 2 * 160, this.m / 6 - 12 + 24 * (var1 >> 1), avhANames.S, this.h.c(avhANames.S));
+         awe var8 = new awe(avh.a.S.c(), this.l / 2 - 155 + var1 % 2 * 160, this.m / 6 - 12 + 24 * (var1 >> 1), avh.a.S, this.h.c(avh.a.S));
          this.n.add(var8);
       }
 
@@ -92,7 +92,7 @@ public class axn extends axu implements awx {
          if (var1.k < 100 && var1 instanceof awe) {
             avh.a var2 = ((awe)var1).c();
             this.h.a(var2, 1);
-            var1.j = this.h.c(avhANames.a(var1.k));
+            var1.j = this.h.c(avh.a.a(var1.k));
          }
 
          if (var1.k == 108) {

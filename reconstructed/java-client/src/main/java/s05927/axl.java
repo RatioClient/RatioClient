@@ -21,7 +21,7 @@ public class axl extends axu {
 
    @Override
    public void b() {
-      this.n.add(this.i = new awe(100, this.l / 2 - 155, this.m - 38, avhANames.E, this.g.c(avhANames.E)));
+      this.n.add(this.i = new awe(100, this.l / 2 - 155, this.m - 38, avh.a.E, this.g.c(avh.a.E)));
       this.n.add(this.r = new awe(6, this.l / 2 - 155 + 160, this.m - 38, bnq.a("gui.done", new Object[0])));
       this.f = new axl.a(this.j);
       this.f.d(7, 8);
@@ -45,7 +45,7 @@ public class axl extends axu {
             case 100:
                if (var1 instanceof awe) {
                   this.g.a(((awe)var1).c(), 1);
-                  var1.j = this.g.c(avhANames.E);
+                  var1.j = this.g.c(avh.a.E);
                   avr var2 = new avr(this.j);
                   int var3 = var2.a();
                   int var4 = var2.b();
@@ -93,7 +93,7 @@ public class axl extends axu {
          axl.this.q.a(axl.this.h.a() || axl.this.g.aO);
          axl.this.q.b(axl.this.h.b());
          axl.this.r.j = bnq.a("gui.done", new Object[0]);
-         axl.this.i.j = axl.this.g.c(avhANames.E);
+         axl.this.i.j = axl.this.g.c(avh.a.E);
          axl.this.g.b();
          db.jM.Mh();
       }

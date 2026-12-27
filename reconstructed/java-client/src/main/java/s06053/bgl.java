@@ -106,7 +106,7 @@ public class bgl {
          var1 = '#' + var1;
       }
 
-      return this.a(var1, new bgl.a(this, null));
+      return this.a(var1, new bgl.a(this));
    }
 
    public String a(String var1, bgl.a var2) {

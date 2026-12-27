@@ -12,7 +12,7 @@ public class aRv implements Ut {
    aRw a = new aRw();
 
    public void VZ() {
-      ave.A().t.a(avhANames.FAST_RENDER, 0);
+      ave.A().t.a(avh.a.FAST_RENDER, 0);
    }
 
    public boolean Wa() {

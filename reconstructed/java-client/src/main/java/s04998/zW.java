@@ -14,7 +14,7 @@ public class zW extends Ab<zW> {
 
       for (int var4 = 0; var4 < var1; var4++) {
          AC var5 = new AC(gP.vx);
-         zW.a var6 = new zW.a(null);
+         zW.a var6 = new zW.a();
          var6.index = var4;
          ((AC)((AC)((AC)var5.p(20.0F, 20.0F)).a(new Jg())).f(() -> this.a(var6))).h(() -> var6.enabled ? new aCN(-741078) : aCN.afV);
          var3.add(var5);

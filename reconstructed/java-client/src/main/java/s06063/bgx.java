@@ -55,7 +55,7 @@ public class bgx extends bgu {
       }
 
       public bgx a() {
-         return new bgx(this.a, this.b, this.c, null);
+         return new bgx(this.a, this.b, this.c);
       }
    }
 }

@@ -10,7 +10,7 @@ class abs implements At.a {
 
    @Override
    public void onClick() {
-      abq.d(this.aUT).add(new abq.a(null));
+      abq.d(this.aUT).add(new abq.a());
       this.aUT.refreshSettingsPage();
    }
 }

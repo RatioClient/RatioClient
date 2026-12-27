@@ -12,7 +12,7 @@ import net.badlion.a.db;
 import org.apache.commons.lang3.mutable.MutableInt;
 
 public class Z {
-   private static final Xg<MutableInt> cEq = db.jd.a(new Z.a(null));
+   private static final Xg<MutableInt> cEq = db.jd.a(new Z.a());
 
    public static void a(Xl var0, MutableInt var1) {
       var0.a(cEq, var1);

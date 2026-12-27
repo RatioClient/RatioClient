@@ -12,6 +12,10 @@ public class nv extends ns {
    }
 
 
+   public nv(ayS var1) {
+      this(var1, false);
+   }
+
    public nv(ayS var1, boolean var2) {
       this.section = var1;
       this.GY = var2;

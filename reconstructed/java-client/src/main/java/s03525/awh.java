@@ -42,7 +42,7 @@ public class awh {
    private void b(awj var1) {
       int var2 = var1.auM();
       int var3 = var1.auN();
-      net.badlion.a.awh.b var4 = new net.badlion.a.awh.b(var1, null);
+      net.badlion.a.awh.b var4 = new net.badlion.a.awh.b(var1);
       boolean var5 = false;
 
       for (int var6 = 0; var6 < 16; var6++) {
@@ -50,7 +50,7 @@ public class awh {
             int var8 = var7 + var2;
             int var9 = var6 + var3;
             awc var10 = this.cjd.b(this.cjX, var8, var9).orElse(awc.cjx);
-            var4.a(var7, var6, new net.badlion.a.awh.a(var7, var6, var10.bjN(), null));
+            var4.a(var7, var6, new net.badlion.a.awh.a(var7, var6, var10.bjN()));
             var5 |= var10 != awc.cjx;
          }
       }

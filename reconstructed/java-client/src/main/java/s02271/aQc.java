@@ -102,7 +102,7 @@ public class aQc implements WC {
 
    @Override
    public void ds(int var1) {
-      this.cWq.a(avhANames.i, (float)var1);
+      this.cWq.a(avh.a.i, (float)var1);
    }
 
    @Override
@@ -860,7 +860,7 @@ public class aQc implements WC {
 
    @Override
    public boolean ahT() {
-      return this.cWq.b(avhANames.E);
+      return this.cWq.b(avh.a.E);
    }
 
    @Override

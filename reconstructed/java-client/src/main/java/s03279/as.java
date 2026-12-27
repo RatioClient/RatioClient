@@ -50,7 +50,7 @@ public class as extends Mt {
    private as.a A(int var1) {
       as.a var2 = this.eG[var1];
       if (var2 == null) {
-         var2 = new as.a(null);
+         var2 = new as.a();
          this.eG[var1] = var2;
       }
 

@@ -228,7 +228,7 @@ public class asm {
          asm.d var1 = (asm.d)var0.remove();
          switch (var1.baF()) {
             case OPERATION:
-               asm.b var2 = new asm.b(null);
+               asm.b var2 = new asm.b();
                var2.bWK = var1;
                return var2;
             case NUMBER:

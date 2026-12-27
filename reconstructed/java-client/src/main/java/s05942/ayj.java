@@ -2,7 +2,7 @@ package mc;
 import net.badlion.a.db;
 
 public class ayj extends axu {
-   private static final avh.a[] h = new avh.a[]{avhANames.a, avhANames.b, avhANames.y};
+   private static final avh.a[] h = new avh.a[]{avh.a.a, avh.a.b, avh.a.y};
    private axu i;
    protected String a = "Controls";
    private avh r;
@@ -49,7 +49,7 @@ public class ayj extends axu {
          db.minecraft.getGameSettings().md();
       } else if (var1.k < 100 && var1 instanceof awe) {
          this.r.a(((awe)var1).c(), 1);
-         var1.j = this.r.c(avhANames.a(var1.k));
+         var1.j = this.r.c(avh.a.a(var1.k));
       }
    }
 

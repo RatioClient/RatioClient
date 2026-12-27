@@ -228,7 +228,7 @@ public class Gc extends zu<Gc> {
    }
 
    private Gc.a aH(float var1) {
-      Gc.a var2 = new Gc.a(null);
+      Gc.a var2 = new Gc.a();
       var2.width = this.width * var1;
       var2.height = this.height * var1;
       var2.ahj = (var2.width - this.width) / 2.0F;
@@ -239,7 +239,7 @@ public class Gc extends zu<Gc> {
    }
 
    private Gc.b a(float var1, Gc.a var2, apt var3) {
-      Gc.b var4 = new Gc.b(null);
+      Gc.b var4 = new Gc.b();
       float var5 = 0.0390625F * db.minecraft.UI();
       float var6 = var5 / 81.0F * 100.0F;
       var4.width = var5 * var1;

@@ -430,7 +430,7 @@ public class abo extends net.badlion.clientcommon.mods.render.bF {
 
    private void eg(int var1) {
       if (var1 == 0) {
-         this.aUN = new abo.c(null);
+         this.aUN = new abo.c();
       } else {
          char[] var2 = new char[var1 + 2];
          Arrays.fill(var2, '#');

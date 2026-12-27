@@ -12,6 +12,10 @@ public class nx extends ns {
    }
 
 
+   public nx(ayS var1) {
+      this(var1, true);
+   }
+
    public nx(ayS var1, boolean var2) {
       this.section = var1;
       this.GY = var2;

@@ -108,7 +108,8 @@ public class avh {
    };
    private static final String[] aY = new String[]{"options.stream.mic_toggle.mute", "options.stream.mic_toggle.talk"};
    private static final String[] aZ = new String[]{"options.off", "options.graphics.fast", "options.graphics.fancy"};
-   public float a = 0.5F;
+   // renamed from jar field 'a': collides with nested enum avh.a (GameSettings$Options)
+   public float aVolume = 0.5F;
    public boolean b;
    public int c = -1;
    public boolean d = true;
@@ -334,7 +335,7 @@ public class avh {
 
    public void a(avh.a var1, float var2) {
       if (var1 == AvhNames.rb()) {
-         this.a = var2;
+         this.aVolume = var2;
       }
 
       if (var1 == AvhNames.rc()) {
@@ -555,7 +556,7 @@ public class avh {
                      ? this.aK
                      : (
                         var1 == AvhNames.rb()
-                           ? this.a
+                           ? this.aVolume
                            : (
                               var1 == AvhNames.rs()
                                  ? this.q
@@ -786,7 +787,7 @@ public class avh {
             try {
                String[] var3 = var2.split(":");
                if (var3[0].equals("mouseSensitivity")) {
-                  this.a = this.a(var3[1]);
+                  this.aVolume = this.a(var3[1]);
                }
 
                if (var3[0].equals("fov")) {
@@ -1083,7 +1084,7 @@ public class avh {
       try {
          PrintWriter var1 = new PrintWriter(new OutputStreamWriter(new FileOutputStream(this.bc), StandardCharsets.UTF_8));
          var1.println("invertYMouse:" + this.b);
-         var1.println("mouseSensitivity:" + this.a);
+         var1.println("mouseSensitivity:" + this.aVolume);
          var1.println("fov:" + (this.aI - 70.0F) / 40.0F);
          var1.println("gamma:" + this.aJ);
          var1.println("saturation:" + this.aK);
@@ -1238,7 +1239,7 @@ public class avh {
       f("options.renderDistance", true, false, 2.0F, 16.0F, 1.0F),
       g("options.viewBobbing", false, true),
       h("options.anaglyph", false, true),
-      i("options.framerateLimit", true, false, 10.0F, 260.0F, 5.0F),
+      i("options.framerateLimit", true, false, 0.0F, 260.0F, 5.0F),
       j("options.fboEnable", false, true),
       k("options.renderClouds", false, false),
       l("options.graphics", false, false),
@@ -1275,16 +1276,78 @@ public class avh {
       Q("options.reducedDebugInfo", false, true),
       R("options.entityShadows", false, true),
       S("options.realmsNotifications", false, true),
-      aT("of.options.LAGOMETER", false, false),
-      aU("of.options.PROFILER", false, false),
-      aV("of.options.SHOW_FPS", false, false),
-      aW("of.options.ADVANCED_TOOLTIPS", false, false),
-      aX("of.options.WEATHER", false, false),
-      aY("of.options.TIME", false, false),
-      aZ("of.options.FULLSCREEN_MODE", false, false),
-      bA("of.options.AUTOSAVE_TICKS", true, false, 0.0F, 1000.0F, 250.0F),
-      bB("of.options.SCREENSHOT_SIZE", false, false),
-      bC("of.options.SHOW_GL_ERRORS", false, false);
+      FOG_FANCY("of.options.FOG_FANCY", false, false),
+      FOG_START("of.options.FOG_START", false, false),
+      MIPMAP_TYPE("of.options.MIPMAP_TYPE", true, false, 0.0F, 3.0F, 1.0F),
+      SMOOTH_FPS("of.options.SMOOTH_FPS", false, false),
+      CLOUDS("of.options.CLOUDS", false, false),
+      CLOUD_HEIGHT("of.options.CLOUD_HEIGHT", true, false),
+      TREES("of.options.TREES", false, false),
+      RAIN("of.options.RAIN", false, false),
+      ANIMATED_WATER("of.options.ANIMATED_WATER", false, false),
+      ANIMATED_LAVA("of.options.ANIMATED_LAVA", false, false),
+      ANIMATED_FIRE("of.options.ANIMATED_FIRE", false, false),
+      ANIMATED_PORTAL("of.options.ANIMATED_PORTAL", false, false),
+      AO_LEVEL("of.options.AO_LEVEL", true, false),
+      LAGOMETER("of.options.LAGOMETER", false, false),
+      SHOW_FPS("of.options.SHOW_FPS", false, false),
+      AUTOSAVE_TICKS("of.options.AUTOSAVE_TICKS", false, false),
+      BETTER_GRASS("of.options.BETTER_GRASS", false, false),
+      ANIMATED_REDSTONE("of.options.ANIMATED_REDSTONE", false, false),
+      ANIMATED_EXPLOSION("of.options.ANIMATED_EXPLOSION", false, false),
+      ANIMATED_FLAME("of.options.ANIMATED_FLAME", false, false),
+      ANIMATED_SMOKE("of.options.ANIMATED_SMOKE", false, false),
+      WEATHER("of.options.WEATHER", false, false),
+      SKY("of.options.SKY", false, false),
+      STARS("of.options.STARS", false, false),
+      SUN_MOON("of.options.SUN_MOON", false, false),
+      VIGNETTE("of.options.VIGNETTE", false, false),
+      CHUNK_UPDATES("of.options.CHUNK_UPDATES", false, false),
+      CHUNK_UPDATES_DYNAMIC("of.options.CHUNK_UPDATES_DYNAMIC", false, false),
+      TIME("of.options.TIME", false, false),
+      CLEAR_WATER("of.options.CLEAR_WATER", false, false),
+      SMOOTH_WORLD("of.options.SMOOTH_WORLD", false, false),
+      VOID_PARTICLES("of.options.VOID_PARTICLES", false, false),
+      WATER_PARTICLES("of.options.WATER_PARTICLES", false, false),
+      RAIN_SPLASH("of.options.RAIN_SPLASH", false, false),
+      PORTAL_PARTICLES("of.options.PORTAL_PARTICLES", false, false),
+      POTION_PARTICLES("of.options.POTION_PARTICLES", false, false),
+      FIREWORK_PARTICLES("of.options.FIREWORK_PARTICLES", false, false),
+      PROFILER("of.options.PROFILER", false, false),
+      DRIPPING_WATER_LAVA("of.options.DRIPPING_WATER_LAVA", false, false),
+      BETTER_SNOW("of.options.BETTER_SNOW", false, false),
+      FULLSCREEN_MODE("of.options.FULLSCREEN_MODE", true, false, 0.0F, Config.getDisplayModes().length, 1.0F),
+      ANIMATED_TERRAIN("of.options.ANIMATED_TERRAIN", false, false),
+      SWAMP_COLORS("of.options.SWAMP_COLORS", false, false),
+      RANDOM_ENTITIES("of.options.RANDOM_ENTITIES", false, false),
+      SMOOTH_BIOMES("of.options.SMOOTH_BIOMES", false, false),
+      CUSTOM_FONTS("of.options.CUSTOM_FONTS", false, false),
+      CUSTOM_COLORS("of.options.CUSTOM_COLORS", false, false),
+      SHOW_CAPES("of.options.SHOW_CAPES", false, false),
+      CONNECTED_TEXTURES("of.options.CONNECTED_TEXTURES", false, false),
+      CUSTOM_ITEMS("of.options.CUSTOM_ITEMS", false, false),
+      AA_LEVEL("of.options.AA_LEVEL", true, false, 0.0F, 16.0F, 1.0F),
+      AF_LEVEL("of.options.AF_LEVEL", true, false, 1.0F, 16.0F, 1.0F),
+      ANIMATED_TEXTURES("of.options.ANIMATED_TEXTURES", false, false),
+      NATURAL_TEXTURES("of.options.NATURAL_TEXTURES", false, false),
+      EMISSIVE_TEXTURES("of.options.EMISSIVE_TEXTURES", false, false),
+      HELD_ITEM_TOOLTIPS("of.options.HELD_ITEM_TOOLTIPS", false, false),
+      DROPPED_ITEMS("of.options.DROPPED_ITEMS", false, false),
+      LAZY_CHUNK_LOADING("of.options.LAZY_CHUNK_LOADING", false, false),
+      CUSTOM_SKY("of.options.CUSTOM_SKY", false, false),
+      FAST_MATH("of.options.FAST_MATH", false, false),
+      FAST_RENDER("of.options.FAST_RENDER", false, false),
+      TRANSLUCENT_BLOCKS("of.options.TRANSLUCENT_BLOCKS", false, false),
+      DYNAMIC_FOV("of.options.DYNAMIC_FOV", false, false),
+      DYNAMIC_LIGHTS("of.options.DYNAMIC_LIGHTS", false, false),
+      ALTERNATE_BLOCKS("of.options.ALTERNATE_BLOCKS", false, false),
+      CUSTOM_ENTITY_MODELS("of.options.CUSTOM_ENTITY_MODELS", false, false),
+      ADVANCED_TOOLTIPS("of.options.ADVANCED_TOOLTIPS", false, false),
+      SCREENSHOT_SIZE("of.options.SCREENSHOT_SIZE", false, false),
+      CUSTOM_GUIS("of.options.CUSTOM_GUIS", false, false),
+      RENDER_REGIONS("of.options.RENDER_REGIONS", false, false),
+      SHOW_GL_ERRORS("of.options.SHOW_GL_ERRORS", false, false),
+      SMART_ANIMATIONS("of.options.SMART_ANIMATIONS", false, false);
 
       private final boolean T;
       private final boolean U;
@@ -1360,8 +1423,8 @@ public class avh {
 
          return var1;
       }
-   }
 
    public void saveOfOptions() {
    }
+}
 }

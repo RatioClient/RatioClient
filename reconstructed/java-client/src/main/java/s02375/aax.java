@@ -17,7 +17,7 @@ class aax implements At.a {
       List var1 = aas.aps();
       if (var1.isEmpty()) {
          for (String var3 : (Iterable<String>) aas.apt()) {
-            aas.aps().add(new aas.b(var3, null));
+            aas.aps().add(new aas.b(var3));
          }
       } else {
          aas.eD(true);
