@@ -1,10 +1,10 @@
 {
-  "java_sources": 6366,
-  "source_files_with_errors": 214,
-  "source_files_clean": 6152,
+  "java_sources": 6370,
+  "source_files_with_errors": 212,
+  "source_files_clean": 6158,
   "classpath_entries": 55,
   "javac_exit": 1,
-  "error_lines": 303,
+  "error_lines": 299,
   "failed_files": {
     "s00022/AE.java": 2,
     "s00128/CE.java": 3,
@@ -212,8 +212,6 @@
     "s06266/Config.java": 1,
     "s06271/aRz.java": 1,
     "s06274/RenderEnv.java": 2,
-    "s06278/HttpPipelineReceiver.java": 2,
-    "s06279/HttpPipelineSender.java": 2,
     "s06281/PlayerConfigurations.java": 4,
     "s06282/PlayerItemsLayer.java": 1,
     "s9987/GzNames.java": 2,

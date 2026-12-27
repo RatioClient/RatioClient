@@ -1971,27 +1971,6 @@ class _do
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06274/RenderEnv.java:29: error: incompatible types: List cannot be converted to bgg[][]
       this.arrayQuadsCtmMultipass = var1;
                                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06278/HttpPipelineReceiver.java:40: error: cannot find symbol
-         HttpPipelineRequest var1 = null;
-         ^
-  symbol:   class HttpPipelineRequest
-  location: class HttpPipelineReceiver
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06278/HttpPipelineReceiver.java:84: error: constructor HttpResponse in class HttpResponse cannot be applied to given types;
-               return new HttpResponse(var5, var2, var7, var12);
-                      ^
-  required: no arguments
-  found:    int,String,LinkedHashMap,byte[]
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06279/HttpPipelineSender.java:38: error: cannot find symbol
-      HttpPipelineRequest var1 = null;
-      ^
-  symbol:   class HttpPipelineRequest
-  location: class HttpPipelineSender
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06279/HttpPipelineSender.java:78: error: cannot find symbol
-         String var6 = (String)var1.getHeaders().get(var5);
-                                                ^
-  symbol:   method get(String)
-  location: class Object
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06281/PlayerConfigurations.java:19: error: method renderPlayerItems in class PlayerConfiguration cannot be applied to given types;
          var4.renderPlayerItems(var0, var1, var2, var3);
              ^
@@ -2060,5 +2039,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-303 errors
+299 errors
 14 warnings

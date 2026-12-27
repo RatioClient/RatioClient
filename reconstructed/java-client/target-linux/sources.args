@@ -6292,8 +6292,12 @@
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06278/HttpPipelineReceiver.java
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06279/HttpPipelineSender.java
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06280/CapeUtils.java
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06280/HttpRequest.java
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06281/HttpResponse.java
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06281/PlayerConfigurations.java
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06282/HttpPipelineRequest.java
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06282/PlayerItemsLayer.java
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/HttpPipelineConnection.java
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRange.java
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06283/VboRegion.java
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06290/bHelper.java
