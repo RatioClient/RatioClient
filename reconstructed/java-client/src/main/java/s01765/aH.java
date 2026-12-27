@@ -10,6 +10,7 @@ import com.google.gson.stream.JsonWriter;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
+import mc.bgm;
 
 public class aH extends TypeAdapter<bgm> {
 
@@ -60,7 +61,7 @@ public class aH extends TypeAdapter<bgm> {
       if (var2 == null) {
          throw new JsonSyntaxException("Missing variants");
       } else {
-         return new mc.bgm(var2);
+         return new bgm(var2);
       }
    }
 }

@@ -49,6 +49,7 @@ import net.badlion.client.mods.misc.EnchantGlint;
 import org.lwjgl.opengl.GL11;
 import org.lwjgl.opengl.GL20;
 import org.lwjgl.util.vector.Vector3f;
+import mc.axh;
 
 @aBO
 public class R {
@@ -479,7 +480,7 @@ public class R {
       var0.put(var1.getAlpha() / 255.0F);
    }
 
-   public static void startAutoReconnectTask(mc.axh var0) {
+   public static void startAutoReconnectTask(axh var0) {
       db.jp.l(new S(var0));
    }
 

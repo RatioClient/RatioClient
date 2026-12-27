@@ -1,8 +1,8 @@
 package net.badlion.a;
-import mc.*;
 import mc.adm;
+import mc.pkHelper;
 import mc.ave;
-import mc.pk;
+import mc.bpo;
 
 
 import java.util.UUID;
@@ -16,8 +16,7 @@ public class aQb implements WB {
       if (var2 == null) {
          return null;
       } else {
-         pk var3 = var2.a(var1);
-         return var3 == null ? null : var3.o.getBadlionWorld();
+         return pkHelper.a(var2, var1) == null ? null : pkHelper.a(var2, var1).o.getBadlionWorld();
       }
    }
 }

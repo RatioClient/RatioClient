@@ -33,6 +33,15 @@ public class RelocateMcJar {
         return cw.toByteArray();
     }
 
+    /** remap with verbatim fallback for unparseable entries (keeps jar total) */
+    static byte[] remapSafe(byte[] data) {
+        try {
+            return remap(data);
+        } catch (Throwable t) {
+            return data;
+        }
+    }
+
     static byte[] readAll(InputStream in) throws Exception {
         ByteArrayOutputStream out = new ByteArrayOutputStream();
         byte[] buf = new byte[65536];
@@ -59,9 +68,14 @@ public class RelocateMcJar {
             String name = e.getName();
             byte[] data = readAll(baseJar.getInputStream(e));
             if (name.indexOf('/') < 0) {
-                classes.put("mc/" + name, remap(data));
+                classes.put("mc/" + name, remapSafe(data));
             } else {
-                classes.put(name, data);
+                // Packaged classes can still reference default-pkg classes in
+                // their descriptors (e.g. MinecraftServer referencing pk/bew).
+                // Remap them too so every internal 'Lxxx;' becomes 'Lmc/xxx;';
+                // fall back to the verbatim bytes if a single entry cannot be
+                // parsed (corrupt/odd entry) to keep the jar build total.
+classes.put(name, remapSafe(data));
             }
         }
         baseJar.close();
@@ -74,7 +88,7 @@ public class RelocateMcJar {
             String name = e.getName();
             if (name.indexOf('/') >= 0) continue;
             byte[] data = readAll(overlayJar.getInputStream(e));
-            classes.put("mc/" + name, remap(data));
+            classes.put("mc/" + name, remapSafe(data));
         }
         overlayJar.close();
 

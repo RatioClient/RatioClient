@@ -1,4 +1,5 @@
 package mc;
+import mc.ahu;
 
 public final class AhuNames {
    private AhuNames() {
@@ -6,7 +7,7 @@ public final class AhuNames {
 
    private static Object constAt(int var0) {
       try {
-         Class<?> ec = Class.forName("mc.ahu$a");
+         Class<?> ec = Class.forName("ahu$a");
          Object[] vals = (Object[])ec.getMethod("values").invoke(null);
          return vals[var0];
       } catch (ReflectiveOperationException var1) {
@@ -24,7 +25,7 @@ public final class AhuNames {
 
    public static ahu.a resolve(cq var0, cq var1) {
       try {
-         Class<?> ec = Class.forName("mc.ahu$a");
+         Class<?> ec = Class.forName("ahu$a");
          return (ahu.a)ec.getMethod("a", cq.class, cq.class).invoke(null, var0, var1);
       } catch (ReflectiveOperationException var2) {
          throw new RuntimeException(var2);

@@ -23,7 +23,7 @@ public class cc {
    public static final cc gI = new cc();
    private static final cq[][] gJ = new cq[cq.n.length][];
    private static final ahw.a[][] gL = new ahw.a[CqANames.size()][];
-   private static final aiw.a[][] gM = new aiw.a[mc.cq.a.values().length][];
+   private static final aiw.a[][] gM = new aiw.a[cq.a.values().length][];
 
    public boolean b(awP var1, cq var2, boolean var3) {
       if (var1 == null) {

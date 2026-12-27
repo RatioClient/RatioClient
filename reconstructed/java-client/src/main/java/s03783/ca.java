@@ -116,7 +116,7 @@ public class ca {
 
    private static ahu.a ahu_a_bridge(cq var0, cq var1) {
       try {
-         return (ahu.a)Class.forName("mc.ahu$a")
+         return (ahu.a)Class.forName("ahu$a")
             .getDeclaredMethod("a", cq.class, cq.class)
             .invoke(null, var0, var1);
       } catch (Throwable var2) {

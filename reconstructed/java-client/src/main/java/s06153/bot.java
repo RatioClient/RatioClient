@@ -24,6 +24,7 @@ import net.badlion.a.ad;
 import net.badlion.a.cy;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
+import mc.bgm;
 
 public class bot {
    private static final Set<jy> b = Sets.newHashSet(
@@ -132,7 +133,7 @@ public class bot {
             throw new RuntimeException("Encountered an exception when loading model definition of model " + var2.toString(), var6);
          }
 
-         var3 = new mc.bgm(var4);
+         var3 = new bgm(var4);
          this.t.put(var2, var3);
          cy.registerDefinition(var2, var4);
       }

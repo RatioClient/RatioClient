@@ -17,6 +17,7 @@ import java.util.Map;
 import java.util.Map.Entry;
 import net.badlion.a.aH;
 import net.badlion.a.aI;
+import mc.bgm;
 
 public class bgm {
    static final Gson a = new GsonBuilder().registerTypeAdapter(bgm.class, new aH()).registerTypeAdapter(bgm.c.class, new aI()).create();
@@ -68,7 +69,7 @@ public class bgm {
       public bgm deserialize(JsonElement var1, Type var2, JsonDeserializationContext var3) {
          JsonObject var4 = var1.getAsJsonObject();
          List var5 = this.a(var3, var4);
-         return new mc.bgm(var5);
+         return new bgm(var5);
       }
 
       protected List<bgm.d> a(JsonDeserializationContext var1, JsonObject var2) {

@@ -1,4 +1,5 @@
 package mc;
+import mc.cq;
 
 public final class CqANames {
    private CqANames() {
@@ -8,7 +9,7 @@ public final class CqANames {
 
    public static int size() {
       try {
-         Class<?> ec = Class.forName("mc.cq$a");
+         Class<?> ec = Class.forName("cq$a");
          return ((Object[])ec.getMethod("values").invoke(null)).length;
       } catch (ReflectiveOperationException var1) {
          throw new RuntimeException(var1);
@@ -33,7 +34,7 @@ public final class CqANames {
 
    public static cq.a c(int var0) {
       try {
-         Class<?> ec = Class.forName("mc.cq$a");
+         Class<?> ec = Class.forName("cq$a");
          Object[] vals = (Object[])ec.getMethod("values").invoke(null);
          return (cq.a)vals[var0];
       } catch (ReflectiveOperationException var1) {

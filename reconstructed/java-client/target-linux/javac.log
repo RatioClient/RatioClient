@@ -11,21 +11,6 @@
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00022/AE.java:12: error: non-static type variable K cannot be referenced from a static context
    static net.badlion.clientcommon.util.cx<K> a(AE var0) {
                                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00918/R.java:482: error: cannot find symbol
-   public static void startAutoReconnectTask(mc.axh var0) {
-                                               ^
-  symbol:   class axh
-  location: class mc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02152/aOP.java:6: error: cannot find symbol
-   public aOP(mc.xi var1) {
-                ^
-  symbol:   class xi
-  location: class mc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02255/aQM.java:8: error: cannot find symbol
-   aQM(aQJ var1, mc.atp var2, ato var3, anm var4, nt var5, boolean var6) {
-                   ^
-  symbol:   class atp
-  location: class mc
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02697/ahA.java:296: error: cannot find symbol
       b(double v0,  net.badlion.a.ahA$a[] v1,  net.badlion.a.ahB v2) {
                                  ^
@@ -46,16 +31,6 @@
           ^
   symbol:   class LinkedList
   location: class ava
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03710/bG.java:12: error: cannot find symbol
-   public bht a(adm var1, bfr var2, mc.cj var3, int var4) {
-                                      ^
-  symbol:   class cj
-  location: class mc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03711/bH.java:11: error: cannot find symbol
-   public bht a(adm var1, bfr var2, mc.cj var3, int var4) {
-                                      ^
-  symbol:   class cj
-  location: class mc
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05049/b.java:33: warning: FwDispatcher is internal proprietary API and may be removed in a future release
 import sun.awt.FwDispatcher;
               ^
@@ -125,19 +100,18 @@ import mc.auh.a;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06188/eu.java:150: error: incompatible types: eu cannot be converted to JsonElement
                   var5.add(this.deserialize(var7, var7.getClass(), var3));
                                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06054/bgm.java:71: error: cannot find symbol
-         return new mc.bgm(var5);
-                      ^
-  symbol:   class bgm
-  location: class mc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06054/bgm.java:148: error: cannot access IModelState
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06054/bgm.java:72: error: reference to bgm is ambiguous
+         return new bgm(var5);
+                ^
+  both constructor bgm(Collection<d>) in bgm and constructor bgm(List<bgm>) in bgm match
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06054/bgm.java:149: error: cannot access IModelState
          var1 = 31 * var1 + (this.b != null ? this.b.hashCode() : 0);
                                                     ^
   class file for net.minecraftforge.client.model.IModelState not found
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06054/bgm.java:152: error: a is not abstract and does not override abstract method deserialize(JsonElement,Type,JsonDeserializationContext) in JsonDeserializer
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06054/bgm.java:153: error: a is not abstract and does not override abstract method deserialize(JsonElement,Type,JsonDeserializationContext) in JsonDeserializer
       public static class a implements JsonDeserializer<bgm.c> {
                     ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06054/bgm.java:174: error: cannot access ITransformation
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06054/bgm.java:175: error: cannot access ITransformation
             bor var4 = bor.a(var2, var3);
                           ^
   class file for net.minecraftforge.client.model.ITransformation not found
@@ -183,19 +157,18 @@ import mc.auh.a;
       (actual and formal argument lists differ in length)
     method bmf.a(a) is not applicable
       (actual and formal argument lists differ in length)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06153/bot.java:135: error: cannot find symbol
-         var3 = new mc.bgm(var4);
-                      ^
-  symbol:   class bgm
-  location: class mc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06153/bot.java:154: error: no suitable method found for a(Map<mc.jy,bgl>,bot,mc.jy,bov,Phaser)
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06153/bot.java:136: error: reference to bgm is ambiguous
+         var3 = new bgm(var4);
+                ^
+  both constructor bgm(Collection<d>) in bgm and constructor bgm(List<bgm>) in bgm match
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06153/bot.java:155: error: no suitable method found for a(Map<mc.jy,bgl>,bot,mc.jy,bov,Phaser)
                ad.a(this.h, this, var6, var3, var1);
                  ^
     method ad.a(bmh,bni,Entry<String,bmi>,bmf,CountDownLatch) is not applicable
       (argument mismatch; Map<mc.jy,bgl> cannot be converted to bmh)
     method ad.a(Map<mc.jy,bgl>,bot,net.badlion.a.jy,bov,Phaser) is not applicable
       (argument mismatch; mc.jy cannot be converted to net.badlion.a.jy)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06153/bot.java:539: error: no suitable method found for a(Map<jy,bgl>)
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06153/bot.java:540: error: no suitable method found for a(Map<jy,bgl>)
          var2.a(this.h);
              ^
     method bgl.a(Reader) is not applicable
@@ -985,11 +958,10 @@ class Xr implements Iterator<Xl.a> {
                 ^
   where T is a type-variable:
     T extends Object declared in method <T>create(Gson,TypeToken<T>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01765/aH.java:63: error: cannot find symbol
-         return new mc.bgm(var2);
-                      ^
-  symbol:   class bgm
-  location: class mc
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01765/aH.java:64: error: reference to bgm is ambiguous
+         return new bgm(var2);
+                ^
+  both constructor bgm(Collection<d>) in bgm and constructor bgm(List<bgm>) in bgm match
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01792/aHa.java:15: error: aHa is not abstract and does not override abstract method write(JsonWriter,T) in TypeAdapter
 class aHa extends TypeAdapter<T> {
 ^
@@ -1194,36 +1166,15 @@ class aPj implements bnp.a {
     T#2 extends pk declared in method <T#2>a(Class<? extends T#2>,aug)
     T#3 extends pk declared in method <T#3>a(Class<? extends T#3>,aug,Predicate<? super T#3>)
     T#4 extends pk declared in method <T#4>a(Class<? extends T#4>,aug,T#4)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02252/aQJ.java:43: error: incompatible types: mc.ato cannot be converted to net.badlion.a.ato
-         this.cXE = new aQG(new aQM(this, new aQK(this), var2, new aQL(this), new nt(), false));
-                                                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02253/aQK.java:8: error: aQK is not abstract and does not override abstract method e() in atp
-class aQK implements atp {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02253/aQK.java:31: error: e() in aQK cannot implement e() in atp
-   public aty e() {
-              ^
-  return type net.badlion.a.aty is not compatible with mc.aty
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02253/aQK.java:14: error: d() in aQK cannot implement d() in atp
-   public ato d() {
-              ^
-  return type net.badlion.a.ato is not compatible with mc.ato
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02255/aQM.java:6: error: aQM is not abstract and does not override abstract method k() in adm
-class aQM extends adm {
-^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02255/aQM.java:14: error: k() in aQM cannot override k() in adm
-   protected amv k() {
-                 ^
-  return type net.badlion.a.amv is not compatible with mc.amv
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02255/aQM.java:13: error: method does not override or implement a method from a supertype
-   @Override
-   ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02269/aQa.java:46: error: chFromName(String) is not public in ANames; cannot be accessed from outside package
       return WY.fromMinecraftEnum(ANames.chFromName(((aul)this.cWo).lName()));
                                         ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02270/aQb.java:19: error: incompatible types: pk cannot be converted to mc.pk
-         pk var3 = var2.a(var1);
-                         ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02270/aQb.java:19: error: a(bpo,UUID) is not public in pkHelper; cannot be accessed from outside package
+         return pkHelper.a(var2, var1) == null ? null : pkHelper.a(var2, var1).o.getBadlionWorld();
+                        ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02270/aQb.java:19: error: a(bpo,UUID) is not public in pkHelper; cannot be accessed from outside package
+         return pkHelper.a(var2, var1) == null ? null : pkHelper.a(var2, var1).o.getBadlionWorld();
+                                                                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02271/aQc.java:635: error: cannot find symbol
       return this.cWq.a;
                      ^
@@ -1669,19 +1620,22 @@ class bA implements bi {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03704/bA.java:11: error: method does not override or implement a method from a supertype
    @Override
    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03710/bG.java:6: error: bG is not abstract and does not override abstract method b(adm,bfr,cj,int) in bR
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03710/bG.java:7: error: bG is not abstract and does not override abstract method b(adm,bfr,cj,int) in bR
 class bG implements bR {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03710/bG.java:16: error: method does not override or implement a method from a supertype
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03710/bG.java:17: error: method does not override or implement a method from a supertype
    @Override
    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03710/bG.java:18: error: incompatible types: net.badlion.a.cj cannot be converted to mc.cj
-      return new bS(var1, var2, var3, var4);
-                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03711/bH.java:5: error: bH is not abstract and does not override abstract method a(adm,bfr,cj,int) in bhu
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03711/bH.java:6: error: bH is not abstract and does not override abstract method b(adm,bfr,cj,int) in bR
 class bH implements bR {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03711/bH.java:17: error: incompatible types: net.badlion.a.adm cannot be converted to mc.adm
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03711/bH.java:13: error: incompatible types: net.badlion.a.adm cannot be converted to mc.adm
+      return new bU(var1, var2, var3, var4);
+                    ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03711/bH.java:16: error: method does not override or implement a method from a supertype
+   @Override
+   ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03711/bH.java:18: error: incompatible types: net.badlion.a.adm cannot be converted to mc.adm
       return new bT(var1, var2, var3, var4);
                     ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03712/bI.java:17: error: p(cj) in bI cannot implement p(cj) in adq
@@ -1787,11 +1741,6 @@ class bH implements bR {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03781/cY.java:8: error: cY is not abstract and does not override abstract method computeNext() in AbstractIterator
 final class cY extends AbstractIterator<cj.a> {
       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:26: error: cannot find symbol
-   private static final aiw.a[][] gM = new aiw.a[mc.cq.a.values().length][];
-                                                   ^
-  symbol:   variable cq
-  location: class mc
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:224: error: cannot find symbol
       gM[cq.a.A.ordinal()] = new aiw.a[]{aiwNames.A, aiwNames.B, aiwNames.E, aiwNames.D, aiwNames.C};
              ^
@@ -3168,22 +3117,17 @@ class bdg$2$1 extends SimpleChannelInboundHandler<ByteBuf> {
       (argument mismatch; bfk cannot be converted to bni)
     method bfk.a(float) is not applicable
       (argument mismatch; bfk cannot be converted to float)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06055/bgo$1.java:4: error: cannot find symbol
-   static final int[] $SwitchMap$net$minecraft$util$EnumFacing$Axis = new int[mc.cq.a.values().length];
-                                                                                ^
-  symbol:   variable cq
-  location: class mc
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06055/bgo$1.java:7: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06055/bgo$1.java:8: error: cannot find symbol
          $SwitchMap$net$minecraft$util$EnumFacing$Axis[cq.a.A.ordinal()] = 1;
                                                            ^
   symbol:   variable A
   location: variable a of type cq
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06055/bgo$1.java:12: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06055/bgo$1.java:13: error: cannot find symbol
          $SwitchMap$net$minecraft$util$EnumFacing$Axis[cq.a.B.ordinal()] = 2;
                                                            ^
   symbol:   variable B
   location: variable a of type cq
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06055/bgo$1.java:17: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06055/bgo$1.java:18: error: cannot find symbol
          $SwitchMap$net$minecraft$util$EnumFacing$Axis[cq.a.C.ordinal()] = 3;
                                                            ^
   symbol:   variable C
@@ -3651,5 +3595,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-612 errors
+600 errors
 14 warnings
