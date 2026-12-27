@@ -169,32 +169,6 @@ import mc.auh.a;
       return this.getName();
                  ^
   symbol: method getName()
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06081/biu.java:107: error: no suitable method found for a(Class<CAP#1>)
-         var2 = this.a(var1.getSuperclass());
-                    ^
-    method biu.<T#1>a(Class<? extends pk>) is not applicable
-      (cannot infer type-variable(s) T#1
-        (argument mismatch; Class<CAP#3> cannot be converted to Class<? extends pk>))
-    method biu.<T#2>a(pk) is not applicable
-      (cannot infer type-variable(s) T#2
-        (argument mismatch; Class<CAP#3> cannot be converted to pk))
-    method biu.a(float) is not applicable
-      (argument mismatch; Class<CAP#3> cannot be converted to float)
-    method biu.a(boolean) is not applicable
-      (argument mismatch; Class<CAP#3> cannot be converted to boolean)
-    method biu.a(adm) is not applicable
-      (argument mismatch; Class<CAP#3> cannot be converted to adm)
-  where T#1,T#2 are type-variables:
-    T#1 extends pk declared in method <T#1>a(Class<? extends pk>)
-    T#2 extends pk declared in method <T#2>a(pk)
-  where CAP#1,CAP#2,CAP#3,CAP#4 are fresh type-variables:
-    CAP#1 extends Object super: CAP#2 from capture of ? super CAP#2
-    CAP#2 extends pk from capture of ? extends pk
-    CAP#3 extends Object super: CAP#4 from capture of ? super CAP#4
-    CAP#4 extends pk from capture of ? extends pk
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06081/biu.java:297: error: 'void' type not allowed here
-         var15.a("Location", c.a(var2, var4, var6));
-                                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06121/bmh.java:162: error: no suitable method found for a(no arguments)
       h.info("Created: {}x{} {}-atlas", new Object[]{var3.a(), var3.b(), this.l});
                                                          ^
@@ -385,26 +359,6 @@ import mc.auh.a;
                                                                                                              ^
   symbol:   method aH(int)
   location: class gM
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04167/jn.java:147: error: cannot find symbol
-      var2.removeIf(var0 -> var0.getName() == null || var0.isLocked() && var0.brQ());
-                                ^
-  symbol:   method getName()
-  location: variable var0 of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04167/jn.java:147: error: cannot find symbol
-      var2.removeIf(var0 -> var0.getName() == null || var0.isLocked() && var0.brQ());
-                                                          ^
-  symbol:   method isLocked()
-  location: variable var0 of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04167/jn.java:147: error: cannot find symbol
-      var2.removeIf(var0 -> var0.getName() == null || var0.isLocked() && var0.brQ());
-                                                                             ^
-  symbol:   method brQ()
-  location: variable var0 of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04167/jn.java:331: error: for-each not applicable to expression type
-            for (aCU var7 : var3) {
-                            ^
-  required: array or java.lang.Iterable
-  found:    Object
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01987/aLJ.java:70: error: incompatible types: aLK cannot be converted to aMo<Map<K,V>>
       return new aLK(this, var1, var2);
              ^
@@ -414,18 +368,6 @@ import mc.auh.a;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01979/aLB.java:85: error: incompatible types: Object[] cannot be converted to a[]
             this.cNK = var8.toArray(new aLB.a[0]);
                                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03222/aqw.java:29: error: incompatible types: Map<String,aqx> cannot be converted to Map<Object,String>
-      Map<Object, String> var1 = this.bOA.get(this.aWh());
-                                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03222/aqw.java:33: error: incompatible types: Set<Object> cannot be converted to Iterable<String>
-         for (String var4 : (Iterable<String>) var1.keySet()) {
-                                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03222/aqw.java:40: error: incompatible types: String cannot be converted to aqx
-            ((aqx)var1.remove(var6)).delete();
-                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03222/aqw.java:46: error: incompatible types: Map<String,aqx> cannot be converted to Map<Object,aqx>
-      Map<Object, aqx> var2 = this.bOA.get(var1);
-                                          ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03220/aqu.java:18: error: incompatible types: Map<String,aqk> cannot be converted to Map<Object,aqk>
       Map<Object, aqk> var1 = this.bOw.get(this.aWh());
                                           ^
@@ -3709,5 +3651,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-622 errors
+612 errors
 14 warnings

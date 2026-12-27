@@ -143,7 +143,7 @@ public class jn extends yM {
 
    private List<aCU> pU() {
       boolean var1 = this.BM.equals(jn.a.STORE);
-      List var2 = this.ac(var1);
+      List<aCU> var2 = this.ac(var1);
       var2.removeIf(var0 -> var0.getName() == null || var0.isLocked() && var0.brQ());
       return var2;
    }
@@ -319,13 +319,13 @@ public class jn extends yM {
          db.getInstance().eY().he(false);
       } else {
          net.badlion.clientcommon.type.cosmetics.response.b var2 = db.getInstance().eY().bsi();
-         Object var3 = new ArrayList();
+         List<aCU> var3 = new ArrayList<>();
          if (this.BM == jn.a.STORE && var2 != null) {
             var3 = var2.buK();
          }
 
-         if (!((List)var3).isEmpty()) {
-            int[] var4 = new int[((List)var3).size()];
+         if (!var3.isEmpty()) {
+            int[] var4 = new int[var3.size()];
             int var5 = 0;
 
             for (aCU var7 : var3) {

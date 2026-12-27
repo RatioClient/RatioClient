@@ -104,7 +104,7 @@ public class biu {
    public <T extends pk> biv<T> a(Class<? extends pk> var1) {
       biv var2 = this.k.get(var1);
       if (var2 == null && var1 != pk.class) {
-         var2 = this.a(var1.getSuperclass());
+         var2 = this.a((Class<? extends pk>)var1.getSuperclass());
          this.k.put(var1, var2);
       }
 
@@ -294,7 +294,7 @@ public class biu {
          var1.a(var14);
          c var15 = var13.a("Renderer details");
          var15.a("Assigned renderer", var11);
-         var15.a("Location", c.a(var2, var4, var6));
+         var15.a("Location", cHelper.a(var2, var4, var6));
          var15.a("Rotation", var8);
          var15.a("Delta", var9);
          throw new e(var13);

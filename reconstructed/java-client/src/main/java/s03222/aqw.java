@@ -26,24 +26,24 @@ public class aqw extends aqh {
 
    @Override
    public void end() {
-      Map<Object, String> var1 = this.bOA.get(this.aWh());
+      Map<String, aqx> var1 = this.bOA.get(this.aWh());
       if (var1 != null) {
          ArrayList<String> var2 = new ArrayList();
 
-         for (String var4 : (Iterable<String>) var1.keySet()) {
+         for (String var4 : var1.keySet()) {
             if (!this.bOC.contains(var4)) {
                var2.add(var4);
             }
          }
 
          for (String var6 : var2) {
-            ((aqx)var1.remove(var6)).delete();
+            var1.remove(var6).delete();
          }
       }
    }
 
    public void jp(String var1) {
-      Map<Object, aqx> var2 = this.bOA.get(var1);
+      Map<String, aqx> var2 = this.bOA.get(var1);
       if (var2 != null) {
          for (aqx var4 : var2.values()) {
             var4.delete();
