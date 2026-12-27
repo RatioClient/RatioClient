@@ -9,7 +9,7 @@ import java.util.Arrays;
 import java.util.Collection;
 
 public class un extends uv<aib> {
-   protected aia wP() {
+   protected aib wP() {
       return this.wO();
    }
 

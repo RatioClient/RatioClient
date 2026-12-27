@@ -10,7 +10,7 @@ final class ek$2 extends no<EpollEventLoopGroup> {
       );
    }
 
-   protected java.lang.Object b() {
+   protected EpollEventLoopGroup b() {
       return this.a();
    }
 }

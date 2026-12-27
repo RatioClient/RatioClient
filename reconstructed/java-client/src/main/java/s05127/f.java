@@ -106,6 +106,11 @@ public class f<E> implements Iterable<f.b<E>> {
       }
 
       @Override
+      public f.b<E> next() {
+         return this.MB();
+      }
+
+      @Override
       public void remove() {
          if (this.asY != null) {
             f.this.b(this.asY);

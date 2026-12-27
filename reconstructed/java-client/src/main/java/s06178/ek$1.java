@@ -8,7 +8,7 @@ final class ek$1 extends no<NioEventLoopGroup> {
       return new NioEventLoopGroup(1, new ThreadFactoryBuilder().setThreadFactory(new ax()).setNameFormat("Netty Client IO #%d").setDaemon(true).build());
    }
 
-   protected java.lang.Object b() {
+   protected NioEventLoopGroup b() {
       return this.a();
    }
 }

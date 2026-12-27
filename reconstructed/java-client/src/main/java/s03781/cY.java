@@ -51,7 +51,7 @@ final class cY extends AbstractIterator<cj.a> {
       }
    }
 
-   protected Object computeNext() {
+   protected cj.a computeNext() {
       return this.eU();
    }
 }

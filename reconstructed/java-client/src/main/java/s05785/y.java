@@ -10,6 +10,10 @@ import org.apache.http.impl.client.HttpClientBuilder;
 import org.apache.http.impl.client.HttpClients;
 
 final class y extends aY<CloseableHttpClient> {
+   protected CloseableHttpClient run() {
+      return this.bAz();
+   }
+
    protected CloseableHttpClient bAz() {
       HttpClientBuilder var1 = HttpClients.custom().setMaxConnTotal(Ly.arN).setMaxConnPerRoute(Ly.arN);
       if (db.iT) {

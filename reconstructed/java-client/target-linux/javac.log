@@ -115,6 +115,12 @@ import mc.auh.a;
       return this.getName();
                  ^
   symbol: method getName()
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06098/bjl.java:422: error: b(pr) in bjl cannot override b(T) in biv
+   protected float b(pr var1) {
+                   ^
+  return type float is not compatible with boolean
+  where T is a type-variable:
+    T extends pk declared in class biv
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06121/bmh.java:162: error: no suitable method found for a(no arguments)
       h.info("Created: {}x{} {}-atlas", new Object[]{var3.a(), var3.b(), this.l});
                                                          ^
@@ -129,10 +135,6 @@ import mc.auh.a;
       (actual and formal argument lists differ in length)
     method bmf.a(a) is not applicable
       (actual and formal argument lists differ in length)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06153/bot.java:136: error: reference to bgm is ambiguous
-         var3 = new bgm(var4);
-                ^
-  both constructor bgm(Collection<d>) in bgm and constructor bgm(List<bgm>) in bgm match
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06153/bot.java:155: error: no suitable method found for a(Map<mc.jy,bgl>,bot,mc.jy,bov,Phaser)
                ad.a(this.h, this, var6, var3, var1);
                  ^
@@ -358,6 +360,9 @@ import mc.auh.a;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00480/Im.java:147: error: incompatible types: Object cannot be converted to String
          for (String var5 : var6) {
                             ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00547/K.java:190: error: incompatible types: biv<pk> cannot be converted to bkm
+                  bkm var38 = (bkm)var15.a(var35);
+                                          ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00601/LA.java:16: error: cannot find symbol
          Ly.a.a(var1, Ly.a.a(var1).call());
                           ^
@@ -368,11 +373,6 @@ import mc.auh.a;
              ^
   symbol:   method a(a,Throwable)
   location: class a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05127/f.java:92: error: f.a is not abstract and does not override abstract method next() in Iterator
-   class a implements Iterator<f.b<E>> {
-   ^
-  where E is a type-variable:
-    E extends Object declared in class f
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00852/Pn.java:25: error: cannot find symbol
          this.aFC[var3].a(var1, var2[var3]);
                        ^
@@ -580,10 +580,6 @@ import mc.auh.a;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01553/aD.java:62: error: incompatible types: cq cannot be converted to a
                         var16 = cq.a.a(var14.toLowerCase());
                                       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01765/aH.java:64: error: reference to bgm is ambiguous
-         return new bgm(var2);
-                ^
-  both constructor bgm(Collection<d>) in bgm and constructor bgm(List<bgm>) in bgm match
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01976/aKz.java:91: error: unexpected type
                      for (char var13 : (Iterable<char>)(var7)) {
                                                  ^
@@ -634,9 +630,6 @@ import mc.auh.a;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02214/aPY.java:18: error: incompatible types: Collection<auu> cannot be converted to a[]
    private static final auu.a[] cWm = auu.a.values();
                                                   ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02209/aPT.java:5: error: aPT is not abstract and does not override abstract method afZ() in Ws
-public class aPT extends aPQ implements Ws {
-       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02216/aPa.java:41: error: incompatible types: Object[] cannot be converted to zx[]
                   var17 = var18.toArray(new zx[9]);
                                        ^
@@ -756,12 +749,6 @@ public class aPT extends aPQ implements Ws {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02423/abs.java:13: error: a() has private access in a
       abq.d(this.aUT).add(new abq.a());
                           ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02457/acZ.java:10: error: acZ is not abstract and does not override abstract method serialize(Date) in acY
-public class acZ extends acY<Date> {
-       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02457/acZ.java:26: error: name clash: serialize(Object) in acZ and serialize(Date) in acY have the same erasure, yet neither overrides the other
-   protected JsonElement serialize(Object var1) {
-                         ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06117/bmf.java:162: error: a is not abstract and does not override abstract method compareTo(a) in Comparable
    public static class a implements Comparable<bmf.a> {
                  ^
@@ -954,18 +941,12 @@ public class acZ extends acY<Date> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03767/cK.java:8: error: incompatible types: cL cannot be converted to Function<eu,Xl>
    private static final Function<eu, Xl> is = new cL();
                                               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03770/cN.java:51: error: a is not abstract and does not override abstract method channelRead0(ChannelHandlerContext,ff) in SimpleChannelInboundHandler
-   private static class a extends SimpleChannelInboundHandler<ff> {
-                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03781/cY.java:8: error: cY is not abstract and does not override abstract method computeNext() in AbstractIterator
-final class cY extends AbstractIterator<cj.a> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03781/cY.java:54: error: computeNext() in cY cannot override computeNext() in AbstractIterator
-   protected Object computeNext() {
-                    ^
-  return type Object is not compatible with a
-  where T is a type-variable:
-    T extends Object declared in class AbstractIterator
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03770/cN.java:56: error: incompatible types: ff cannot be converted to gg
+         if (var2 instanceof gg) {
+             ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03770/cN.java:57: error: incompatible types: ff cannot be converted to gg
+            gg var3 = (gg)var2;
+                          ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03785/cc.java:228: error: no suitable method found for a(no arguments)
       gM[a().ordinal()] = new aiw.a[]{aiwNames.A, aiwNames.B, aiwNames.E, aiwNames.D, aiwNames.C};
          ^
@@ -1132,15 +1113,6 @@ final class cY extends AbstractIterator<cj.a> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04682/tY.java:13: error: incompatible types: tX cannot be converted to int
       tX.a(this.Ov, true);
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04750/un.java:11: error: un is not abstract and does not override abstract method wP() in uv
-public class un extends uv<aib> {
-       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04750/un.java:12: error: wP() in un cannot override wP() in uv
-   protected aia wP() {
-                 ^
-  return type aia is not compatible with aib
-  where T is a type-variable:
-    T extends aia declared in class uv
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04783/vT.java:14: error: cannot find symbol
          awF var1 = awW.s(vP.a.a(this.QB.QA));
                               ^
@@ -1320,6 +1292,9 @@ class e implements FwDispatcher {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05512/_do.java:19: error: _do is not abstract and does not override abstract method update(a) in cx
 class _do
 ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05512/_do.java:31: error: name clash: update(Object) in _do and update(a) in cx have the same erasure, yet neither overrides the other
+    public void update(Object var1) {
+                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05520/j.java:43: error: cannot find symbol
                         .ck(g.c.d(var3))
                                ^
@@ -1442,9 +1417,6 @@ class _do
                 ^
   where T is a type-variable:
     T extends Object declared in method <T>create(Gson,TypeToken<T>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05671/as.java:11: error: as is not abstract and does not override abstract method write(JsonWriter,T) in TypeAdapter
-class as extends TypeAdapter<T> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05674/av.java:19: warning: Unsafe is internal proprietary API and may be removed in a future release
          Unsafe var2 = Internals.UNSAFE;
          ^
@@ -1459,10 +1431,7 @@ class as extends TypeAdapter<T> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05779/s.java:15: error: incompatible types: Object[] cannot be converted to Integer[]
       return var2.toArray(new Integer[0]);
                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05785/y.java:12: error: y is not abstract and does not override abstract method run() in aY
-final class y extends aY<CloseableHttpClient> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05785/y.java:16: error: cannot find symbol
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05785/y.java:20: error: cannot find symbol
          SSLConnectionSocketFactory var2 = x.bAy();
                                             ^
   symbol:   method bAy()
@@ -1777,9 +1746,6 @@ final class y extends aY<CloseableHttpClient> {
       (actual and formal argument lists differ in length)
     method bdg.a() is not applicable
       (actual and formal argument lists differ in length)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06007/bdg$2$1.java:10: error: bdg$2$1 is not abstract and does not override abstract method channelRead0(ChannelHandlerContext,ByteBuf) in SimpleChannelInboundHandler
-class bdg$2$1 extends SimpleChannelInboundHandler<ByteBuf> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06060/bgv.java:34: error: cannot find symbol
                   var1.putAll(var5.a(var4));
                       ^
@@ -1808,15 +1774,6 @@ class bdg$2$1 extends SimpleChannelInboundHandler<ByteBuf> {
       (argument mismatch; bho cannot be converted to bht)
     method bho.a(bfg) is not applicable
       (argument mismatch; bho cannot be converted to bfg)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06080/bis.java:6: error: bis is not abstract and does not override abstract method a(pk) in biv
-public class bis extends bjo<vo> {
-       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06080/bis.java:30: error: a(vo) in bis cannot override a(T) in bjl
-   protected jy a(vo var1) {
-                ^
-  return type jy is not compatible with boolean
-  where T is a type-variable:
-    T extends pr declared in class bjl
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06235/vo.java:403: error: 'void' type not allowed here
                } else if (this.d.h(this.j) > 256.0 && this.i++ >= 30 && this.j.b(this.d)) {
                                                                                 ^
@@ -1826,18 +1783,6 @@ public class bis extends bjo<vo> {
   attempting to assign weaker access privileges; was public
   where T is a type-variable:
     T extends ps declared in class bjo
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06100/bjx.java:21: error: a(wa) in bjx cannot override a(T) in bjl
-   protected jy a(wa var1) {
-                ^
-  return type jy is not compatible with boolean
-  where T is a type-variable:
-    T extends pr declared in class bjl
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06103/bkm.java:37: error: a(we) in bkm cannot override a(T) in bjl
-   protected jy a(we var1) {
-                ^
-  return type jy is not compatible with boolean
-  where T is a type-variable:
-    T extends pr declared in class bjl
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06103/bkm.java:41: error: b(we) in bkm cannot override b(T) in bjo
    public void b(we var1) {
                ^
@@ -1884,9 +1829,6 @@ public class bis extends bjo<vo> {
       (argument mismatch; bpx cannot be converted to bpj)
     method bpx.a(jy) is not applicable
       (argument mismatch; bpx cannot be converted to jy)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06162/bpz$2.java:4: error: bpz$2 is not abstract and does not override abstract method g() in bqb
-class bpz$2 implements bqb<bpw> {
-^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06166/bqs.java:694: error: cannot find symbol
       GL15.glCopyBufferSubData(var0, var1, var2, var3);
           ^
@@ -1926,66 +1868,16 @@ class bpz$2 implements bqb<bpw> {
              ^
   where T is a type-variable:
     T extends Object declared in class a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06168/cm.java:138: error: next() in a cannot implement next() in Iterator
+         public Object next() {
+                       ^
+  return type Object is not compatible with T[]
+  where E,T are type-variables:
+    E extends Object declared in interface Iterator
+    T extends Object declared in class a
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06171/dn$1.java:13: error: incompatible types: dn cannot be converted to String
       return eb.a[((eb)dn.b(this.this$0).get(this.val$key)).a()];
                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06178/ek$1.java:6: error: ek$1 is not abstract and does not override abstract method b() in no
-final class ek$1 extends no<NioEventLoopGroup> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06178/ek$1.java:11: error: b() in ek$1 cannot override b() in no
-   protected java.lang.Object b() {
-                              ^
-  return type Object is not compatible with NioEventLoopGroup
-  where T is a type-variable:
-    T extends Object declared in class no
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06179/ek$2.java:6: error: ek$2 is not abstract and does not override abstract method b() in no
-final class ek$2 extends no<EpollEventLoopGroup> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06179/ek$2.java:13: error: b() in ek$2 cannot override b() in no
-   protected java.lang.Object b() {
-                              ^
-  return type Object is not compatible with EpollEventLoopGroup
-  where T is a type-variable:
-    T extends Object declared in class no
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06180/ek$3.java:6: error: ek$3 is not abstract and does not override abstract method b() in no
-final class ek$3 extends no<LocalEventLoopGroup> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06180/ek$3.java:13: error: b() in ek$3 cannot override b() in no
-   protected java.lang.Object b() {
-                              ^
-  return type Object is not compatible with LocalEventLoopGroup
-  where T is a type-variable:
-    T extends Object declared in class no
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06186/eo.java:17: error: eo is not abstract and does not override abstract method encode(ChannelHandlerContext,ff,ByteBuf) in MessageToByteEncoder
-public class eo extends MessageToByteEncoder<ff> {
-       ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06204/ll$1.java:5: error: ll$1 is not abstract and does not override abstract method b() in no
-final class ll$1 extends no<NioEventLoopGroup> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06204/ll$1.java:10: error: b() in ll$1 cannot override b() in no
-   protected java.lang.Object b() {
-                              ^
-  return type Object is not compatible with NioEventLoopGroup
-  where T is a type-variable:
-    T extends Object declared in class no
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06205/ll$2.java:5: error: ll$2 is not abstract and does not override abstract method b() in no
-final class ll$2 extends no<EpollEventLoopGroup> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06205/ll$2.java:10: error: b() in ll$2 cannot override b() in no
-   protected java.lang.Object b() {
-                              ^
-  return type Object is not compatible with EpollEventLoopGroup
-  where T is a type-variable:
-    T extends Object declared in class no
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06206/ll$3.java:5: error: ll$3 is not abstract and does not override abstract method b() in no
-final class ll$3 extends no<LocalEventLoopGroup> {
-      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06206/ll$3.java:10: error: b() in ll$3 cannot override b() in no
-   protected java.lang.Object b() {
-                              ^
-  return type Object is not compatible with LocalEventLoopGroup
-  where T is a type-variable:
-    T extends Object declared in class no
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06207/ll$4.java:28: error: no suitable method found for a(ll)
       ll.a(this.this$0).add(var2);
         ^
@@ -2068,9 +1960,6 @@ final class ll$3 extends no<LocalEventLoopGroup> {
                      ^
   symbol:   method saveOfOptions()
   location: variable gameSettings of type avh
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06267/aRv.java:11: error: aRv is not abstract and does not override abstract method Wg() in Ut
-public class aRv implements Ut {
-       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06271/aRz.java:17: error: cannot find symbol
          ((CapeImageBuffer)this.a).cleanup();
                                   ^
@@ -2132,8 +2021,6 @@ public class aRv implements Ut {
       (argument mismatch; PlayerItemsLayer cannot be converted to jy)
     method bjl.a(blb) is not applicable
       (<V,U>a(U) has protected access in bjl)
-    method bjl.a(pr) is not applicable
-      (argument mismatch; PlayerItemsLayer cannot be converted to pr)
     method bjl.a(boolean) is not applicable
       (argument mismatch; PlayerItemsLayer cannot be converted to boolean)
     method bln.a(pk) is not applicable
@@ -2173,5 +2060,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-330 errors
+303 errors
 14 warnings

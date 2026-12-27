@@ -7,7 +7,7 @@ final class ll$3 extends no<LocalEventLoopGroup> {
       return new LocalEventLoopGroup(0, new ThreadFactoryBuilder().setNameFormat("Netty Local Server IO #%d").setDaemon(true).build());
    }
 
-   protected java.lang.Object b() {
+   protected LocalEventLoopGroup b() {
       return this.a();
    }
 }

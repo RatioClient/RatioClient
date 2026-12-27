@@ -10,7 +10,7 @@ final class ek$3 extends no<LocalEventLoopGroup> {
       );
    }
 
-   protected java.lang.Object b() {
+   protected LocalEventLoopGroup b() {
       return this.a();
    }
 }

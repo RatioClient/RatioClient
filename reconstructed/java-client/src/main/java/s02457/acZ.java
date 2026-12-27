@@ -23,7 +23,7 @@ public class acZ extends acY<Date> {
       return new Date(var2.get("year").getAsInt(), var2.get("month").getAsInt(), var2.get("day").getAsInt());
    }
 
-   protected JsonElement serialize(Object var1) {
+   protected JsonElement serialize(Date var1) {
       return this.d((Date)var1);
    }
 

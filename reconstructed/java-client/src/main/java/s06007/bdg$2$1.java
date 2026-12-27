@@ -44,6 +44,10 @@ class bdg$2$1 extends SimpleChannelInboundHandler<ByteBuf> {
       }
    }
 
+   protected void channelRead0(ChannelHandlerContext var1, ByteBuf var2) {
+      this.a(var1, var2);
+   }
+
    protected void a(ChannelHandlerContext var1, ByteBuf var2) {
       short var3 = var2.readUnsignedByte();
       if (var3 == 255) {

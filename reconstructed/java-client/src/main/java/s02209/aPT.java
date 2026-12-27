@@ -40,6 +40,11 @@ public class aPT extends aPQ implements Ws {
    }
 
    @Override
+   public boolean afZ() {
+      return this.d();
+   }
+
+   @Override
    public void aG(boolean var1) {
       this.TL = var1;
    }

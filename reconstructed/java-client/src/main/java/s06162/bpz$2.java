@@ -19,6 +19,10 @@ class bpz$2 implements bqb<bpw> {
       return var1 == null ? 0 : var1.a();
    }
 
+   public bpw g() {
+      return this.b();
+   }
+
    public bpw b() {
       bpy var1 = (bpy)this.this$0.e.a(this.a);
       return var1 == null ? bpz.a : var1.b();

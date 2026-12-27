@@ -7,7 +7,7 @@ final class ll$1 extends no<NioEventLoopGroup> {
       return new NioEventLoopGroup(0, new ThreadFactoryBuilder().setNameFormat("Netty Server IO #%d").setDaemon(true).build());
    }
 
-   protected java.lang.Object b() {
+   protected NioEventLoopGroup b() {
       return this.a();
    }
 }

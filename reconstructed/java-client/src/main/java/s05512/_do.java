@@ -24,4 +24,11 @@ implements cx<dm.a> {
         this.cfm = dm2;
     }
 
+    public void a(dm.a var1) {
+        dm.a(this.cfm, var1);
+    }
+
+    public void update(Object var1) {
+        this.a((dm.a)var1);
+    }
     }

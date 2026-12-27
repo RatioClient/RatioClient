@@ -27,6 +27,10 @@ public class eo extends MessageToByteEncoder<ff> {
       this.c = var1;
    }
 
+   protected void encode(ChannelHandlerContext var1, ff var2, ByteBuf var3) {
+      this.a(var1, var2, var3);
+   }
+
    protected void a(ChannelHandlerContext var1, ff var2, ByteBuf var3) {
       Integer var4 = ((el)var1.channel().attr(ek.c).get()).a(this.c, var2);
       if (a.isDebugEnabled()) {

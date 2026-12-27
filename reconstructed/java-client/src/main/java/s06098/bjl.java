@@ -21,7 +21,7 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 import org.lwjgl.opengl.GL11;
 
-public abstract class bjl<T extends pr> extends biv {  // raw biv: jar sig biv<T>; javac-8 erasure-overload pair not accepted by javac 21
+public abstract class bjl<T extends pr> extends biv<T> {  // raw biv: jar sig biv<T>; javac-8 erasure-overload pair not accepted by javac 21
    private static final Logger a = LogManager.getLogger();
    private static final blz e = new blz(16, 16);
    protected bbo f;
@@ -442,7 +442,7 @@ public abstract class bjl<T extends pr> extends biv {  // raw biv: jar sig biv<T
                var9 = ais.t(var1.getBadlionEntity());
             }
 
-            if (this.a((T)var1)) {
+            if (this.d((T)var1)) {
                double var11 = var1.h(this.b.c);
                float var13 = var1.av() ? 32.0F : 64.0F;
                if (var11 < var13 * var13) {
@@ -549,7 +549,7 @@ public abstract class bjl<T extends pr> extends biv {  // raw biv: jar sig biv<T
       }
    }
 
-   protected boolean a(T var1) {
+   protected boolean d(T var1) {
       bew var2 = ave.A().h;
       if (var1 instanceof wn && var1 != var2) {
          auq var3 = var1.bO();

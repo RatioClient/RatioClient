@@ -7,7 +7,7 @@ final class ll$2 extends no<EpollEventLoopGroup> {
       return new EpollEventLoopGroup(0, new ThreadFactoryBuilder().setNameFormat("Netty Epoll Server IO #%d").setDaemon(true).build());
    }
 
-   protected java.lang.Object b() {
+   protected EpollEventLoopGroup b() {
       return this.a();
    }
 }

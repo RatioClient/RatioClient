@@ -11,6 +11,10 @@ import net.optifine.shaders.Shaders;
 public class aRv implements Ut {
    aRw a = new aRw();
 
+   public WE Wg() {
+      return this.a;
+   }
+
    public void VZ() {
       ave.A().t.a(avh.a.FAST_RENDER, 0);
    }

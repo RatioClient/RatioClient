@@ -134,6 +134,10 @@ public class cm {
                return (T[])((Object[])this.d.clone());
             }
          }
+
+         public Object next() {
+            return this.a();
+         }
       }
    }
 }
