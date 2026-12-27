@@ -85,7 +85,7 @@ public class azo extends axu {
          if (var1.k == 2) {
             File var2 = this.j.R().d();
             String var3 = var2.getAbsolutePath();
-            if (g.a() == g.a.d) {
+            if (mc.g.a() == mc.g.a.d) {
                try {
                   a.info(var3);
                   Runtime.getRuntime().exec(new String[]{"/usr/bin/open", var3});
@@ -93,7 +93,7 @@ public class azo extends axu {
                } catch (IOException var9) {
                   a.error("Couldn't open file", var9);
                }
-            } else if (g.a() == g.a.c) {
+            } else if (mc.g.a() == mc.g.a.c) {
                String var4 = String.format("cmd.exe /C start \"Open file\" \"%s\"", var3);
 
                try {

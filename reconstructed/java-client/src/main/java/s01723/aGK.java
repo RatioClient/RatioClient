@@ -11,7 +11,7 @@ import com.google.gson.stream.JsonWriter;
 import java.io.StringReader;
 import java.io.StringWriter;
 
-class aGK extends TypeAdapter<T> {
+class aGK<T> extends TypeAdapter<T> {
    private final aGJ czL;
    private final TypeAdapter czK;
    aGK(aGJ var1, TypeAdapter var2) {

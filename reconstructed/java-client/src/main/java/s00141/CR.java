@@ -29,7 +29,7 @@ public class CR extends zu<CR> {
       this.d(
          new zu[]{
             this.abH = new AJ<AJ<AJ<AJ<?>>>>(gP.vd, gP.ve, var1.BY(), new CU(this)).bT("data-pack-file-tree-folder-icon").d(var3).p(var2.Ji(), var2.Ji()),
-            ((Ah)new Ah(var1.getName()).bT("data-pack-file-tree-folder-name")).e(var3).a(var2)
+            (zu)((Ah)new Ah(var1.getName()).bT("data-pack-file-tree-folder-name")).e(var3).a(var2)
          }
       );
       this.abI = new zt().bT("data-pack-file-tree-folder-childs");

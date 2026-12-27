@@ -1,4 +1,5 @@
 package net.badlion.a;
+import java.util.LinkedList;
 import mc.*;
 
 

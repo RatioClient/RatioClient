@@ -23,7 +23,7 @@ final class Uq extends Up {
       if (!Objects.equals(var1, this.aKZ)) {
          this.aKZ = var1;
          if (var1 != null) {
-            List var2 = db.minecraft.UO().l(var1, 170);
+            List<String> var2 = db.minecraft.UO().l(var1, 170);
             this.aLa = var2.toArray(new String[0]);
          } else {
             this.aLa = null;

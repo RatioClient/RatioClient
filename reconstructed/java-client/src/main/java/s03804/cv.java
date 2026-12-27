@@ -1,4 +1,6 @@
 package net.badlion.a;
+
+import mc.jy;
 import mc.*;
 
 
@@ -10,7 +12,7 @@ import org.apache.logging.log4j.Logger;
 
 public class cv {
    private static final Logger logger = LogManager.getLogger();
-   private final mc.jy hF;
+   private final jy hF;
    protected int hG = -1;
    protected boolean hH;
    private boolean hI;
@@ -21,7 +23,7 @@ public class cv {
    private int height;
    private net.badlion.clientcommon.util.j.a hL = null;
 
-   public cv(mc.jy var1) {
+   public cv(jy var1) {
       this.hF = var1;
    }
 

@@ -28,7 +28,7 @@ public class FC extends zu<FC> implements zV.b {
    private final nd modMenuType;
    private final zV BX;
    private final Map<aHf, AC<?>> agm = new HashMap<>();
-   private Pair<zt, ? extends Ab<?>> agn;
+   private Pair<zt, Ab> agn;
    private net.badlion.clientcommon.util.cx<aHf> ago;
 
    public FC(Yq var1, float var2, List<? extends aHf> var3, net.badlion.clientcommon.util.cx<aHf> var4, adL<aHf, Float, List<zu<?>>> var5) {

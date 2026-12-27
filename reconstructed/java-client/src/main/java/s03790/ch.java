@@ -1,13 +1,15 @@
 package net.badlion.a;
-import mc.*;
+
 import mc.adm;
+import mc.akw;
+import mc.alz;
 import mc.amy;
-
-
+import mc.cj;
+import mc.*;
 public class ch extends amy {
-   private final mc.adm fj;
+   private final adm fj;
 
-   ch(mc.adm var1, int var2, int var3) {
+   ch(adm var1, int var2, int var3) {
       super(var1, var2, var3);
       this.fj = var1;
    }
@@ -21,7 +23,7 @@ public class ch extends amy {
    }
 
    @Override
-   public mc.alz g(mc.cj var1) {
+   public alz g(cj var1) {
       return this.fj.p(var1);
    }
 
@@ -31,7 +33,7 @@ public class ch extends amy {
    }
 
    @Override
-   public mc.akw a(mc.cj var1, mc.amy.a var2) {
+   public akw a(cj var1, amy.a var2) {
       return this.fj.s(var1);
    }
 }

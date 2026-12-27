@@ -11,7 +11,7 @@ public class lZ extends lV {
       zt var2;
       var1.d(
          new zu[]{
-            var2 = new zt().bT("lite-center-insider-menu-container").d(new zu[]{this.Ew = new zV().bT("center-insider-menu-container-search").n(this.qW())})
+            var2 = new zt().bT("lite-center-insider-menu-container").d(new zu[]{this.Ew = new zV().bT("center-insider-menu-container-search").n((java.util.Collection<zV.a>)this.qW())})
          }
       );
       if (var1 instanceof oR || db.eX()) {

@@ -12,7 +12,7 @@ import com.google.gson.internal.bind.JsonTreeWriter;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 
-class aHa extends TypeAdapter<T> {
+class aHa<T> extends TypeAdapter<T> {
    private final aGZ czP;
    private final TypeAdapter czK;
    aHa(aGZ var1, TypeAdapter var2) {

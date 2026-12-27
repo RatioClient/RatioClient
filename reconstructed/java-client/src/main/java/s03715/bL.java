@@ -1,6 +1,10 @@
 package net.badlion.a;
-import mc.*;
+
 import mc.adf;
+import mc.bfd;
+import mc.bhq;
+import mc.bht;
+import mc.*;
 import mc.ave;
 
 
@@ -10,7 +14,7 @@ import com.google.common.util.concurrent.ListenableFutureTask;
 
 public class bL extends bho {
    @Override
-   public ListenableFuture<Object> a(mc.adf var1, mc.bfd var2, mc.bht var3, mc.bhq var4) {
+   public ListenableFuture<Object> a(adf var1, bfd var2, bht var3, bhq var4) {
       if (ave.A().aJ()) {
          if (bqs.f()) {
             this.a(var2, var3.b(var1.ordinal()));

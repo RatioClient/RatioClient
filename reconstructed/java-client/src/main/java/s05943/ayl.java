@@ -1,4 +1,5 @@
 package mc;
+import static mc.a.o;
 import com.google.common.collect.Sets;
 import java.util.Set;
 import net.badlion.a.Ni;
@@ -228,7 +229,7 @@ public abstract class ayl extends axu {
                var27 = var27.k();
                var27.b = this.I;
                if (var27.b == 0) {
-                  var34 = "" + a.o + "0";
+                  var34 = "" + o + "0";
                }
             }
 
@@ -316,12 +317,12 @@ public abstract class ayl extends axu {
             var5 = true;
             xi.a(this.s, this.F, var4, var1.d() == null ? 0 : var1.d().b);
             if (var4.b > var4.c()) {
-               var8 = a.o + "" + var4.c();
+               var8 = o + "" + var4.c();
                var4.b = var4.c();
             }
 
             if (var4.b > var1.b(var4)) {
-               var8 = a.o + "" + var1.b(var4);
+               var8 = o + "" + var1.b(var4);
                var4.b = var1.b(var4);
             }
          } else {

@@ -139,7 +139,7 @@ public class Ly {
    public <T> Future<T> c(Callable<T> var1) {
       if (db.minecraft.isMainThread()) {
          try {
-            Object var4 = var1.call();
+            T var4 = var1.call();
             return Futures.immediateFuture(var4);
          } catch (Throwable var3) {
             LOGGER.error("Error executing task on main thread", var3);

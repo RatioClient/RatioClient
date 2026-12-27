@@ -66,7 +66,7 @@ public class Qw extends ST {
       PY var25 = this.aJB.Tp();
       var25.setDisabled(true);
       var25.b(false, new String[]{LC.b("This feature is no longer supported and is obsolete.")});
-      ArrayList var26 = new ArrayList();
+      ArrayList<Float> var26 = new ArrayList<>();
 
       for (int var27 = 2; var27 <= 20; var27++) {
          var26.add(var27 * 25.0F);

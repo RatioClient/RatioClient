@@ -35,7 +35,7 @@ public class CO extends zu<CR> {
       this.d(
          new zu[]{
             (zu)((Ae)new Ae(var3).bT("data-pack-file-tree-file-icon")).d(var4).p(var2.Ji(), var2.Ji()),
-            ((Ah)new Ah(var1.getName()).bT("data-pack-file-tree-file-name")).e(var4).a(var2)
+            (zu)((Ah)new Ah(var1.getName()).bT("data-pack-file-tree-file-name")).e(var4).a(var2)
          }
       );
       this.a(new Kc[]{Kc.MOUSE_CLICK, Kc.MOUSE_HOVER, Kc.CURSOR_TYPE, Kc.RENDER});

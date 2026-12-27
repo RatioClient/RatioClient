@@ -34,8 +34,8 @@ class ayf$a$1 implements Comparator<mu> {
             return -1;
          }
 
-         int var7 = ayf.b(this.this$1.this$0).a(var5);
-         int var8 = ayf.b(this.this$1.this$0).a(var6);
+         int var7 = ayf.b(this.val$this$0).a(var5);
+         int var8 = ayf.b(this.val$this$0).a(var6);
          if (var7 != var8) {
             return (var7 - var8) * this.this$1.z;
          }

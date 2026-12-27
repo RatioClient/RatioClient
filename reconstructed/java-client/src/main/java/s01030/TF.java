@@ -4,7 +4,7 @@ import mc.*;
 
 import org.jetbrains.annotations.Nullable;
 
-class TF implements Ui<V> {
+class TF<V> implements Ui<V> {
    private final Tr aKk;
    private final String aKq;
    TF(Tr var1, String var2) {

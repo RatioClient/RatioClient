@@ -1,18 +1,20 @@
 package net.badlion.a;
+
+import mc.adm;
+import mc.bfr;
+import mc.cj;
 import mc.*;
 import mc.adf;
-import mc.adm;
 import mc.afh;
 import mc.alz;
 import mc.ave;
-import mc.cj;
 import mc.cq;
 
 
 public class bS extends bht {
    private final bmt gE = bqs.f() ? new bmt(bms.f) : null;
 
-   public bS(mc.adm var1, mc.bfr var2, mc.cj var3, int var4) {
+   public bS(adm var1, bfr var2, cj var3, int var4) {
       super(var1, var2, var3, var4);
    }
 

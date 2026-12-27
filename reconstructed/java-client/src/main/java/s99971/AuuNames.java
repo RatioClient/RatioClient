@@ -11,9 +11,6 @@ final class AuuNames {
    }
 
 
-   static int cb() {
-      return a.b.a();
-   }
 
    static a rb() {
       return a.b;

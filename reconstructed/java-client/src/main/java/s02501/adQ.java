@@ -6,7 +6,23 @@ import org.jetbrains.annotations.NotNull;
 
 public class adQ implements Comparable<adQ> {
    public int d(adQ var0) {
-      return this.get();
+      String[] var1 = this.get().split("\\.");
+      String[] var2 = var0.get().split("\\.");
+      int var3 = Math.max(var1.length, var2.length);
+
+      for (int var4 = 0; var4 < var3; ++var4) {
+         int var5 = var4 < var1.length ? Integer.parseInt(var1[var4]) : 0;
+         int var6 = var4 < var2.length ? Integer.parseInt(var2[var4]) : 0;
+         if (var5 < var6) {
+            return -1;
+         }
+
+         if (var5 > var6) {
+            return 1;
+         }
+      }
+
+      return 0;
    }
 
 

@@ -511,9 +511,9 @@ public class K {
       if (var0.v.s.get(0) != var0) {
          return null;
       } else {
-         Class<bbi> var1 = bbi.class;
-         if (var0.b == 32.0F) {
-            var1 = bbz.class;
+         Class<bbz> var1 = bbz.class;
+         if (var0.b != 32.0F) {
+            var1 = bbi.class;
          }
 
          String var2 = Mx.awT;

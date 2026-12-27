@@ -1,4 +1,5 @@
 package mc;
+import static mc.a.o;
 import net.badlion.a.aPT;
 import net.badlion.a.yQ;
 
@@ -93,7 +94,7 @@ public class axe extends axu implements awx {
          this.a(this.q, bnq.a("deathScreen.hardcoreInfo", new Object[0]), this.l / 2, 144, 16777215);
       }
 
-      this.a(this.q, bnq.a("deathScreen.score", new Object[0]) + ": " + mc.a.o + this.j.h.bX(), this.l / 2, 100, 16777215);
+      this.a(this.q, bnq.a("deathScreen.score", new Object[0]) + ": " + o + this.j.h.bX(), this.l / 2, 100, 16777215);
       super.a(var1, var2, var3);
    }
 

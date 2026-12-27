@@ -69,7 +69,7 @@ public class bgm {
       public bgm deserialize(JsonElement var1, Type var2, JsonDeserializationContext var3) {
          JsonObject var4 = var1.getAsJsonObject();
          List var5 = this.a(var3, var4);
-         return new bgm(var5);
+         return new bgm((java.util.Collection<bgm.d>)var5);
       }
 
       protected List<bgm.d> a(JsonDeserializationContext var1, JsonObject var2) {

@@ -1,12 +1,15 @@
 package net.badlion.a;
+
+import mc.XH;
+import mc.afi;
+import mc.alz;
+import mc.awE;
+import mc.awP;
+import mc.cj;
 import mc.*;
 import mc.adm;
 import mc.afh;
-import mc.afi;
 import mc.ave;
-import mc.cj;
-
-
 public class bI extends bff {
    private final ave minecraft = ave.A();
 
@@ -14,7 +17,7 @@ public class bI extends bff {
       super(var1, var2, var3, var4);
    }
 
-   public mc.alz p(mc.cj var1) {
+   public alz p(cj var1) {
       awP var2 = awE.ckW;
       if (var2 == null) {
          return afi.a.Q();

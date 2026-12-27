@@ -29,7 +29,7 @@ public class ri extends yM {
       var0.d(var1);
    }
 
-   private static final Map<String, gN> LW = ImmutableMap.builder()
+   private static final Map<String, gN> LW = ImmutableMap.<String, gN>builder()
       .put("Default", gP.zs)
       .put("Survival", gP.zt)
       .put("PvP", gP.zu)
