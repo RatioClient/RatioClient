@@ -87,6 +87,7 @@ import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
 import java.awt.image.BufferedImage;
 import java.awt.image.RenderedImage;
+import java.io.BufferedReader;
 import java.io.File;
 import java.io.FileOutputStream;
 import java.io.IOException;
@@ -115,6 +116,7 @@ import java.util.Collections;
 import java.util.Comparator;
 import java.util.HashMap;
 import java.util.HashSet;
+import java.util.Iterator;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
@@ -182,6 +184,7 @@ import net.badlion.clientcommon.mods.render.b;
 import net.badlion.clientcommon.mods.render.c;
 import net.badlion.clientcommon.mods.render.d;
 import net.badlion.clientcommon.util.Pair;
+import net.badlion.clientcommon.util.az;
 import net.badlion.clientcommon.util.aC;
 import net.badlion.clientcommon.util.aF;
 import net.badlion.clientcommon.util.aO;
@@ -248,18 +251,18 @@ public class YC {
         this.aRu.add("Skyblock.zip");
         this.aRu.add("Survival_Games.zip");
         GsonBuilder gsonBuilder = aO.bBC();
-        gsonBuilder.registerTypeAdapter(b.class, type -> yI.dh());
-        gsonBuilder.registerTypeAdapter(aak.class, type -> yI.di());
-        gsonBuilder.registerTypeAdapter(aah.class, type -> yI.dj());
-        gsonBuilder.registerTypeAdapter(net.badlion.clientcommon.mods.render.a.class, type -> yI.dk());
-        gsonBuilder.registerTypeAdapter(aar.class, type -> yI.dl());
-        gsonBuilder.registerTypeAdapter(d.class, type -> yI.dm());
-        gsonBuilder.registerTypeAdapter(c.class, type -> yI.dn());
-        gsonBuilder.registerTypeAdapter(aag.class, type -> yI.cfr_renamed_0());
-        gsonBuilder.registerTypeAdapter(Yl.class, type -> new Yl(yI));
+        gsonBuilder.registerTypeAdapter(b.class, (com.google.gson.InstanceCreator)type -> yI.dh());
+        gsonBuilder.registerTypeAdapter(aak.class, (com.google.gson.InstanceCreator)type -> yI.di());
+        gsonBuilder.registerTypeAdapter(aah.class, (com.google.gson.InstanceCreator)type -> yI.dj());
+        gsonBuilder.registerTypeAdapter(net.badlion.clientcommon.mods.render.a.class, (com.google.gson.InstanceCreator)type -> yI.dk());
+        gsonBuilder.registerTypeAdapter(aar.class, (com.google.gson.InstanceCreator)type -> yI.dl());
+        gsonBuilder.registerTypeAdapter(d.class, (com.google.gson.InstanceCreator)type -> yI.dm());
+        gsonBuilder.registerTypeAdapter(c.class, (com.google.gson.InstanceCreator)type -> yI.dn());
+        gsonBuilder.registerTypeAdapter(aag.class, (com.google.gson.InstanceCreator)type -> yI.cfr_renamed_0());
+        gsonBuilder.registerTypeAdapter(Yl.class, (com.google.gson.InstanceCreator)type -> new Yl(yI));
         Supplier supplier = yI.dp();
         if (supplier != null) {
-            gsonBuilder.registerTypeAdapter(atV.class, type -> (atV)supplier.get());
+            gsonBuilder.registerTypeAdapter(atV.class, (com.google.gson.InstanceCreator)type -> (atV)supplier.get());
         }
         this.ce = gsonBuilder.create();
         this.aRM = new net.badlion.clientcommon.mods.importer.a(this);
@@ -337,7 +340,7 @@ public class YC {
                     // empty catch block
                 }
             });
-            ArrayList arrayList = new ArrayList();
+            List<YB> arrayList = new ArrayList<>();
             this.aRA.entrySet().stream().filter(entry -> {
                 String string2 = (String)entry.getKey();
                 if (string2.equals(string)) {
@@ -401,7 +404,7 @@ public class YC {
                         Object object;
                         Object object2;
                         if (a2.aRX == null) {
-                            Object object3;
+                            Iterator<?> object3;
                             object2 = a2.aRY;
                             if (object2 != null) {
                                 object3 = list.iterator();
@@ -414,8 +417,8 @@ public class YC {
                                 }
                             }
                             if (a2.aRX == null) {
-                                a2.aRX = object3 = (File)list.get(0);
-                                LOGGER.info("Activating fallback profile " + ((File)object3).getName());
+                                a2.aRX = (File)list.get(0);
+                                LOGGER.info("Activating fallback profile " + a2.aRX.getName());
                             }
                         }
                         try {
@@ -465,7 +468,6 @@ public class YC {
             this.k(yl.getModProfileInfo());
         }
         db.jp.l(() -> {
-            Yq yq2;
             this.C(yl);
             for (Yq yq2 : yl.getAllMods()) {
                 if (!(yq2 instanceof Yt)) continue;
@@ -473,13 +475,13 @@ public class YC {
             }
             this.aRM.aoY();
             dF dF2 = db.getInstance().getWrapper().getActiveModProfile().getBetterframesConfig();
-            yq2 = db.getInstance().fu().is();
-            if (yq2.booleanValue()) {
+            MutableBoolean yq4 = db.getInstance().fu().is();
+            if (yq4.booleanValue()) {
                 dF2.getFpsBoost().setValue(true);
                 dF2.getWorldOptimization().setValue(true);
                 dF2.getAdvancedFpsBoost().setValue(true);
                 dF2.getMultiCoreOptimization().setValue(true);
-                yq2.setValue(false);
+                yq4.setValue(false);
             }
         });
     }
@@ -611,9 +613,9 @@ public class YC {
     public void anY() {
         this.aRB.clear();
         this.aRC.clear();
-        ArrayList<ag> arrayList = new ArrayList<ag>();
+        ArrayList<ag<?>> arrayList = new ArrayList<>();
         for (String string : this.aRu) {
-            arrayList.add(db.jp.l((Runnable)new YD(this, string)));
+            arrayList.add((ag<?>)db.jp.l((Runnable)new YD(this, string)));
         }
         aC.w(arrayList).U((Runnable)new YE(this));
     }
@@ -756,8 +758,8 @@ public class YC {
             block48: {
                 if (yl != null) {
                     yl2 = yB.getName().equals(this.aRy.getModProfileInfo().getName()) ? this.aRy : yl;
-                    string3 = this.ce.toJsonTree((Object)yl2);
-                    yl2 = (Yl)this.ce.fromJson((JsonElement)string3, Yl.class);
+                    JsonElement je = this.ce.toJsonTree(yl2);
+                    yl2 = (Yl)this.ce.fromJson(je, Yl.class);
                     yB = yl2.getModProfileInfo();
                 } else {
                     if (yB.isPreset()) {
@@ -787,12 +789,12 @@ public class YC {
                 }
             }
             if (yl2 == null) return yl2;
-            string3 = new YB();
-            string3.h(yB);
-            string3.setName(string);
-            yl2.setModProfileInfo((YB)string3);
-            this.b((YB)string3, yl2, ac2);
-            this.k((YB)string3);
+            YB yB2 = new YB();
+            yB2.h(yB);
+            yB2.setName(string);
+            yl2.setModProfileInfo(yB2);
+            this.b(yB2, yl2, ac2);
+            this.k(yB2);
             this.anX();
             return yl2;
         }
@@ -1068,11 +1070,11 @@ public class YC {
             }
             if (yB != null) {
                 if (!file.getName().equals(yB.getName() + ".zip")) {
-                    inputStream = db.getInstance().fu();
-                    boolean bl = inputStream.hN().equals(yB.getName());
+                    dE dE2 = db.getInstance().fu();
+                    boolean bl = dE2.hN().equals(yB.getName());
                     yB.setName(file.getName().replace(".zip", ""));
                     if (bl) {
-                        inputStream.Q(yB.getName());
+                        dE2.Q(yB.getName());
                         db.getInstance().fB();
                     }
                     this.c(yB, null);
@@ -1284,7 +1286,7 @@ public class YC {
     private Pair<Boolean, Yl> o(File file) {
         YB yB;
         JsonObject jsonObject;
-        Pair<Boolean, JsonObject> pair;
+        BufferedReader pair;
         try {
             pair = x.w((File)file);
             Throwable throwable = null;
@@ -1315,16 +1317,16 @@ public class YC {
         catch (Exception exception) {
             LOGGER.error("Failed to load Badlion Client Mod Profile: " + file.getName());
             LOGGER.catching((Throwable)exception);
-            return new Pair((Object)Boolean.FALSE, null);
+            return Pair.of(Boolean.FALSE, (Yl)null);
         }
         try {
-            pair = this.a(file, jsonObject, yB);
-            if (!((Boolean)pair.getA()).booleanValue()) {
-                return Pair.of((Object)Boolean.FALSE, null);
+            Pair<Boolean, JsonObject> pair2 = this.a(file, jsonObject, yB);
+            if (!pair2.getA().booleanValue()) {
+                return Pair.of(Boolean.FALSE, (Yl)null);
             }
             boolean bl = false;
-            if (pair.getB() != null) {
-                jsonObject = (JsonObject)pair.getB();
+            if (pair2.getB() != null) {
+                jsonObject = pair2.getB();
                 bl = true;
             }
             Yl yl = (Yl)this.ce.fromJson((JsonElement)jsonObject, Yl.class);
@@ -1333,12 +1335,12 @@ public class YC {
                 yB.k(Integer.valueOf(12));
             }
             yB.setName(file.getName().replace(".json", "").replace(".backup", ""));
-            return new Pair((Object)Boolean.TRUE, (Object)yl);
+            return Pair.of(Boolean.TRUE, yl);
         }
         catch (Exception exception) {
             LOGGER.error("Failed to load migrated Badlion Client Mod Profile: " + file.getName());
             LOGGER.catching((Throwable)exception);
-            return new Pair((Object)Boolean.FALSE, null);
+            return Pair.of(Boolean.FALSE, (Yl)null);
         }
     }
 
@@ -1355,13 +1357,13 @@ public class YC {
             if (file != null && !file.renameTo(new File(this.aRt, FilenameUtils.getName((String)(file.getName() + ".OUTDATED"))))) {
                 LOGGER.error("Failed to rename profile to outdated!");
             }
-            return Pair.of((Object)Boolean.FALSE, null);
+            return Pair.of(Boolean.FALSE, (JsonObject)null);
         }
         if (n > 12 && n2 > 12) {
             if (file != null) {
                 LOGGER.error(file.getName() + " is made for a newer version!");
             }
-            return Pair.of((Object)Boolean.FALSE, null);
+            return Pair.of(Boolean.FALSE, (JsonObject)null);
         }
         if (n < 12) {
             if (file != null) {
@@ -1369,11 +1371,11 @@ public class YC {
             }
             for (int i = n + 1; i <= 12; ++i) {
                 if ((jsonObject = this.a(i, jsonObject)) != null) continue;
-                return new Pair((Object)Boolean.FALSE, null);
+                return Pair.of(Boolean.FALSE, (JsonObject)null);
             }
-            return Pair.of((Object)Boolean.TRUE, (Object)jsonObject);
+            return Pair.of(Boolean.TRUE, jsonObject);
         }
-        return Pair.of((Object)Boolean.TRUE, null);
+        return Pair.of(Boolean.TRUE, jsonObject);
     }
 
     private JsonObject a(int n, JsonObject jsonObject) {
@@ -1411,8 +1413,8 @@ public class YC {
                 return true;
             }
             for (Field field : clazz.getDeclaredFields()) {
-                Object object2;
-                Object object3;
+                ZU object3;
+                Iterator<?> iterator;
                 if (Modifier.isStatic(field.getModifiers()) || Modifier.isTransient(field.getModifiers())) continue;
                 if (!field.isAccessible()) {
                     field.setAccessible(true);
@@ -1421,20 +1423,20 @@ public class YC {
                 if (field.isAnnotationPresent(ZU.class)) {
                     object3 = field.getAnnotation(ZU.class);
                     if (object3.apb() == n) {
-                        object2 = new Object[object3.apd().length];
+                        Object[] objectArr = new Object[object3.apd().length];
                         int n2 = 0;
                         for (String string : object3.apd()) {
                             Field field2 = object.getClass().getDeclaredField(string);
                             if (!field2.isAccessible()) {
                                 field2.setAccessible(true);
                             }
-                            object2[n2++] = field2.get(object);
+                            objectArr[n2++] = field2.get(object);
                         }
-                        field.set(object, object3.apc().migration().e(object2));
+                        field.set(object, object3.apc().migration().e(objectArr));
                     }
                 } else if (object4 instanceof Collection) {
-                    object3 = ((Collection)object4).iterator();
-                    while (object3.hasNext() && (bl = this.a(object2 = object3.next(), n))) {
+                    iterator = ((Collection)object4).iterator();
+                    while (iterator.hasNext() && (bl = this.a(iterator.next(), n))) {
                     }
                 } else if (object4 != null) {
                     bl = this.a(object4, n);
@@ -1470,11 +1472,11 @@ public class YC {
                 return true;
             }
             if (clazz.isAnnotationPresent(aBX.class) && (aBX2 = clazz.getAnnotation(aBX.class)).bpW().startsWith("4.4")) {
-                this.aRI.put(clazz, aBX2.bpW());
+                this.aRI.put((Class<? extends Yq>)clazz.asSubclass(Yq.class), aBX2.bpW());
             }
-            for (aBX aBX3 : clazz.getDeclaredFields()) {
-                Object object2;
-                Object object3;
+            for (Field aBX3 : clazz.getDeclaredFields()) {
+                Map<String, String> object2;
+                aBX object3;
                 if (Modifier.isStatic(aBX3.getModifiers()) || Modifier.isTransient(aBX3.getModifiers())) continue;
                 if (!aBX3.isAccessible()) {
                     aBX3.setAccessible(true);
@@ -1485,8 +1487,8 @@ public class YC {
                     if (object3.bpW().startsWith("4.4")) {
                         object2 = this.aRJ.get(clazz);
                         if (object2 == null) {
-                            object2 = new HashMap();
-                            this.aRJ.put((Class<? extends Yq>)clazz, (Map<String, String>)object2);
+                            object2 = new HashMap<>();
+                            this.aRJ.put((Class<? extends Yq>)clazz, object2);
                         }
                         if (!object3.bpX().isEmpty()) {
                             MutableBoolean mutableBoolean;
@@ -1495,11 +1497,11 @@ public class YC {
                             Object object5 = field.get(object);
                             if (object5 instanceof MutableBoolean && (mutableBoolean = (MutableBoolean)object5).isFalse()) continue;
                         }
-                        object2.put((String)aBX3.getName(), (String)object3.bpW());
+                        object2.put(aBX3.getName(), object3.bpW());
                     }
                 } else if (object4 instanceof Collection) {
-                    object3 = ((Collection)object4).iterator();
-                    while (object3.hasNext() && (bl = this.C(object2 = object3.next()))) {
+                    Iterator<?> iterator = ((Collection)object4).iterator();
+                    while (iterator.hasNext() && (bl = this.C(iterator.next()))) {
                     }
                 } else if (object4 != null) {
                     bl = this.C(object4);
@@ -1528,12 +1530,12 @@ public class YC {
             if (!bl && !cy.ag((String)string, (String)entry.getValue())) continue;
             hashSet.add(entry.getKey());
         }
-        for (Map.Entry<Class<? extends Yq>, Object> entry : this.aRJ.entrySet()) {
+        for (Map.Entry<Class<? extends Yq>, Map<String, String>> entry : this.aRJ.entrySet()) {
             if (((Map)entry.getValue()).isEmpty()) continue;
             boolean bl2 = bl;
             if (!bl2) {
-                for (Map.Entry entry2 : ((Map)entry.getValue()).entrySet()) {
-                    if (!cy.ag((String)string, (String)((String)entry2.getValue()))) continue;
+                for (Map.Entry<String, String> entry2 : entry.getValue().entrySet()) {
+                    if (!cy.ag(string, entry2.getValue())) continue;
                     bl2 = true;
                     break;
                 }
@@ -1587,6 +1589,23 @@ public class YC {
 
     static /* synthetic */ Map b(YC yC) {
         return yC.aRC;
+    }
+
+    static final class a {
+        final List<File> aRV = new ArrayList<>();
+        final List<File> Dv = new ArrayList<>();
+        final List<File> aRW = new ArrayList<>();
+        File aRX;
+        String aRY;
+        volatile Yl aRZ;
+        volatile boolean aSa;
+
+        private a() {
+        }
+
+        a(YD var1) {
+            this();
+        }
     }
 
     static /* synthetic */ Logger vV() {
