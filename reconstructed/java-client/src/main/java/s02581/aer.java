@@ -96,7 +96,7 @@ public class aer {
    }
 
    private List<adW> e(Vector3dc var1) {
-      ArrayList var2 = new ArrayList();
+      ArrayList<adW> var2 = new ArrayList<>();
       this.aYK.d(var2x -> {
          if (this.a(var2x)) {
             var2.add(var2x.avx());

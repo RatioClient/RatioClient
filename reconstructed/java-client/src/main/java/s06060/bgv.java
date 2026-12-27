@@ -23,7 +23,7 @@ public class bgv {
 
          for (afh var4 : afh.c) {
             if (!var4.isBuiltin) {
-               Object var5 = var4.stateMapper;
+               bgy var5 = var4.stateMapper;
                if (var5 == null) {
                   var5 = var2;
                }

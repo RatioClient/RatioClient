@@ -773,16 +773,6 @@ public class acZ extends acY<Date> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06117/bmf.java:162: error: a is not abstract and does not override abstract method compareTo(a) in Comparable
    public static class a implements Comparable<bmf.a> {
                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02581/aer.java:105: error: cannot find symbol
-      var2.sort(Comparator.comparingDouble(var1x -> var1x.c(var1)));
-                                                         ^
-  symbol:   method c(Vector3dc)
-  location: variable var1x of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02507/adW.java:93: error: cannot find symbol
-            var9 = (adZ)(var10.stream().filter(var1x -> var1x.getScale() == var1).findFirst().orElse(null));
-                                                             ^
-  symbol:   method getScale()
-  location: variable var1x of type Object
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02566/aec.java:42: error: cannot find symbol
       var6.removeIf(var0 -> var0.removed);
                                 ^
@@ -871,11 +861,6 @@ public class acZ extends acY<Date> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03428/auq.java:199: error: incompatible types: b cannot be converted to T
          this.chB.lastGameMode = (T)aun.b.UHCDEATHMATCH;
                                          ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03428/auq.java:486: error: cannot find symbol
-                  var16[var18] = new JsonPrimitive(var6.getInt(var18) - var19.getAsInt());
-                                                                             ^
-  symbol:   method getAsInt()
-  location: variable var19 of type Object
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03402/auQ.java:21: error: incompatible types: Object cannot be converted to auV
       for (auV var3 : auG.c(this.cig.cie)) {
                            ^
@@ -1189,11 +1174,6 @@ public class un extends uv<aib> {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04918/xw.java:53: error: incompatible types: Dz<Object> cannot be converted to Dz<String>
                         this.Iq = new Dz<>(var3.get(0), var3.toArray(new String[0])).bT("create-theme-dropdown")
                                                                                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04927/yE.java:137: error: cannot find symbol
-      var3.sort(Comparator.comparing(var0 -> var0.bnE().map(net.badlion.a.aze::getUsername).orElse("")));
-                                                 ^
-  symbol:   method bnE()
-  location: variable var0 of type Object
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04951/yc.java:354: error: cannot find symbol
                         String string = ye2.bC("bottomright");
                                         ^
@@ -1250,11 +1230,6 @@ class e implements FwDispatcher {
                                     ^
   symbol:   method gI()
   location: class b
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05105/a.java:22: error: cannot find symbol
-         Optional var4 = var3.stream().filter(var0x -> var0x.brv().equals(aNH.ARM_BAND)).findFirst();
-                                                            ^
-  symbol:   method brv()
-  location: variable var0x of type Object
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05120/Launch.java:189: error: incompatible types: Object[] cannot be converted to String[]
       return var1.toArray(new String[0]);
                          ^
@@ -1352,16 +1327,6 @@ class e implements FwDispatcher {
       (argument mismatch; boolean cannot be converted to Wm)
     method bs.a(Xy,Vj,awx) is not applicable
       (argument mismatch; boolean cannot be converted to Xy)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05432/bs.java:656: error: cannot find symbol
-         var2.sort((var1x, var2x) -> this.a(this.gV(var1x.ajY()), this.gV(var2x.ajY())));
-                                                         ^
-  symbol:   method ajY()
-  location: variable var1x of type Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05432/bs.java:656: error: cannot find symbol
-         var2.sort((var1x, var2x) -> this.a(this.gV(var1x.ajY()), this.gV(var2x.ajY())));
-                                                                               ^
-  symbol:   method ajY()
-  location: variable var2x of type Object
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05401/bN.java:22: error: cannot find symbol
       this.cdk = var6;
           ^
@@ -1937,9 +1902,9 @@ class bdg$2$1 extends SimpleChannelInboundHandler<ByteBuf> {
   location: variable a of type cq
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06060/bgv.java:34: error: cannot find symbol
                   var1.putAll(var5.a(var4));
-                                  ^
-  symbol:   method a(afh)
-  location: variable var5 of type Object
+                      ^
+  symbol:   method putAll(Map<alz,bov>)
+  location: variable var1 of type Object
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06063/bgx.java:26: error: incompatible types: Comparable cannot be converted to CAP#1
          var3 = this.a.a((Comparable)var2.get(this.a));
                          ^
@@ -2338,5 +2303,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-370 errors
+363 errors
 14 warnings

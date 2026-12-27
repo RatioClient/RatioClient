@@ -195,7 +195,7 @@ public class amd {
 
    public void a(amb var1, String var2, String var3) {
       var1.setName(var3);
-      List var4 = this.bwT.computeIfAbsent(var2, var0 -> new ArrayList<>());
+      List<amb> var4 = this.bwT.computeIfAbsent(var2, var0 -> new ArrayList<>());
       if (!var4.contains(var1)) {
          var4.add(var1);
       }

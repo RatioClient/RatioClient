@@ -652,7 +652,7 @@ public class bs extends bF {
       if (var1.size() == 1) {
          return Collections.singletonList((Xy)var1.iterator().next());
       } else {
-         List var2 = Arrays.asList(var1.toArray(new Xy[0]));
+         List<Xy> var2 = Arrays.asList(var1.toArray(new Xy[0]));
          var2.sort((var1x, var2x) -> this.a(this.gV(var1x.ajY()), this.gV(var2x.ajY())));
          return var2;
       }

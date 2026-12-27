@@ -78,7 +78,7 @@ public class adW {
             throw new IllegalStateException();
          }
 
-         List var10 = new aeq(var7).a(this, var0 -> adT.aXs.execute(() -> {
+         List<adZ> var10 = new aeq(var7).a(this, var0 -> adT.aXs.execute(() -> {
             try {
                var0.run();
             } catch (Exception var2x) {

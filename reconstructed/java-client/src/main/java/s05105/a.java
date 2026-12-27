@@ -17,7 +17,7 @@ public final class a {
 
    public static void a(UP var0, aDh.a var1) {
       aCX var2 = db.getInstance().eY();
-      List var3 = var2.bsd();
+      List<aCU> var3 = var2.bsd();
       if (var3 != null) {
          Optional var4 = var3.stream().filter(var0x -> var0x.brv().equals(aNH.ARM_BAND)).findFirst();
          if (var4.isPresent()) {

@@ -133,7 +133,7 @@ public class yE extends yu {
 
    private List<yz> a(net.badlion.a.azc var1) {
       ArrayList var2 = new ArrayList();
-      ArrayList var3 = new ArrayList<>(var1.bnI());
+      ArrayList<azb> var3 = new ArrayList<>(var1.bnI());
       var3.sort(Comparator.comparing(var0 -> var0.bnE().map(net.badlion.a.aze::getUsername).orElse("")));
 
       for (net.badlion.a.azb var5 : (Iterable<azb>)(var3)) {

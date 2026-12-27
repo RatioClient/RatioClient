@@ -478,7 +478,7 @@ public class auq extends net.badlion.clientcommon.mods.render.bF {
                auD var17 = new auD(var16);
 
                for (int var18 = 0; var18 < var16.length; var18++) {
-                  Object var19 = var15.get(this.b(var18, var10, var11));
+                  JsonElement var19 = var15.get(this.b(var18, var10, var11));
                   if (var19 == null) {
                      var19 = new JsonPrimitive(0);
                   }
