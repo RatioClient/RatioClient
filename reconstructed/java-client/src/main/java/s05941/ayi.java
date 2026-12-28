@@ -18,7 +18,7 @@ public class ayi extends awd {
       this.v = var2;
       avb[] var3 = (avb[])ArrayUtils.clone(var2.t.ax);
       gk[] var4 = db.jI.lZ();
-      ArrayList var5 = new ArrayList();
+      ArrayList<awd.a> var5 = new ArrayList<>();
       Arrays.sort(var3);
       boolean var6 = false;
       String var7 = null;

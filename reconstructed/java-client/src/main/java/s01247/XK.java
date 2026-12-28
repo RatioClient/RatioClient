@@ -127,6 +127,10 @@ public abstract class XK {
       }
    }
 
+   static JsonElement a(XK var0, File var1) {
+      return var0.m(var1);
+   }
+
    private JsonElement m(File var1) {
       db.getInstance().fJ().a(new aHI().lM(LC.b("Uploading image...")).lN(LC.b("Your image is uploading.")).a(aHH.a.INFO).aC(3000L).byS());
       JsonObject var2 = new JsonObject();

@@ -6,7 +6,9 @@ import java.util.HashMap;
 import java.util.Map;
 import net.badlion.a.db;
 import net.optifine.http.FileDownloadThread;
+import net.optifine.player.PlayerConfiguration;
 import net.optifine.http.HttpUtils;
+import net.optifine.player.PlayerConfigurationReceiver;
 
 public class PlayerConfigurations {
    private static Map mapConfigurations = null;

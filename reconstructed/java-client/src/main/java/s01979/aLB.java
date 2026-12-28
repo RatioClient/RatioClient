@@ -72,7 +72,7 @@ public class aLB extends aMd {
 
             Integer var17 = this.cNH.get();
             int var7 = var17 != null ? var17 : 1;
-            ArrayList var8 = new ArrayList();
+            ArrayList<aLB.a> var8 = new ArrayList<>();
 
             for (int var9 = 0; var9 < var4; var9++) {
                String var10 = (String)var5.get("tile." + var9);

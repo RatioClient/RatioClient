@@ -313,6 +313,9 @@ public class g extends Ys {
       static MutableBoolean c(b var0) { return var0.containsMatching; }
       static MutableBoolean d(b var0) { return var0.caseSensitive; }
       static g.a e(b var0) { return var0.action; }
+      static g.a a(b var0, g.a var1) { var0.action = var1; return var1; }
+      static String a(b var0, String var1) { var0.key = var1; return var1; }
+      static boolean b(b var0, String var1) { return var0.matches(var1); }
       static String f(b var0) { return var0.titleMessage; }
       private b() {
       }

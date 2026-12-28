@@ -102,7 +102,7 @@ class ED {
       } catch (NoSuchFieldError var12) {
       }
 
-      aeH = new int[Kd.values().length];
+      aeH = new int[Kd.a.values().length];
 
       try {
          aeH[Kd.a.PRESS.ordinal()] = 1;

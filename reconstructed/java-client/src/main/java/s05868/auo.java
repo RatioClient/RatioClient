@@ -297,7 +297,7 @@ public class auo {
             return "belowName";
          default:
             if (var0 >= 3 && var0 <= 18) {
-               a var1 = ANames.aByInt(var0 - 3);
+               mc.a var1 = ANames.aByInt(var0 - 3);
                if (var1 != null && var1 != ANames.vEnum()) {
                   return "sidebar.team." + var1.e();
                }
@@ -317,7 +317,7 @@ public class auo {
       } else {
          if (var0.startsWith("sidebar.team.")) {
             String var1 = var0.substring("sidebar.team.".length());
-            a var2 = mc.a.b(var1);
+            mc.a var2 = mc.a.b(var1);
             if (var2 != null && var2.b() >= 0) {
                return var2.b() + 3;
             }

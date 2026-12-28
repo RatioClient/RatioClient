@@ -142,6 +142,15 @@ public class aas extends Ys {
       @aBP
       private String value;
 
+      static String a(a var0) {
+         return var0.value;
+      }
+
+      static String a(a var0, String var1) {
+         var0.value = var1;
+         return var1;
+      }
+
       private a(String var1, String var2) {
          super(var1, true);
          this.value = var2;

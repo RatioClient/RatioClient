@@ -5,7 +5,7 @@ import mc.*;
 import net.badlion.clientcommon.util.cx;
 
 class f implements cx<MouseStrokes.DotType> {
-   public void update(DotType var1) {
+   public void update(MouseStrokes.DotType var1) {
       this.a(var1);
    }
 

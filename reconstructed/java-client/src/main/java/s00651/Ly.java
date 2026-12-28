@@ -219,6 +219,18 @@ public class Ly {
       private final Callable<V> arW;
       private final Executor Qz;
 
+      static Callable a(a<?> var0) {
+         return var0.arW;
+      }
+
+      static void a(a<?> var0, Object var1) {
+         var0.set(var1);
+      }
+
+      static void a(a<?> var0, Throwable var1) {
+         var0.setException(var1);
+      }
+
       a(Callable<V> var1, Executor var2) {
          super(net.badlion.clientcommon.util.aC.bBx());
          this.arW = var1;

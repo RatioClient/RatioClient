@@ -1,4 +1,5 @@
 package net.badlion.a;
+import mc.cq;
 import mc.*;
 
 
@@ -34,7 +35,7 @@ public final class J implements boq {
       return this.dq;
    }
 
-   public List<bgg> a(mc.cq var1) {
+   public List<bgg> a(cq var1) {
       return Collections.emptyList();
    }
 

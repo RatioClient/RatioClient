@@ -55,6 +55,10 @@ public class bot {
    private static final Joiner e = Joiner.on(" -> ");
    private final bni f;
    private final Map<jy, bmi> g = Maps.newHashMap();
+
+   static Map a(bot var0) {
+      return var0.g;
+   }
    public final Map<jy, bgl> h = Maps.newConcurrentMap();
    public final Map<bov, bgm.d> i = Maps.newHashMap();
    private final bmh j;

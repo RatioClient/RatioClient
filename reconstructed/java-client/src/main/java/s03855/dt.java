@@ -228,6 +228,11 @@ public class dt {
 
    public static class b {
       private transient dt.b mA;
+
+      static dt.c g(b var0) {
+         return var0.mB;
+      }
+
       private transient long mu;
       private transient dt.c mB = new dt.c(10000, null);
       private transient long mC;

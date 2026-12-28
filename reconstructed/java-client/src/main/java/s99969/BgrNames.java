@@ -17,6 +17,7 @@ public final class BgrNames {
    public static b rd() {
       return b.d;
    }
+
    public static b rb() {
       return b.b;
    }
