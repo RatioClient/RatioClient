@@ -630,7 +630,7 @@ public abstract class j {
       ((Buffer)var0).flip();
    }
 
-   public static ByteBuffer i(InputStream var0) {
+   public static ByteBuffer i(InputStream var0) throws IOException {
       ByteBuffer var1 = ByteBuffer.allocateDirect(var0.available());
       Channels.newChannel(var0).read(var1);
       return var1;

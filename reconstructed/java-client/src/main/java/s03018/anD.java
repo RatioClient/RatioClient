@@ -36,7 +36,7 @@ public class anD implements anB<anC> {
       return this.aPZ().filter(var5 -> var5.ag(var1, var2, var3) < var4);
    }
 
-   public String aQa() {
+   public String aQa() throws IOException {
       ByteArrayOutputStream var1 = new ByteArrayOutputStream();
       DataOutputStream var2 = new DataOutputStream(var1);
       var2.writeInt(1);
@@ -68,7 +68,7 @@ public class anD implements anB<anC> {
       return Base64.getEncoder().encodeToString(var1.toByteArray());
    }
 
-   public static anD ib(String var0) {
+   public static anD ib(String var0) throws IOException {
       anD var1 = new anD();
       DataInputStream var2 = new DataInputStream(new ByteArrayInputStream(Base64.getDecoder().decode(var0)));
       int var3 = var2.readInt();
@@ -93,8 +93,8 @@ public class anD implements anB<anC> {
             anC var8 = (anC)var10.get(anC.f(var2));
             anC var9 = (anC)var10.get(anC.f(var2));
             if (var8 != null && var9 != null) {
-               var8.a(var9);
-               var9.a(var8);
+               var8.b(var9);
+               var9.b(var8);
             }
          }
 

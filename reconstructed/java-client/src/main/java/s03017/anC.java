@@ -3,6 +3,7 @@ import mc.*;
 
 
 import java.io.DataInputStream;
+import java.io.IOException;
 import java.io.DataOutputStream;
 import java.util.ArrayList;
 import java.util.List;
@@ -41,7 +42,12 @@ public class anC implements anA<anC> {
       return this.bBs.stream();
    }
 
-   public void a(anC var1) {
+   // Renamed from 'a': the obfuscated bytecode inherits anA.a(Point):double
+   // (same erasure after <anC> substitution) and declares its own void a(anC) —
+   // same-name/different-return is legal in bytecode but not in javac source.
+   // Callers synced: anD.ib; truth anz.a(anG,int,int,int,anC,anC) references
+   // it too, but that method is not staged yet.
+   public void b(anC var1) {
       this.bBs.add(var1);
    }
 
@@ -62,13 +68,13 @@ public class anC implements anA<anC> {
       return Objects.hash(this.x, this.y, this.z);
    }
 
-   public void a(DataOutputStream var1) {
+   public void a(DataOutputStream var1) throws IOException {
       var1.writeInt(this.x);
       var1.writeInt(this.y);
       var1.writeInt(this.z);
    }
 
-   public static anC f(DataInputStream var0) {
+   public static anC f(DataInputStream var0) throws IOException {
       return new anC(var0.readInt(), var0.readInt(), var0.readInt());
    }
 }

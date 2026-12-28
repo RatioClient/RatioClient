@@ -3,6 +3,7 @@ import mc.*;
 
 
 import java.io.BufferedReader;
+import java.io.IOException;
 import java.io.InputStream;
 import java.util.ArrayList;
 import java.util.Arrays;
@@ -34,7 +35,7 @@ public class eF {
       }
    }
 
-   public static eF.a c(InputStream var0) {
+   public static eF.a c(InputStream var0) throws IOException {
       ArrayList var1 = new ArrayList();
       ArrayList var2 = new ArrayList();
       ArrayList var3 = new ArrayList();
