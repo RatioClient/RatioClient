@@ -8,9 +8,27 @@ import net.badlion.a.aaV;
 public abstract class bet extends wn {
    private bdc a;
    public aCZ cosmeticRenderData;
+   private jy locationOfCape;
+   private long reloadCapeTimeMs;
+   private boolean elytraOfCape;
+   private String nameClear;
+   private int lastSpectatorTick;
+   private boolean isSpectator;
 
    public bet(adm var1, GameProfile var2) {
       super(var1, var2);
+      this.locationOfCape = null;
+      this.reloadCapeTimeMs = 0L;
+      this.elytraOfCape = false;
+      this.nameClear = null;
+      this.lastSpectatorTick = -1;
+      this.nameClear = var2.getName();
+      if (this.nameClear != null && !this.nameClear.isEmpty()) {
+         this.nameClear = nx.a(this.nameClear);
+      }
+
+      net.optifine.player.CapeUtils.downloadCape(this);
+      net.optifine.player.PlayerConfigurations.getPlayerConfiguration(this);
    }
 
    @Override
@@ -93,7 +111,7 @@ public abstract class bet extends wn {
    }
 
    public String getNameClear() {
-      return this.getName();
+      return this.nameClear;
    }
 
    public jy getLocationOfCape() {

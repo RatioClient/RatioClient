@@ -4,7 +4,7 @@ import mc.*;
 
 // $VF: synthetic class
 class zs {
-   static final int[] VS = new int[net.badlion.clientcommon.mods.render.values().length];
+   static final int[] VS = new int[net.badlion.clientcommon.mods.render.dq.values().length];
    static final int[] VR;
 
    static {
@@ -23,7 +23,7 @@ class zs {
       } catch (NoSuchFieldError var4) {
       }
 
-      VR = new int[net.badlion.clientcommon.mods.render.values().length];
+      VR = new int[net.badlion.clientcommon.mods.render.aY.values().length];
 
       try {
          VR[net.badlion.clientcommon.mods.render.aY.LEFT.ordinal()] = 1;

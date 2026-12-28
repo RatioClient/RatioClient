@@ -16,8 +16,20 @@ public class bdb extends adm {
    public bcz b;
    private final Set<pk> c = Sets.newHashSet();
    private final Set<pk> d = Sets.newHashSet();
+
+   static Set a(bdb var0) {
+      return var0.c;
+   }
+
+   static Set b(bdb var0) {
+      return var0.d;
+   }
    private final HashMap<String, UUID> playerNameToUUID = Maps.newHashMap();
    private final ave I = ave.A();
+
+   static ave c(bdb var0) {
+      return var0.I;
+   }
    private final Set<adg> J = Sets.newHashSet();
 
    public bdb(bcy var1, adp var2, int var3, oj var4, nt var5) {

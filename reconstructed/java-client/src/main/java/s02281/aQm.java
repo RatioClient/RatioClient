@@ -1,6 +1,7 @@
 package net.badlion.a;
 import mc.*;
 import mc.ave;
+import mc.jy;
 
 
 import java.io.File;
@@ -97,7 +98,7 @@ public class aQm implements WK {
 
    @Override
    public InputStream s(WJ var1) {
-      mc.jy var2 = ((aQl)var1).getResourceLocation();
+      jy var2 = ((aQl)var1).getResourceLocation();
       return this.cXc.c().a(var2);
    }
 

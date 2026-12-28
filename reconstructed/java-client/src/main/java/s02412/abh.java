@@ -177,7 +177,7 @@ public class abh extends Ys {
 
    public void cI(float var1) {
       this.cK(var1).ifPresent(var1x -> {
-         Optional var2 = this.fn(this.p(var1x));
+         Optional<abh.a> var2 = this.fn(this.p(var1x));
          if (var2.isPresent() && ((abh.a)var2.get()).isEnabled()) {
             ((abh.a)var2.get()).aqM();
          } else {
@@ -191,7 +191,7 @@ public class abh extends Ys {
 
    public void cJ(float var1) {
       this.cK(var1).ifPresent(var1x -> {
-         Optional var2 = this.fn(this.p(var1x));
+         Optional<abh.a> var2 = this.fn(this.p(var1x));
          if (var2.isPresent() && ((abh.a)var2.get()).isEnabled()) {
             ((abh.a)var2.get()).aqN();
          } else {
@@ -217,7 +217,7 @@ public class abh extends Ys {
          Vj var5 = var2.Ve().cV(4);
          Vg var6 = var3.YD();
          if (this.isEnabled() && var2.getGameSettings().ahf() == 0 && var1.WI().equals(var3.WI()) && !var6.isEmpty()) {
-            Optional var7 = this.fn(this.p(var6));
+            Optional<abh.a> var7 = this.fn(this.p(var6));
             boolean var8 = this.ignoreHaste.booleanValue();
             float var9 = this.swingSpeed.floatValue();
             if (var7.isPresent()) {
@@ -252,7 +252,7 @@ public class abh extends Ys {
             if (var2.isEmpty()) {
                return 1.0F;
             } else {
-               Optional var3 = this.fn(this.p(var2));
+               Optional<abh.a> var3 = this.fn(this.p(var2));
                return var3.map(abh.a::aqu).orElseGet(this::aqu);
             }
          }
@@ -403,61 +403,61 @@ public class abh extends Ys {
 
    public MutableFloat aqx() {
       MutableFloat var1 = this.itemSize;
-      Optional var2 = this.aqv();
+      Optional<abh.a> var2 = this.aqv();
       return var2.isPresent() ? ((abh.a)var2.get()).itemSize : var1;
    }
 
    public MutableFloat aqy() {
       MutableFloat var1 = this.itemPosX;
-      Optional var2 = this.aqv();
+      Optional<abh.a> var2 = this.aqv();
       return var2.isPresent() ? ((abh.a)var2.get()).itemPosX : var1;
    }
 
    public MutableFloat aqz() {
       MutableFloat var1 = this.itemPosY;
-      Optional var2 = this.aqv();
+      Optional<abh.a> var2 = this.aqv();
       return var2.isPresent() ? ((abh.a)var2.get()).itemPosY : var1;
    }
 
    public MutableFloat aqA() {
       MutableFloat var1 = this.itemPosZ;
-      Optional var2 = this.aqv();
+      Optional<abh.a> var2 = this.aqv();
       return var2.isPresent() ? ((abh.a)var2.get()).itemPosZ : var1;
    }
 
    public MutableBoolean aqB() {
       MutableBoolean var1 = this.ignoreHaste;
-      Optional var2 = this.aqv();
+      Optional<abh.a> var2 = this.aqv();
       return var2.isPresent() ? ((abh.a)var2.get()).ignoreHaste : var1;
    }
 
    public MutableBoolean aqC() {
       MutableBoolean var1 = this.scaleSwing;
-      Optional var2 = this.aqv();
+      Optional<abh.a> var2 = this.aqv();
       return var2.isPresent() ? ((abh.a)var2.get()).scaleSwing : var1;
    }
 
    public MutableFloat aqD() {
       MutableFloat var1 = this.rotateYaw;
-      Optional var2 = this.aqv();
+      Optional<abh.a> var2 = this.aqv();
       return var2.isPresent() ? ((abh.a)var2.get()).rotateYaw : var1;
    }
 
    public MutableFloat aqE() {
       MutableFloat var1 = this.rotatePitch;
-      Optional var2 = this.aqv();
+      Optional<abh.a> var2 = this.aqv();
       return var2.isPresent() ? ((abh.a)var2.get()).rotatePitch : var1;
    }
 
    public MutableFloat aqF() {
       MutableFloat var1 = this.rotateRoll;
-      Optional var2 = this.aqv();
+      Optional<abh.a> var2 = this.aqv();
       return var2.isPresent() ? ((abh.a)var2.get()).rotateRoll : var1;
    }
 
    public MutableFloat aqG() {
       MutableFloat var1 = this.swingSpeed;
-      Optional var2 = this.aqv();
+      Optional<abh.a> var2 = this.aqv();
       return var2.isPresent() ? ((abh.a)var2.get()).swingSpeed : var1;
    }
 

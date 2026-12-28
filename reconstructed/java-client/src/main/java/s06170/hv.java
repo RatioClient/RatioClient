@@ -58,9 +58,6 @@ public class hv implements ff<fj> {
       return this.e;
    }
 
-   public void a(ep var1) {
-   }
-
    public static enum a {
       a,
       b,

@@ -167,7 +167,7 @@ public class aLL {
    }
 
    private void bFQ() {
-      HashMap var1 = new HashMap();
+      HashMap<Integer, String> var1 = new HashMap<>();
       this.C(var1);
       Integer[] var2 = var1.keySet().toArray(new Integer[0]);
       if (var2.length == 0) {

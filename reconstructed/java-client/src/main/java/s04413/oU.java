@@ -331,7 +331,7 @@ public class oU extends nc {
 
    public void a(oV var1) {
       IH var2;
-      this.FJ.st().y(var2 = new IH("center-igm-filter-tab", (String)null, var1.getName()).s(() -> var1 == Jy).f(() -> {
+      this.FJ.st().y(var2 = new IH<>("center-igm-filter-tab", (String)null, var1.getName()).s(() -> var1 == Jy).f(() -> {
          Jy = var1;
          if (this.GB == null) {
             this.Gy.Bj().Bz().nF();

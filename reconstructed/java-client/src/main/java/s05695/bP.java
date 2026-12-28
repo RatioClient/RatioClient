@@ -6,6 +6,7 @@ import java.lang.reflect.ParameterizedType;
 import java.lang.reflect.Type;
 
 final class bP implements ParameterizedType {
+   private final Type[] cIC;
    private final Type cID;
    bP(Type[] var1, Type var2) {
       this.cIC = var1;

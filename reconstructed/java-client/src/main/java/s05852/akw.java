@@ -11,6 +11,10 @@ public abstract class akw {
    private static final Logger a = LogManager.getLogger();
    private static Map<String, Class<? extends akw>> f = Maps.newHashMap();
    private static Map<Class<? extends akw>, String> g = Maps.newHashMap();
+
+   static Map G() {
+      return g;
+   }
    protected adm b;
    protected cj c = cj.a;
    protected boolean d;

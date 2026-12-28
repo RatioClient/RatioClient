@@ -160,7 +160,7 @@ public class nb extends mE {
          var2++;
       }
 
-      return (Ew<?>)new EB(LC.b("Filter"), Yv.ALL, var1, var1x -> {
+      return (Ew<?>)new EB<>(LC.b("Filter"), Yv.ALL, var1, var1x -> {
          this.Gu = var1x;
          if (this.GB == null) {
             this.Gy.Bj().Bz().nF();

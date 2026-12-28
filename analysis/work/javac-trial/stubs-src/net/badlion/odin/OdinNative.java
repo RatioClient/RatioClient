@@ -18,6 +18,8 @@ public class OdinNative {
    public void Shutdown() { }
    public boolean Startup(Object bridge, OdinSettings settings) { return true; }
    public boolean UpdateSettings(OdinSettings settings) { return true; }
+   public void UpdateProximityData(java.nio.LongBuffer proximity) { }
+   public boolean UpdatePosition(long handle, float x, float y, float z) { return false; }
 
    public static class AudioDevices {
       public java.util.List<Object> getInputDevices() { return java.util.Collections.emptyList(); }

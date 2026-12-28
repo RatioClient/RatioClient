@@ -107,7 +107,7 @@ public class aPb implements Vw {
 
    @Override
    public List<Pair<Xk, Integer>> acA() {
-      return ave.A().g.x.values().stream().map(var0 -> Pair.of(new aQt(var0.b()), var0.c())).collect(Collectors.toList());
+      return ave.A().g.x.values().stream().map(var0 -> Pair.<Xk, Integer>of(new aQt(var0.b()), var0.c())).collect(Collectors.toList());
    }
 
    @Override

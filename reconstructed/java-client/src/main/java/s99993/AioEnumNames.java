@@ -27,19 +27,6 @@ final class AioEnumNames {
 
 
 
-
-   static int cd() {
-      return a.d.a();
-   }
-
-   static int ce() {
-      return a.e.a();
-   }
-
-   static int cf() {
-      return a.f.a();
-   }
-
    static arn cbM() {
       return a.b.c();
    }

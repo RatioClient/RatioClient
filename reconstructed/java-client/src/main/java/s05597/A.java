@@ -11,6 +11,10 @@ import org.apache.logging.log4j.Logger;
 public class A {
    private static final String bCN = "blc/biomecolors.json";
    private static final Logger LOGGER = LogManager.getLogger(A.class);
+
+   static Logger eR() {
+      return LOGGER;
+   }
    private static Map<String, WY> cDA;
 
    static Map<String, WY> B(Map<String, WY> var0) {

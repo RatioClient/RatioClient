@@ -139,13 +139,35 @@ public class vP extends yM {
       }
    }
 
-   public class a {
+   public static class a {
       private final File file;
       private final String name;
       private final String displayName;
       private final boolean QE;
       private Vg itemStack;
       private boolean Nd;
+
+      static File a(a var0) {
+         return var0.file;
+      }
+
+      static boolean a(a var0, boolean var1) {
+         var0.Nd = var1;
+         return var1;
+      }
+
+      static Vg a(a var0, Vg var1) {
+         var0.itemStack = var1;
+         return var1;
+      }
+
+      static boolean b(a var0) {
+         return var0.QE;
+      }
+
+      static boolean c(a var0) {
+         return var0.Nd;
+      }
 
       private a(File var2, String var3, boolean var4) {
          this.file = var2;

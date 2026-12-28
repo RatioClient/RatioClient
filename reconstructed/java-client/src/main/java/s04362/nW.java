@@ -36,7 +36,7 @@ public class nW extends yM {
       this.bQ("skyblock-items-menu");
       this.HD = db.getInstance().getWrapper().getActiveModProfile().getSkyblockAddons().itemUiDisplayType == nJ.PAGINATION;
       this.AP = new Ab().bT(this.HD ? "sim-main-container-pages" : "sim-main-container");
-      this.AP.y(((Ab)new Ab().bT("sim-search-container")).y(this.BI = ((EN)new EN().bT("sim-search")).B(this::aK)));
+      this.AP.y(((Ab)new Ab().bT("sim-search-container")).y(this.BI = ((EN)new EN<>().bT("sim-search")).B(this::aK)));
       if (this.HD) {
          this.AP.y(new zt().bT("sim-menu-page-anchor").y(this.HF = this.ta()));
       } else {

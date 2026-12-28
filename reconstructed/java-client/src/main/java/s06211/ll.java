@@ -30,6 +30,14 @@ public class ll {
    private final List<ChannelFuture> g = Collections.synchronizedList(Lists.newArrayList());
    private final List<ek> h = Collections.synchronizedList(Lists.newArrayList());
 
+   static List a(ll var0) {
+      return var0.h;
+   }
+
+   static MinecraftServer b(ll var0) {
+      return var0.f;
+   }
+
    public ll(MinecraftServer var1) {
       this.f = var1;
       this.d = true;

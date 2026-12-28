@@ -91,7 +91,7 @@ public class oZ extends yM {
 
    private void a(oY var1) {
       IH var2;
-      this.FJ.st().y(var2 = new IH("center-igm-filter-tab", (String)null, var1.getFancyName()).s(() -> this.JI == var1).f(() -> {
+      this.FJ.st().y(var2 = new IH<>("center-igm-filter-tab", (String)null, var1.getFancyName()).s(() -> this.JI == var1).f(() -> {
          if (!this.JJ) {
             this.JA.get(this.JI).uY();
             this.JI = var1;

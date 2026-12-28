@@ -102,6 +102,10 @@ public class Sf {
       return var3;
    }
 
+   static Integer[] Uf() {
+      return Ud();
+   }
+
    private static Integer[] Ud() {
       int var0 = db.minecraft.UH();
       int var1 = db.minecraft.UI();

@@ -128,7 +128,7 @@ public class aQG implements Yc {
 
    @Override
    public List<UP> ang() {
-      return Lists.transform(this.fj.j, cXD);
+      return (List<UP>)Lists.transform(this.fj.j, (com.google.common.base.Function<Object, Object>)cXD);
    }
 
    @Override

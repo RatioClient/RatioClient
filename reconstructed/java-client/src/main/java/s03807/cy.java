@@ -201,7 +201,7 @@ public class cy {
             hU.put(var1, bot.r);
             return;
          default:
-            List<InputStreamReader> var3;
+            List<java.io.Reader> var3;
             if (var2.startsWith("builtin/")) {
                String var4 = var2.substring("builtin/".length());
                String var16 = bot.d.get(var4);

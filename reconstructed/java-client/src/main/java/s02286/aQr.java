@@ -1,4 +1,5 @@
 package net.badlion.a;
+import mc.jy;
 import mc.*;
 import mc.cq;
 import mc.zd;
@@ -28,7 +29,7 @@ public class aQr extends bhd<aQq> {
          bfl.b(0.0625F, 0.0625F, 0.0625F);
          bfl.n(5888);
       } else {
-         mc.jy var14 = aQp.cXf[var12.a()];
+         jy var14 = aQp.cXf[var12.a()];
          if (var14 != null) {
             this.a(var14);
          }

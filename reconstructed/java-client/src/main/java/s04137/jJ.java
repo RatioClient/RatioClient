@@ -88,7 +88,7 @@ public class jJ extends yM {
                                     .bT("cosmetics-store-menu-content-container-right")
                                     .d(
                                        new zu[]{
-                                          this.Ca = new zN<zN<?>>(30, 4, var2, var1x -> this.a(var1x, false))
+                                          this.Ca = new zN<aCU>(30, 4, var2, var1x -> this.a(var1x, false))
                                              .b((var0, var1x) -> var0.getName().toLowerCase(Locale.ROOT).contains(var1x.toLowerCase(Locale.ROOT)))
                                              .bT("cosmetics-store-menu-content-container-right-content"),
                                           new zt()

@@ -1,22 +1,27 @@
 package mc;
 
+import static mc.cq.a.values;
+import static mc.cq.a.a;
+import static mc.cq.a.b;
+import static mc.cq.a.c;
+
 final class cqAxisHelper {
    private cqAxisHelper() {
    }
 
-   static mc.cq.a[] values() {
-      return mc.cq.a.values();
+   static cq.a[] values() {
+      return values();
    }
 
-   static mc.cq.a a() {
-      return mc.cq.a.a;
+   static cq.a a() {
+      return a;
    }
 
-   static mc.cq.a b() {
-      return mc.cq.a.b;
+   static cq.a b() {
+      return b;
    }
 
-   static mc.cq.a c() {
-      return mc.cq.a.c;
+   static cq.a c() {
+      return c;
    }
 }

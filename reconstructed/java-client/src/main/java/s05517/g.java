@@ -401,6 +401,10 @@ public class g extends Ys {
    }
 
    public static class c extends aHe {
+      static String d(c var0) {
+         return var0.name;
+      }
+
       static String e(c var0) {
          return var0.command;
       }

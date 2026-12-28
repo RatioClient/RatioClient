@@ -142,6 +142,10 @@ public class aul extends auq {
       return this.k == null ? ANames.chName(ANames.vEnum()) : this.k;
    }
 
+   public a l() {
+      return this.k == null ? ANames.vEnum() : ANames.chFromName(this.k);
+   }
+
    public int b0() {
       return ANames.bInt(this.k == null ? ANames.vEnum() : ANames.chFromName(this.k));
    }
