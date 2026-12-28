@@ -38,6 +38,10 @@ public class ne<T> extends AbstractSet<T> {
       this.c.add(var1);
    }
 
+   static Map a(ne var0) {
+      return var0.b;
+   }
+
    protected Class<?> b(Class<?> var1) {
       if (this.d.isAssignableFrom(var1)) {
          if (!this.c.contains(var1)) {

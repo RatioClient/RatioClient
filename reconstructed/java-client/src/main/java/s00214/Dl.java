@@ -2,7 +2,7 @@ package net.badlion.a;
 import mc.*;
 
 
-class Dl implements net.badlion.clientcommon.util.cx<T> {
+class Dl<T> implements net.badlion.clientcommon.util.cx<T> {
    private final Dj acA;
    Dl(Dj var1) {
       this.acA = var1;

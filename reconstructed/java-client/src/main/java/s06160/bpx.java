@@ -369,6 +369,10 @@ public class bpx {
       private a() {
       }
 
+      a(bpx$1 var1) {
+         this();
+      }
+
       public boolean playing(String var1) {
          synchronized (SoundSystemConfig.THREAD_SYNC) {
             if (this.soundLibrary == null) {

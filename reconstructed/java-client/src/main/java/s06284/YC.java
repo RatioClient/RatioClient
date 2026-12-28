@@ -505,7 +505,7 @@ public class YC {
     /*
      * Loose catch block
      */
-    private YB n(File file) {
+    private YB n(File file) throws IOException {
         if (this.aRN.tryLock()) {
             try {
                 try (ZipFile zipFile = new ZipFile(file);){
@@ -1021,7 +1021,7 @@ public class YC {
     /*
      * WARNING - Removed try catching itself - possible behaviour change.
      */
-    public void a(File file, String string, String string2) {
+    public void a(File file, String string, String string2) throws Exception {
         this.aRN.lock();
         File file2 = null;
         try {

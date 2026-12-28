@@ -1,7 +1,6 @@
 package net.badlion.a;
-import mc.*;
 
-
+import java.util.Iterator;
 import java.util.List;
 
 public class auh {
@@ -23,36 +22,6 @@ public class auh {
    private aCN backgroundColor;
    private int che = 15;
    private boolean chf = false;
-   public a a;
-   public cq b;
-   public aui c;
-   public pk d;
-   private cj e;
-
-   public auh(aui var1, cq var2, cj var3) {
-      this.c = var1;
-      this.b = var2;
-      this.e = var3;
-      this.azF = new float[78];
-   }
-
-   public auh(aui var1, cq var2) {
-      this(var1, var2, (cj)null);
-   }
-
-   public auh(pk var1) {
-      this.d = var1;
-      this.azF = new float[78];
-   }
-
-   public enum a {
-      a,
-      b,
-      c;
-
-      private a() {
-      }
-   }
 
    public auh(net.badlion.clientcommon.mods.render.bF var1) {
       this.FQ = var1;
@@ -70,7 +39,7 @@ public class auh {
       int var7 = var5.brc();
       aCN var8 = this.FQ.bfA();
       int var9 = var8.brc();
-      boolean var10 = false;
+      int var10 = 0;
       float var11 = this.bil();
       float var12 = this.bim();
       float var13 = this.FQ.du(var3 * var11) + var11 * var1;
@@ -79,22 +48,14 @@ public class auh {
       float var16 = var12 * var4;
       int var17 = this.jt();
       if (this.bik()) {
-         var13 -= var17;
-         var14 -= var17;
-         var15 += var17 * 2;
-         var16 += var17 * 2;
+         var13 -= (float)var17;
+         var14 -= (float)var17;
+         var15 += (float)(var17 * 2);
+         var16 += (float)(var17 * 2);
       }
 
-      if (var13 != this.x
-         || var14 != this.y
-         || var15 != this.width
-         || var16 != this.height
-         || var5.bqV()
-         || var7 != this.color
-         || var8.bqV()
-         || var9 != this.chc
-         || var17 != this.chd) {
-         var10 = true;
+      if (var13 != this.x || var14 != this.y || var15 != this.width || var16 != this.height || !var5.bqV() || var7 != this.color || !var8.bqV() || var9 != this.chc || var17 != this.chd) {
+         var10 = 1;
          this.x = var13;
          this.y = var14;
          this.width = var15;
@@ -104,13 +65,13 @@ public class auh {
          this.chd = var17;
       }
 
-      if (var10) {
-         short var19 = -2000;
+      if (var10 != 0) {
+         int var19 = -2000;
          if (db.getInstance().fr().is1_20AndUp()) {
             var19 = -11000;
          }
 
-         float var18 = var19 + net.badlion.clientcommon.util.aF.cFW.bzy().bBy().m32();
+         float var18 = (float)var19 + net.badlion.clientcommon.util.aF.cFW.bzy().bBy().m32();
          if (db.getInstance().fr().is1_17AndUp()) {
             var18 -= 410.0F;
          }
@@ -169,70 +130,78 @@ public class auh {
          this.a(var5, var7, this.azF, (int)this.x, (int)this.y, var20, aCN.b.TOP_LEFT);
          var20 += 4;
          this.a(var8, var9, this.azF, (int)this.x, (int)this.y, var20, aCN.b.TOP_LEFT);
+         var20 += 4;
       }
 
-      return var10;
+      return var10 != 0;
    }
 
    public void aF(List<auh> var1) {
-      if (this.bin()) {
-         if (this.chf) {
-            int var2 = 15;
-            int var3 = (int)this.x;
-            int var4 = (int)this.width;
-            int var5 = (int)this.y;
-            int var6 = (int)(this.y + this.height);
-            int var7 = (int)this.height;
-            int var8 = var3 + var4;
+      if (!this.bin()) {
+         return;
+      }
 
-            for (auh var10 : var1) {
-               if (var10 != this) {
-                  int var11 = (int)var10.getX();
-                  int var12 = (int)var10.getY();
-                  int var13 = (int)var10.getWidth();
-                  int var14 = (int)(var10.getY() + var10.getHeight());
-                  int var15 = (int)var10.getHeight();
-                  int var16 = var11 + var13;
-                  if (var11 == var3 && var4 == var13) {
-                     if (var14 == var5) {
-                        var2 &= -2;
-                        var2 &= -3;
-                     } else if (var6 == var12) {
-                        var2 &= -9;
-                        var2 &= -5;
-                     }
-                  }
+      if (!this.chf) {
+         return;
+      }
 
-                  if (var12 == var5 && var7 == var15) {
-                     if (var11 == var8) {
-                        var2 &= -3;
-                        var2 &= -5;
-                     } else if (var16 == var3) {
-                        var2 &= -2;
-                        var2 &= -9;
-                     }
-                  }
-               }
+      int var2 = 15;
+      int var3 = (int)this.x;
+      int var4 = (int)this.width;
+      int var5 = (int)this.y;
+      int var6 = (int)(this.y + this.height);
+      int var7 = (int)this.height;
+      int var8 = var3 + var4;
+
+      for (Iterator var9 = var1.iterator(); var9.hasNext(); ) {
+         auh var10 = (auh)var9.next();
+         if (var10 == this) {
+            continue;
+         }
+
+         int var11 = (int)var10.getX();
+         int var12 = (int)var10.getY();
+         int var13 = (int)var10.getWidth();
+         int var14 = (int)(var10.getY() + var10.getHeight());
+         int var15 = (int)var10.getHeight();
+         int var16 = var11 + var13;
+         if (var11 == var3 && var4 == var13) {
+            if (var14 == var5) {
+               var2 &= -2;
+               var2 &= -3;
+            } else if (var6 == var12) {
+               var2 &= -9;
+               var2 &= -5;
             }
+         }
 
-            this.che = var2;
+         if (var12 == var5 && var7 == var15) {
+            if (var11 == var8) {
+               var2 &= -3;
+               var2 &= -5;
+            } else if (var16 == var3) {
+               var2 &= -2;
+               var2 &= -9;
+            }
          }
       }
+
+      this.che = var2;
    }
 
    private void a(aCN var1, int var2, float[] var3, int var4, int var5, int var6, aCN.b var7) {
       if (!var1.isEnabled()) {
          var2 = 0;
       } else if (var1.bqU() == aCN.a.CHROMA) {
-         var2 = var1.Z(var4 - this.x, var5 - this.y);
+         var2 = var1.Z((float)var4 - this.x, (float)var5 - this.y);
       } else if (var1.bqU() == aCN.a.GRADIENT) {
          var2 = var1.a(var7, 0.0F, 0.0F, 150.0F, 150.0F);
       }
 
-      var3[var6] = (var2 >> 16 & 0xFF) / 255.0F;
-      var3[var6 + 1] = (var2 >> 8 & 0xFF) / 255.0F;
-      var3[var6 + 2] = (var2 & 0xFF) / 255.0F;
-      var3[var6 + 3] = (var2 >> 24 & 0xFF) / 255.0F;
+      var3[var6] = (float)(var2 >> 16 & 255) / 255.0F;
+      var3[var6 + 1] = (float)(var2 >> 8 & 255) / 255.0F;
+      var3[var6 + 2] = (float)(var2 & 255) / 255.0F;
+      var3[var6 + 3] = (float)(var2 >> 24 & 255) / 255.0F;
    }
 
    public boolean bij() {
@@ -288,6 +257,6 @@ public class auh {
    }
 
    public float bip() {
-      return this.chd;
+      return (float)this.chd;
    }
 }

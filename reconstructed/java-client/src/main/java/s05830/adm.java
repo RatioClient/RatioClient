@@ -2452,7 +2452,7 @@ public abstract class adm implements adq {
    public void H() {
    }
 
-   public void I() {
+   public void I() throws adn {
       this.w.c();
    }
 

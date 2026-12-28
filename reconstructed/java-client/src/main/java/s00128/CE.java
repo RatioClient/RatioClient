@@ -19,6 +19,6 @@ class CE implements net.badlion.clientcommon.util.co<aCN> {
    }
 
    public aCN rH() {
-      return this.abm.H(CA.a(this.abm), CA.b(this.abm)) ? this.abk : this.abl;
+      return this.abm.H(CA.a.a(this.abm), CA.a.b(this.abm)) ? this.abk : this.abl;
    }
 }

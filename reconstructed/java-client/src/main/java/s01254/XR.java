@@ -2,6 +2,7 @@ package net.badlion.a;
 import mc.*;
 
 
+import java.net.URISyntaxException;
 import java.util.Locale;
 import java.util.TreeMap;
 import java.util.concurrent.ThreadLocalRandom;
@@ -34,7 +35,7 @@ public class XR {
       return var0 == var2 ? var0 : ThreadLocalRandom.current().nextDouble(Math.min(var0, var2), Math.max(var0, var2));
    }
 
-   public static String a(String var0, String var1, String var2, String var3) {
+   public static String a(String var0, String var1, String var2, String var3) throws URISyntaxException {
       URIBuilder var4 = new URIBuilder(var0);
       var4.addParameter("utm_campaign", var1);
       var4.addParameter("utm_medium", var2);

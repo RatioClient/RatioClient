@@ -145,4 +145,8 @@ public class bcx implements jf {
          this.d.a(var1.a());
       }
    }
+
+   static ek a(bcx var0) {
+      return var0.d;
+   }
 }

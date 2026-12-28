@@ -26,6 +26,14 @@ public abstract class afR {
       return var0.ayq();
    }
 
+   static agc b(afR var0) {
+      return var0.bcn;
+   }
+
+   static agW a(afR var0, File var1) {
+      return var0.r(var1);
+   }
+
 
    public static final String bce = "~~replay~~";
    private static final Logger LOGGER = LogManager.getLogger(afR.class);

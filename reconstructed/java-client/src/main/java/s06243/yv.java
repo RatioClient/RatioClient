@@ -1,5 +1,6 @@
 package mc;
 import net.badlion.a.db;
+import static mc.auh.a.b;
 import mc.auh.a;
 
 public class yv extends zw {
@@ -18,7 +19,7 @@ public class yv extends zw {
       if (var5 == null) {
          return var1;
       } else {
-         if (var5.a == auh.a.b) {
+         if (var5.a == b) {
             cj var6 = var5.a();
             if (!var2.a(var3, var6)) {
                return var1;

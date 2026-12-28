@@ -1,4 +1,5 @@
 package mc;
+import java.io.IOException;
 import java.io.InputStream;
 import net.badlion.a.aBP;
 import net.badlion.clientcommon.util.aT;
@@ -19,5 +20,5 @@ public interface bnh {
 
    bnk getResourcePack();
 
-   aT readImageData();
+   aT readImageData() throws IOException;
 }

@@ -14,7 +14,7 @@ public final class aC {
    }
 
    public static <V> aB<V> V(Runnable var0) {
-      return new aE(var0);
+      return new aE<V>(var0);
    }
 
    public static ag<?> a(ag<?>... var0) {

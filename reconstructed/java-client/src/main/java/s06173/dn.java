@@ -11,7 +11,7 @@ import java.util.Map.Entry;
 public class dn extends eb {
    private Map<String, eb> b = Maps.newHashMap();
 
-   void a(DataOutput var1) {
+   void a(DataOutput var1) throws IOException {
       for (String var3 : this.b.keySet()) {
          eb var4 = this.b.get(var3);
          a(var3, var4, var1);
@@ -20,7 +20,7 @@ public class dn extends eb {
       var1.writeByte(0);
    }
 
-   void a(DataInput var1, int var2, dw var3) {
+   void a(DataInput var1, int var2, dw var3) throws IOException {
       var3.a(384L);
       if (var2 > 512) {
          throw new RuntimeException("Tried to read NBT tag with too high complexity, depth > 512");
@@ -269,7 +269,11 @@ public class dn extends eb {
       return super.hashCode() ^ this.b.hashCode();
    }
 
-   public static void a(String var0, eb var1, DataOutput var2) {
+   static Map b(dn var0) {
+      return var0.b;
+   }
+
+   public static void a(String var0, eb var1, DataOutput var2) throws IOException {
       var2.writeByte(var1.a());
       if (var1.a() != 0) {
          var2.writeUTF(var0);
@@ -277,15 +281,15 @@ public class dn extends eb {
       }
    }
 
-   private static byte a(DataInput var0, dw var1) {
+   private static byte a(DataInput var0, dw var1) throws IOException {
       return var0.readByte();
    }
 
-   private static String b(DataInput var0, dw var1) {
+   private static String b(DataInput var0, dw var1) throws IOException {
       return var0.readUTF();
    }
 
-   static eb a(byte var0, String var1, DataInput var2, int var3, dw var4) {
+   static eb a(byte var0, String var1, DataInput var2, int var3, dw var4) throws IOException {
       eb var5 = eb.a(var0);
 
       try {

@@ -23,6 +23,6 @@ public class Dj<T> extends Dg<T> {
 
    @Override
    protected De<T, ?> j(T var1) {
-      return (De<T, ?>)new DD<>(var1, new Dl(this)).l(new Dk(this, var1)).s(this.nk().Ky(), this.nl().Ky());
+      return (De<T, ?>)new DD<>(var1, new Dl<>(this)).l(new Dk(this, var1)).s(this.nk().Ky(), this.nl().Ky());
    }
 }

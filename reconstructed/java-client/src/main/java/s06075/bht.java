@@ -15,6 +15,10 @@ import org.joml.Vector3i;
 public class bht {
    private static final adf[] BLOCK_LAYERS = adf.values();
    protected adm d;
+
+   protected static adm d(bht var0) {
+      return var0.d;
+   }
    private final bfr e;
    public static int a;
    private final cj f = new a();

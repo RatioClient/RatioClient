@@ -43,5 +43,9 @@ public class aMr {
          this.cQE = var1;
          this.cQF = var2;
       }
+
+      a(UM.a var1, aMj var2, aMs var3) {
+         this(var1, var2);
+      }
    }
 }
