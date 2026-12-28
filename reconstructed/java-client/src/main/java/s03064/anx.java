@@ -46,11 +46,11 @@ public class anx {
    }
 
    private static <Point extends anA<Point>> any<Point> a(Point var0, Map<Point, Point> var1) {
-      ArrayList var2 = new ArrayList();
+      ArrayList<Point> var2 = new ArrayList<>();
 
       while (var0 != null) {
          var2.add(var0);
-         var0 = (anA)var1.get(var0);
+         var0 = var1.get(var0);
       }
 
       return any.am(Lists.reverse(var2));

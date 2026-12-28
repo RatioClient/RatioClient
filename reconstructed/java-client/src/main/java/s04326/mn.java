@@ -43,7 +43,7 @@ public class mn extends qH {
                   .d(
                      new zu[]{
                         new Ah(LC.b("Name")).bT("lite-popup-menu-label"),
-                        ((EI)new EI().bT("popup-menu-input-field")).f("lite-popup-menu-input-field-inner").z(var1::setName).ck(var1.getName())
+                        new EI<>().bT("popup-menu-input-field").f("lite-popup-menu-input-field-inner").z(var1::setName).ck(var1.getName())
                      }
                   ),
                new zt()

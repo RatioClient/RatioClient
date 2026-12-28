@@ -44,7 +44,7 @@ public class rM extends rD {
                new zu[]{
                   new zt()
                      .bT("profile-search-modal-line")
-                     .d(new zu[]{this.BI = new EN().B(this::bq).bT("profile-search-modal-search"), new Dz<>(aHx.a.MOST_POPULAR, aHx.a.values(), var1 -> {
+                     .d(new zu[]{this.BI = new EN<>().B(this::bq).bT("profile-search-modal-search"), new Dz<>(aHx.a.MOST_POPULAR, aHx.a.values(), var1 -> {
                         this.sortOrder = var1;
                         this.bq(this.BI.Eg().DU());
                      }, aHx.a::getNiceName).bT("profile-search-modal-dropdown")}),

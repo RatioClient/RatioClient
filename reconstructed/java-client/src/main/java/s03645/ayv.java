@@ -276,11 +276,11 @@ public enum ayv {
       private final Function<T, String> cnJ;
 
       public d(Class<T> var1) {
-         this(var1, (Function<axP, T[]>)(var1x -> (Enum[])var1.getEnumConstants()), null);
+         this(var1, (Function<axP, T[]>)(var1x -> (T[])var1.getEnumConstants()), null);
       }
 
       public d(Class<T> var1, Function<T, String> var2) {
-         this(var1, (Function<axP, T[]>)(var1x -> (Enum[])var1.getEnumConstants()), var2);
+         this(var1, (Function<axP, T[]>)(var1x -> (T[])var1.getEnumConstants()), var2);
       }
 
       public d(Class<T> var1, Function<axP, T[]> var2, Function<T, String> var3) {

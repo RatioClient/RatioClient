@@ -50,7 +50,7 @@ public class ayJ extends net.badlion.a.aln<ayJ> {
       IB var11 = null;
       Dg var12 = null;
       if (db.getInstance().fu().hl() == nd.CENTER) {
-         var9.a(3 + var10, var11 = (IB)new IB(var2.bmw(), ayx.values(), var1x -> {
+         var9.a(3 + var10, var11 = new IB<>(var2.bmw(), ayx.values(), var1x -> {
             var2.a(var1x);
             var2.bmr();
             var2.cnn = -1;

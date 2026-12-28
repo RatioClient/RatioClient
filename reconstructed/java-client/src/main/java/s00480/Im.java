@@ -123,7 +123,7 @@ public class Im extends Ab<Im> {
             this.akF = new AS();
          }
 
-         List var6;
+         List<String> var6;
          if (this.akG == null) {
             var6 = this.itemStack.dB(false);
          } else {

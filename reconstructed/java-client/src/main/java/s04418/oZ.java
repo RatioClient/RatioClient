@@ -110,7 +110,7 @@ public class oZ extends yM {
                ((Ae)new Ae(gP.xR).bT("sba-stats-menu-3d-player-bg"))
                   .d(
                      new zu[]{
-                        new EI(LC.b("Search For Player")).ck(db.minecraft.lT().getUsername()).A(this::bj).bT("sba-stats-menu-profile-input"),
+                        new EI<>(LC.b("Search For Player")).ck(db.minecraft.lT().getUsername()).A(this::bj).bT("sba-stats-menu-profile-input"),
                         this.JD = new In(Vm.cT(4), db.minecraft.lT().getPlayerUUID(), db.minecraft.lT().getUsername()).bT("sba-stats-menu-3d-player-item"),
                         this.JE = new Ah<Ah<Ah<?>>>(WY.GREEN + LC.b("Net Worth:") + " " + WY.GOLD + "...")
                            .bT("sba-stats-menu-3d-viewer-subtitle")

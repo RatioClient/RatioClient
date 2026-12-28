@@ -66,7 +66,7 @@ public class ys extends wO {
    public void close(boolean var1) {
       super.close(var1);
       Class<?> var2 = db.eX() ? yf.class : yc.class;
-      yc var3 = db.getInstance().fI().r(var2);
+      yc var3 = (yc)db.getInstance().fI().r((Class<yc>)(Class<?>)var2);
       if (var3 != null) {
          var3.X(false);
       }

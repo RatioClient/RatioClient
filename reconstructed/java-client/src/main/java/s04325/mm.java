@@ -55,7 +55,7 @@ public class mm extends mk {
    }
 
    private zu<?>[] rC() {
-      ArrayList var1 = new ArrayList();
+      ArrayList<zu> var1 = new ArrayList<>();
       int var2 = 0;
 
       for (ye var4 : yk.imagePanels.mainImagePanels) {

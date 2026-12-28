@@ -37,7 +37,7 @@ public class aPa implements Vv {
                if (var3 instanceof abv) {
                   var17 = ((abv)var3).c;
                } else if (var3 instanceof abw) {
-                  List var18 = ((abw)var3).b;
+                  List<zx> var18 = ((abw)var3).b;
                   var17 = var18.toArray(new zx[9]);
                }
 

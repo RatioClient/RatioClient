@@ -98,7 +98,7 @@ public class Launch {
    }
 
    public static String[] init(String[] var0) {
-      ArrayList var1 = new ArrayList<>(Arrays.asList(var0));
+      ArrayList<String> var1 = new ArrayList<>(Arrays.asList(var0));
       optimizeJOML();
       configureLWJGL();
       LOGGER.debug("Badlion Launch Loader: Options");

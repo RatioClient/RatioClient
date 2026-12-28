@@ -5,7 +5,7 @@ public class CefAppBuilder {
    public void setProgressHandler(me.friwi.jcefmaven.impl.progress.ProgressHandler handler) {}
    public Object build() { return null; }
 
-   public Object getCefSettings() { return null; }
+   public org.cef.CefSettings getCefSettings() { return null; }
    public void addJcefArgs(String[] args) { }
    public void setAppHandler(Object handler) { }
 

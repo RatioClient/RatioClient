@@ -20,7 +20,7 @@ class TC implements Ui<V> {
    @Override
    public void onChange(@Nullable V var1) {
       if (db.jG.k(Xv.a.KEY_LSHIFT) || db.jG.k(Xv.a.KEY_RSHIFT)) {
-         var1 = this.aKn;
+         var1 = (V)this.aKn;
          ((Qd)this.aKo.get()).s(var1);
       }
 

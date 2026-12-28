@@ -10,29 +10,33 @@ import sun.awt.FwDispatcher;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05674/av.java:9: warning: Unsafe is internal proprietary API and may be removed in a future release
 import sun.misc.Unsafe;
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03770/cN.java:51: error: type ff does not take parameters
-   private static class a extends SimpleChannelInboundHandler<ff<?>> {
-                                                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03770/cN.java:54: error: type ff does not take parameters
-      protected void channelRead0(ChannelHandlerContext var1, ff<?> var2) {
-                                                                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05120/Launch.java:37: warning: Unsafe is internal proprietary API and may be removed in a future release
 import sun.misc.Unsafe;
                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05607/Internals.java:9: warning: Unsafe is internal proprietary API and may be removed in a future release
 import sun.misc.Unsafe;
                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06281/PlayerConfigurations.java:11: error: cannot find symbol
-import net.optifine.player.PlayerConfigurationReceiver;
-                          ^
-  symbol:   class PlayerConfigurationReceiver
-  location: package net.optifine.player
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02359/aah.java:265: error: incompatible types: Object cannot be converted to a
          for (aah.a var19 : var15) {
                             ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03428/auq.java:199: error: incompatible types: b cannot be converted to T
          this.chB.lastGameMode = (T)aun.b.UHCDEATHMATCH;
                                          ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03428/auq.java:709: error: cannot find symbol
+      aux var3 = (aux)db.iR.fromJson(var2, aux.class);
+      ^
+  symbol:   class aux
+  location: class auq
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03428/auq.java:709: error: cannot find symbol
+      aux var3 = (aux)db.iR.fromJson(var2, aux.class);
+                  ^
+  symbol:   class aux
+  location: class auq
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03428/auq.java:709: error: cannot find symbol
+      aux var3 = (aux)db.iR.fromJson(var2, aux.class);
+                                           ^
+  symbol:   class aux
+  location: class auq
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03337/atE.java:297: error: incompatible types: a<atO> cannot be converted to a<bF>
          this.lock(this.cfn);
                        ^
@@ -85,23 +89,6 @@ import net.optifine.player.PlayerConfigurationReceiver;
              ^
   where T is a type-variable:
     T extends Object declared in method <T>v(co<T>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03645/ayv.java:279: error: incompatible types: bad return type in lambda expression
-         this(var1, (Function<axP, T[]>)(var1x -> (Enum[])var1.getEnumConstants()), null);
-                                                  ^
-    Enum[] cannot be converted to T[]
-  where T is a type-variable:
-    T extends Enum<T> declared in class d
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03645/ayv.java:283: error: incompatible types: bad return type in lambda expression
-         this(var1, (Function<axP, T[]>)(var1x -> (Enum[])var1.getEnumConstants()), var2);
-                                                  ^
-    Enum[] cannot be converted to T[]
-  where T is a type-variable:
-    T extends Enum<T> declared in class d
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02991/amd.java:353: error: cannot find symbol
-         var4.removeIf(var1x -> var1x.aMm().equals(var2));
-                                     ^
-  symbol:   method aMm()
-  location: variable var1x of type Object
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02371/aat.java:13: error: a(String,String) has private access in a
       aas.a var1 = new aas.a("XXXX", "XXXX");
                    ^
@@ -135,37 +122,11 @@ import net.optifine.player.PlayerConfigurationReceiver;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06188/eu.java:150: error: incompatible types: eu cannot be converted to JsonElement
                   var5.add(this.deserialize(var7, var7.getClass(), var3));
                                             ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05868/auo.java:300: error: incompatible types: mc.a cannot be converted to mb<GameProfile,md>.a
-               mc.a var1 = ANames.aByInt(var0 - 3);
-                                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05868/auo.java:301: error: incomparable types: mb<GameProfile,md>.a and mc.a
-               if (var1 != null && var1 != ANames.vEnum()) {
-                                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05868/auo.java:302: error: cannot find symbol
-                  return "sidebar.team." + var1.e();
-                                               ^
-  symbol:   method e()
-  location: variable var1 of type mb<GameProfile,md>.a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05868/auo.java:320: error: cannot find symbol
-            mc.a var2 = mc.a.b(var1);
-                            ^
-  symbol:   method b(String)
-  location: variable a of type Logger
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05868/auo.java:321: error: cannot find symbol
-            if (var2 != null && var2.b() >= 0) {
-                                    ^
-  symbol:   method b()
-  location: variable var2 of type mb<GameProfile,md>.a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05868/auo.java:322: error: cannot find symbol
-               return var2.b() + 3;
-                          ^
-  symbol:   method b()
-  location: variable var2 of type mb<GameProfile,md>.a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05865/aul.java:146: error: incompatible types: bad type in conditional expression
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05865/aul.java:147: error: incompatible types: bad type in conditional expression
       return this.k == null ? ANames.vEnum() : ANames.chFromName(this.k);
                                           ^
     mc.a cannot be converted to mc.auq.a
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05865/aul.java:146: error: incompatible types: bad type in conditional expression
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05865/aul.java:147: error: incompatible types: bad type in conditional expression
       return this.k == null ? ANames.vEnum() : ANames.chFromName(this.k);
                                                                 ^
     mc.a cannot be converted to mc.auq.a
@@ -175,11 +136,9 @@ import net.optifine.player.PlayerConfigurationReceiver;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06048/bgd.java:63: error: incompatible types: c cannot be converted to boq
          c.a(var7, var2, var1.c(), var1.c().c(var1));
              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06199/hr.java:36: error: cannot find symbol
-            this.f = var1.l().b();
-                             ^
-  symbol:   method b()
-  location: class a
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06199/hr.java:36: error: incompatible types: mc.auq.a cannot be converted to mc.a
+            this.f = ANames.bInt(var1.l());
+                                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04896/xa.java:121: error: incompatible types: xa cannot be converted to a
                ((IH)new IH("skin-changer-menu-submenu", (String)null, LC.b("All")).f(new xf(this))).s(new xe(this)),
                                                                                                              ^
@@ -331,18 +290,6 @@ import net.optifine.player.PlayerConfigurationReceiver;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00228/Dz.java:43: error: cannot infer type arguments for DE<>
          DE var6 = new DE<>(var5, new DB(this)).s(this.nk().Ky(), this.nl().Ky());
                    ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04967/ys.java:69: error: method r in class yQ cannot be applied to given types;
-      yc var3 = db.getInstance().fI().r(var2);
-                                     ^
-  required: Class<T>
-  found:    Class<CAP#1>
-  reason: inference variable T has incompatible bounds
-    equality constraints: CAP#1
-    upper bounds: yM
-  where T is a type-variable:
-    T extends yM declared in method <T>r(Class<T>)
-  where CAP#1 is a fresh type-variable:
-    CAP#1 extends Object from capture of ?
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00022/AE.java:32: error: recursive constructor invocation
       this(var1, var2, (K[])var3, var4, new AF());
       ^
@@ -354,16 +301,6 @@ import net.optifine.player.PlayerConfigurationReceiver;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05051/d.java:8: error: d is not abstract and does not override abstract method stateChanged(EnumProgress,float) in MavenCefAppHandlerAdapter
 class d extends MavenCefAppHandlerAdapter {
 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05049/b.java:57: error: cannot find symbol
-         var1.getCefSettings().windowless_rendering_enabled = true;
-                              ^
-  symbol:   variable windowless_rendering_enabled
-  location: class Object
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05049/b.java:60: error: cannot find symbol
-         var1.getCefSettings().cache_path = Paths.get("").resolveSibling("web-cache").toAbsolutePath().toString();
-                              ^
-  symbol:   variable cache_path
-  location: class Object
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05049/b.java:85: warning: FwDispatcher is internal proprietary API and may be removed in a future release
          Method var17 = EventQueue.class.getDeclaredMethod("setFwDispatcher", FwDispatcher.class);
                                                                               ^
@@ -373,12 +310,6 @@ class d extends MavenCefAppHandlerAdapter {
   return type void is not compatible with boolean
   where T is a type-variable:
     T extends ps declared in class bjo
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00741/Ni.java:40: error: constructor a in class Ni.a cannot be applied to given types;
-         this.aAu.put(var4, new Ni.a(null));
-                            ^
-  required: no arguments
-  found:    <null>
-  reason: actual and formal argument lists differ in length
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00651/Ly.java:84: error: no suitable method found for a(aB<V#1>)
       Objects.requireNonNull(this.cT(var1), var1).a(var2);
                                                  ^
@@ -465,9 +396,6 @@ class d extends MavenCefAppHandlerAdapter {
     V#4 extends Object declared in method <V#4>b(Qa,a,V#4[],Um<V#4>,Ui<V#4>)
     V#5 extends Object declared in method <V#5>b(String,Qa,a,V#5[],Ui<V#5>)
     V#6 extends Object declared in method <V#6>b(Ui<V#6>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00480/Im.java:147: error: incompatible types: Object cannot be converted to String
-         for (String var5 : var6) {
-                            ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00166/Cq.java:76: error: cannot find symbol
             var17.Ce().P(true).a(var21).aa(var17.width * 0.8F).nx();
                                                               ^
@@ -484,14 +412,6 @@ class d extends MavenCefAppHandlerAdapter {
   required: net.badlion.a.UK.a
   found:    net.badlion.a.UK.a,<null>
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04564/rM.java:47: error: no suitable method found for B(this::bq)
-                     .d(new zu[]{this.BI = new EN().B(this::bq).bT("profile-search-modal-search"), new Dz<>(aHx.a.MOST_POPULAR, aHx.a.values(), var1 -> {
-                                                   ^
-    method gM.B(float) is not applicable
-      (argument mismatch; float is not a functional interface)
-    method EN.B(cx) is not applicable
-      (argument mismatch; invalid method reference
-          incompatible types: Object cannot be converted to String)
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02249/aQG.java:131: error: incompatible types: Function<pk,UI> cannot be converted to Function<Object,Object>
       return (List<UP>)Lists.transform(this.fj.j, (com.google.common.base.Function<Object, Object>)cXD);
                                                                                                    ^
@@ -588,14 +508,6 @@ class d extends MavenCefAppHandlerAdapter {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02145/aOI.java:36: error: incompatible types: aOJ cannot be converted to Function<pf,Xy>
    private static final Function<pf, Xy> cUt = new aOJ();
                                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04418/oZ.java:113: error: no suitable method found for A(this::bj)
-                        new EI(LC.b("Search For Player")).ck(db.minecraft.lT().getUsername()).A(this::bj).bT("sba-stats-menu-profile-input"),
-                                                                                             ^
-    method gM.A(float) is not applicable
-      (argument mismatch; float is not a functional interface)
-    method EI.A(cx) is not applicable
-      (argument mismatch; invalid method reference
-          incompatible types: Object cannot be converted to String)
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03752/bw.java:20: error: non-static method a(adm,cj,wn) cannot be referenced from a static context
       return var5 == als.a(var4, var3, var2);
                         ^
@@ -648,9 +560,6 @@ class d extends MavenCefAppHandlerAdapter {
       (argument mismatch; b cannot be converted to String)
     method bde.a(bde) is not applicable
       (argument mismatch; b cannot be converted to bde)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03625/ayb.java:26: error: incompatible types: Object cannot be converted to ayg
-         ayg var7 = var3.computeIfAbsent(var6, var0 -> {
-                                        ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03767/cK.java:8: error: incompatible types: cL cannot be converted to Function<eu,Xl>
    private static final Function<eu, Xl> is = new cL();
                                               ^
@@ -833,9 +742,6 @@ class e implements FwDispatcher {
                           ^
   where T is a type-variable:
     T extends gH<?> declared in class gH
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01027/TC.java:23: error: incompatible types: Object cannot be converted to V
-         var1 = this.aKn;
-                    ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05785/y.java:20: error: cannot find symbol
          SSLConnectionSocketFactory var2 = x.bAy();
                                             ^
@@ -881,9 +787,6 @@ class e implements FwDispatcher {
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03724/bU.java:18: error: d has protected access in bht
             ce var6 = (ce)((bht)this).d;
                                      ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05120/Launch.java:189: error: incompatible types: Object[] cannot be converted to String[]
-      return var1.toArray(new String[0]);
-                         ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05120/Launch.java:256: warning: Unsafe is internal proprietary API and may be removed in a future release
          Field var0 = Unsafe.class.getDeclaredField("theUnsafe");
                       ^
@@ -901,30 +804,9 @@ class e implements FwDispatcher {
                     ^
   symbol:   variable var1
   location: class nu
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03064/anx.java:53: error: incompatible types: anA cannot be converted to Point
-         var0 = (anA)var1.get(var0);
-                ^
-  where Point is a type-variable:
-    Point extends anA<Point> declared in method <Point>a(Point,Map<Point,Point>)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02216/aPa.java:41: error: incompatible types: Object[] cannot be converted to zx[]
-                  var17 = var18.toArray(new zx[9]);
-                                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05916/awz$1.java:41: error: incompatible types: int cannot be converted to GameProfile
          this.this$0.g.a(new jl(awz.access$400(this.this$0).L().e()));
                                                                  ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00852/Pn.java:25: error: cannot find symbol
-         this.aFC[var3].a(var1, var2[var3]);
-                       ^
-  symbol:   method a(int,Float)
-  location: class Pm
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04326/mn.java:46: error: no suitable method found for z(var1::setName)
-                        ((EI)new EI().bT("popup-menu-input-field")).f("lite-popup-menu-input-field-inner").z(var1::setName).ck(var1.getName())
-                                                                                                          ^
-    method zu.z(zu) is not applicable
-      (argument mismatch; zu is not a functional interface)
-    method EI.z(cx) is not applicable
-      (argument mismatch; invalid method reference
-          incompatible types: Object cannot be converted to String)
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05529/l.java:15: error: cannot find symbol
       g.c.b(this.bZx, var1);
          ^
@@ -940,26 +822,6 @@ class e implements FwDispatcher {
       (actual and formal argument lists differ in length)
     method bdg.a() is not applicable
       (actual and formal argument lists differ in length)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03607/ayJ.java:57: error: incompatible types: invalid method reference
-         }, ayx::prettyName).bT("waypoint-group-list-rendermode"));
-            ^
-    method prettyName in enum ayx cannot be applied to given types
-      required: no arguments
-      found:    Object
-      reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03607/ayJ.java:54: error: no suitable method found for a(V)
-            var2.a(var1x);
-                ^
-    method axS.a(ayo) is not applicable
-      (argument mismatch; V cannot be converted to ayo)
-    method axS.a(axR) is not applicable
-      (argument mismatch; V cannot be converted to axR)
-    method axS.a(ayx) is not applicable
-      (argument mismatch; V cannot be converted to ayx)
-    method axS.a(axQ) is not applicable
-      (argument mismatch; V cannot be converted to axQ)
-  where V is a type-variable:
-    V extends Object declared in class IB
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06243/yv.java:21: error: b has private access in afh
          if (var5.a == a.b) {
                         ^
@@ -1051,33 +913,6 @@ class e implements FwDispatcher {
       (argument mismatch; bpx cannot be converted to bpj)
     method bpx.a(jy) is not applicable
       (argument mismatch; bpx cannot be converted to jy)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04362/nW.java:39: error: incompatible types: invalid method reference
-      this.AP.y(((Ab)new Ab().bT("sim-search-container")).y(this.BI = ((EN)new EN<>().bT("sim-search")).B(this::aK)));
-                                                                                                          ^
-    no suitable method found for aK(Object)
-        method yM.aK(boolean) is not applicable
-          (argument mismatch; Object cannot be converted to boolean)
-        method nW.aK(String) is not applicable
-          (argument mismatch; Object cannot be converted to String)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04362/nW.java:181: error: no suitable constructor found for AE(String,gN,nY[],(var1x)->{[...]; } },nY::getText)
-               var4 = ((AE)new AE("sim-menu-button", gP.vZ, Hz.toArray(new nY[0]), var1x -> {
-                           ^
-    constructor AE.AE(String,String,Object[],cx,Function) is not applicable
-      (argument mismatch; gN cannot be converted to String)
-    constructor AE.AE(String,gN,Object[],cx,Function) is not applicable
-      (argument mismatch; invalid method reference
-          method getText in enum nY cannot be applied to given types
-            required: no arguments
-            found:    Object
-            reason: actual and formal argument lists differ in length)
-    constructor AE.AE(String,String,Object[],cx,Function,String...) is not applicable
-      (argument mismatch; gN cannot be converted to String)
-    constructor AE.AE(String,gN,Object[],cx,Function,String...) is not applicable
-      (argument mismatch; invalid method reference
-          method getText in enum nY cannot be applied to given types
-            required: no arguments
-            found:    Object
-            reason: actual and formal argument lists differ in length)
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01491/aBr.java:155: error: cannot find symbol
                var18.forEach((var1x, var2x) -> var33.computeIfAbsent(var1x, var0xx -> new HashSet()).addAll(var2x));
                                                                                                     ^
@@ -1108,9 +943,6 @@ class e implements FwDispatcher {
                                     ^
   symbol:   method gI()
   location: class b
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s04325/mm.java:88: error: incompatible types: Object[] cannot be converted to zu<?>[]
-      return var1.toArray(new zu[0]);
-                         ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06168/cm.java:24: error: constructor a in class a<T> cannot be applied to given types;
       return Iterables.transform(var0, new cm.a(null));
                                        ^
@@ -1199,22 +1031,19 @@ class e implements FwDispatcher {
   required: Object,Object,boolean
   found:    bbj,bet,float,float
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06281/PlayerConfigurations.java:42: error: cannot find symbol
-            PlayerConfigurationReceiver var3 = new PlayerConfigurationReceiver(var5);
-            ^
-  symbol:   class PlayerConfigurationReceiver
-  location: class PlayerConfigurations
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06281/PlayerConfigurations.java:42: error: cannot find symbol
-            PlayerConfigurationReceiver var3 = new PlayerConfigurationReceiver(var5);
-                                                   ^
-  symbol:   class PlayerConfigurationReceiver
-  location: class PlayerConfigurations
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06281/PlayerConfigurations.java:43: error: method getPlayerItemsUrl in class HttpUtils cannot be applied to given types;
             String var4 = HttpUtils.getPlayerItemsUrl() + "/users/" + var5 + ".cfg";
                                    ^
   required: String
   found:    no arguments
   reason: actual and formal argument lists differ in length
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06281/PlayerConfigurations.java:44: error: no suitable constructor found for FileDownloadThread(String,PlayerConfigurationReceiver)
+            db.jp.Mc().execute(new FileDownloadThread(var4, var3));
+                               ^
+    constructor FileDownloadThread.FileDownloadThread(String,String,Object) is not applicable
+      (actual and formal argument lists differ in length)
+    constructor FileDownloadThread.FileDownloadThread(String,Object,Object) is not applicable
+      (actual and formal argument lists differ in length)
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05950/ayu.java:246: error: cannot find symbol
             if (a.a(var7).toLowerCase().contains(var11)) {
                          ^
@@ -1237,19 +1066,6 @@ class e implements FwDispatcher {
              ^
   where V is a type-variable:
     V extends Object declared in method <V>V(Runnable)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03606/ayI.java:88: error: no suitable method found for z(var6::accept)
-      var8.z(var6::accept);
-          ^
-    method zu.z(zu) is not applicable
-      (argument mismatch; zu is not a functional interface)
-    method EI.z(cx) is not applicable
-      (argument mismatch; invalid method reference
-          incompatible types: Object cannot be converted to String)
-  where T is a type-variable:
-    T extends Object declared in interface ac
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02269/aQa.java:46: error: chFromName(String) is not public in ANames; cannot be accessed from outside package
-      return WY.fromMinecraftEnum(ANames.chFromName(((aul)this.cWo).lName()));
-                                        ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05512/_do.java:19: error: _do is not abstract and does not override abstract method update(a) in cx
 class _do
 ^
@@ -1275,5 +1091,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-191 errors
+160 errors
 14 warnings

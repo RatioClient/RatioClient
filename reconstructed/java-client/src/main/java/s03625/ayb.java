@@ -18,8 +18,8 @@ public class ayb extends axT {
    @Override
    protected Collection<axS> bmA() {
       String var1 = StandardCharsets.UTF_8.decode(ByteBuffer.wrap(Base64.getDecoder().decode(this.data))).toString();
-      List var2 = (List)db.iR.fromJson(var1, new ayc(this).getType());
-      HashMap var3 = new HashMap();
+      List<ayf> var2 = (List<ayf>)db.iR.fromJson(var1, new ayc(this).getType());
+      HashMap<String, ayg> var3 = new HashMap<>();
 
       for (net.badlion.a.ayf var5 : (Iterable<ayf>)(var2)) {
          String var6 = var5.bmI() == null ? "Imported Waypoints" : var5.bmI();

@@ -83,7 +83,7 @@ public class ayI extends net.badlion.a.aln<ayI> {
       net.badlion.clientcommon.util.ac<String> var6,
       float var7
    ) {
-      EI var8 = (EI)new EI(var4, (String)var5.get()).bT("waypoint-element-name-input");
+      EI<?> var8 = new EI<>(var4, (String)var5.get()).bT("waypoint-element-name-input");
       var8.M(var7);
       var8.z(var6::accept);
       var8.Eg().bT("input-field");

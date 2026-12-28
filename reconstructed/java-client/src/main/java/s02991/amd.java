@@ -349,7 +349,7 @@ public class amd {
       if (!var3.exists()) {
          return false;
       } else {
-         List var4 = this.bwT.computeIfAbsent(var1, var0 -> new ArrayList<>());
+         List<amb> var4 = this.bwT.computeIfAbsent(var1, var0 -> new ArrayList<>());
          var4.removeIf(var1x -> var1x.aMm().equals(var2));
          return var3.delete();
       }

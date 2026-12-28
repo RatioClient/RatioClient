@@ -33,7 +33,7 @@ public class hr implements ff<fj> {
          this.i = var1.k();
          this.e = var1.i().e;
          if (var1.l() != null) {
-            this.f = var1.l().b();
+            this.f = ANames.bInt(var1.l());
          }
       }
 

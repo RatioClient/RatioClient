@@ -36,7 +36,7 @@ public class nW extends yM {
       this.bQ("skyblock-items-menu");
       this.HD = db.getInstance().getWrapper().getActiveModProfile().getSkyblockAddons().itemUiDisplayType == nJ.PAGINATION;
       this.AP = new Ab().bT(this.HD ? "sim-main-container-pages" : "sim-main-container");
-      this.AP.y(((Ab)new Ab().bT("sim-search-container")).y(this.BI = ((EN)new EN<>().bT("sim-search")).B(this::aK)));
+      this.AP.y(((Ab)new Ab().bT("sim-search-container")).y(this.BI = new EN<>().bT("sim-search").B(this::aK)));
       if (this.HD) {
          this.AP.y(new zt().bT("sim-menu-page-anchor").y(this.HF = this.ta()));
       } else {
@@ -178,7 +178,7 @@ public class nW extends yM {
                   this.th();
                })).y(new II(var3.getText()).a(IJ.a.DOWN));
             } else {
-               var4 = ((AE)new AE("sim-menu-button", gP.vZ, Hz.toArray(new nY[0]), var1x -> {
+               var4 = new AE<>("sim-menu-button", gP.vZ, Hz.toArray(new nY[0]), var1x -> {
                   if (this.HG == var1x) {
                      this.HG = null;
                      this.HC.get(nY.ITEM_WORTH).bU("sim-menu-button-active");
@@ -198,7 +198,7 @@ public class nW extends yM {
 
                      this.td();
                   }
-               }, nY::getText).bT("sim-menu-button-last-left")).y(this.HJ = new II(this.tc()).a(IJ.a.DOWN));
+               }, nY::getText).bT("sim-menu-button-last-left").y(this.HJ = new II(this.tc()).a(IJ.a.DOWN));
             }
 
             var1.add(var4);

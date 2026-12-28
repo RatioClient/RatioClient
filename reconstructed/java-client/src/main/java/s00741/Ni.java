@@ -37,7 +37,7 @@ public class Ni {
 
    public Ni() {
       for (Ni.b var4 : Ni.b.values()) {
-         this.aAu.put(var4, new Ni.a(null));
+         this.aAu.put(var4, new Ni.a());
       }
    }
 
