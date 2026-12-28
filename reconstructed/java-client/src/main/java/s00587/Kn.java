@@ -63,7 +63,7 @@ public class Kn extends Kj {
       return this.aoo;
    }
 
-   public Kn KI() {
+   public Kn KI() throws CloneNotSupportedException {
       Kn var1 = new Kn(this.aon.KC(), this.aoo.KC());
       if (this.initialized) {
          var1.initialized = true;

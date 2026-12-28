@@ -56,11 +56,11 @@ public class ST extends SS {
                Qi var15 = (Qi)this.aJB.a(var8, var9.width, var9.height, var16, var11, true, new SV(this, var4, var1), (Ui<Float>)var5).Tp();
                var15.c(var14);
             } else {
-               Qh var10 = (Qh)this.aJB.a(var8, PP.a.aGH, var6, new SW(this, var4, var1), (Ui<Object>)var5).Tp();
+               Qh var10 = (Qh)this.aJB.a(var8, PP.a.aGH, var6, new SW<V>(this, var4, var1), var5).Tp();
                var10.u(var7);
             }
          } else {
-            Qd var17 = (Qd)this.aJB.b(var8, PP.a.aGH, var6, new SX(this, var4, var1), (Ui<Object>)var5).Tp();
+            Qd var17 = (Qd)this.aJB.b(var8, PP.a.aGH, var6, new SX<V>(this, var4, var1), var5).Tp();
             var17.s(var7);
          }
 

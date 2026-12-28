@@ -26,9 +26,13 @@ public class Pr extends Pk<Matrix4f> {
       this.aFG = var2;
    }
 
-   protected void d(int var1, Matrix4f var2) {
+   protected void b(int var1, Matrix4f var2) {
       var2.get(this.aFF);
       ((Buffer)this.aFF).rewind();
       db.jh.glUniformMatrix4(var1, this.aFG, this.aFF);
+   }
+
+   protected void d(int var1, Matrix4f var2) {
+      this.b(var1, var2);
    }
 }

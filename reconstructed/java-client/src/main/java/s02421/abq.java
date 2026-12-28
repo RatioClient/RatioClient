@@ -554,7 +554,7 @@ public class abq extends Ys {
       private transient boolean subMenuOpen = false;
       private transient boolean confirmingDeletion = false;
 
-      private a() {
+      a() {
       }
 
       @Override

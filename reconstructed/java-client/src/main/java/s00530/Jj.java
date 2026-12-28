@@ -118,7 +118,7 @@ public class Jj implements Cloneable {
       return var1;
    }
 
-   public Jj IR() {
+   public Jj IR() throws CloneNotSupportedException {
       return new Jj(this.scrollbarColor.brk(), this.scrollSliderColor.brk(), this.renderer, this.outline != null ? this.outline.Iv() : null, this.margin.Km());
    }
 

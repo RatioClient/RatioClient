@@ -22,8 +22,12 @@ public class Pv extends Pk<Vector4f> {
       }
    }
 
-   protected void d(int var1, Vector4f var2) {
+   protected void a(int var1, Vector4f var2) {
       this.a(var1, var2.x, var2.y, var2.z, var2.w);
+   }
+
+   protected void d(int var1, Vector4f var2) {
+      this.a(var1, var2);
    }
 
    protected void a(int var1, Float var2, Float var3, Float var4, Float var5) {

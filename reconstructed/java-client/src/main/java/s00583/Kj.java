@@ -27,7 +27,7 @@ public abstract class Kj {
       return db.getInstance().fu().hy().getScaleFactor();
    }
 
-   public Kj KC() {
+   public Kj KC() throws CloneNotSupportedException {
       return (Kj)super.clone();
    }
 

@@ -26,6 +26,10 @@ public abstract class b {
       return LOGGER;
    }
 
+   static String a(net.badlion.clientcommon.mods.importer.b var0) {
+      return var0.aSL;
+   }
+
    private final Path aSK;
    private final String aSL;
    private final String aSM;

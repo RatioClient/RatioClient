@@ -243,7 +243,7 @@ public class ayu extends ayw {
          boolean var13 = false;
 
          for (String var7 : var12.a(this.j.h, this.j.t.y)) {
-            if (a.a(var7).toLowerCase().contains(var11)) {
+            if (ANames.sa(var7).toLowerCase().contains(var11)) {
                var13 = true;
                break;
             }

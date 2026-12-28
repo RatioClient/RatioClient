@@ -5,7 +5,7 @@ import mc.*;
 import java.util.concurrent.atomic.AtomicReference;
 import org.jetbrains.annotations.Nullable;
 
-class TC implements Ui<V> {
+class TC<V> implements Ui<V> {
    private final Tr aKk;
    private final Object aKn;
    private final AtomicReference aKo;

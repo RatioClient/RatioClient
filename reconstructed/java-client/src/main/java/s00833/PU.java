@@ -4,7 +4,7 @@ import mc.*;
 
 import org.jetbrains.annotations.Nullable;
 
-class PU implements Um<V> {
+class PU<V> implements Um<V> {
    private final PP aGD;
    PU(PP var1) {
       this.aGD = var1;

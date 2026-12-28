@@ -19,6 +19,11 @@ public class apQ extends ait {
       return LOGGER;
    }
 
+   static boolean fU(boolean var0) {
+      Nd = var0;
+      return var0;
+   }
+
 
    private static final Logger LOGGER = LogManager.getLogger(apQ.class);
    private static final AtomicReference<aiw> bMF = new AtomicReference<>(null);

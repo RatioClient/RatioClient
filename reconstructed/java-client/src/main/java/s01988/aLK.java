@@ -4,14 +4,14 @@ import mc.*;
 
 import java.util.Map;
 
-class aLK implements aMo<Map<K, V>> {
+class aLK<K, V> implements aMo<Map<K, V>> {
    public Map<K, V> parse(String var1, net.badlion.a.aMb.a var2) {
       return this.g(var1, var2);
    }
    private final aLJ cOE;
-   private final aMo cOC;
-   private final aMo cOD;
-   aLK(aLJ var1, aMo var2, aMo var3) {
+   private final aMo<K> cOC;
+   private final aMo<V> cOD;
+   aLK(aLJ var1, aMo<K> var2, aMo<V> var3) {
       this.cOE = var1;
       this.cOC = var2;
       this.cOD = var3;
@@ -53,7 +53,7 @@ class aLK implements aMo<Map<K, V>> {
                var1 = "dye.light_blue";
          }
 
-         return (Map<K, V>)aMp.b(this.cOC, this.cOD).parse(var1, var2);
+         return aMp.b(this.cOC, this.cOD).parse(var1, var2);
       }
    }
 }

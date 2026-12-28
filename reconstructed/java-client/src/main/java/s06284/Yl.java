@@ -713,11 +713,7 @@ public class Yl {
         }
     }
 
-    /*
-     * WARNING - void declaration
-     */
     public void activate() {
-        int var4_8;
         Iterator<f> iterator = this.boxes.iterator();
         while (iterator.hasNext()) {
             if (iterator.next() != null) continue;
@@ -754,6 +750,7 @@ public class Yl {
             aO2.registerChildren();
         }
         boolean bl = false;
+        int var4_8 = 0;
         while (var4_8 < this.allMods.size()) {
             Yq yq = this.allMods.get((int)var4_8);
             try {

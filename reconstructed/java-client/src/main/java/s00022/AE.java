@@ -9,7 +9,7 @@ public class AE<K, T extends AE<?, ?>> extends AC<T> {
       var0.T(var1, var2);
    }
 
-   static net.badlion.clientcommon.util.cx<K> a(AE var0) {
+   static net.badlion.clientcommon.util.cx a(AE var0) {
       return var0.Pk;
    }
 
@@ -45,7 +45,7 @@ public class AE<K, T extends AE<?, ?>> extends AC<T> {
    }
 
    public AE(String var1, String var2, K[] var3, net.badlion.clientcommon.util.cx<K> var4, Function<K, String> var5) {
-      this(var1, var2, (K[])var3, var4, var5);
+      this(var1, var2, (K[])var3, var4, var5, new String[0]);
    }
 
    public AE(String var1, gN var2, K[] var3, net.badlion.clientcommon.util.cx<K> var4, Function<K, String> var5) {

@@ -36,13 +36,13 @@ public class PP {
    }
 
    public <V> PP a(Qa var1, int var2, int var3, @NotNull V[] var4, @Nullable Um<V> var5, Ui<V> var6) {
-      Qh var7 = new Qh<>(var1, var2, var3, var4, (Um<Object>)(var5 != null ? var5 : new PQ(this)), var6);
+      Qh<V> var7 = new Qh<>(var1, var2, var3, var4, var5 != null ? var5 : new PQ<V>(this), var6);
       this.a(var7);
       return this;
    }
 
    public <V> PP a(String var1, Qa var2, int var3, int var4, @NotNull V[] var5, Ui<V> var6) {
-      return this.a(var2, var3, var4, var5, new PR(this, var1), var6);
+      return this.a(var2, var3, var4, var5, new PR<V>(this, var1), var6);
    }
 
    public PP a(Qa var1, int var2, int var3, float var4, float var5, boolean var6, @Nullable Um<Float> var7, Ui<Float> var8) {
@@ -74,13 +74,13 @@ public class PP {
    }
 
    public <V> PP b(Qa var1, int var2, int var3, @Nullable V[] var4, @Nullable Um<V> var5, Ui<V> var6) {
-      Qd var7 = new Qd<>(var1, var2, var3, var4, (Um<Object>)(var5 != null ? var5 : new PU(this)), var6);
+      Qd<V> var7 = new Qd<>(var1, var2, var3, var4, var5 != null ? var5 : new PU<V>(this), var6);
       this.a(var7);
       return this;
    }
 
    public <V> PP b(String var1, Qa var2, int var3, int var4, @Nullable V[] var5, Ui<V> var6) {
-      return this.b(var2, var3, var4, var5, new PV(this, var5, var1), var6);
+      return this.b(var2, var3, var4, var5, new PV<V>(this, var5, var1), var6);
    }
 
    public <V> PP b(Qa var1, PP.a var2, @Nullable V[] var3, @Nullable Um<V> var4, Ui<V> var5) {

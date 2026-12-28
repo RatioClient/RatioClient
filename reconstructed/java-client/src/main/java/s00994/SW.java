@@ -4,7 +4,7 @@ import mc.*;
 
 import org.jetbrains.annotations.Nullable;
 
-class SW implements Um<V> {
+class SW<V> implements Um<V> {
    private final ST aJC;
    private final Um aJF;
    private final String aJE;

@@ -151,7 +151,7 @@ public class aas extends Ys {
          return var1;
       }
 
-      private a(String var1, String var2) {
+      a(String var1, String var2) {
          super(var1, true);
          this.value = var2;
       }

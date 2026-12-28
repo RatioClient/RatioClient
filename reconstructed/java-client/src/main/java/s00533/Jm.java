@@ -99,7 +99,7 @@ public class Jm implements Cloneable {
       return this.minecraftRendering;
    }
 
-   public Jm Jm() {
+   public Jm Jm() throws CloneNotSupportedException {
       Jm var1 = new Jm(this.textColor == null ? null : this.textColor.brk(), this.textShadow, this.fontSize, this.guiFont);
       if (this.minecraftRendering) {
          var1.Jk();

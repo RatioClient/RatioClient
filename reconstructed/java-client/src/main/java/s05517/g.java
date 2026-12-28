@@ -417,6 +417,11 @@ public class g extends Ys {
          return var1;
       }
 
+      static String b(c var0, String var1) {
+         var0.command = var1;
+         return var1;
+      }
+
       @aBP
       private Xv.a toggleKey;
       @aBP

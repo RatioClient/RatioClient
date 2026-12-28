@@ -129,7 +129,7 @@ public class Tr {
    private <V> Qd<V> a(V[] var1, V var2, Um<V> var3, Ui<V> var4, String var5, int var6) {
       PP.a var7 = PP.a.aGK;
       AtomicReference var8 = new AtomicReference();
-      TC var9 = new TC(this, var2, var8, var4);
+      TC<V> var9 = new TC<>(this, var2, var8, var4);
       Qd var10 = (Qd)this.aJI.b(this.a(var7), var7, var1, var3, var9).a(false, PP.h("of.options.shaders." + var5, var6)).Tp();
       var8.set(var10);
       var10.c(new TE(this, var10, var9));

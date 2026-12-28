@@ -138,7 +138,7 @@ public class JY implements Cloneable {
       return var1;
    }
 
-   public JY Kr() {
+   public JY Kr() throws CloneNotSupportedException {
       JY var1 = new JY();
       if (this.aoc != null) {
          var1.aoc = this.aoc.KC();

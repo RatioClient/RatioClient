@@ -1,6 +1,7 @@
 package net.badlion.a;
 import mc.*;
 import mc.ave;
+import mc.bde.a;
 
 
 import com.google.common.base.Charsets;
@@ -226,7 +227,7 @@ public class aPs implements VK {
          if (var6.b.equals(var1.Vy())) {
             var6.a = var2;
             var6.b = var3;
-            var6.a(VJ.b.valueOf(var4.name()));
+            var6.a(a.valueOf(var4.name()));
          }
       }
 

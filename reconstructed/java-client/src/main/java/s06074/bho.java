@@ -30,6 +30,10 @@ public class bho {
    private bhp i;
    private final List<bfg> listPausedBuilders = Lists.newArrayList();
 
+   static BlockingQueue<bhn> a(bho var0) {
+      return var0.d;
+   }
+
    public bho() {
       for (int var1 = 0; var1 < 2; var1++) {
          bhp var2 = new bhp(this);

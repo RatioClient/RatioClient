@@ -16,9 +16,9 @@ public class bgv {
    }
 
    public synchronized Map<alz, bov> a() {
-      Object var1 = this.locationMap;
+      Map<alz, bov> var1 = this.locationMap;
       if (var1 == null) {
-         var1 = new IdentityHashMap();
+         var1 = new IdentityHashMap<>();
          bgw var2 = new bgw();
 
          for (afh var4 : afh.c) {
@@ -29,16 +29,16 @@ public class bgv {
                }
 
                if (var5 instanceof bgu) {
-                  ((bgu)var5).putStateModelLocations((Map<alz, bov>)var1, var4);
+                  ((bgu)var5).putStateModelLocations(var1, var4);
                } else {
                   var1.putAll(var5.a(var4));
                }
             }
          }
 
-         this.locationMap = (Map<alz, bov>)var1;
+         this.locationMap = var1;
       }
 
-      return (Map<alz, bov>)var1;
+      return var1;
    }
 }

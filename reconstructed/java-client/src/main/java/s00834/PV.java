@@ -4,7 +4,7 @@ import mc.*;
 
 import org.jetbrains.annotations.Nullable;
 
-class PV implements Um<V> {
+class PV<V> implements Um<V> {
    private final PP aGD;
    private final String aGE;
    private final Object[] aGF;

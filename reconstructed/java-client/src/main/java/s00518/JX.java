@@ -157,7 +157,7 @@ public class JX implements Cloneable {
       return var2;
    }
 
-   public JX Km() {
+   public JX Km() throws CloneNotSupportedException {
       JX var1 = new JX();
       if (this.anY != null) {
          var1.anY = this.anY.KC();
