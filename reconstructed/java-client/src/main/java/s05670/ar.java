@@ -25,7 +25,7 @@ public class ar implements TypeAdapterFactory {
             var4.put(this.P(var8), var8);
          }
 
-         return new as(this, var4);
+         return new as<>(this, var4);
       }
    }
 

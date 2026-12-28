@@ -17,6 +17,6 @@ class by implements bi {
    @Override
    public boolean a(alz var1, wn var2, cj var3, adm var4) {
       ahu.a var5 = (ahu.a)var1.b(ahu.a);
-      return !var5.c().k().b() || ahu.a.a(var5.c(), var2.aP()) == var5;
+      return !var5.c().k().b() || ahuHelper.a(var5.c(), var2.aP()) == var5;
    }
 }

@@ -5,6 +5,7 @@ import mc.aul;
 import mc.aum;
 import mc.auo;
 import mc.auu;
+import mc.auu.a;
 
 
 import com.google.common.base.Function;
@@ -15,7 +16,7 @@ import java.util.List;
 
 public class aPY implements Wy {
    private static final Function<aum, Ww> ik = new aPZ();
-   private static final auu.a[] cWm = auu.a.values();
+   private static final auu.a[] cWm = a.values();
    private final auo cWn;
 
    public aPY(auo var1) {

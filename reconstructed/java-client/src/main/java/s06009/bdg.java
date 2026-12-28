@@ -49,6 +49,10 @@ public class bdg {
       H.a(var1, var5);
    }
 
+   static void a(bdg var0, bde var1) {
+      var0.b(var1);
+   }
+
    private void b(bde var1) {
       bdd var2 = bdd.a(var1.b);
       Bootstrap var3 = (Bootstrap)((Bootstrap)((Bootstrap)new Bootstrap().group((EventLoopGroup)ek.d.c())).handler(new bdg$2(this, var2, var1)))

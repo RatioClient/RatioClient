@@ -5,7 +5,11 @@ import mc.*;
 import java.util.Map;
 import java.util.Set;
 
-public class PlayerItemsLayer implements blb {
+// blb<pr>: the obfuscator stripped the interface Signature from the class
+// file (javap shows raw 'implements blb'), but the original parameterized it —
+// bjl.a(<V,U extends blb<V>>) inference cannot accept a raw implementor, and
+// the truth register bytecode calls bln.a:(Lblb;)Z successfully.
+public class PlayerItemsLayer implements blb<pr> {
    private bln renderPlayer = null;
 
    public PlayerItemsLayer(bln var1) {

@@ -13,35 +13,27 @@ import sun.misc.Unsafe;
 /home/z/my-project/wing/reconstructed/java-client/src/main/java/s05674/av.java:9: warning: Unsafe is internal proprietary API and may be removed in a future release
 import sun.misc.Unsafe;
                ^
-/home/z/my-project/wing/reconstructed/java-client/src/main/java/s03868/eF.java:55: error: unreported exception IOException; must be caught or declared to be thrown
-      try (BufferedReader var17 = net.badlion.clientcommon.util.x.j(var0)) {
-                          ^
-  exception thrown from implicit call to close() on resource variable 'var17'
-/home/z/my-project/wing/reconstructed/java-client/src/main/java/s03868/eF.java:57: error: unreported exception IOException; must be caught or declared to be thrown
-            String var19 = var17.readLine();
-                                         ^
+/home/z/my-project/wing/reconstructed/java-client/src/main/java/s02506/adV.java:27: error: unreported exception IOException; must be caught or declared to be thrown
+      return new adV(var0.readInt(), var0.readInt());
+                                 ^
+/home/z/my-project/wing/reconstructed/java-client/src/main/java/s02506/adV.java:27: error: unreported exception IOException; must be caught or declared to be thrown
+      return new adV(var0.readInt(), var0.readInt());
+                                                 ^
+/home/z/my-project/wing/reconstructed/java-client/src/main/java/s02506/adV.java:31: error: unreported exception IOException; must be caught or declared to be thrown
+      var1.writeInt(this.x);
+                   ^
+/home/z/my-project/wing/reconstructed/java-client/src/main/java/s02506/adV.java:32: error: unreported exception IOException; must be caught or declared to be thrown
+      var1.writeInt(this.z);
+                   ^
 /home/z/my-project/wing/reconstructed/java-client/src/main/java/s04896/xa.java:121: error: incompatible types: xa cannot be converted to a
                ((IH)new IH("skin-changer-menu-submenu", (String)null, LC.b("All")).f(new xf(this))).s(new xe(this)),
                                                                                                              ^
 /home/z/my-project/wing/reconstructed/java-client/src/main/java/s01491/aBr.java:158: error: incompatible types: Set<Entry<UA,Set<Vector2i>>> cannot be converted to Iterable<Entry>
             for (Entry var37 : (Iterable<Entry>) var33.entrySet()) {
                                                                ^
-/home/z/my-project/wing/reconstructed/java-client/src/main/java/s01993/aLP.java:20: error: no suitable method found for a(aLO,net.badlion.a.aLS.a)
-      aLS.b[] var5 = aLO.a(this.cPA, (aLS.a)aLO.a(this.cPA).get());
-                        ^
-    method aMd.<V>a(String,aMe<V>,aMo<V>) is not applicable
-      (cannot infer type-variable(s) V
-        (actual and formal argument lists differ in length))
-    method aLO.a(aLO,net.badlion.a.aMb.a) is not applicable
-      (argument mismatch; net.badlion.a.aLS.a cannot be converted to net.badlion.a.aMb.a)
-  where V is a type-variable:
-    V extends Object declared in method <V>a(String,aMe<V>,aMo<V>)
 /home/z/my-project/wing/reconstructed/java-client/src/main/java/s02197/aPH.java:92: error: incompatible types: Object cannot be converted to blb
       for (blb var5 : this.cVN.getLayerRenderers()) {
                                                 ^
-/home/z/my-project/wing/reconstructed/java-client/src/main/java/s02214/aPY.java:18: error: incompatible types: Collection<auu> cannot be converted to a[]
-   private static final auu.a[] cWm = auu.a.values();
-                                                  ^
 /home/z/my-project/wing/reconstructed/java-client/src/main/java/s02246/aQD.java:217: error: incompatible types: bdb cannot be converted to adm
          zw var3 = this.block.c((adm)ave.A().f, var2);
                                             ^
@@ -51,55 +43,6 @@ import sun.misc.Unsafe;
 /home/z/my-project/wing/reconstructed/java-client/src/main/java/s03476/avl.java:21: error: incompatible types: Object cannot be converted to avo
       for (net.badlion.a.avo var3 : net.badlion.a.ava.d(this.civ)) {
                                                        ^
-/home/z/my-project/wing/reconstructed/java-client/src/main/java/s03743/bn.java:23: error: no suitable method found for a(mc.cq.a)
-         if (var4 == ahw.a.a(var6.k())) {
-                          ^
-    method amm.a(mc.ahw.a) is not applicable
-      (argument mismatch; mc.cq.a cannot be converted to mc.ahw.a)
-    method amm.<T#1>a(String,Class<T#1>) is not applicable
-      (cannot infer type-variable(s) T#1
-        (actual and formal argument lists differ in length))
-    method amm.<T#2>a(String,Class<T#2>,Predicate<T#2>) is not applicable
-      (cannot infer type-variable(s) T#2
-        (actual and formal argument lists differ in length))
-    method amm.<T#3>a(String,Class<T#3>,T#3...) is not applicable
-      (cannot infer type-variable(s) T#3
-        (argument mismatch; mc.cq.a cannot be converted to String))
-    method amm.<T#4>a(String,Class<T#4>,Collection<T#4>) is not applicable
-      (cannot infer type-variable(s) T#4
-        (actual and formal argument lists differ in length))
-  where T#1,T#2,T#3,T#4 are type-variables:
-    T#1 extends Enum<T#1>,nw declared in method <T#1>a(String,Class<T#1>)
-    T#2 extends Enum<T#2>,nw declared in method <T#2>a(String,Class<T#2>,Predicate<T#2>)
-    T#3 extends Enum<T#3>,nw declared in method <T#3>a(String,Class<T#3>,T#3...)
-    T#4 extends Enum<T#4>,nw declared in method <T#4>a(String,Class<T#4>,Collection<T#4>)
-/home/z/my-project/wing/reconstructed/java-client/src/main/java/s03754/by.java:20: error: no suitable method found for a(cq,cq)
-      return !var5.c().k().b() || ahu.a.a(var5.c(), var2.aP()) == var5;
-                                       ^
-    method amm.<T#1>a(String,Class<T#1>) is not applicable
-      (cannot infer type-variable(s) T#1
-        (argument mismatch; cq cannot be converted to String))
-    method amm.<T#2>a(String,Class<T#2>,Predicate<T#2>) is not applicable
-      (cannot infer type-variable(s) T#2
-        (actual and formal argument lists differ in length))
-    method amm.<T#3>a(String,Class<T#3>,T#3...) is not applicable
-      (cannot infer type-variable(s) T#3
-        (argument mismatch; cq cannot be converted to String))
-    method amm.<T#4>a(String,Class<T#4>,Collection<T#4>) is not applicable
-      (cannot infer type-variable(s) T#4
-        (actual and formal argument lists differ in length))
-  where T#1,T#2,T#3,T#4 are type-variables:
-    T#1 extends Enum<T#1>,nw declared in method <T#1>a(String,Class<T#1>)
-    T#2 extends Enum<T#2>,nw declared in method <T#2>a(String,Class<T#2>,Predicate<T#2>)
-    T#3 extends Enum<T#3>,nw declared in method <T#3>a(String,Class<T#3>,T#3...)
-    T#4 extends Enum<T#4>,nw declared in method <T#4>a(String,Class<T#4>,Collection<T#4>)
-/home/z/my-project/wing/reconstructed/java-client/src/main/java/s03800/cr.java:23: error: no suitable method found for a(net.badlion.a.jy)
-         var1.P().a(this.hj);
-                 ^
-    method bmj.a(mc.jy) is not applicable
-      (argument mismatch; net.badlion.a.jy cannot be converted to mc.jy)
-    method bmj.a(bni) is not applicable
-      (argument mismatch; net.badlion.a.jy cannot be converted to bni)
 /home/z/my-project/wing/reconstructed/java-client/src/main/java/s04472/pa.java:30: error: incompatible types: List<zu> cannot be converted to List<? extends zu<?>>
       return Arrays.asList(
                           ^
@@ -132,9 +75,6 @@ class e implements FwDispatcher {
   required: aw
   found:    float,FloatControl
   reason: actual and formal argument lists differ in length
-/home/z/my-project/wing/reconstructed/java-client/src/main/java/s05530/m.java:15: error: b() has private access in b
-      g.b(this.bZw).add(new g.b());
-                        ^
 /home/z/my-project/wing/reconstructed/java-client/src/main/java/s05607/Internals.java:14: warning: Unsafe is internal proprietary API and may be removed in a future release
    public static final Unsafe UNSAFE;
                        ^
@@ -144,70 +84,9 @@ class e implements FwDispatcher {
 /home/z/my-project/wing/reconstructed/java-client/src/main/java/s05607/Internals.java:20: warning: Unsafe is internal proprietary API and may be removed in a future release
          UNSAFE = (Unsafe)var0.get(null);
                    ^
-/home/z/my-project/wing/reconstructed/java-client/src/main/java/s05670/ar.java:28: error: incompatible types: as cannot be converted to TypeAdapter<T>
-         return new as(this, var4);
-                ^
-  where T is a type-variable:
-    T extends Object declared in method <T>create(Gson,TypeToken<T>)
 /home/z/my-project/wing/reconstructed/java-client/src/main/java/s05674/av.java:19: warning: Unsafe is internal proprietary API and may be removed in a future release
          Unsafe var2 = Internals.UNSAFE;
          ^
-/home/z/my-project/wing/reconstructed/java-client/src/main/java/s05854/aln$2.java:48: error: no suitable method found for a(aln)
-      aln.a(this.this$0).a(this, var1, var2);
-         ^
-    method akw.a(adm) is not applicable
-      (argument mismatch; aln cannot be converted to adm)
-    method akw.a(c) is not applicable
-      (argument mismatch; aln cannot be converted to c)
-    method akw.a(cj) is not applicable
-      (argument mismatch; aln cannot be converted to cj)
-    method aln.a(dn) is not applicable
-      (argument mismatch; aln cannot be converted to dn)
-    method aln.a(boolean) is not applicable
-      (argument mismatch; aln cannot be converted to boolean)
-    method aln.a(wn) is not applicable
-      (argument mismatch; aln cannot be converted to wn)
-/home/z/my-project/wing/reconstructed/java-client/src/main/java/s06006/bdg$1.java:99: error: no suitable method found for a(bdg,bde)
-         bdg.a(this.this$0, this.val$server);
-            ^
-    method bdg.a(bde) is not applicable
-      (actual and formal argument lists differ in length)
-    method bdg.a() is not applicable
-      (actual and formal argument lists differ in length)
-/home/z/my-project/wing/reconstructed/java-client/src/main/java/s06100/bjx.java:11: error: a(wa,float) in bjx cannot override a(T,float) in bjo
-   protected void a(wa var1, float var2) {
-                  ^
-  attempting to assign weaker access privileges; was public
-  where T is a type-variable:
-    T extends ps declared in class bjo
-/home/z/my-project/wing/reconstructed/java-client/src/main/java/s06265/bms.java:38: error: method makeDefVertexFormatBlock in class SVertexFormat cannot be applied to given types;
-         a = SVertexFormat.makeDefVertexFormatBlock();
-                          ^
-  required: Object
-  found:    no arguments
-  reason: actual and formal argument lists differ in length
-/home/z/my-project/wing/reconstructed/java-client/src/main/java/s06265/bms.java:39: error: method makeDefVertexFormatItem in class SVertexFormat cannot be applied to given types;
-         b = SVertexFormat.makeDefVertexFormatItem();
-                          ^
-  required: Object
-  found:    no arguments
-  reason: actual and formal argument lists differ in length
-/home/z/my-project/wing/reconstructed/java-client/src/main/java/s06282/PlayerItemsLayer.java:43: error: no suitable method found for a(PlayerItemsLayer)
-            var6.a(new PlayerItemsLayer(var6));
-                ^
-    method biv.a(jy) is not applicable
-      (argument mismatch; PlayerItemsLayer cannot be converted to jy)
-    method bjl.a(blb) is not applicable
-      (<V,U>a(U) has protected access in bjl)
-    method bjl.a(boolean) is not applicable
-      (argument mismatch; PlayerItemsLayer cannot be converted to boolean)
-    method bln.a(pk) is not applicable
-      (argument mismatch; PlayerItemsLayer cannot be converted to pk)
-    method bln.a(bet) is not applicable
-      (argument mismatch; PlayerItemsLayer cannot be converted to bet)
-  where V,U are type-variables:
-    V extends pr declared in method <V,U>a(U)
-    U extends blb<V> declared in method <V,U>a(U)
 Note: Some input files use or override a deprecated API.
 Note: Recompile with -Xlint:deprecation for details.
 Note: Some input files use or override a deprecated API that is marked for removal.
@@ -215,5 +94,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-24 errors
+13 errors
 14 warnings

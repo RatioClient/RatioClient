@@ -320,6 +320,10 @@ public class g extends Ys {
       private b() {
       }
 
+      b(h var1) {
+         this();
+      }
+
       @Override
       public String apv() {
          if (this.key != null && !this.key.trim().isEmpty()) {

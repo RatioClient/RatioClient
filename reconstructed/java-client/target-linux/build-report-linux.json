@@ -1,32 +1,20 @@
 {
-  "java_sources": 6379,
-  "source_files_with_errors": 22,
-  "source_files_clean": 6357,
+  "java_sources": 6381,
+  "source_files_with_errors": 10,
+  "source_files_clean": 6371,
   "classpath_entries": 55,
   "javac_exit": 1,
-  "error_lines": 24,
+  "error_lines": 13,
   "failed_files": {
     "s01491/aBr.java": 1,
-    "s01993/aLP.java": 1,
     "s02197/aPH.java": 1,
-    "s02214/aPY.java": 1,
     "s02246/aQD.java": 1,
     "s02249/aQG.java": 1,
+    "s02506/adV.java": 4,
     "s03476/avl.java": 1,
-    "s03743/bn.java": 1,
-    "s03754/by.java": 1,
-    "s03800/cr.java": 1,
-    "s03868/eF.java": 2,
     "s04472/pa.java": 1,
     "s04585/rh.java": 1,
     "s04896/xa.java": 1,
-    "s05335/aA.java": 1,
-    "s05530/m.java": 1,
-    "s05670/ar.java": 1,
-    "s05854/aln$2.java": 1,
-    "s06006/bdg$1.java": 1,
-    "s06100/bjx.java": 1,
-    "s06265/bms.java": 2,
-    "s06282/PlayerItemsLayer.java": 1
+    "s05335/aA.java": 1
   }
 }

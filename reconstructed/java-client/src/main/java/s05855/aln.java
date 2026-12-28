@@ -17,6 +17,10 @@ public class aln extends akw {
    public final String[] formattedText = new String[4];
    public final String[] unformattedText = new String[4];
 
+   static n a(aln var0) {
+      return var0.i;
+   }
+
    @Override
    public void b(dn var1) {
       super.b(var1);

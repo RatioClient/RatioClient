@@ -35,7 +35,11 @@ public abstract class bjl<T extends pr> extends biv {  // raw biv required: jar 
       this.c = var3;
    }
 
-   protected <V extends pr, U extends blb<V>> boolean a(U var1) {
+   // Public per the external call surface: PlayerItemsLayer.register invokes the
+   // erased a(blb):boolean cross-package (truth bin bytecode invokevirtual
+   // bln.a:(Lblb;)Z). The obfuscator shrank the flag to ACC_PROTECTED; javac
+   // rejects the cross-package call on the protected source form.
+   public <V extends pr, U extends blb<V>> boolean a(U var1) {
       return this.h.add((blb<T>)var1);
    }
 
