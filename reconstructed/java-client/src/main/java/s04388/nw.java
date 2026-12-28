@@ -14,10 +14,6 @@ public class nw extends ns {
       return this.e(var1);
    }
 
-   @Override
-   public int compareTo(nt var1) {
-      return this.a(var1);
-   }
    private final Yq GR;
    private final net.badlion.clientcommon.util.bo GS;
    private final boolean GT;

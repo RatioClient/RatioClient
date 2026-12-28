@@ -73,7 +73,11 @@ public class Cq extends zu<Cq> {
          int var20 = Math.round(var17.height * 0.7F / var19);
          if (var20 != var18.Jh()) {
             Jm var21 = new Jm(var18.getTextColor(), var18.Jg(), var20, var18.Jj());
-            var17.Ce().P(true).a(var21).aa(var17.width * 0.8F).nx();
+            Ah<?> var22 = var17.Ce();
+         var22 = var22.P(true);
+         var22 = var22.a(var21);
+         var22 = var22.aa(var17.width * 0.8F);
+         var22.nx();
             var17.Bl();
          }
       }

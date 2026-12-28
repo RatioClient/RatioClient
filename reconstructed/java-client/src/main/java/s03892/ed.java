@@ -296,4 +296,8 @@ public class ed implements dP, gl {
          return db.getInstance().eY().Q(this.oK);
       }
    }
+   static String[] a(ed var0) {
+      return var0.runtimeSprays;
+   }
+
 }

@@ -244,6 +244,10 @@ public class x {
          return null;
       }
    }
+   static SSLConnectionSocketFactory bAy() {
+      return bAt();
+   }
+
 
    public static BufferedImage b(URL var0) {
       CloseableHttpResponse var1 = bAs().execute(new HttpGet(var0.toExternalForm()));

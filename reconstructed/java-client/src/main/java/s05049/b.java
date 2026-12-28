@@ -240,4 +240,12 @@ public class b {
    public static boolean enabled() {
       return mV;
    }
+   static int gH() {
+      return nc++;
+   }
+
+   static int gI() {
+      return nc--;
+   }
+
 }

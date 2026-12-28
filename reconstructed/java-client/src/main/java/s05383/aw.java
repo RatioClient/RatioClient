@@ -140,6 +140,10 @@ public class aw extends Ys {
       }
    }
 
+   static void ber() {
+      bep();
+   }
+
    private static void bep() {
       cbs.stop();
       cbs.setFramePosition(0);

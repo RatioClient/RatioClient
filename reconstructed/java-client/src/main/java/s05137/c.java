@@ -17,7 +17,7 @@ class c implements FileVisitor<Path> {
 
 
    public FileVisitResult visitFileFailed(Path var1, IOException var2) {
-      return this.a(var1, (BasicFileAttributes)var2);
+      return this.a(var1, var2);
    }
 
    private final net.badlion.clientcommon.mods.importer.b aSP;

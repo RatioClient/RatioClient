@@ -368,6 +368,9 @@ public class abF extends Ys {
          this.niceName = var3;
          this.scaleSetting = var4;
       }
+      static String access$300(a var0) {
+         return var0.niceName;
+      }
 
       public int getScaleFactor() {
          int var1 = this.scaleSetting;
@@ -405,6 +408,10 @@ public class abF extends Ys {
 
       private b(String var3) {
          this.niceName = var3;
+      }
+
+      static String access$100(b var0) {
+         return var0.niceName;
       }
 
       @Override

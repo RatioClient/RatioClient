@@ -276,4 +276,8 @@ public class dI implements dP, gl {
    public void Y(String var1) {
       this.infiniteEmotes.remove(var1);
    }
+   static String[] a(dI var0) {
+      return var0.runtimeEmotes;
+   }
+
 }

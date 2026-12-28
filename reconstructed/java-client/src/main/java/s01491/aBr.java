@@ -148,11 +148,11 @@ public class aBr {
                var28.add(var17);
             }
 
-            EnumMap var33 = new EnumMap<>(UA.class);
+            EnumMap<UA, Set<Vector2i>> var33 = new EnumMap<>(UA.class);
 
             for (BitSet var40 : var0[var31]) {
-               Map var18 = a(var40, var1, var2);
-               var18.forEach((var1x, var2x) -> var33.computeIfAbsent(var1x, var0xx -> new HashSet()).addAll(var2x));
+               Map<UA, List<Vector2i>> var18 = a(var40, var1, var2);
+               var18.forEach((var1x, var2x) -> var33.computeIfAbsent((UA)var1x, var0xx -> new HashSet<Vector2i>()).addAll((List<Vector2i>)var2x));
             }
 
             for (Entry var37 : (Iterable<Entry>) var33.entrySet()) {

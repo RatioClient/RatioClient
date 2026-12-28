@@ -161,4 +161,20 @@ public class M extends bF {
          }
       }
    }
+   static FastDateFormat bdM() {
+      return caG;
+   }
+
+   static FastDateFormat bdO() {
+      return caI;
+   }
+
+   static FastDateFormat bdN() {
+      return caH;
+   }
+
+   static FastDateFormat bdP() {
+      return caJ;
+   }
+
 }

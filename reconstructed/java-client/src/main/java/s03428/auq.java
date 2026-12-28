@@ -196,7 +196,7 @@ public class auq extends net.badlion.clientcommon.mods.render.bF {
       }
 
       if (this.chB instanceof aun && this.chB.lastGameMode == null) {
-         this.chB.lastGameMode = (T)aun.b.UHCDEATHMATCH;
+         ((auv)this.chB).lastGameMode = aun.b.UHCDEATHMATCH;
       }
 
       super.init();

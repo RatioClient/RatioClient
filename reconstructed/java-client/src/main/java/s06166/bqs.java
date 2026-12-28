@@ -690,12 +690,12 @@ public class bqs {
       }
    }
 
-   public static void glCopyBufferSubData(int var0, int var1, long var2, long var3) {
-      GL15.glCopyBufferSubData(var0, var1, var2, var3);
+   public static void glCopyBufferSubData(int var0, int var1, int var2, int var3) {
+      GL31.glCopyBufferSubData(var0, var1, (long)var2, (long)var3, 0L);
    }
 
 
    public static void glCopyBufferSubData(int var0, int var1, long var2, long var3, long var4) {
-      GL15.glCopyBufferSubData(var0, var1, var2, var3, var4);
+      GL31.glCopyBufferSubData(var0, var1, var2, var3, var4);
    }
 }

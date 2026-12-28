@@ -18,4 +18,8 @@ public class Po extends Pk<Integer> {
    protected void d(int var1, Integer var2) {
       GL20.glUniform1i(var1, var2);
    }
+
+   protected void a(int var1, Integer var2) {
+      GL20.glUniform1i(var1, var2);
+   }
 }

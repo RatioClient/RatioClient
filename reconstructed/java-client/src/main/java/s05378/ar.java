@@ -70,7 +70,7 @@ class ar {
       } catch (NoSuchFieldError var4) {
       }
 
-      cbl = new int[net.badlion.clientcommon.mods.render.crosshair.values().length];
+      cbl = new int[net.badlion.clientcommon.mods.render.crosshair.b.values().length];
 
       try {
          cbl[net.badlion.clientcommon.mods.render.crosshair.a.CUSTOM.ordinal()] = 1;

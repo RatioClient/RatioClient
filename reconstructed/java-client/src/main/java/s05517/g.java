@@ -412,6 +412,11 @@ public class g extends Ys {
          return var0.command;
       }
 
+      static String a(c var0, String var1) {
+         var0.name = var1;
+         return var1;
+      }
+
       @aBP
       private Xv.a toggleKey;
       @aBP
@@ -516,6 +521,14 @@ public class g extends Ys {
          } else {
             return false;
          }
+      }
+
+      static String a(d var0) {
+         return var0.command;
+      }
+
+      static boolean a(d var0, String var1) {
+         return var0.matches(var1);
       }
    }
 }

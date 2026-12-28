@@ -6,7 +6,7 @@ import java.util.Collection;
 
 public class nu extends ns {
    public zu b(mR var0) {
-      return this.d(var1);
+      return this.d(var0);
    }
 
 

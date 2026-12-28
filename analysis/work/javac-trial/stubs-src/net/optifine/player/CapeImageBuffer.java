@@ -8,4 +8,5 @@ public class CapeImageBuffer {
    public CapeImageBuffer(Object image, String url) {}
    public boolean isElytraOfCape() { return false; }
    public void close() {}
+   public void cleanup() {}
 }

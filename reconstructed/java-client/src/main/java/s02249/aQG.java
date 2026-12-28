@@ -1,5 +1,6 @@
 package net.badlion.a;
 import mc.*;
+import mc.cy;
 import mc.adm;
 import mc.ads;
 import mc.ady;
@@ -165,7 +166,7 @@ public class aQG implements Yc {
       } else if (var1 == aOk.END_ROD) {
          ave.A().j.a(new u(this.fj, var2, var4, var6, var8, var10, var12));
       } else {
-         mc.cy var15 = bec.getParticle(var1);
+         cy var15 = bec.getParticle(var1);
          if (var15 != null) {
             this.fj.a(var15, var14, var2, var4, var6, var8, var10, var12);
          }

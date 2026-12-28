@@ -1,6 +1,7 @@
 package mc;
 import com.google.common.collect.Lists;
 import io.netty.bootstrap.ServerBootstrap;
+import io.netty.channel.ServerChannel;
 import io.netty.channel.ChannelFuture;
 import io.netty.channel.EventLoopGroup;
 import io.netty.channel.epoll.Epoll;
@@ -45,7 +46,7 @@ public class ll {
 
    public void a(InetAddress var1, int var2) {
       synchronized (this.g) {
-         Class<EpollServerSocketChannel> var4;
+         Class<? extends ServerChannel> var4;
          no var5;
          if (Epoll.isAvailable() && this.f.ai()) {
             var4 = EpollServerSocketChannel.class;
@@ -111,10 +112,10 @@ public class ll {
                      var3.a();
                   } catch (Exception var8) {
                      if (var3.c()) {
-                        b var10 = b.a(var8, "Ticking memory connection");
-                        c var11 = var10.a("Ticking connection");
-                        var11.a("Connection", new ll$6(this, var3));
-                        throw new e(var10);
+                        Object var10 = net.badlion.clientcommon.mods.misc.CrashRef.make(var8, "Ticking memory connection");
+                        Object var11 = net.badlion.clientcommon.mods.misc.CrashRef.category(var10, "Ticking connection");
+                        net.badlion.clientcommon.mods.misc.CrashRef.put(var11, "Connection", new ll$6(this, var3));
+                        throw net.badlion.clientcommon.mods.misc.CrashRef.asThrow(var10);
                      }
 
                      e.warn("Failed to handle packet for " + var3.b(), var8);

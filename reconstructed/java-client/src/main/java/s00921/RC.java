@@ -8,6 +8,9 @@ public class RC extends ST {
    static int Ub() {
       return aIp;
    }
+   static Float[] Uc() {
+      return aIq;
+   }
 
 
    private static final int aIp = db.getInstance().fK().C("ofAaLevel", 0);
