@@ -42,7 +42,7 @@ final class AvhNames {
       return a.i.a();
    }
 
-   static int ciM() {
+   static float ciM() {
       return a.i.f();
    }
 

@@ -17,6 +17,6 @@ class bw implements bi {
    @Override
    public boolean a(alz var1, wn var2, cj var3, adm var4) {
       cq var5 = bY.b(var1, "facing");
-      return var5 == als.a(var4, var3, var2);
+      return var5 == als.a(var4, var3, (pr)var2);
    }
 }

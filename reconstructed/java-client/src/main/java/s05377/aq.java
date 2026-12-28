@@ -477,7 +477,8 @@ extends Ys {
             System.arraycopy(object, 0, nArray, 0, ((int[])object).length);
         }
         object = (Cs)new Cs(this.canvasSize, this.canvasSize, nArray, this.pencilColor, this.aaN, this::bel, this).R(18.0f);
-        Cz cz = new Cz(() -> this.c((Cs)object));
+        final Cs varCs = (Cs)object;
+        Cz cz = new Cz(() -> this.c(varCs));
         ((Cs)object).d(new zu[]{cz});
         yQ2.K((zu)object);
         float f2 = f;
@@ -488,9 +489,9 @@ extends Ys {
             f3 = -24.0f;
         }
         Fr fr = new Fr(f2 - 295.0f);
-        fr.d(new zu[]{(zu)new Ze(LC.b((String)"Canvas size", (Object[])new Object[0]), (Object)this.canvasSize, (Object[])this.bdZ(), arg_0 -> this.a((Cs)object, (Integer)arg_0), n -> n + "x").a((Yq)this, f2 - 295.0f).getValue(), (zu)new Ze<net.badlion.a.Cs.a>(LC.b((String)"Mirror", (Object[])new Object[0]), this.mirrorType, Cs.a.VALUES, a2 -> {
+        fr.d(new zu[]{(zu)new Ze(LC.b((String)"Canvas size", (Object[])new Object[0]), (Object)this.canvasSize, (Object[])this.bdZ(), arg_0 -> this.a(varCs, (Integer)arg_0), n -> n + "x").a((Yq)this, f2 - 295.0f).getValue(), (zu)new Ze<net.badlion.a.Cs.a>(LC.b((String)"Mirror", (Object[])new Object[0]), this.mirrorType, Cs.a.VALUES, a2 -> {
             this.mirrorType = a2;
-        }, Cs.a::getNameName).a((Yq)this, f2 - 295.0f).getValue(), (zu)new Zj(LC.b((String)"Pencil Color", (Object[])new Object[0]), this.pencilColor).aoK().a((Yq)this, f2 - 295.0f).getValue(), ((zt)((zt)((zt)((zt)new zt().R(8.0f)).a((Kj)new Kp(f2 - 295.0f + f3), (Kj)new Kp(40.0f))).a(new JV(zw.b.ROW, zw.c.FLEX_END))).Bb()).d(new zu[]{nArray != null ? ((Ay)((Ay)((Ay)new Ay().p(40.0f, 40.0f)).R(8.0f)).d(new zu[]{(zu)((Ae)new Ae(gP.vt).p(24.0f, 24.0f)).m(8.0f, 8.0f), new II(LC.b((String)"New", (Object[])new Object[0]), new String[0])})).f(() -> this.b((Cs)object)) : null, ((Ay)((Ay)((Ay)new Ay().p(40.0f, 40.0f)).R(8.0f)).d(new zu[]{(zu)((Ae)new Ae(gP.vJ).p(24.0f, 24.0f)).m(8.0f, 8.0f), new II(LC.b((String)"Save", (Object[])new Object[0]), new String[0])})).f(() -> this.a((Cs)object)), nArray != null ? ((Ay)((Ay)((Ay)new Ay().p(40.0f, 40.0f)).R(8.0f)).d(new zu[]{(zu)((Ae)new Ae(gP.vk).p(24.0f, 24.0f)).m(8.0f, 8.0f), new II(LC.b((String)"Delete", (Object[])new Object[0]), new String[0])})).f(() -> {
+        }, Cs.a::getNameName).a((Yq)this, f2 - 295.0f).getValue(), (zu)new Zj(LC.b((String)"Pencil Color", (Object[])new Object[0]), this.pencilColor).aoK().a((Yq)this, f2 - 295.0f).getValue(), ((zt)((zt)((zt)((zt)new zt().R(8.0f)).a((Kj)new Kp(f2 - 295.0f + f3), (Kj)new Kp(40.0f))).a(new JV(zw.b.ROW, zw.c.FLEX_END))).Bb()).d(new zu[]{nArray != null ? ((Ay)((Ay)((Ay)new Ay().p(40.0f, 40.0f)).R(8.0f)).d(new zu[]{(zu)((Ae)new Ae(gP.vt).p(24.0f, 24.0f)).m(8.0f, 8.0f), new II(LC.b((String)"New", (Object[])new Object[0]), new String[0])})).f(() -> this.b(varCs)) : null, ((Ay)((Ay)((Ay)new Ay().p(40.0f, 40.0f)).R(8.0f)).d(new zu[]{(zu)((Ae)new Ae(gP.vJ).p(24.0f, 24.0f)).m(8.0f, 8.0f), new II(LC.b((String)"Save", (Object[])new Object[0]), new String[0])})).f(() -> this.a(varCs)), nArray != null ? ((Ay)((Ay)((Ay)new Ay().p(40.0f, 40.0f)).R(8.0f)).d(new zu[]{(zu)((Ae)new Ae(gP.vk).p(24.0f, 24.0f)).m(8.0f, 8.0f), new II(LC.b((String)"Delete", (Object[])new Object[0]), new String[0])})).f(() -> {
             this.aaN.a(this.cbh);
             this.bec();
         }) : null, ((Ay)((Ay)((Ay)new Ay().p(40.0f, 40.0f)).R(8.0f)).d(new zu[]{(zu)((Ae)new Ae(gP.vd).p(24.0f, 24.0f)).m(8.0f, 8.0f), new II(LC.b((String)"Open Folder", (Object[])new Object[0]), new String[0])})).f(() -> {
@@ -506,7 +507,7 @@ extends Ys {
             zt zt2 = (zt)((zt)new zt().a(new JV(zw.b.ROW, zw.c.FLEX_START))).h(f - 20.0f, 1.0f, f, Float.MAX_VALUE);
             yQ3.K((zu)zt2);
             for (Ct.a a3 : (Iterable<Ct.a>) map.values()) {
-                zt2.y((zu)((Ay)((Ay)((Ay)new Ay().y((zu)((Ae)new Ae(a3.getKey()).p(64.0f, 64.0f)).m(4.0f, 4.0f))).p(72.0f, 72.0f)).i(8.0f, 2.0f, 8.0f, 8.0f)).f(() -> this.a(a3, (Cs)object)));
+                zt2.y((zu)((Ay)((Ay)((Ay)new Ay().y((zu)((Ae)new Ae(a3.getKey()).p(64.0f, 64.0f)).m(4.0f, 4.0f))).p(72.0f, 72.0f)).i(8.0f, 2.0f, 8.0f, 8.0f)).f(() -> this.a(a3, varCs)));
             }
         }
         return yO.r((Yq)this);

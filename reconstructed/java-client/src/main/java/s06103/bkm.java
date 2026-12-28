@@ -2,7 +2,7 @@ package mc;
 import com.google.common.collect.Lists;
 import java.util.List;
 
-public class bkm extends bje<we> {
+public class bkm extends bje {  // raw bje: jar has void b(we) + inherited b(we):boolean - obfuscator return-type-distinct overloads javac cannot express
    private static final jy j = new jy("textures/entity/zombie/zombie.png");
    private static final jy k = new jy("textures/entity/zombie/zombie_villager.png");
    private final bbj l;

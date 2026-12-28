@@ -22,7 +22,6 @@ public abstract class ayw extends ayl {
       this.a();
    }
 
-   @Override
    protected void a() {
       if (!this.j.h.bl().isEmpty()) {
          if (Wrapper.getInstance().getActiveModProfile().getBetterframesConfig().getCenteredPotionInventory().isFalse()

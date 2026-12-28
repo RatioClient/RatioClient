@@ -59,8 +59,8 @@ public class ag<V> extends FutureTask<V> {
    }
 
    public final ag<Void> f(ac<V> var1) {
-      ag var2 = new ag();
-      this.a(new ag.a<>(var2, var1, null));
+      ag<Void> var2 = new ag<>();
+      this.a(new ag.a<>(var2, var1));
       return var2;
    }
 

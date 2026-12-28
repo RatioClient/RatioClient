@@ -60,7 +60,7 @@ public class bgd implements bnj {
       } catch (Throwable var8) {
          b var6 = McNames.profStart(var8, "Tesselating block in world");
          c var7 = var6.a("Block being tesselated");
-         c.a(var7, var2, var1.c(), var1.c().c(var1));
+         net.badlion.clientcommon.mods.misc.CrashRef.blockDetails(var7, var2, var1.c(), var1.c().c(var1));
          throw new e(var6);
       }
    }

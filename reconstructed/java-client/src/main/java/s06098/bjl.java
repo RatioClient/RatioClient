@@ -21,7 +21,7 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 import org.lwjgl.opengl.GL11;
 
-public abstract class bjl<T extends pr> extends biv<T> {  // raw biv: jar sig biv<T>; javac-8 erasure-overload pair not accepted by javac 21
+public abstract class bjl<T extends pr> extends biv {  // raw biv required: jar has both float b(T) and inherited biv.b(T):boolean - obfuscator erasure-overload pair javac cannot express generically
    private static final Logger a = LogManager.getLogger();
    private static final blz e = new blz(16, 16);
    protected bbo f;

@@ -583,7 +583,7 @@ public class bs extends bF {
                return;
             }
 
-            LinkedList var17 = new LinkedList();
+            LinkedList<gp> var17 = new LinkedList<>();
 
             for (Xy var21 : this.v((Collection<Xy>)var15)) {
                awx var22 = this.gV(var21.ajY());

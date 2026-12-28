@@ -22,6 +22,6 @@ public abstract class aY<V> {
    protected abstract V run();
 
    public static <T> aY<T> v(co<T> var0) {
-      return new aZ(var0);
+      return new aZ<T>(var0);
    }
 }

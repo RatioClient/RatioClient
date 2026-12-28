@@ -2,6 +2,7 @@ package net.badlion.a;
 import mc.*;
 import mc.cq;
 import mc.ns;
+import static mc.cq.a.a;
 
 
 import com.google.gson.JsonParseException;
@@ -59,7 +60,7 @@ public class aD extends TypeAdapter<bgh> {
                         break;
                      case "axis":
                         String var14 = var0.nextString();
-                        var16 = cq.a.a(var14.toLowerCase());
+                        var16 = a(var14.toLowerCase());
                         if (var16 == null) {
                            throw new JsonParseException("Invalid rotation axis: " + var14);
                         }

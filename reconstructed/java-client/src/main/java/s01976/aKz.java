@@ -71,7 +71,7 @@ public class aKz {
       char var4 = '\n';
       boolean var5 = false;
       boolean var6 = false;
-      ArrayList var7 = new ArrayList();
+      ArrayList<Character> var7 = new ArrayList<>();
 
       for (char var11 : var0.toCharArray()) {
          if (var3) {
@@ -88,7 +88,7 @@ public class aKz {
                   break;
                case ']':
                   if (!var7.isEmpty()) {
-                     for (char var13 : (Iterable<char>)(var7)) {
+                     for (char var13 : var7) {
                         var1.append(var13);
                      }
 

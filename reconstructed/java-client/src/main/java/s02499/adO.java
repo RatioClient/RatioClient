@@ -38,7 +38,7 @@ public class adO {
       this.aWZ = this.fC("stats");
    }
 
-   public void auq() {
+   public void auq() throws IOException {
       if (!Files.exists(this.aWZ)) {
          Files.createDirectories(this.aWZ);
       }

@@ -24,7 +24,7 @@ public class xw extends qH {
    public xw(net.badlion.clientcommon.util.cx<Boolean> var1) {
       this.Ln = var1;
       IS var2 = db.getInstance().fI().zX();
-      ArrayList var3 = new ArrayList();
+      ArrayList<String> var3 = new ArrayList<>();
 
       for (IR var5 : var2.HY()) {
          var3.add(var5.getName());
@@ -50,7 +50,7 @@ public class xw extends qH {
                   .d(
                      new zu[]{
                         new Ah(LC.b("Style Base:")).bT("popup-menu-vertical-label"),
-                        this.Iq = new Dz<>(var3.get(0), var3.toArray(new String[0])).bT("create-theme-dropdown")
+                        this.Iq = new Dz<String>(var3.get(0), var3.toArray(new String[0])).bT("create-theme-dropdown")
                      }
                   ),
                ((Ab)new Ab().bT("popup-menu-footer"))

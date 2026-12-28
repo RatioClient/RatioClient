@@ -81,7 +81,7 @@ public class Ly {
    }
 
    public <V> void a(String var1, net.badlion.clientcommon.util.aB<V> var2) {
-      Objects.requireNonNull(this.cT(var1), var1).a(var2);
+      Objects.requireNonNull(this.<V>cT(var1), var1).a(var2);
    }
 
    public void Ma() {
@@ -223,11 +223,11 @@ public class Ly {
          return var0.arW;
       }
 
-      static void a(a<?> var0, Object var1) {
+      static void a(a var0, Object var1) {
          var0.set(var1);
       }
 
-      static void a(a<?> var0, Throwable var1) {
+      static void a(a var0, Throwable var1) {
          var0.setException(var1);
       }
 

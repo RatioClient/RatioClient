@@ -30,4 +30,8 @@ public class bis extends bjo<vo> {
    protected jy a(vo var1) {
       return ais.bhn.aGs() ? ((aQl)ais.bhn.aGt()).getResourceLocation() : a;
    }
+
+   protected jy a(pk var1) {
+      return this.a((vo)var1);
+   }
 }

@@ -476,12 +476,12 @@ public final class zx {
          }
       }
 
-      Multimap<String, String> var18 = this.B();
+      Multimap<String, qd> var18 = this.B();
       if (!var18.isEmpty() && (var15 & 2) == 0) {
          var3.add("");
 
-         for (Entry<String, String> var24 : var18.entries()) {
-            qd var27 = (qd)var24.getValue();
+         for (Entry<String, qd> var24 : var18.entries()) {
+            qd var27 = var24.getValue();
             double var10 = var27.d();
             if (var27.a() == zw.f) {
                var10 += ack.a(this, pw.a);

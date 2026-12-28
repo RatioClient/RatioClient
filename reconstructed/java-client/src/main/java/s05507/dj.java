@@ -208,7 +208,7 @@ public class dj extends bF {
       }
 
       if (var1 instanceof fq) {
-         LinkedList var27 = new LinkedList();
+         LinkedList<Long> var27 = new LinkedList<>();
          long var29 = System.currentTimeMillis();
          synchronized (this.bIO) {
             for (Entry var34 : this.bIO.entrySet()) {
@@ -235,7 +235,7 @@ public class dj extends bF {
                var36.lastTick = var29;
             }
 
-            for (long var35 : (Iterable<long>)(var27)) {
+            for (long var35 : var27) {
                this.bIO.remove(var35);
             }
          }

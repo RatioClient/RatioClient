@@ -125,11 +125,15 @@ public abstract class aO<T extends bF> extends Ys {
    }
 
    public void lock() {
-      aP var1 = new aP(this);
-      this.lock(var1);
+      this.lock(new aO.a<T>() {
+         @Override
+         public boolean K(T var1) {
+            return true;
+         }
+      });
    }
 
-   public void lock(aO.a<bF> var1) {
+   public void lock(aO.a<T> var1) {
       Yl var2 = net.badlion.a.db.getInstance().getWrapper().getActiveModProfile();
       if (this.box != null) {
          var2.unregisterBox(this.box);
@@ -138,7 +142,7 @@ public abstract class aO<T extends bF> extends Ys {
 
       ArrayList var3 = new ArrayList();
 
-      for (bF var5 : this.childMods) {
+      for (T var5 : this.childMods) {
          if (var1.K(var5)) {
             var3.add(var5.mz());
             var2.unregisterBox(var5.mz());

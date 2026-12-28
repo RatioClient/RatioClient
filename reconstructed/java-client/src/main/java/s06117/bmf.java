@@ -224,6 +224,11 @@ public class bmf {
 
          return var2;
       }
+
+      @Override
+      public int compareTo(bmf.a var1) {
+         return this.a(var1);
+      }
    }
 
    public static class b {

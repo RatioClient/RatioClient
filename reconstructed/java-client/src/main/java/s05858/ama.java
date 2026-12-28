@@ -52,7 +52,13 @@ public class ama {
    }
 
    private List<Iterable<Comparable>> e() {
-      return cG.c(this.properties);
+      List<Iterable<Comparable>> var1 = Lists.newArrayList();
+
+      for (int var2 = 0; var2 < this.properties.size(); var2++) {
+         var1.add((Iterable<Comparable>)this.properties.get(var2).c());
+      }
+
+      return var1;
    }
 
    public alz b() {

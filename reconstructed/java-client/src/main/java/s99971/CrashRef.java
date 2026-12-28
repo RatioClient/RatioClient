@@ -3,6 +3,8 @@ package net.badlion.clientcommon.mods.misc;
 import mc.b;
 import mc.c;
 import mc.e;
+import mc.cj;
+import mc.afh;
 
 public final class CrashRef {
    private CrashRef() {
@@ -22,5 +24,9 @@ public final class CrashRef {
 
    public static RuntimeException asThrow(Object crash) {
       return new e((b)crash);
+   }
+
+   public static void blockDetails(Object category, cj pos, afh block, int metadata) {
+      c.a((c)category, pos, block, metadata);
    }
 }

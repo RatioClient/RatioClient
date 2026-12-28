@@ -149,7 +149,7 @@ public abstract class adz {
    private <K, V> void a(Map<K, V> var1, K var2, V var3, adL<? super V, ? super V, ? extends V> var4) {
       Objects.requireNonNull(var4);
       Objects.requireNonNull(var3);
-      Object var5 = var1.get(var2);
+      V var5 = var1.get(var2);
       Object var6 = var5 == null ? var3 : var4.apply(var5, var3);
       if (var6 == null) {
          var1.remove(var2);

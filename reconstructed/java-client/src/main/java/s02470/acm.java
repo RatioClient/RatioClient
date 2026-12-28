@@ -46,6 +46,10 @@ public class acm extends acg {
          this.username = var2;
       }
 
+      a(String var1, String var2, acn var3) {
+         this(var1, var2);
+      }
+
       public String asM() {
          return this.gamemode;
       }

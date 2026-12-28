@@ -231,10 +231,10 @@ public class aah extends Ys {
 
       Object var13 = var10 == null ? db.minecraft.a(var1, db.minecraft.kA(), var2).getModel() : var10;
       boolean var14 = false;
-      List var15;
+      List<aah.a> var15;
       if (var9 && var12) {
-         var15 = new ArrayList();
-         List var16 = (List)this.modelToProcessedLinesCache.getIfPresent(var13);
+         var15 = new ArrayList<>();
+         List<aah.a> var16 = (List<aah.a>)this.modelToProcessedLinesCache.getIfPresent(var13);
          if (var16 != null) {
             var14 = true;
             var15 = var16;
@@ -258,8 +258,8 @@ public class aah extends Ys {
       if (var9) {
          db.jb.m(1, true);
          if (!var14 && var12) {
-            var15 = this.calculateLines(var1, (List<aah.a>)var15, var35);
-            this.modelToProcessedLinesCache.put(var13, (List<a>)(var15));
+            var15 = this.calculateLines(var1, var15, var35);
+            this.modelToProcessedLinesCache.put(var13, var15);
          }
 
          for (aah.a var19 : var15) {
