@@ -134,7 +134,7 @@ public class aQ extends bew implements ahX {
    @Override
    public void dO() {
       auh var1 = ave.A().s;
-      if (var1 != null && var1.a == Enum.valueOf(a.class, "c") && var1.d != null && (var1.d instanceof wn || var1.d instanceof ps)) {
+      if (var1 != null && var1.a == auh.a.c && var1.d != null && (var1.d instanceof wn || var1.d instanceof ps)) {
          db.getInstance().fC().wr().q(var1.d.getBadlionEntity());
       }
    }

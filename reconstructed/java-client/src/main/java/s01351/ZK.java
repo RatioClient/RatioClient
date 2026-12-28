@@ -3,6 +3,7 @@ import mc.*;
 
 
 import java.io.File;
+import java.io.IOException;
 import java.io.InputStream;
 
 class ZK implements VM {
@@ -12,7 +13,7 @@ class ZK implements VM {
    }
 
    @Override
-   public VN f(InputStream var1) {
+   public VN f(InputStream var1) throws IOException {
       return null;
    }
 

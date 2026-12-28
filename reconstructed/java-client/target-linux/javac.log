@@ -13,12 +13,12 @@ import sun.misc.Unsafe;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05052/e.java:7: warning: FwDispatcher is internal proprietary API and may be removed in a future release
 import sun.awt.FwDispatcher;
               ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05507/dj.java:219: error: incompatible types: Object cannot be converted to Long
-                        var27.add(var34.getKey());
-                                              ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05507/dj.java:228: error: incompatible types: Object cannot be converted to Long
-                        var27.add(var34.getKey());
-                                              ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03419/auh.java:37: error: variable FQ might not have been initialized
+   }
+   ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03419/auh.java:46: error: variable FQ might not have been initialized
+   }
+   ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06188/eu.java:150: error: incompatible types: eu cannot be converted to JsonElement
                   var5.add(this.deserialize(var7, var7.getClass(), var3));
                                             ^
@@ -28,12 +28,6 @@ import sun.awt.FwDispatcher;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01393/a.java:60: error: incompatible types: Class<d> cannot be converted to Class<? extends b>
       return new k<net.badlion.a.b>().a("box", net.badlion.a.b.class).a("grouped", h.class).a("computed", d.class);
                                                                                                            ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05539/o.java:45: error: incompatible types: MutableBoolean cannot be converted to String
-                        .ck(g.b.a(var3))
-                                 ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06235/vo.java:403: error: 'void' type not allowed here
-               } else if (this.d.h(this.j) > 256.0 && this.i++ >= 30 && this.j.b(this.d)) {
-                                                                                ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03754/by.java:20: error: no suitable method found for a(cq,cq)
       return !var5.c().k().b() || ahu.a.a(var5.c(), var2.aP()) == var5;
                                        ^
@@ -109,9 +103,9 @@ import sun.awt.FwDispatcher;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s01491/aBr.java:158: error: incompatible types: Set<Entry<UA,Set<Vector2i>>> cannot be converted to Iterable<Entry>
             for (Entry var37 : (Iterable<Entry>) var33.entrySet()) {
                                                                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02242/aQ.java:137: error: incomparable types: mc.auh.a and mc.wn.a
-      if (var1 != null && var1.a == Enum.valueOf(a.class, "c") && var1.d != null && (var1.d instanceof wn || var1.d instanceof ps)) {
-                                 ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s02242/aQ.java:137: error: non-static variable a cannot be referenced from a static context
+      if (var1 != null && var1.a == auh.a.c && var1.d != null && (var1.d instanceof wn || var1.d instanceof ps)) {
+                                       ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05670/ar.java:28: error: incompatible types: as cannot be converted to TypeAdapter<T>
          return new as(this, var4);
                 ^
@@ -142,35 +136,9 @@ import sun.awt.FwDispatcher;
   required: aw
   found:    float,FloatControl
   reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06157/bpx$1.java:13: error: constructor a in class bpx.a cannot be applied to given types;
-      bpx.a(this.this$0, this.this$0.new a(null));
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06157/bpx$1.java:13: error: bpx.a() has private access in bpx.a
+      bpx.a(this.this$0, this.this$0.new a());
                                      ^
-  required: no arguments
-  found:    <null>
-  reason: actual and formal argument lists differ in length
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06157/bpx$1.java:14: error: no suitable method found for a(bpx,boolean)
-      bpx.a(this.this$0, true);
-         ^
-    method bpx.a(bpg,float) is not applicable
-      (argument mismatch; bpx cannot be converted to bpg)
-    method bpx.a(bpj,bpw) is not applicable
-      (argument mismatch; bpx cannot be converted to bpj)
-    method bpx.a(bpj,int) is not applicable
-      (argument mismatch; bpx cannot be converted to bpj)
-    method bpx.a(wn,float) is not applicable
-      (argument mismatch; bpx cannot be converted to wn)
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06157/bpx$1.java:15: error: incompatible types: bpx cannot be converted to bpj
-      bpx.b(this.this$0).setMasterVolume(bpx.a(this.this$0).a(bpg.a));
-                ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06157/bpx$1.java:15: error: no suitable method found for a(bpx)
-      bpx.b(this.this$0).setMasterVolume(bpx.a(this.this$0).a(bpg.a));
-                                            ^
-    method bpx.a(bpg) is not applicable
-      (argument mismatch; bpx cannot be converted to bpg)
-    method bpx.a(bpj) is not applicable
-      (argument mismatch; bpx cannot be converted to bpj)
-    method bpx.a(jy) is not applicable
-      (argument mismatch; bpx cannot be converted to jy)
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s00212/Dj.java:26: error: cannot infer type arguments for DD<>
       return (De<T, ?>)new DD<>(var1, new Dl(this)).l(new Dk(this, var1)).s(this.nk().Ky(), this.nl().Ky());
                        ^
@@ -365,12 +333,9 @@ import sun.awt.FwDispatcher;
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s03476/avl.java:21: error: incompatible types: Object cannot be converted to avo
       for (net.badlion.a.avo var3 : net.badlion.a.ava.d(this.civ)) {
                                                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06243/yv.java:21: error: b has private access in afh
-         if (var5.a == a.b) {
-                        ^
-/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06243/yv.java:21: error: incomparable types: a and yz
-         if (var5.a == a.b) {
-                    ^
+/home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s06243/yv.java:21: error: non-static variable a cannot be referenced from a static context
+         if (var5.a == auh.a.b) {
+                          ^
 /home/z/work/extract/WingClient/reconstructed/java-client/src/main/java/s05120/Launch.java:256: warning: Unsafe is internal proprietary API and may be removed in a future release
          Field var0 = Unsafe.class.getDeclaredField("theUnsafe");
                       ^
@@ -440,5 +405,5 @@ Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-64 errors
+58 errors
 14 warnings

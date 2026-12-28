@@ -17,11 +17,12 @@ import mc.pm;
 
 import com.google.common.base.Preconditions;
 import java.io.File;
+import java.io.IOException;
 import java.io.InputStream;
 
 public class aPw implements VM {
    @Override
-   public VN f(InputStream var1) {
+   public VN f(InputStream var1) throws IOException {
       return new aPx(dx.a(var1));
    }
 

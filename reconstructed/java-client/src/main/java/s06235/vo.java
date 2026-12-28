@@ -400,7 +400,7 @@ public class vo extends vv {
                   }
 
                   this.i = 0;
-               } else if (this.d.h(this.j) > 256.0 && this.i++ >= 30 && this.j.b(this.d)) {
+               } else if (this.d.h(this.j) > 256.0 && this.i++ >= 30 && this.j.b((pk)this.d)) {
                   this.i = 0;
                }
             }

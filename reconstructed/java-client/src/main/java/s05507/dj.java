@@ -211,7 +211,7 @@ public class dj extends bF {
          LinkedList<Long> var27 = new LinkedList<>();
          long var29 = System.currentTimeMillis();
          synchronized (this.bIO) {
-            for (Entry var34 : this.bIO.entrySet()) {
+            for (Entry<Long, dj.b> var34 : this.bIO.entrySet()) {
                dj.b var36 = (dj.b)var34.getValue();
                if (var36.time != -1L) {
                   if (--var36.currentTime <= 0L) {

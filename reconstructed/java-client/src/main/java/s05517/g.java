@@ -308,8 +308,8 @@ public class g extends Ys {
       @aBP
       private String titleMessage = "";
 
-      static MutableBoolean a(b var0) { return var0.useRegex; }
-      static MutableBoolean b(b var0) { return var0.containsMatching; }
+      static String a(b var0) { return var0.key; }
+      static MutableBoolean b(b var0) { return var0.useRegex; }
       static MutableBoolean c(b var0) { return var0.containsMatching; }
       static MutableBoolean d(b var0) { return var0.caseSensitive; }
       static g.a e(b var0) { return var0.action; }

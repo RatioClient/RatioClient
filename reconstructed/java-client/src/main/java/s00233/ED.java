@@ -10,6 +10,7 @@ class ED {
    static final int[] Xs;
 
    static {
+      Xs = new int[Ah.a.values().length];
       try {
          Xs[Ah.a.ZERO.ordinal()] = 1;
       } catch (NoSuchFieldError var29) {

@@ -52,7 +52,7 @@ public class afC {
       return this.soundVolume;
    }
 
-   public InputStream axG() {
+   public InputStream axG() throws IOException {
       File var1 = this.bbQ;
       if (var1 != null) {
          try {

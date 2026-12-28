@@ -28,6 +28,24 @@ import paulscode.sound.codecs.CodecJOrbis;
 import paulscode.sound.libraries.LibraryLWJGLOpenAL;
 
 public class bpx {
+   static bpx.a a(bpx var0, bpx.a var1) {
+      var0.e = var1;
+      return var1;
+   }
+
+   static boolean a(bpx var0, boolean var1) {
+      var0.f = var1;
+      return var1;
+   }
+
+   static avh a(bpx var0) {
+      return var0.d;
+   }
+
+   static bpx.a b(bpx var0) {
+      return var0.e;
+   }
+
    static org.apache.logging.log4j.Logger g() {
       return b;
    }

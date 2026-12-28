@@ -138,6 +138,8 @@ public class afx extends Ys {
                FloatControl var8 = (FloatControl)var7.getControl(Type.MASTER_GAIN);
                var8.setValue(var2.axF().getValue() - 30.0F);
                var7.start();
+            } catch (Exception var19) {
+               LOGGER.error("Could not play kill sound", var19);
             }
          }
       }

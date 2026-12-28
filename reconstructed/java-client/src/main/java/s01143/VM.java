@@ -3,10 +3,11 @@ import mc.*;
 
 
 import java.io.File;
+import java.io.IOException;
 import java.io.InputStream;
 
 public interface VM {
-   VN f(InputStream var1);
+   VN f(InputStream var1) throws IOException;
 
    VN l(File var1);
 

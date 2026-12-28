@@ -231,10 +231,9 @@ extends bF {
                     this.c(this.customModText.bhT(), this.customModText.bhS(), bl2);
                     this.customModText.a(this.aUF, bl);
                 } else {
-                    int n;
                     String string = LC.b((String)"Uptime", (Object[])new Object[0]) + (this.graphicModeSettings.jk().isTrue() ? ":" : "");
                     String string2 = bl3 ? LC.b((String)"Uptime", (Object[])new Object[0]) : (this.showPrefix.isTrue() ? string + " " + this.bfX() : this.bfX());
-                    int n2 = this.dynamicSizing.isFalse() ? (this.formatType == a.TEXT ? 210 : 170) : (n = db.minecraft.UO().cq(string2) * 2 + 15);
+                    int n = this.dynamicSizing.isFalse() ? (this.formatType == a.TEXT ? 210 : 170) : db.minecraft.UO().cq(string2) * 2 + 15;
                     if (bl3) {
                         n = this.ayg();
                     } else if (this.bfE()) {
