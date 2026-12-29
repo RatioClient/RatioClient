@@ -29,7 +29,7 @@ public class bna implements bnk {
    }
 
    @Override
-   public InputStream getInputStreamIfExists(jy var1) {
+   public InputStream getInputStreamIfExists(jy var1) throws FileNotFoundException {
       InputStream var2 = this.d(var1);
       return var2 != null ? var2 : this.c(var1);
    }
@@ -50,7 +50,7 @@ public class bna implements bnk {
    }
 
    @Override
-   public InputStream a(jy var1) {
+   public InputStream a(jy var1) throws FileNotFoundException {
       InputStream var2 = this.getInputStreamIfExists(var1);
       if (var2 == null) {
          throw new FileNotFoundException(var1.a());
@@ -59,7 +59,7 @@ public class bna implements bnk {
       }
    }
 
-   public InputStream c(jy var1) {
+   public InputStream c(jy var1) throws FileNotFoundException {
       File var2 = this.b.get(var1.toString());
       return var2 != null && var2.isFile() ? new FileInputStream(var2) : null;
    }
@@ -99,7 +99,7 @@ public class bna implements bnk {
    }
 
    @Override
-   public <T extends bnw> T a(bny var1, String var2) {
+   public <T extends bnw> T a(bny var1, String var2) throws java.io.IOException {
       try {
          FileInputStream var3 = new FileInputStream(this.b.get("pack.mcmeta"));
          return bmx.a(var1, var3, var2);
@@ -111,7 +111,7 @@ public class bna implements bnk {
    }
 
    @Override
-   public BufferedImage a() {
+   public BufferedImage a() throws java.io.IOException {
       return bml.a(bna.class.getResourceAsStream("/" + new jy("pack.png").a()));
    }
 

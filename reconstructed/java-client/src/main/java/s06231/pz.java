@@ -197,7 +197,7 @@ public class pz {
       }
    }
 
-   public static List<pz.a> b(em var0) {
+   public static List<pz.a> b(em var0) throws java.io.IOException {
       ArrayList var1 = null;
 
       for (byte var2 = var0.readByte(); var2 != 127; var2 = var0.readByte()) {

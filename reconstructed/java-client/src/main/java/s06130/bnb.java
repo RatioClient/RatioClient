@@ -4,6 +4,7 @@ import java.io.ByteArrayOutputStream;
 import java.io.FileNotFoundException;
 import java.io.InputStream;
 import java.io.PrintStream;
+import java.io.IOException;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Set;
@@ -52,7 +53,7 @@ public class bnb implements bni {
    }
 
    @Override
-   public bnh a(jy var1) {
+   public bnh a(jy var1) throws java.io.FileNotFoundException {
       bnh var2 = this.getResourceIfExists(var1);
       if (var2 == null) {
          throw new FileNotFoundException(var1.toString());
@@ -99,7 +100,7 @@ public class bnb implements bni {
    }
 
    @Override
-   public List<InputStream> getAllStreams(jy var1) {
+   public List<InputStream> getAllStreams(jy var1) throws java.io.IOException {
       ArrayList var2 = new ArrayList(this.a.size());
       int var3 = 0;
 
@@ -119,7 +120,7 @@ public class bnb implements bni {
    }
 
    @Override
-   public List<bgm> getAllBlockDefinitions(jy var1) {
+   public List<bgm> getAllBlockDefinitions(jy var1) throws IOException {
       ArrayList var2 = Lists.newArrayList();
 
       for (int var3 = 0; var3 < this.a.size(); var3++) {

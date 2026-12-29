@@ -1,4 +1,6 @@
 package net.badlion.a;
+
+import java.util.List;
 import mc.*;
 import mc.bgr.b;
 import mc.adp;
@@ -89,7 +91,7 @@ public class aPH implements Wd {
    }
 
    public aQl a(@NotNull Vg var1, int var2, String var3) {
-      for (blb var5 : this.cVN.getLayerRenderers()) {
+      for (blb var5 : (List<blb>)this.cVN.getLayerRenderers()) {
          if (var5 instanceof bkn) {
             zx var6 = ((aOO)var1).bJi();
             return new aQl(((bkn)var5).getArmorResource(null, var6, var2, var3));

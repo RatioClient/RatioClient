@@ -58,7 +58,7 @@ public class bma extends bme {
    }
 
    @Override
-   public void a(bni var1) {
+   public void a(bni var1) throws java.io.IOException {
       if (this.l == null && this.f != null) {
          super.a(var1);
       }
@@ -81,7 +81,4 @@ public class bma extends bme {
       return null;
    }
 
-   public bma(java.io.File var1, String var2, jy var3, net.optifine.player.CapeImageBuffer var4) {
-      super(var3);
-   }
 }

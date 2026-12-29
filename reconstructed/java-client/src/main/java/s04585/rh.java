@@ -7,7 +7,7 @@ public class rh extends qW {
 
    public rh() {
       super("profile-side-menu");
-      Ew var1 = new Ew();
+      Ew<Ew<?>> var1 = new Ew<>(); // raw Ew erases sk()'s EN return, breaking the method-ref
       var1.d(new zu[]{this.BX = new zV().bT("profile-side-menu-scrollable").n(this.bo("profile-side-menu-profile"))});
       var1.a(aHj.PROFILES);
       var1.sk().B(this.BX::aK);

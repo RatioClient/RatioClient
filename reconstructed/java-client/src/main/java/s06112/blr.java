@@ -27,7 +27,7 @@ public class blr {
    private float j;
    private float k;
 
-   public blr(bmj var1, bni var2, bfw var3, jy var4) {
+   public blr(bmj var1, bni var2, bfw var3, jy var4) throws java.io.IOException {
       this.b = var2;
       this.a = var3;
       this.j = 0.0F;
@@ -39,7 +39,7 @@ public class blr {
       this.a(var1, var4);
    }
 
-   public void a(bmj var1, jy var2) {
+   public void a(bmj var1, jy var2) throws java.io.IOException {
       JsonParser var3 = new JsonParser();
       InputStream var4 = null;
 

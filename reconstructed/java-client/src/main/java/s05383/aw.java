@@ -53,6 +53,10 @@ public class aw extends Ys {
       return var0.intensity;
    }
 
+   static void b(float var0, FloatControl var1) {
+      a(var0, var1);
+   }
+
    static MutableDouble b(aw var0) {
       return var0.volume;
    }

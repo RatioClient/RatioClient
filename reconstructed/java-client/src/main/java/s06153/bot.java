@@ -164,7 +164,7 @@ public class bot {
       var1.arriveAndAwaitAdvance();
    }
 
-   public bgl c(jy var1) {
+   public bgl c(jy var1) throws java.io.FileNotFoundException {
       String var2 = var1.a();
       if ("builtin/generated".equals(var2)) {
          return o;

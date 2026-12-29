@@ -7,7 +7,7 @@ import net.badlion.clientcommon.util.aT;
 public interface bnh {
    jy a();
 
-   InputStream b();
+   InputStream b() throws IOException;
 
    boolean c();
 

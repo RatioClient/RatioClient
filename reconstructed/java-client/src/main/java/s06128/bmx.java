@@ -34,7 +34,7 @@ public abstract class bmx implements bnk {
    }
 
    @Override
-   public InputStream getInputStreamIfExists(jy var1) {
+   public InputStream getInputStreamIfExists(jy var1) throws FileNotFoundException {
       return this.getInputStreamByNameIfExists(c(var1));
    }
 
@@ -86,7 +86,7 @@ public abstract class bmx implements bnk {
    }
 
    @Override
-   public InputStream a(jy var1) {
+   public InputStream a(jy var1) throws FileNotFoundException {
       InputStream var2 = this.getInputStreamIfExists(var1);
       if (var2 == null) {
          throw new FileNotFoundException(var1.toString());
@@ -111,7 +111,7 @@ public abstract class bmx implements bnk {
    }
 
    @Override
-   public <T extends bnw> T a(bny var1, String var2) {
+   public <T extends bnw> T a(bny var1, String var2) throws java.io.IOException {
       return a(var1, this.a("pack.mcmeta"), var2);
    }
 
@@ -132,7 +132,7 @@ public abstract class bmx implements bnk {
    }
 
    @Override
-   public BufferedImage a() {
+   public BufferedImage a() throws java.io.IOException {
       BufferedImage var3;
       try (InputStream var1 = this.a("pack.png")) {
          var3 = m.g(bml.a(var1));

@@ -4,6 +4,7 @@ import mc.*;
 
 import java.io.DataInputStream;
 import java.io.DataOutputStream;
+import java.io.IOException;
 import java.nio.Buffer;
 import java.nio.ByteBuffer;
 import java.nio.IntBuffer;
@@ -26,7 +27,7 @@ public class aes {
       this.aYP = BufferUtils.createByteBuffer(var1 * 6);
    }
 
-   public void a(DataOutputStream var1) {
+   public void a(DataOutputStream var1) throws IOException {
       var1.writeInt(this.count);
 
       for (int var2 = 0; var2 < this.count; var2++) {
@@ -42,7 +43,7 @@ public class aes {
       }
    }
 
-   public static aes d(DataInputStream var0) {
+   public static aes d(DataInputStream var0) throws IOException {
       int var1 = var0.readInt();
       aes var2 = new aes(var1);
       var2.count = var1;

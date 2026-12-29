@@ -4,6 +4,7 @@ import mc.*;
 
 import java.io.DataInputStream;
 import java.io.DataOutputStream;
+import java.io.IOException;
 import java.nio.Buffer;
 import java.nio.ByteBuffer;
 import java.util.ArrayList;
@@ -167,7 +168,7 @@ public class adZ {
       return new aex(var7, var6, db.minecraft.Vr().f(this.minX, this.minY, this.minZ, this.maxX, this.maxY, this.maxZ));
    }
 
-   public void a(DataOutputStream var1) {
+   public void a(DataOutputStream var1) throws IOException {
       var1.write(this.aXE);
       this.aXz.write(var1);
       this.aXB.a(var1);
@@ -183,7 +184,7 @@ public class adZ {
       this.a(var1, this.aXD);
    }
 
-   public static adZ c(DataInputStream var0) {
+   public static adZ c(DataInputStream var0) throws IOException {
       byte var1 = var0.readByte();
       adV var2 = adV.b(var0);
       adZ var3 = new adZ(var1, var2);
@@ -201,7 +202,7 @@ public class adZ {
       return var3;
    }
 
-   private void a(DataOutputStream var1, aeb[] var2) {
+   private void a(DataOutputStream var1, aeb[] var2) throws IOException {
       int var3 = 0;
 
       for (aeb var7 : var2) {
@@ -217,7 +218,7 @@ public class adZ {
       var1.writeShort(var3);
    }
 
-   private static void a(DataInputStream var0, aeb[] var1, int var2) {
+   private static void a(DataInputStream var0, aeb[] var1, int var2) throws IOException {
       for (int var4 = 0; var4 < var1.length; var4++) {
          var4 += var0.readShort();
          if (var4 >= var1.length) {
