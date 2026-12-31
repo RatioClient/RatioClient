@@ -26,7 +26,7 @@ public abstract class axT {
       this.data = var1;
    }
 
-   public Collection<axS> bmz() {
+   public Collection<axS> bmz() throws axT.a {
       try {
          return this.bmA();
       } catch (Throwable var2) {
@@ -34,7 +34,7 @@ public abstract class axT {
       }
    }
 
-   protected abstract Collection<axS> bmA();
+   protected abstract Collection<axS> bmA() throws IOException;
 
    public static Optional<Collection<axS>> ld(String var0) {
       for (Pair var4 : cno) {

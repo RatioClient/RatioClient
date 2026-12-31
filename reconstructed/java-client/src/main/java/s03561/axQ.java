@@ -1,4 +1,5 @@
 package net.badlion.a;
+import java.io.IOException;
 import mc.*;
 
 
@@ -43,7 +44,7 @@ public class axQ {
    public axQ() {
    }
 
-   public void a(net.badlion.a.ayo var1, boolean var2) {
+   public void a(net.badlion.a.ayo var1, boolean var2) throws IOException {
       net.badlion.a.ays.comment("waypoint color");
       var1.J(this.color);
       net.badlion.a.ays.comment("text marker enabled");
@@ -96,7 +97,7 @@ public class axQ {
       }
    }
 
-   public static axQ a(axU var0, boolean var1, int var2) {
+   public static axQ a(axU var0, boolean var1, int var2) throws IOException {
       axQ var3 = new axQ();
       var3.color = var0.bmF();
       var3.textMarker.setValue(var0.bmB());

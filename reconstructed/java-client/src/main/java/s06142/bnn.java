@@ -44,7 +44,7 @@ public class bnn implements bng {
    }
 
    @Override
-   public bnh getResourceImage(jy var1) {
+   public bnh getResourceImage(jy var1) throws FileNotFoundException {
       bni var2 = this.c.get(var1.b());
       if (var2 != null) {
          return var2.getResourceImage(var1);
@@ -54,13 +54,13 @@ public class bnn implements bng {
    }
 
    @Override
-   public bnh getResourceIfExists(jy var1) {
+   public bnh getResourceIfExists(jy var1) throws FileNotFoundException {
       bni var2 = this.c.get(var1.b());
       return var2 != null ? var2.getResourceIfExists(var1) : null;
    }
 
    @Override
-   public InputStream openStreamIfExists(jy var1) {
+   public InputStream openStreamIfExists(jy var1) throws FileNotFoundException {
       bni var2 = this.c.get(var1.b());
       return var2 != null ? var2.openStreamIfExists(var1) : null;
    }
@@ -86,7 +86,7 @@ public class bnn implements bng {
    }
 
    @Override
-   public bgl getModelBlock(jy var1) {
+   public bgl getModelBlock(jy var1) throws IOException {
       bni var2 = this.c.get(var1.b());
       if (var2 != null) {
          return var2.getModelBlock(var1);
@@ -106,7 +106,7 @@ public class bnn implements bng {
    }
 
    @Override
-   public List<bnh> b(jy var1) {
+   public List<bnh> b(jy var1) throws FileNotFoundException {
       bni var2 = this.c.get(var1.b());
       if (var2 != null) {
          return var2.b(var1);

@@ -127,7 +127,7 @@ public class Ct {
       this.aaQ.put(var4.getKey(), new Ct.a(var4.Da(), var2, var3, var4.getKey(), var1, var4.getFile()));
    }
 
-   public Ct.a c(int[] var1, int var2, int var3) {
+   public Ct.a c(int[] var1, int var2, int var3) throws Throwable {
       if (this.aaP == null) {
          throw new Throwable(LC.b("Cross hair folder not available."));
       } else {

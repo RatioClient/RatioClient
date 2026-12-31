@@ -35,7 +35,7 @@ public class aeq {
       this.aYJ = var1;
    }
 
-   public List<adZ> a(adW var1, Executor var2, aen var3, int var4, int var5) {
+   public List<adZ> a(adW var1, Executor var2, aen var3, int var4, int var5) throws adX {
       Yh[] var6;
       try {
          Semaphore var7 = adT.aXq;

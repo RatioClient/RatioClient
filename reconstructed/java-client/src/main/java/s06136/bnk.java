@@ -21,9 +21,9 @@ public interface bnk {
 
    InputStream getInputStreamIfExists(jy var1) throws FileNotFoundException;
 
-   bgm getBlockDefinitionIfExists(jy var1);
+   bgm getBlockDefinitionIfExists(jy var1) throws IOException;
 
-   bgl getModelBlockIfExists(jy var1);
+   bgl getModelBlockIfExists(jy var1) throws IOException;
 
-   aT getImageDataIfExists(jy var1);
+   aT getImageDataIfExists(jy var1) throws FileNotFoundException;
 }

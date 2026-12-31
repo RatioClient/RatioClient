@@ -2,6 +2,7 @@ package net.badlion.a;
 import mc.*;
 
 
+import java.io.IOException;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonToken;
 import com.google.gson.stream.JsonWriter;
@@ -11,7 +12,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class agP {
-   public static List<agO> gf(String var0) {
+   public static List<agO> gf(String var0) throws IOException {
       ArrayList var1 = new ArrayList();
       JsonReader var2 = new JsonReader(new StringReader(var0));
       var2.beginArray();
@@ -24,7 +25,7 @@ public class agP {
       return var1;
    }
 
-   private static agO A(JsonReader var0) {
+   private static agO A(JsonReader var0) throws IOException {
       agO var1 = new agO();
       var0.beginObject();
 
@@ -75,7 +76,7 @@ public class agP {
       return var1;
    }
 
-   public static String N(List<agO> var0) {
+   public static String N(List<agO> var0) throws IOException {
       StringWriter var1 = new StringWriter();
       JsonWriter var2 = new JsonWriter(var1);
       var2.beginArray();
@@ -88,7 +89,7 @@ public class agP {
       return var1.toString();
    }
 
-   private static void a(agO var0, JsonWriter var1) {
+   private static void a(agO var0, JsonWriter var1) throws IOException {
       var1.beginObject();
       var1.name("realTimestamp").value(var0.getTime());
       var1.name("value");

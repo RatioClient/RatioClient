@@ -30,7 +30,7 @@ public class bnb implements bni {
    }
 
    @Override
-   public bnh getResourceIfExists(jy var1) {
+   public bnh getResourceIfExists(jy var1) throws FileNotFoundException {
       jy var2 = c(var1);
       InputStream var3 = null;
 
@@ -63,7 +63,7 @@ public class bnb implements bni {
    }
 
    @Override
-   public bnh getResourceImage(jy var1) {
+   public bnh getResourceImage(jy var1) throws FileNotFoundException {
       jy var2 = c(var1);
       InputStream var3 = null;
 
@@ -85,7 +85,7 @@ public class bnb implements bni {
    }
 
    @Override
-   public InputStream openStreamIfExists(jy var1) {
+   public InputStream openStreamIfExists(jy var1) throws FileNotFoundException {
       List var2 = this.a;
 
       for (int var3 = var2.size() - 1; var3 >= 0; var3--) {
@@ -139,7 +139,7 @@ public class bnb implements bni {
    }
 
    @Override
-   public bgl getModelBlock(jy var1) {
+   public bgl getModelBlock(jy var1) throws IOException {
       List var2 = this.a;
 
       for (int var3 = var2.size() - 1; var3 >= 0; var3--) {
@@ -159,7 +159,7 @@ public class bnb implements bni {
    }
 
    @Override
-   public List<bnh> b(jy var1) {
+   public List<bnh> b(jy var1) throws FileNotFoundException {
       ArrayList var2 = Lists.newArrayList();
       jy var3 = c(var1);
 

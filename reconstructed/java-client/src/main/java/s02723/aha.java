@@ -46,7 +46,7 @@ public class aha {
    private FileSystem bfb;
    private OutputStream bfc;
 
-   public aha(agW var1, File var2, boolean var3) {
+   public aha(agW var1, File var2, boolean var3) throws IOException {
       this.MX = var1;
       this.beP = var3;
       this.bfb = FileSystems.newFileSystem(URI.create("jar:" + var2.toURI()), Collections.singletonMap("create", "true"));
@@ -277,11 +277,11 @@ public class aha {
       }
    }
 
-   public void write(byte[] var1) {
+   public void write(byte[] var1) throws IOException {
       this.bfc.write(var1);
    }
 
-   public void close() {
+   public void close() throws IOException {
       if (this.bfc != null) {
          this.bfc.close();
          this.bfc = null;

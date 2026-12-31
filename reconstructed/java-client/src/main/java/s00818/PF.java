@@ -529,7 +529,7 @@ public class PF {
       }
    }
 
-   private String a(BufferedReader var1) {
+   private String a(BufferedReader var1) throws IOException {
       String var2 = var1.readLine();
       if (var2 == null) {
          return null;

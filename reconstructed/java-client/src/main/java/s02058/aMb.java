@@ -282,7 +282,7 @@ public class aMb {
       return var1;
    }
 
-   private static aMb.a a(String var0, Reader var1) {
+   private static aMb.a a(String var0, Reader var1) throws IOException {
       var0 = var0.replace(File.separator, "/");
       Properties var2 = new Properties();
       var2.load(var1);
@@ -405,7 +405,7 @@ public class aMb {
          return new aMb.a(var0, var1);
       }
 
-      public static aMb.a d(String var0, List<String> var1) {
+      public static aMb.a d(String var0, List<String> var1) throws IOException {
          StringBuilder var2 = new StringBuilder();
 
          for (String var4 : var1) {

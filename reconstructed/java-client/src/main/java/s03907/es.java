@@ -3,6 +3,7 @@ import mc.*;
 
 
 import com.google.gson.TypeAdapter;
+import java.io.IOException;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonToken;
 import com.google.gson.stream.JsonWriter;
@@ -13,7 +14,7 @@ public class es extends TypeAdapter<net.badlion.a.eq> {
 
 
 
-   public eq read(JsonReader var1) {
+   public eq read(JsonReader var1) throws IOException {
       return this.t(var1);
    }
 
@@ -21,7 +22,7 @@ public class es extends TypeAdapter<net.badlion.a.eq> {
       throw new UnsupportedOperationException("Not implemented");
    }
 
-   public net.badlion.a.eq t(JsonReader var1) {
+   public net.badlion.a.eq t(JsonReader var1) throws IOException {
       if (var1.peek() != JsonToken.BEGIN_OBJECT) {
          var1.skipValue();
          return null;

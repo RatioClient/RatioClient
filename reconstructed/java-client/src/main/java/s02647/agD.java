@@ -57,7 +57,7 @@ public class agD implements ahb {
    }
 
    @Override
-   public void a(JsonWriter var1, ahy var2) {
+   public void a(JsonWriter var1, ahy var2) throws IOException {
       if (var2 instanceof ahz) {
          var1.value("linear");
       } else if (var2 instanceof ahw) {
@@ -75,7 +75,7 @@ public class agD implements ahb {
    }
 
    @Override
-   public ahy v(JsonReader var1) {
+   public ahy v(JsonReader var1) throws IOException {
       JsonToken var2 = var1.peek();
       if (var2 == JsonToken.STRING) {
          String var4 = var1.nextString();

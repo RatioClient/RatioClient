@@ -5,7 +5,7 @@ import mc.*;
 import java.util.Map;
 
 class aLK<K, V> implements aMo<Map<K, V>> {
-   public Map<K, V> parse(String var1, net.badlion.a.aMb.a var2) {
+   public Map<K, V> parse(String var1, net.badlion.a.aMb.a var2) throws Exception {
       return this.g(var1, var2);
    }
    private final aLJ cOE;
@@ -17,7 +17,7 @@ class aLK<K, V> implements aMo<Map<K, V>> {
       this.cOD = var3;
    }
 
-   public Map<K, V> g(String var1, aMb.a var2) {
+   public Map<K, V> g(String var1, aMb.a var2) throws Exception {
       if (var1 == null) {
          return null;
       } else {

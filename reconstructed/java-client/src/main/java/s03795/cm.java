@@ -6,6 +6,8 @@ import com.github.benmanes.caffeine.cache.Cache;
 import com.github.benmanes.caffeine.cache.Caffeine;
 import java.awt.image.BufferedImage;
 import java.io.BufferedReader;
+import java.io.FileNotFoundException;
+import java.io.IOException;
 import java.io.InputStream;
 import java.net.URL;
 import java.util.concurrent.TimeUnit;
@@ -22,7 +24,7 @@ public class cm {
       this.hf = var1;
    }
 
-   public Object b(Object var1) {
+   public Object b(Object var1) throws IOException {
       Cache var2 = this.ha;
       Object var3 = var2.getIfPresent(var1);
       if (var3 == gZ) {
@@ -46,7 +48,7 @@ public class cm {
       }
    }
 
-   public Object c(Object var1) {
+   public Object c(Object var1) throws IOException {
       Cache var2 = this.hc;
       Object var3 = var2.getIfPresent(var1);
       if (var3 == gZ) {
@@ -70,7 +72,7 @@ public class cm {
       }
    }
 
-   public net.badlion.clientcommon.util.aT d(Object var1) {
+   public net.badlion.clientcommon.util.aT d(Object var1) throws FileNotFoundException {
       Cache var2 = this.hd;
       Object var3 = var2.getIfPresent(var1);
       if (var3 == gZ) {

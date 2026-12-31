@@ -23,7 +23,7 @@ public class ayN extends axS {
       }
    }
 
-   public void ab(String var1, String var2) {
+   public void ab(String var1, String var2) throws axT.a {
       switch (var1) {
          case "LOAD_WAYPOINTS":
             if (this.cop) {

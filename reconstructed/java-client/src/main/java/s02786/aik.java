@@ -2,6 +2,7 @@ package net.badlion.a;
 import mc.*;
 
 
+import java.io.IOException;
 import com.google.gson.stream.JsonReader;
 import java.lang.reflect.Constructor;
 import org.jetbrains.annotations.Nullable;
@@ -36,7 +37,7 @@ public class aik {
    }
 
    @Deprecated
-   public static agS B(JsonReader var0) {
+   public static agS B(JsonReader var0) throws IOException {
       var0.beginObject();
       var0.nextName();
       String var1 = var0.nextString();

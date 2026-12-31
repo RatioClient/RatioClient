@@ -71,7 +71,7 @@ public class adW {
       return var6 != null && !var4.get() ? var6.a(var2, var5) : null;
    }
 
-   public aex a(int var1, boolean var2, boolean var3, aen var4, aeG var5, int var6, Supplier<Boolean> var7, adV var8) {
+   public aex a(int var1, boolean var2, boolean var3, aen var4, aeG var5, int var6, Supplier<Boolean> var7, adV var8) throws adX {
       adZ var9 = var2 ? null : this.a(var1, var5);
       if (var9 == null || (Boolean)var7.get()) {
          if (var4.ani() != this.qA.ani()) {

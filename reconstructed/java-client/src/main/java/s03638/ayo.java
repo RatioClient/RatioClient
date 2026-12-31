@@ -3,6 +3,7 @@ import mc.*;
 
 
 import java.io.ByteArrayOutputStream;
+import java.io.IOException;
 import java.io.DataOutputStream;
 import java.util.Base64;
 import java.util.Collection;
@@ -19,7 +20,7 @@ public class ayo extends net.badlion.a.ayn {
    }
 
    @Override
-   public String bmM() {
+   public String bmM() throws IOException {
       net.badlion.a.ays.push("Encoding");
       net.badlion.a.ays.comment("Data version");
       net.badlion.a.ays.log("Byte(0)");
@@ -50,7 +51,7 @@ public class ayo extends net.badlion.a.ayn {
       return "BLCWP:" + Base64.getEncoder().encodeToString(var1) + ";";
    }
 
-   public void writeString(String var1) {
+   public void writeString(String var1) throws IOException {
       net.badlion.a.ays.push("String(\"" + var1 + "\")");
       this.cnD.a(var1, this);
       net.badlion.a.ays.pop();
@@ -60,7 +61,7 @@ public class ayo extends net.badlion.a.ayn {
       this.cnE.gM(var1);
    }
 
-   public void hw(int var1) {
+   public void hw(int var1) throws IOException {
       net.badlion.a.ays.push("IntMaybeByte(" + var1 + ")");
       net.badlion.a.ays.comment("whether value is bigger than a byte");
       if (var1 <= 127 && var1 >= -128) {
@@ -81,38 +82,38 @@ public class ayo extends net.badlion.a.ayn {
       net.badlion.a.ays.pop();
    }
 
-   private void writeShort(int var1) {
+   private void writeShort(int var1) throws IOException {
       net.badlion.a.ays.log("Short(" + var1 + ")");
       net.badlion.a.ays.hx(16);
       this.cnC.writeShort(var1);
    }
 
-   public void writeInt(int var1) {
+   public void writeInt(int var1) throws IOException {
       net.badlion.a.ays.log("Int(" + var1 + ")");
       net.badlion.a.ays.hx(32);
       this.cnC.writeInt(var1);
    }
 
-   public void writeFloat(float var1) {
+   public void writeFloat(float var1) throws IOException {
       net.badlion.a.ays.log("Float(" + var1 + ")");
       net.badlion.a.ays.hx(32);
       this.cnC.writeFloat(var1);
    }
 
-   public void dE(float var1) {
+   public void dE(float var1) throws IOException {
       short var2 = (short)Math.round(var1 * 4.0F);
       net.badlion.a.ays.log("FixedNumber(" + var2 / 4.0 + ")");
       net.badlion.a.ays.hx(16);
       this.cnC.writeShort(var2);
    }
 
-   public void writeByte(int var1) {
+   public void writeByte(int var1) throws IOException {
       net.badlion.a.ays.log("Byte(" + var1 + ")");
       net.badlion.a.ays.hx(8);
       this.cnC.writeByte(var1);
    }
 
-   public void ar(long var1) {
+   public void ar(long var1) throws IOException {
       net.badlion.a.ays.push("UnsignedIntMaybeByte(" + var1 + ")");
       net.badlion.a.ays.comment("whether value is bigger than a byte");
       if (var1 > 255L) {
@@ -133,28 +134,28 @@ public class ayo extends net.badlion.a.ayn {
       net.badlion.a.ays.pop();
    }
 
-   private void writeUnsignedShort(int var1) {
+   private void writeUnsignedShort(int var1) throws IOException {
       net.badlion.a.ays.log("UnsignedShort(" + var1 + ")");
       int var2 = var1 + -32768;
       net.badlion.a.ays.hx(32);
       this.cnC.writeShort(var2);
    }
 
-   public void writeUnsignedInt(long var1) {
+   public void writeUnsignedInt(long var1) throws IOException {
       net.badlion.a.ays.log("UnsignedInt(" + var1 + ")");
       int var3 = (int)(var1 + -2147483648L);
       net.badlion.a.ays.hx(32);
       this.cnC.writeInt(var3);
    }
 
-   public void writeUnsignedByte(int var1) {
+   public void writeUnsignedByte(int var1) throws IOException {
       net.badlion.a.ays.log("UnsignedByte(" + var1 + ")");
       int var2 = var1 + -128;
       net.badlion.a.ays.hx(8);
       this.cnC.writeByte(var2);
    }
 
-   public void J(aCN var1) {
+   public void J(aCN var1) throws IOException {
       net.badlion.a.ays.push("Color");
       this.gL(var1.isEnabled());
       if (!var1.isEnabled()) {
@@ -204,7 +205,7 @@ public class ayo extends net.badlion.a.ayn {
       }
    }
 
-   public void dF(float var1) {
+   public void dF(float var1) throws IOException {
       net.badlion.a.ays.push("TinyFraction(" + var1 + ")");
       int var2 = (int)(var1 * 255.0F);
       this.writeUnsignedByte(var2);

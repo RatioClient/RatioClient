@@ -3,6 +3,7 @@ import mc.*;
 
 
 import java.io.File;
+import java.io.IOException;
 import java.nio.Buffer;
 import java.nio.ByteBuffer;
 import java.nio.channels.Channels;
@@ -95,7 +96,7 @@ public class aid {
       return new File(db.getInstance().getWrapper().getActiveModProfile().getReplay().azG());
    }
 
-   public String gm(String var1) {
+   public String gm(String var1) throws IOException {
       Files.createDirectories(this.aCa().toPath());
       Collection var2 = FileUtils.listFiles(this.aCa(), new String[]{"mp4", "mkv", "mov"}, false);
       int var3 = 0;

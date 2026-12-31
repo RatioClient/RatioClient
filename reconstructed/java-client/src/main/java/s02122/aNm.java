@@ -33,7 +33,7 @@ public class aNm {
       this.cST = var3;
    }
 
-   public void bGV() {
+   public void bGV() throws aKb, aKi, aJY {
       this.cSU = cSc.mK(this.cST);
 
       for (aJQ var2 : this.cSU.Uz()) {

@@ -5,12 +5,13 @@ import mc.cq;
 
 import com.google.gson.JsonParseException;
 import com.google.gson.TypeAdapter;
+import java.io.IOException;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 
 public class aE extends TypeAdapter<bgi> {
 
-   public bgi read(JsonReader var1) {
+   public bgi read(JsonReader var1) throws IOException {
       return this.h(var1);
    }
 
@@ -18,11 +19,11 @@ public class aE extends TypeAdapter<bgi> {
       throw new UnsupportedOperationException("Not implemented");
    }
 
-   public bgi h(JsonReader var1) {
+   public bgi h(JsonReader var1) throws IOException {
       return i(var1);
    }
 
-   public static bgi i(JsonReader var0) {
+   public static bgi i(JsonReader var0) throws IOException {
       cq var1 = null;
       int var2 = -1;
       String var3 = null;

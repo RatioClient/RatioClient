@@ -39,7 +39,7 @@ public class agZ {
    private BufferedInputStream beN;
    private boolean beO = false;
 
-   public agZ(File var1) {
+   public agZ(File var1) throws IOException {
       this.beM = new ZipFile(var1, StandardCharsets.UTF_8);
       this.beN = new BufferedInputStream(this.beM.getInputStream(this.gg("recording.tmcpr")));
    }
@@ -48,7 +48,7 @@ public class agZ {
       return this.beM.getEntry(var1);
    }
 
-   public BufferedInputStream gh(String var1) {
+   public BufferedInputStream gh(String var1) throws IOException {
       ZipEntry var2 = this.gg(var1);
       return var2 == null ? null : new BufferedInputStream(this.beM.getInputStream(var2));
    }
@@ -240,7 +240,7 @@ public class agZ {
       }
    }
 
-   public void close() {
+   public void close() throws IOException {
       this.beN.close();
       this.beM.close();
    }

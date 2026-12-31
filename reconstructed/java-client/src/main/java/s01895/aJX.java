@@ -13,11 +13,11 @@ public abstract class aJX<T extends aKh<?, ?>, I> {
       this.cKi = var2;
    }
 
-   public aJW<I> mK(String var1) {
+   public aJW<I> mK(String var1) throws aKb, aKi, aJY {
       List var2 = this.cKh.mI(var1);
       aKc var3 = this.cKi.aQ(var2);
       return new aJW<>(this.a(var3));
    }
 
-   protected abstract List<I> a(aKc<T> var1);
+   protected abstract List<I> a(aKc<T> var1) throws aJY;
 }

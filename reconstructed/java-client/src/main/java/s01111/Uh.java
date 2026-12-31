@@ -5,6 +5,7 @@ import mc.*;
 import com.google.common.base.Splitter;
 import com.google.common.collect.Iterables;
 import java.io.BufferedReader;
+import java.io.IOException;
 import java.io.InputStream;
 import java.util.ArrayList;
 import java.util.Arrays;
@@ -108,5 +109,5 @@ public abstract class Uh {
       }
    }
 
-   protected abstract InputStream j(String var1, String var2);
+   protected abstract InputStream j(String var1, String var2) throws IOException;
 }

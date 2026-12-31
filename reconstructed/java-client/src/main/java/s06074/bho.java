@@ -146,11 +146,11 @@ public class bho {
       this.e.add(var1);
    }
 
-   public bfg c() {
+   public bfg c() throws InterruptedException {
       return this.e.take();
    }
 
-   public bhn d() {
+   public bhn d() throws InterruptedException {
       return this.d.take();
    }
 

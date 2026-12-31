@@ -7,6 +7,7 @@ import java.awt.image.BufferedImage;
 import java.io.BufferedReader;
 import java.io.File;
 import java.io.FileNotFoundException;
+import java.io.IOException;
 import java.io.InputStream;
 import java.io.InputStreamReader;
 import net.badlion.clientcommon.hooks.m;
@@ -39,7 +40,7 @@ public abstract class bmx implements bnk {
    }
 
    @Override
-   public bgm getBlockDefinitionIfExists(jy var1) {
+   public bgm getBlockDefinitionIfExists(jy var1) throws IOException {
       InputStream var2 = this.getInputStreamIfExists(var1);
       if (var2 != null) {
          bgm var5;
@@ -56,7 +57,7 @@ public abstract class bmx implements bnk {
    }
 
    @Override
-   public bgl getModelBlockIfExists(jy var1) {
+   public bgl getModelBlockIfExists(jy var1) throws IOException {
       InputStream var2 = this.getInputStreamIfExists(var1);
       if (var2 != null) {
          bgl var5;
@@ -73,7 +74,7 @@ public abstract class bmx implements bnk {
    }
 
    @Override
-   public aT getImageDataIfExists(jy var1) {
+   public aT getImageDataIfExists(jy var1) throws FileNotFoundException {
       InputStream var2 = this.getInputStreamIfExists(var1);
       if (var2 != null) {
          BufferedImage var3 = o.readBufferedImage(var2);

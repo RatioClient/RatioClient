@@ -24,7 +24,7 @@ public class aJO extends aKd<aJO.a, aJQ> {
    }
 
    @Override
-   protected void a(aJW<aJQ> var1, int var2) {
+   protected void a(aJW<aJQ> var1, int var2) throws aKe, aKf {
       aJQ var3 = (aJQ)var1.Uz().get(var2);
       switch (var3.bDE()) {
          case MULTIPLY:
@@ -201,7 +201,7 @@ public class aJO extends aKd<aJO.a, aJQ> {
       return new aKe(var4.toString());
    }
 
-   protected aJO.a bDD() {
+   protected aJO.a bDD() throws aKe, aKf {
       if (this.stack.isEmpty()) {
          throw new aKe("Stack is empty at end of evaluation");
       } else {

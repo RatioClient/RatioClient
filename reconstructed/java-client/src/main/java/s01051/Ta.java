@@ -3,6 +3,7 @@ import mc.*;
 
 
 import java.io.InputStream;
+import java.io.IOException;
 import java.util.List;
 
 class Ta extends Uh {
@@ -15,7 +16,7 @@ class Ta extends Uh {
    }
 
    @Override
-   protected InputStream j(String var1, String var2) {
+   protected InputStream j(String var1, String var2) throws IOException {
       aMM var3 = this.aJJ.bGD();
       if (!var3.ne(var1 + var2)) {
          var2 = "en_US.lang";

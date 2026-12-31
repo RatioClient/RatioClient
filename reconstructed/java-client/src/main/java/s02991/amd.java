@@ -3,6 +3,7 @@ import mc.*;
 
 
 import java.io.File;
+import java.io.IOException;
 import java.io.FileWriter;
 import java.util.ArrayList;
 import java.util.Collection;
@@ -193,7 +194,7 @@ public class amd {
       return this.bwQ;
    }
 
-   public void a(amb var1, String var2, String var3) {
+   public void a(amb var1, String var2, String var3) throws IOException {
       var1.setName(var3);
       List<amb> var4 = this.bwT.computeIfAbsent(var2, var0 -> new ArrayList<>());
       if (!var4.contains(var1)) {

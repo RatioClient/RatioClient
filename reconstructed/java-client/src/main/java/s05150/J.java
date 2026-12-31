@@ -6,7 +6,7 @@ import net.badlion.a.aoU;
 
 // $VF: synthetic class
 class J {
-   static final int[] boz;
+   static final int[] boz = new int[aoU.values().length];
 
    static {
       try {

@@ -1,6 +1,8 @@
 package net.badlion.a;
 import mc.*;
 
+import java.lang.reflect.InvocationTargetException;
+
 
 public enum afG {
    ARROW(LC.cW("Arrow Accuracy"), afE.class),
@@ -47,7 +49,7 @@ public enum afG {
       return var2;
    }
 
-   public afD createNew() {
+   public afD createNew() throws NoSuchMethodException, InstantiationException, IllegalAccessException, InvocationTargetException {
       return this.classType.getConstructor(afG.class).newInstance(this);
    }
 

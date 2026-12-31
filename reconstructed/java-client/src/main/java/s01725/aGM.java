@@ -4,6 +4,7 @@ import mc.*;
 
 import com.google.gson.TypeAdapter;
 import net.badlion.clientcommon.util.az;
+import java.io.IOException;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonToken;
 import com.google.gson.stream.JsonWriter;
@@ -11,14 +12,14 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public class aGM extends TypeAdapter<net.badlion.clientcommon.util.az> {
-   public az read(JsonReader var1) {
+   public az read(JsonReader var1) throws IOException {
       return this.D(var1);
    }
 
 
    private static final Logger LOGGER = LogManager.getLogger(aGM.class);
 
-   public void write(JsonWriter var1, net.badlion.clientcommon.util.az var2) {
+   public void write(JsonWriter var1, net.badlion.clientcommon.util.az var2) throws IOException {
       if (var2 == null) {
          var1.nullValue();
       } else {
@@ -31,7 +32,7 @@ public class aGM extends TypeAdapter<net.badlion.clientcommon.util.az> {
 
    // $VF: Unable to simplify switch on enum
    // Please report this to the Vineflower issue tracker, at https://github.com/Vineflower/vineflower/issues with a copy of the class file (if you have the rights to distribute it!)
-   public net.badlion.clientcommon.util.az D(JsonReader var1) {
+   public net.badlion.clientcommon.util.az D(JsonReader var1) throws IOException {
       net.badlion.clientcommon.util.az var2 = new net.badlion.clientcommon.util.az();
       String var3 = "";
       boolean var4 = false;

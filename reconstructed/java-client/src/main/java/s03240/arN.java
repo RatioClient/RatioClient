@@ -119,7 +119,10 @@ public class arN {
          }
 
          if (var7.alW().afN()) {
-            db.jp.l(() -> this.a(var2, var3, var4, var5, var8));
+            final Xk var9 = var3;
+            final Xk var10 = var4;
+            final Xk var11 = var5;
+            db.jp.l(() -> this.a(var2, var9, var10, var11, var8));
          } else {
             this.bUw = true;
          }

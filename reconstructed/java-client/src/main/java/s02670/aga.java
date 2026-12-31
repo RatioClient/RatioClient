@@ -197,7 +197,7 @@ public class aga {
       }
    }
 
-   public aih ayP() {
+   public aih ayP() throws InterruptedException {
       this.l(this.bcL.isEmpty(), this.bcZ.get() != aig.FAST_FORWARD);
       aih var1 = this.bcL.poll();
       boolean var2 = false;

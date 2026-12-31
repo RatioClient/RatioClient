@@ -2,6 +2,7 @@ package net.badlion.a;
 import mc.*;
 
 
+import java.io.IOException;
 import java.io.DataOutputStream;
 import java.nio.charset.StandardCharsets;
 import java.util.Arrays;
@@ -48,7 +49,7 @@ public class ayr {
    public static String cnG = String.join("", cnF);
    private String string = "";
 
-   public void a(DataOutputStream var1, ayq var2) {
+   public void a(DataOutputStream var1, ayq var2) throws IOException {
       net.badlion.a.ays.push("RawStringData");
       net.badlion.a.ays.log("//Writing strings rawlen: " + this.string.length());
       net.badlion.a.ays.log("//Raw: " + this.string);
@@ -93,7 +94,7 @@ public class ayr {
       net.badlion.a.ays.pop();
    }
 
-   public void a(String var1, net.badlion.a.ayo var2) {
+   public void a(String var1, net.badlion.a.ayo var2) throws IOException {
       int var3 = cnG.indexOf(var1);
       net.badlion.a.ays.comment("whether string is in specialStrings");
       var2.gL(var3 != -1);

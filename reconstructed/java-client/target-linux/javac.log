@@ -1,51 +1,46 @@
-/home/z/my-project/wing/reconstructed/java-client/src/main/java/s05049/b.java:33: warning: FwDispatcher is internal proprietary API and may be removed in a future release
+/home/z/my-project/work/WingClient/reconstructed/java-client/src/main/java/s05049/b.java:33: warning: FwDispatcher is internal proprietary API and may be removed in a future release
 import sun.awt.FwDispatcher;
               ^
-/home/z/my-project/wing/reconstructed/java-client/src/main/java/s05052/e.java:7: warning: FwDispatcher is internal proprietary API and may be removed in a future release
+/home/z/my-project/work/WingClient/reconstructed/java-client/src/main/java/s05052/e.java:7: warning: FwDispatcher is internal proprietary API and may be removed in a future release
 import sun.awt.FwDispatcher;
               ^
-/home/z/my-project/wing/reconstructed/java-client/src/main/java/s05120/Launch.java:37: warning: Unsafe is internal proprietary API and may be removed in a future release
+/home/z/my-project/work/WingClient/reconstructed/java-client/src/main/java/s05120/Launch.java:37: warning: Unsafe is internal proprietary API and may be removed in a future release
 import sun.misc.Unsafe;
                ^
-/home/z/my-project/wing/reconstructed/java-client/src/main/java/s05607/Internals.java:9: warning: Unsafe is internal proprietary API and may be removed in a future release
+/home/z/my-project/work/WingClient/reconstructed/java-client/src/main/java/s05607/Internals.java:9: warning: Unsafe is internal proprietary API and may be removed in a future release
 import sun.misc.Unsafe;
                ^
-/home/z/my-project/wing/reconstructed/java-client/src/main/java/s05674/av.java:9: warning: Unsafe is internal proprietary API and may be removed in a future release
+/home/z/my-project/work/WingClient/reconstructed/java-client/src/main/java/s05674/av.java:9: warning: Unsafe is internal proprietary API and may be removed in a future release
 import sun.misc.Unsafe;
                ^
-/home/z/my-project/wing/reconstructed/java-client/src/main/java/s03795/cm.java:38: error: unreported exception IOException; must be caught or declared to be thrown
-            try (BufferedReader var5 = b(var4)) {
-                                ^
-  exception thrown from implicit call to close() on resource variable 'var5'
-/home/z/my-project/wing/reconstructed/java-client/src/main/java/s03795/cm.java:62: error: unreported exception IOException; must be caught or declared to be thrown
-            try (BufferedReader var5 = b(var4)) {
-                                ^
-  exception thrown from implicit call to close() on resource variable 'var5'
-/home/z/my-project/wing/reconstructed/java-client/src/main/java/s05049/b.java:85: warning: FwDispatcher is internal proprietary API and may be removed in a future release
+/home/z/my-project/work/WingClient/reconstructed/java-client/src/main/java/s01979/aLB.java:119: error: exception IOException is never thrown in body of corresponding try statement
+      } catch (IOException var3) {
+        ^
+/home/z/my-project/work/WingClient/reconstructed/java-client/src/main/java/s05049/b.java:85: warning: FwDispatcher is internal proprietary API and may be removed in a future release
          Method var17 = EventQueue.class.getDeclaredMethod("setFwDispatcher", FwDispatcher.class);
                                                                               ^
-/home/z/my-project/wing/reconstructed/java-client/src/main/java/s05052/e.java:9: warning: FwDispatcher is internal proprietary API and may be removed in a future release
+/home/z/my-project/work/WingClient/reconstructed/java-client/src/main/java/s05052/e.java:9: warning: FwDispatcher is internal proprietary API and may be removed in a future release
 class e implements FwDispatcher {
                    ^
-/home/z/my-project/wing/reconstructed/java-client/src/main/java/s05120/Launch.java:256: warning: Unsafe is internal proprietary API and may be removed in a future release
+/home/z/my-project/work/WingClient/reconstructed/java-client/src/main/java/s05120/Launch.java:256: warning: Unsafe is internal proprietary API and may be removed in a future release
          Field var0 = Unsafe.class.getDeclaredField("theUnsafe");
                       ^
-/home/z/my-project/wing/reconstructed/java-client/src/main/java/s05120/Launch.java:258: warning: Unsafe is internal proprietary API and may be removed in a future release
+/home/z/my-project/work/WingClient/reconstructed/java-client/src/main/java/s05120/Launch.java:258: warning: Unsafe is internal proprietary API and may be removed in a future release
          Unsafe var1 = (Unsafe)var0.get(null);
          ^
-/home/z/my-project/wing/reconstructed/java-client/src/main/java/s05120/Launch.java:258: warning: Unsafe is internal proprietary API and may be removed in a future release
+/home/z/my-project/work/WingClient/reconstructed/java-client/src/main/java/s05120/Launch.java:258: warning: Unsafe is internal proprietary API and may be removed in a future release
          Unsafe var1 = (Unsafe)var0.get(null);
                         ^
-/home/z/my-project/wing/reconstructed/java-client/src/main/java/s05607/Internals.java:14: warning: Unsafe is internal proprietary API and may be removed in a future release
+/home/z/my-project/work/WingClient/reconstructed/java-client/src/main/java/s05607/Internals.java:14: warning: Unsafe is internal proprietary API and may be removed in a future release
    public static final Unsafe UNSAFE;
                        ^
-/home/z/my-project/wing/reconstructed/java-client/src/main/java/s05607/Internals.java:18: warning: Unsafe is internal proprietary API and may be removed in a future release
+/home/z/my-project/work/WingClient/reconstructed/java-client/src/main/java/s05607/Internals.java:18: warning: Unsafe is internal proprietary API and may be removed in a future release
          Field var0 = Unsafe.class.getDeclaredField("theUnsafe");
                       ^
-/home/z/my-project/wing/reconstructed/java-client/src/main/java/s05607/Internals.java:20: warning: Unsafe is internal proprietary API and may be removed in a future release
+/home/z/my-project/work/WingClient/reconstructed/java-client/src/main/java/s05607/Internals.java:20: warning: Unsafe is internal proprietary API and may be removed in a future release
          UNSAFE = (Unsafe)var0.get(null);
                    ^
-/home/z/my-project/wing/reconstructed/java-client/src/main/java/s05674/av.java:19: warning: Unsafe is internal proprietary API and may be removed in a future release
+/home/z/my-project/work/WingClient/reconstructed/java-client/src/main/java/s05674/av.java:19: warning: Unsafe is internal proprietary API and may be removed in a future release
          Unsafe var2 = Internals.UNSAFE;
          ^
 Note: Some input files use or override a deprecated API.
@@ -54,5 +49,5 @@ Note: Some input files use or override a deprecated API that is marked for remov
 Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
-2 errors
+1 error
 14 warnings

@@ -2,6 +2,7 @@ package net.badlion.a;
 import mc.*;
 
 
+import java.io.IOException;
 import java.util.Collection;
 import net.badlion.clientcommon.util.Pair;
 
@@ -17,5 +18,5 @@ public abstract class ayn {
       this.cnz = var1;
    }
 
-   public abstract String bmM();
+   public abstract String bmM() throws IOException;
 }

@@ -41,7 +41,7 @@ public class aeA {
       }
    }
 
-   public void a(int var1, boolean var2, boolean var3, aen var4, aeG var5, int var6, Supplier<Boolean> var7) {
+   public void a(int var1, boolean var2, boolean var3, aen var4, aeG var5, int var6, Supplier<Boolean> var7) throws adX {
       aex var8 = this.aZG.a(var1, var2, var3, var4, var5, var6, var7, this.aZJ);
       if (var8 != null && !(Boolean)var7.get()) {
          if (this.aZL != null) {

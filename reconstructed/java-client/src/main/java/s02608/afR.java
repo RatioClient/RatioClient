@@ -22,7 +22,7 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 public abstract class afR {
-   static agW c(afR var0) {
+   static agW c(afR var0) throws IOException {
       return var0.ayq();
    }
 
@@ -30,7 +30,7 @@ public abstract class afR {
       return var0.bcn;
    }
 
-   static agW a(afR var0, File var1) {
+   static agW a(afR var0, File var1) throws IOException {
       return var0.r(var1);
    }
 
@@ -288,12 +288,12 @@ public abstract class afR {
       }
    }
 
-   private agW ayq() {
+   private agW ayq() throws IOException {
       this.bcp = new agW();
       return this.bcp;
    }
 
-   private agW r(File var1) {
+   private agW r(File var1) throws IOException {
       this.bcp = new agW(var1);
       return this.bcp;
    }

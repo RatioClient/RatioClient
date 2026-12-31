@@ -2,6 +2,7 @@ package net.badlion.a;
 import mc.*;
 
 
+import java.io.IOException;
 import java.io.DataOutputStream;
 import java.util.BitSet;
 
@@ -9,7 +10,7 @@ public class ayq {
    private final BitSet cnt = new BitSet();
    private int index = 0;
 
-   public void b(DataOutputStream var1) {
+   public void b(DataOutputStream var1) throws IOException {
       net.badlion.a.ays.push("RawBoolData");
       byte[] var2 = this.cnt.toByteArray();
       StringBuilder var3 = new StringBuilder();

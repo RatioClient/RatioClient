@@ -35,17 +35,17 @@ public class bna implements bnk {
    }
 
    @Override
-   public bgm getBlockDefinitionIfExists(jy var1) {
+   public bgm getBlockDefinitionIfExists(jy var1) throws IOException {
       return (bgm)this.componentCache.b(var1);
    }
 
    @Override
-   public bgl getModelBlockIfExists(jy var1) {
+   public bgl getModelBlockIfExists(jy var1) throws IOException {
       return (bgl)this.componentCache.c(var1);
    }
 
    @Override
-   public aT getImageDataIfExists(jy var1) {
+   public aT getImageDataIfExists(jy var1) throws FileNotFoundException {
       return this.componentCache.d(var1);
    }
 

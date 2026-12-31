@@ -12,7 +12,7 @@ public class aMN implements aJV {
    }
 
    @Override
-   public Object mJ(String var1) {
+   public Object mJ(String var1) throws aJU {
       try {
          String var2 = this.cRu.cRZ.get(var1);
          return var2 == null ? 0.0F : Float.parseFloat(var2);
@@ -22,7 +22,7 @@ public class aMN implements aJV {
    }
 
    @Override
-   public Object r(String var1, Object[] var2) {
+   public Object r(String var1, Object[] var2) throws aJU {
       if ("defined".equals(var1)) {
          return this.cRu.cRZ.containsKey(var2[0]);
       } else {

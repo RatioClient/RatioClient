@@ -149,7 +149,7 @@ public class x {
       return cDr.get();
    }
 
-   public static long x(File var0) {
+   public static long x(File var0) throws IOException {
       Path var1 = var0.exists() ? var0.toPath() : new File(".").toPath();
       return Files.getFileStore(var1).getUsableSpace() / 1024L;
    }

@@ -89,7 +89,7 @@ public class blr {
       }
    }
 
-   private void a(JsonElement var1) {
+   private void a(JsonElement var1) throws kc {
       if (ni.a(var1)) {
          this.a(var1.getAsString(), this.h, this.i);
       } else {
@@ -105,7 +105,7 @@ public class blr {
       }
    }
 
-   private void a(bmj var1, JsonElement var2) {
+   private void a(bmj var1, JsonElement var2) throws kc, java.io.IOException {
       JsonObject var3 = ni.l(var2, "pass");
       String var4 = ni.h(var3, "name");
       String var5 = ni.h(var3, "intarget");
@@ -183,7 +183,7 @@ public class blr {
       }
    }
 
-   private void b(JsonElement var1) {
+   private void b(JsonElement var1) throws kc {
       JsonObject var2 = ni.l(var1, "uniform");
       String var3 = ni.h(var2, "name");
       blv var4 = this.d.get(this.d.size() - 1).c().a(var3);
@@ -249,7 +249,7 @@ public class blr {
       this.d.clear();
    }
 
-   public bls a(String var1, bfw var2, bfw var3) {
+   public bls a(String var1, bfw var2, bfw var3) throws java.io.IOException {
       bls var4 = new bls(this.b, var1, var2, var3);
       this.d.add(this.d.size(), var4);
       return var4;

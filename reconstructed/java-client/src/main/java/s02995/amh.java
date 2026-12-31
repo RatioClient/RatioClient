@@ -3,6 +3,7 @@ import mc.*;
 
 
 import java.io.DataInputStream;
+import java.io.IOException;
 import java.io.DataOutputStream;
 import java.util.ArrayList;
 import java.util.Arrays;
@@ -77,7 +78,7 @@ public class amh {
       return this.bxk;
    }
 
-   public void a(DataOutputStream var1) {
+   public void a(DataOutputStream var1) throws IOException {
       var1.writeInt(this.bxl.size());
 
       for (int[] var3 : this.bxl) {
@@ -97,7 +98,7 @@ public class amh {
       }
    }
 
-   public static amh a(DataInputStream var0, amb var1) {
+   public static amh a(DataInputStream var0, amb var1) throws IOException {
       amh var2 = new amh(var1);
       int var3 = var0.readInt();
 

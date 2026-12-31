@@ -14,7 +14,7 @@ public class aJT implements aKg<aJR> {
    private static final Pattern cKg = Pattern.compile("[a-zA-Z]");
 
    @Override
-   public List<aJR> mI(String var1) {
+   public List<aJR> mI(String var1) throws aKi {
       ArrayList var2 = new ArrayList();
       String var3 = null;
       int var4 = 0;

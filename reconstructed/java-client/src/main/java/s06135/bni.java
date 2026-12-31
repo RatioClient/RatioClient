@@ -10,17 +10,17 @@ public interface bni {
 
    bnh a(jy var1) throws FileNotFoundException;
 
-   List<bnh> b(jy var1);
+   List<bnh> b(jy var1) throws FileNotFoundException;
 
-   bnh getResourceImage(jy var1);
+   bnh getResourceImage(jy var1) throws FileNotFoundException;
 
-   bnh getResourceIfExists(jy var1);
+   bnh getResourceIfExists(jy var1) throws FileNotFoundException;
 
-   InputStream openStreamIfExists(jy var1);
+   InputStream openStreamIfExists(jy var1) throws FileNotFoundException;
 
    List<InputStream> getAllStreams(jy var1) throws IOException;
 
    List<bgm> getAllBlockDefinitions(jy var1) throws IOException;
 
-   bgl getModelBlock(jy var1);
+   bgl getModelBlock(jy var1) throws IOException;
 }

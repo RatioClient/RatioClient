@@ -7,6 +7,7 @@ import java.awt.Graphics2D;
 import java.awt.RenderingHints;
 import java.awt.image.BufferedImage;
 import java.io.ByteArrayOutputStream;
+import java.io.IOException;
 import java.nio.Buffer;
 import java.nio.ByteBuffer;
 import java.util.ArrayList;
@@ -17,6 +18,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.UUID;
 import java.util.concurrent.ConcurrentHashMap;
+import java.util.concurrent.ExecutionException;
 import javax.imageio.ImageIO;
 import net.badlion.a.LC;
 import net.badlion.a.VL;
@@ -282,7 +284,7 @@ public abstract class b {
       return this.cCi;
    }
 
-   public String bzY() {
+   public String bzY() throws InterruptedException, ExecutionException, IOException {
       WJ var1 = this.Q(db.minecraft.lT().getPlayerUUID());
       if (var1 == null) {
          return "";

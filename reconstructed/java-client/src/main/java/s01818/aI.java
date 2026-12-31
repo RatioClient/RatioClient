@@ -6,12 +6,13 @@ import mc.jy;
 import com.google.gson.JsonParseException;
 import com.google.gson.TypeAdapter;
 import mc.bgm.c;
+import java.io.IOException;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonToken;
 import com.google.gson.stream.JsonWriter;
 
 public class aI extends TypeAdapter<bgm.c> {
-   public c read(JsonReader var1) {
+   public c read(JsonReader var1) throws IOException {
       return this.p(var1);
    }
 
@@ -20,11 +21,11 @@ public class aI extends TypeAdapter<bgm.c> {
       throw new UnsupportedOperationException("Not implemented");
    }
 
-   public bgm.c p(JsonReader var1) {
+   public bgm.c p(JsonReader var1) throws IOException {
       return q(var1);
    }
 
-   public static bgm.c q(JsonReader var0) {
+   public static bgm.c q(JsonReader var0) throws IOException {
       String var1 = null;
       int var2 = 0;
       int var3 = 0;
