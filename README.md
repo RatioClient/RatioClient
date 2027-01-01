@@ -4,7 +4,7 @@ Wing reconstructs **Badlion Client 4.5.12** into a maintainable, independently b
 
 ## Progress
 
-Java client recompile — current state: **6,381 / 6,381 staged sources compile clean (100%)**, 0 failing — independently re-verified in S47 and S48 (S48 with the complete 51-jar library set).
+Java client recompile — current state: **6,381 / 6,381 staged sources compile clean (100%)**, 0 failing — independently re-verified in S47 and S48 (S48 with the complete 51-jar library set). Phase 3 packaging complete (S49): `wing-client-java-4.5.12.jar` — 7,247/7,247 original classes covered, 0 unresolved references, PKCS#7 container padding stripped and validated against the runtime jar, 7,570/7,570 classes JVM-load on the runtime classpath.
 
 | Session | Failing sources | Compiler errors |
 |---|---|---|

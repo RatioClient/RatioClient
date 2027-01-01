@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2027-01-01",
+  "updated_utc": "2027-01-02",
   "notes": [
     "Component states are evidence-based classifications, never LOC or file-count proxies.",
     "recovery: how much original material is in hand (not-applicable < unknown < discovered < analyzed < recovered).",
@@ -343,7 +343,7 @@
       "name": "Java client sources",
       "group": "Java client reconstruction",
       "role": "engineering",
-      "summary": "Reconstructed Badlion 4.5.12 runtime client: 6,381 staged Java sources recovered from the decrypted archives and recompiled clean under javac 21 (-source 8 -target 8, original 50-jar runtime classpath) - S46 census 6,381/6,381, 0 error lines, javac exit 0, independently reproduced in S47. build.py assembles the final jar from the decrypted archives with case-sensitive identity (1,659 collision groups).",
+      "summary": "Reconstructed Badlion 4.5.12 runtime client: 6,381 staged Java sources recompiled clean under javac 21 (-source 8 -target 8) - census 6,381/6,381, 0 error lines, javac exit 0, stable across S46-S48 (57/55/56 classpath states). Phase 3 packaging (S49): package_linux.py assembles the client jar from the compiled classes plus trimmed archive bytecode; census 7,247/7,247 original classes covered, link audit 0 unresolved, dat resources byte-equal to the runtime jar (42/42), PKCS#7 container padding stripped and validated byte-for-byte against the runtime merged jar; every class JVM-loads on the runtime classpath (7,570/7,570 with the Java 8 sun.awt access restored via --add-exports).",
       "recovery": "recovered",
       "implementation": "reconstructed",
       "verification": "tested",
@@ -351,9 +351,13 @@
       "evidence": [
         "reconstructed/java-client/BUILD.md",
         "reconstructed/java-client/build.py",
+        "reconstructed/java-client/package_linux.py",
+        "reconstructed/java-client/test/SmokeLoad.java",
         "reconstructed/java-client/test/test_build_integrity.py",
         "reconstructed/java-client/target-linux/build-report-linux.json",
-        "documentation/SESSION_2027-01-01_RECONSTRUCTION_S46.md"
+        "reconstructed/java-client/target-linux/build-report-package.json",
+        "documentation/SESSION_2027-01-01_RECONSTRUCTION_S46.md",
+        "documentation/SESSION_2027-01-02_RECONSTRUCTION_S49.md"
       ],
       "outstanding": [
         "Runtime comparison against the original client (Phase 4) is pending: needs freetype-jni, LWJGL natives, GL display and authentication",
@@ -364,7 +368,7 @@
         "reconstructed/java-client-loader/**",
         "reconstructed/target/**"
       ],
-      "state_updated_utc": "2027-01-01"
+      "state_updated_utc": "2027-01-02"
     },
     {
       "id": "client-era-libraries",
