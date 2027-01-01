@@ -67,6 +67,68 @@ are provided under `analysis/work/javac-trial/stub-classes/`.
 `target/wing-client-java-4.5.12.jar` contains the compiled/bytecode classes plus
 `src/main/resources/` assets.
 
+## Linux toolchain (current)
+
+The reconstruction is now compiled and packaged on Linux with Temurin 21
+(`javac 21.0.13.1`, `-source 8 -target 8`); the Windows JDK 8 path above is kept
+as the historical Phase 2.5 baseline. The Linux path is the authoritative build
+since S46:
+
+1. **Compile** — `scripts/build_full.py` (harness, outside the repo) recompiles
+   all 6,381 staged sources against the relocated MC jar, the decrypted dat/bin
+   archives, the stub dirs and the 51-jar runtime library set. Census since S46:
+   6,381/6,381 clean, 0 error lines, javac exit 0 (re-verified in S47 and S48).
+   Per-run evidence is snapshotted under `target-linux-vNN/`
+   (`build-report-vNN.json`, `javac.log`, `sources.args`).
+
+2. **Package** — `package_linux.py` assembles
+   `target-linux/wing-client-java-4.5.12.jar`:
+
+   - body = the 7,550 compiled classes (case-preserving zip entries, so all
+     case-colliding groups survive at zip level);
+   - 20 non-root originals missing from compilation (keyword-named `do`/`if`,
+     double-nested `$a$a` members, small helpers) ship as archive bytecode,
+     dat precedence;
+   - root-package originals are provided by the relocated MC jar (`mc/<Name>`)
+     at runtime — 2 staged at root (`le`, `lx`), 535 staged under `mc/`, 6
+     covered by the relocated jar only;
+   - 42 dat resources ship verbatim;
+   - no MANIFEST (the original archives carry none; custom classloader).
+
+   Output is deterministic (fixed entry timestamps, sorted entries): repeated
+   runs produce a byte-identical jar. `target-linux/build-report-package.json`
+   records the census (7,247/7,247 original classes covered), the link audit
+   (all constant-pool references resolve against the runtime providers; 0
+   unresolved) and the resource byte-equality checks.
+
+### PKCS#7 container padding
+
+Every class entry of the decrypted `BLClient.dat`/`.bin` archives carries a
+1..16-byte PKCS#7 block-padding tail from the encrypted container format
+(7,227/7,227 dat and 168/168 bin entries; tail bytes = pad length repeated).
+A standard JVM `defineClass` rejects the padded form
+(`ClassFormatError: extra bytes at the end of class file`). The runtime form is
+the trimmed prefix — verified byte-for-byte against every shared entry of the
+runtime `analysis/work/launch/BLClient-merged.jar` (7,227/7,227 trim-equal).
+`package_linux.py` trims archive class bytes at the logical class-file end and
+validates each trimmed entry against the runtime jar. dat resources carry no
+padding and are byte-equal to the runtime jar (42/42).
+
+### JVM load verification
+
+`test/SmokeLoad.java` loads every class of the packaged jar (initialization
+skipped) over the runtime classpath — relocated MC jar + the 51 runtime
+libraries, no decrypted archives, no compile-time stubs:
+
+    java test/SmokeLoad.java target-linux/wing-client-java-4.5.12.jar \
+        analysis/work/mc-relocated-dat/mc-1.8.9-dat-relocated.jar \
+        <libs dir>/*.jar
+
+Result (JDK 21, S49): 7,569/7,570 load. The single failure,
+`net.badlion.clientcommon.cef.e`, is JDK 9+ module encapsulation of
+`sun.awt.FwDispatcher` — the Java 8 target runtime allows the access; with
+`--add-exports java.desktop/sun.awt=ALL-UNNAMED` all 7,570 load (exit 0).
+
 ## Relationship to reconstruction
 
 This is the Phase 4 functional-equivalence step: a reproducible Java 8 build tree
