@@ -5,6 +5,7 @@ import mc.jy;
 
 
 import java.io.File;
+import java.io.IOException;
 import java.io.InputStream;
 import java.util.Objects;
 
@@ -92,18 +93,18 @@ public class aQm implements WK {
    }
 
    @Override
-   public void aiB() {
+   public void aiB() throws IOException {
       this.cXc.a();
    }
 
    @Override
-   public InputStream s(WJ var1) {
+   public InputStream s(WJ var1) throws IOException {
       jy var2 = ((aQl)var1).getResourceLocation();
       return this.cXc.c().a(var2);
    }
 
    @Override
-   public boolean t(WJ var1) {
+   public boolean t(WJ var1) throws IOException {
       return this.cXc.c().b(((aQl)var1).getResourceLocation());
    }
 

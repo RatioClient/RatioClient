@@ -5,6 +5,7 @@ import mc.*;
 import java.io.Closeable;
 import java.io.File;
 import java.io.InputStream;
+import java.io.IOException;
 
 public interface WK extends Closeable {
    Object aiu();
@@ -27,9 +28,9 @@ public interface WK extends Closeable {
 
    boolean aiA();
 
-   void aiB();
+   void aiB() throws IOException;
 
-   InputStream s(WJ var1);
+   InputStream s(WJ var1) throws IOException;
 
-   boolean t(WJ var1);
+   boolean t(WJ var1) throws IOException;
 }

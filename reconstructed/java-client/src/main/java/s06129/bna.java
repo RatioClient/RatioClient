@@ -45,7 +45,7 @@ public class bna implements bnk {
    }
 
    @Override
-   public aT getImageDataIfExists(jy var1) throws FileNotFoundException {
+   public aT getImageDataIfExists(jy var1) throws IOException {
       return this.componentCache.d(var1);
    }
 

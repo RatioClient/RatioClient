@@ -72,7 +72,7 @@ public class cm {
       }
    }
 
-   public net.badlion.clientcommon.util.aT d(Object var1) throws FileNotFoundException {
+   public net.badlion.clientcommon.util.aT d(Object var1) throws IOException {
       Cache var2 = this.hd;
       Object var3 = var2.getIfPresent(var1);
       if (var3 == gZ) {

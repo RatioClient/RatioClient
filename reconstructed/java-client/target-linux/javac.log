@@ -13,9 +13,6 @@ import sun.misc.Unsafe;
 /home/z/my-project/work/WingClient/reconstructed/java-client/src/main/java/s05674/av.java:9: warning: Unsafe is internal proprietary API and may be removed in a future release
 import sun.misc.Unsafe;
                ^
-/home/z/my-project/work/WingClient/reconstructed/java-client/src/main/java/s02239/aPx.java:128: error: unreported exception IOException; must be caught or declared to be thrown
-      dn.a(var1, this.cVD, var2);
-          ^
 /home/z/my-project/work/WingClient/reconstructed/java-client/src/main/java/s05049/b.java:85: warning: FwDispatcher is internal proprietary API and may be removed in a future release
          Method var17 = EventQueue.class.getDeclaredMethod("setFwDispatcher", FwDispatcher.class);
                                                                               ^
@@ -31,6 +28,9 @@ class e implements FwDispatcher {
 /home/z/my-project/work/WingClient/reconstructed/java-client/src/main/java/s05120/Launch.java:258: warning: Unsafe is internal proprietary API and may be removed in a future release
          Unsafe var1 = (Unsafe)var0.get(null);
                         ^
+/home/z/my-project/work/WingClient/reconstructed/java-client/src/main/java/s05120/Launch.java:60: error: unreported exception ClassNotFoundException; must be caught or declared to be thrown
+      Class.forName(EncryptionHooks.class.getName());
+                   ^
 /home/z/my-project/work/WingClient/reconstructed/java-client/src/main/java/s05607/Internals.java:14: warning: Unsafe is internal proprietary API and may be removed in a future release
    public static final Unsafe UNSAFE;
                        ^

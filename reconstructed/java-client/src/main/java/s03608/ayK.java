@@ -15,6 +15,15 @@ public class ayK extends CY implements zV.b {
       this.h(var1, 0.0F, var1, Float.MAX_VALUE);
       this.coh = var2;
       this.coj = var5;
+      ArrayList var6 = new ArrayList();
+
+      for (axS var8 : this.coh) {
+         ayJ var9 = ayJ.a(var1, var3, var8, this.coh, var4, this::bmX);
+         var6.add(var9);
+         this.d(new Da(var9));
+      }
+
+      this.coi = var6;
       this.a((var1x, var2x, var3x) -> {
          for (ayJ var5x : this.coi) {
             var5x.aKI();
@@ -38,15 +47,6 @@ public class ayK extends CY implements zV.b {
       });
       this.e((var1x, var2x, var3x) -> var3x == this);
       this.bR(false);
-      ArrayList var6 = new ArrayList();
-
-      for (axS var8 : this.coh) {
-         ayJ var9 = ayJ.a(var1, var3, var8, this.coh, var4, this::bmX);
-         var6.add(var9);
-         this.d(new Da(var9));
-      }
-
-      this.coi = var6;
    }
 
    @Override

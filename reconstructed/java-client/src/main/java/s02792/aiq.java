@@ -2,6 +2,7 @@ package net.badlion.a;
 import mc.*;
 
 
+import java.io.IOException;
 import java.io.InputStream;
 
 final class aiq extends InputStream {
@@ -18,22 +19,22 @@ final class aiq extends InputStream {
    }
 
    @Override
-   public int read() {
+   public int read() throws IOException {
       return this.closed ? -1 : this.bgN.read();
    }
 
    @Override
-   public int read(byte[] var1, int var2, int var3) {
+   public int read(byte[] var1, int var2, int var3) throws IOException {
       return this.closed ? -1 : this.bgN.read(var1, var2, var3);
    }
 
    @Override
-   public int available() {
+   public int available() throws IOException {
       return this.bgN.available();
    }
 
    @Override
-   public long skip(long var1) {
+   public long skip(long var1) throws IOException {
       return this.closed ? 0L : this.bgN.skip(var1);
    }
 
@@ -43,7 +44,7 @@ final class aiq extends InputStream {
    }
 
    @Override
-   public synchronized void reset() {
+   public synchronized void reset() throws IOException {
       this.bgN.reset();
    }
 
@@ -53,7 +54,7 @@ final class aiq extends InputStream {
    }
 
    @Override
-   public int read(byte[] var1) {
+   public int read(byte[] var1) throws IOException {
       return this.closed ? -1 : this.bgN.read(var1);
    }
 }

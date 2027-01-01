@@ -1,4 +1,5 @@
 package net.badlion.a;
+import java.io.IOException;
 import mc.*;
 
 
@@ -30,7 +31,7 @@ public class aLX {
       return this.cPV.get(var1);
    }
 
-   public boolean t(WJ var1) {
+   public boolean t(WJ var1) throws IOException {
       if (var1 == null) {
          return false;
       } else {

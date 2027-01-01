@@ -25,5 +25,5 @@ public interface bnk {
 
    bgl getModelBlockIfExists(jy var1) throws IOException;
 
-   aT getImageDataIfExists(jy var1) throws FileNotFoundException;
+   aT getImageDataIfExists(jy var1) throws IOException;
 }

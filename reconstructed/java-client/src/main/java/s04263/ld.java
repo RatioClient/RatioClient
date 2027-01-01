@@ -8,6 +8,8 @@ class ld {
    static final int[] DB;
 
    static {
+      DB = new int[Xv.a.values().length];
+
       try {
          DB[Xv.a.KEY_UP.ordinal()] = 1;
       } catch (NoSuchFieldError var7) {

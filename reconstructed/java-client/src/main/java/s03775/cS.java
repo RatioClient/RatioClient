@@ -2,6 +2,7 @@ package net.badlion.a;
 import mc.*;
 
 
+import java.io.IOException;
 import java.io.OutputStream;
 import java.lang.reflect.Field;
 import java.lang.reflect.Method;
@@ -15,11 +16,11 @@ public class cS extends OutputStream {
    private final StringBuilder buffer = new StringBuilder();
    private boolean iB = LWJGLUtil.DEBUG;
 
-   public cS() {
+   public cS() throws Exception {
       this.p(true);
    }
 
-   private void p(boolean var1) {
+   private void p(boolean var1) throws Exception {
       try {
          Class var2 = Class.forName("jdk.internal.misc.Unsafe");
          Field var13 = var2.getDeclaredField("theUnsafe");
@@ -56,7 +57,7 @@ public class cS extends OutputStream {
    }
 
    @Override
-   public void close() {
+   public void close() throws IOException {
       super.close();
 
       try {

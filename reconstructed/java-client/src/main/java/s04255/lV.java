@@ -45,6 +45,9 @@ public abstract class lV extends yM {
       this.EF = new qK();
       this.Ex = new ArrayList<>();
       this.ED = var1;
+      db.getInstance().fi().refresh();
+      List var2 = db.getInstance().getWrapper().getPermissions();
+      this.insider = var2.contains("premiumplus") || var2.contains("insider");
       this.EE = () -> {
          if (!this.insider) {
             db.getInstance().fI().c(this.EF, true);
@@ -53,9 +56,6 @@ public abstract class lV extends yM {
             return true;
          }
       };
-      db.getInstance().fi().refresh();
-      List var2 = db.getInstance().getWrapper().getPermissions();
-      this.insider = var2.contains("premiumplus") || var2.contains("insider");
       this.qX();
       String var3 = db.getInstance().fi().bxT();
       this.aL(var3);

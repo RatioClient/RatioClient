@@ -5,6 +5,7 @@ import mc.du;
 
 
 import java.io.DataOutput;
+import java.io.IOException;
 import java.util.Set;
 
 public class aPx implements VN {
@@ -124,7 +125,7 @@ public class aPx implements VN {
    }
 
    @Override
-   public void a(String var1, DataOutput var2) {
+   public void a(String var1, DataOutput var2) throws IOException {
       dn.a(var1, this.cVD, var2);
    }
 

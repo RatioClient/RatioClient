@@ -3,6 +3,7 @@ import mc.*;
 
 
 import java.io.DataOutput;
+import java.io.IOException;
 import java.util.Set;
 
 class ZL implements VN {
@@ -119,7 +120,7 @@ class ZL implements VN {
    }
 
    @Override
-   public void a(String var1, DataOutput var2) {
+   public void a(String var1, DataOutput var2) throws IOException {
    }
 
    @Override

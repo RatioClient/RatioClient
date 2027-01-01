@@ -17,11 +17,11 @@ public final class afX {
       bcH.eR(var1);
    }
 
-   public static void ayB() {
+   public static void ayB() throws InterruptedException {
       bcG.ayD();
    }
 
-   public static void ayC() {
+   public static void ayC() throws InterruptedException {
       bcH.ayD();
    }
 
@@ -44,7 +44,7 @@ public final class afX {
          return this.bcI.get();
       }
 
-      public void eS(boolean var1) {
+      public void eS(boolean var1) throws InterruptedException {
          while (this.bcI.get() != var1) {
             synchronized (this) {
                this.wait();
@@ -52,7 +52,7 @@ public final class afX {
          }
       }
 
-      public void ayD() {
+      public void ayD() throws InterruptedException {
          this.eS(true);
       }
    }

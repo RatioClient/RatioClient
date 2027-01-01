@@ -343,7 +343,7 @@ public class amd {
       }
    }
 
-   public boolean I(String var1, String var2) {
+   public boolean I(String var1, String var2) throws IOException {
       File var3 = new File(
          db.minecraft.UE(), "BLClient-Skyblock" + File.separator + "Dungeon-Routes" + File.separator + var1 + File.separator + var2 + ".blcroute"
       );

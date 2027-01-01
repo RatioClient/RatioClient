@@ -3,6 +3,7 @@ import mc.*;
 
 
 import java.io.DataOutput;
+import java.io.IOException;
 import java.util.Set;
 
 public interface VN {
@@ -66,7 +67,7 @@ public interface VN {
 
    Set<String> ady();
 
-   void a(String var1, DataOutput var2);
+   void a(String var1, DataOutput var2) throws IOException;
 
    @Override
    String toString();

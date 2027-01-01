@@ -25,7 +25,7 @@ public class aeI implements aeG {
    private final ThreadLocal<PreparedStatement> bat;
    private final AtomicBoolean aZY = new AtomicBoolean(false);
 
-   public aeI(Path var1) {
+   public aeI(Path var1) throws Exception {
       try {
          String var2 = var1.toString();
          if (var2.endsWith("/.")) {
@@ -68,7 +68,7 @@ public class aeI implements aeG {
       }
    }
 
-   private void avM() {
+   private void avM() throws SQLException {
       new aeH(this.bap).avK();
    }
 
@@ -211,7 +211,7 @@ public class aeI implements aeG {
    }
 
    @Override
-   public void close() {
+   public void close() throws SQLException {
       this.aZY.set(true);
       this.bap.close();
    }

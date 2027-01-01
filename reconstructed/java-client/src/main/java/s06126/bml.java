@@ -195,7 +195,7 @@ public class bml {
       return var0.getResourceImage(var1).readImageData().bBL();
    }
 
-   public static BufferedImage a(InputStream var0) {
+   public static BufferedImage a(InputStream var0) throws IOException {
       return o.readBufferedImage(var0);
    }
 

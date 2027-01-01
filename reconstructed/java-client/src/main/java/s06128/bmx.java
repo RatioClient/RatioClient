@@ -74,7 +74,7 @@ public abstract class bmx implements bnk {
    }
 
    @Override
-   public aT getImageDataIfExists(jy var1) throws FileNotFoundException {
+   public aT getImageDataIfExists(jy var1) throws IOException {
       InputStream var2 = this.getInputStreamIfExists(var1);
       if (var2 != null) {
          BufferedImage var3 = o.readBufferedImage(var2);
