@@ -63,7 +63,7 @@ public class QX {
                         new Rk(this, var5, var12)
                      )
                      .Tp();
-                  int var14 = var5.C(var12.optionName, (Integer)var12.defaultValue) / 900 - 1;
+                  int var14 = var5.C(QX.a.access$000(var12), (Integer)var12.defaultValue) / 900 - 1;
                   ((Qd)var13).cB(var14);
                   break;
                case TIME:
@@ -77,7 +77,7 @@ public class QX {
                         new Rm(this, var5, var12)
                      )
                      .Tp();
-                  ((Qd)var13).cB(var5.C(var12.optionName, (Integer)var12.defaultValue));
+                  ((Qd)var13).cB(var5.C(QX.a.access$000(var12), (Integer)var12.defaultValue));
                   break;
                case FULLSCREEN:
                   var13 = var3.b(var12 + ": ", new Qa(new SY(-155 + var11 % 2 * 160, 21 * (var11 / 2) - 12)), PP.a.aGH, var12.getSettings(), new Rn(this, var6))
@@ -112,7 +112,7 @@ public class QX {
                         new Rp(this, var5, var12, var6)
                      )
                      .Tp();
-                  ((Qd)var13).cB(var5.q(var12.optionName, var12.defaultValue instanceof Boolean ? (Boolean)var12.defaultValue : false) ? 0 : 1);
+                  ((Qd)var13).cB(var5.q(QX.a.access$000(var12), var12.defaultValue instanceof Boolean ? (Boolean)var12.defaultValue : false) ? 0 : 1);
             }
 
             if (var13 != null && var12.tooltip != null) {
@@ -179,7 +179,6 @@ public class QX {
       static String access$000(a var0) {
          return var0.optionName;
       }
-
 
       public String[] getSettings() {
          Uh var1 = PP.aGA;

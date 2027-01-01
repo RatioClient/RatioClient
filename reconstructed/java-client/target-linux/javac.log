@@ -13,9 +13,9 @@ import sun.misc.Unsafe;
 /home/z/my-project/work/WingClient/reconstructed/java-client/src/main/java/s05674/av.java:9: warning: Unsafe is internal proprietary API and may be removed in a future release
 import sun.misc.Unsafe;
                ^
-/home/z/my-project/work/WingClient/reconstructed/java-client/src/main/java/s01979/aLB.java:119: error: exception IOException is never thrown in body of corresponding try statement
-      } catch (IOException var3) {
-        ^
+/home/z/my-project/work/WingClient/reconstructed/java-client/src/main/java/s00918/R.java:814: error: local variables referenced from a lambda expression must be final or effectively final
+                  aBr.a var16 = (var3x, var4x) -> (var12.a(var15)[0][var4x * var6 + var3x] & 0xFF000000) == 0;
+                                                                             ^
 /home/z/my-project/work/WingClient/reconstructed/java-client/src/main/java/s05049/b.java:85: warning: FwDispatcher is internal proprietary API and may be removed in a future release
          Method var17 = EventQueue.class.getDeclaredMethod("setFwDispatcher", FwDispatcher.class);
                                                                               ^

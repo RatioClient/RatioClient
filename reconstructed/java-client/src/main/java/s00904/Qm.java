@@ -29,14 +29,14 @@ public class Qm extends ST {
                         new Qo(this, var6, var7)
                      )
                      .Tp();
-                  ((Qd)var8).s(var6.C(var7.optionName, 0));
+                  ((Qd)var8).s(var6.C(Qm.a.access$000(var7), 0));
                   break;
                default:
                   var8 = var3.b(
                         var7 + ": ", new Qa(new SY(-155 + var4 % 2 * 160, 21 * (var4 / 2) - 12)), PP.a.aGH, var7.getSettings(), new Qp(this, var6, var7, var2)
                      )
                      .Tp();
-                  ((Qd)var8).cB(var6.q(var7.optionName, true) ? 0 : 1);
+                  ((Qd)var8).cB(var6.q(Qm.a.access$000(var7), true) ? 0 : 1);
             }
          }
       }
@@ -62,14 +62,14 @@ public class Qm extends ST {
 
       for (int var4 = 0; var4 < var2.length; var4++) {
          Qm.a var5 = var2[var4];
-         if (var5.optionType == Integer.class) {
+         if (Qm.a.access$200(var5) == Integer.class) {
             if (var1) {
-               var3.k(var5.optionName, 0);
+               var3.k(Qm.a.access$000(var5), 0);
             } else {
-               var3.k(var5.optionName, 1);
+               var3.k(Qm.a.access$000(var5), 1);
             }
          } else {
-            var3.k(var5.optionName, var1);
+            var3.k(Qm.a.access$000(var5), var1);
          }
       }
    }
@@ -105,6 +105,10 @@ public class Qm extends ST {
 
       static String access$000(a var0) {
          return var0.optionName;
+      }
+
+      static Class<?> access$200(a var0) {
+         return var0.optionType;
       }
 
 

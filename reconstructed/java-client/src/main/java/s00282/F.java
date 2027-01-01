@@ -11,6 +11,7 @@ import java.util.Map;
 import javax.imageio.ImageIO;
 import org.apache.logging.log4j.LogManager;
 import org.lwjgl.BufferUtils;
+import org.lwjgl.LWJGLException;
 import org.lwjgl.input.Cursor;
 import org.lwjgl.input.Mouse;
 
@@ -47,7 +48,7 @@ public class F implements gG {
       }
    }
 
-   private Cursor b(BufferedImage var1) {
+   private Cursor b(BufferedImage var1) throws LWJGLException {
       int var2 = var1.getWidth();
       int var3 = var1.getHeight();
       int var4 = Math.min(Math.max(var2, Cursor.getMinCursorSize()), Cursor.getMaxCursorSize());

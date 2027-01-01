@@ -2,13 +2,14 @@ package com.mlomb.freetypejni;
 import mc.*;
 
 
+import java.io.IOException;
 import java.nio.ByteBuffer;
 import java.nio.file.FileSystems;
 import java.nio.file.Files;
 import java.nio.file.Path;
 
 public class Utils {
-   public static byte[] loadFileToByteArray(String var0) {
+   public static byte[] loadFileToByteArray(String var0) throws IOException {
       Path var1 = FileSystems.getDefault().getPath(var0);
       return Files.readAllBytes(var1);
    }
