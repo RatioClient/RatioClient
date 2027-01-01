@@ -1,0 +1,104 @@
+#!/bin/bash
+# Phase 4 runtime launch: boot the reconstructed client jar on Linux over the
+# faithful runtime classpath under Xvfb, mirroring the recorded original
+# invocation order (analysis/work/launch/classpath.txt).
+#
+# Usage: runtime_launch_linux.sh <seconds> [logfile]
+# Environment:
+#   JAVA_BIN     java launcher to use (default: java on PATH). The original
+#                client runs on a pre-JDK-12 JRE (see verification/COMPARISON.md).
+#   NATIVES_DIR  directory holding liblwjgl64.so/libopenal64.so (from the
+#                lwjgl-platform-2.9.4-nightly-20150209-natives-linux.jar),
+#                libjinput-linux64.so, and libXtst.so.6 (debian libxtst6).
+#   LIBS_DIR     the 51-jar runtime library set (default: /home/z/my-project/work/libs).
+set -u
+SECS=${1:-90}
+LOG=${2:-/tmp/wing-runtime-launch.log}
+REPO=$(cd "$(dirname "$0")/../.." && pwd)          # reconstructed/java-client/../.. = repo root
+GAME=${GAME_DIR:-/tmp/wing-phase4-game}
+BLC=${BLC_DIR:-/tmp/wing-phase4-blc}
+JAVA_BIN=${JAVA_BIN:-java}
+LIBS_DIR=${LIBS_DIR:-/home/z/my-project/work/libs}
+JAR=$REPO/reconstructed/java-client/target-linux/wing-client-java-4.5.12.jar
+REL=$REPO/analysis/work/mc-relocated-dat/mc-1.8.9-dat-relocated.jar
+mkdir -p "$GAME/assets" "$BLC"
+
+CP=$(cat <<EOF
+$JAR
+$REL
+$LIBS_DIR/OptiFine-1.8.9_HD_U_M5.jar
+$LIBS_DIR/odinwrapper-0.1.2.jar
+$LIBS_DIR/jcefmaven-jcef-3583e1f%2Bcef-127.3.1%2Bg6cbb30e%2Bchromium-127.0.6533.100.jar
+$LIBS_DIR/jcef-api-jcef-3583e1f%2Bcef-127.3.1%2Bg6cbb30e%2Bchromium-127.0.6533.100-signed.jar
+$LIBS_DIR/jcef-natives-linux-amd64-jcef-3583e1f%2Bcef-127.3.1%2Bg6cbb30e%2Bchromium-127.0.6533.100.jar
+$LIBS_DIR/caffeine-2.8.8.jar
+$LIBS_DIR/joml-jdk8-1.9.25.jar
+$LIBS_DIR/lz4-java-1.7.1.jar
+$LIBS_DIR/asm-all-5.0.3.jar
+$LIBS_DIR/launchwrapper-1.7.jar
+$LIBS_DIR/netty-1.6.jar
+$LIBS_DIR/oshi-core-1.1.jar
+$LIBS_DIR/jna-3.4.0.jar
+$LIBS_DIR/platform-3.4.0.jar
+$LIBS_DIR/icu4j-core-mojang-51.2.jar
+$LIBS_DIR/jopt-simple-4.6.jar
+$LIBS_DIR/codecjorbis-20101023.jar
+$LIBS_DIR/codecwav-20101023.jar
+$LIBS_DIR/libraryjavasound-20101123.jar
+$LIBS_DIR/librarylwjglopenal-20100824.jar
+$LIBS_DIR/soundsystem-20120107.jar
+$LIBS_DIR/netty-all-4.0.23.Final.jar
+$LIBS_DIR/guava-17.0.jar
+$LIBS_DIR/commons-lang3-3.3.2.jar
+$LIBS_DIR/commons-io-2.4.jar
+$LIBS_DIR/commons-codec-1.9.jar
+$LIBS_DIR/jinput-2.0.5.jar
+$LIBS_DIR/jutils-1.0.0.jar
+$LIBS_DIR/gson-2.2.4.jar
+$LIBS_DIR/authlib-1.5.25.jar
+$LIBS_DIR/realms-1.7.59.jar
+$LIBS_DIR/commons-compress-1.8.1.jar
+$LIBS_DIR/httpclient-4.3.3.jar
+$LIBS_DIR/commons-logging-1.1.3.jar
+$LIBS_DIR/httpcore-4.3.2.jar
+$LIBS_DIR/log4j-api-2.17.1.jar
+$LIBS_DIR/log4j-core-2.17.1.jar
+$LIBS_DIR/lwjgl-2.9.4-nightly-20230316.jar
+$LIBS_DIR/lwjgl_util-2.9.4-nightly-20150209.jar
+$LIBS_DIR/lwjgl-platform-2.9.4-nightly-20150209.jar
+$LIBS_DIR/twitch-6.5.jar
+EOF
+)
+CP=$(echo "$CP" | tr '\n' ':')
+CP=${CP%:}
+
+cd "$GAME"
+Xvfb :99 -screen 0 1280x720x24 -nolisten tcp >/dev/null 2>&1 &
+XVFB_PID=$!
+sleep 2
+DISPLAY=${DISPLAY:-:99} "$JAVA_BIN" \
+  -Xmx1024M \
+  ${NATIVES_DIR:+-Djava.library.path=$NATIVES_DIR} \
+  -Dwing.offline=true \
+  -cp "$CP" \
+  net.badlion.clientcommon.main.Launch \
+  --badlionToken null \
+  --badlionuuid 069a79f4-44e9-4726-a5be-fca90e57a4d5 \
+  --badlionusername Dev \
+  --badlionPath "$BLC" \
+  --badlionPort 0 \
+  --width 1280 --height 720 \
+  --version 1.8 \
+  --accessToken 0 \
+  --userProperties '{}' \
+  > "$LOG" 2>&1 &
+PID=$!
+sleep "$SECS"
+if kill -0 $PID 2>/dev/null; then
+  kill -9 $PID 2>/dev/null
+  echo "RUN: still alive after ${SECS}s (killed); log: $LOG"
+else
+  wait $PID; echo "RUN: exited rc=$?; log: $LOG"
+fi
+kill -9 $XVFB_PID 2>/dev/null
+exit 0

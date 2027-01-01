@@ -11,7 +11,7 @@ Inputs (repo-relative):
   analysis/work/launch/BLClient-merged.jar             runtime jar (trim validation)
   analysis/work/javac-trial/stub-classes               compile-time annotation/compat stubs
   work/libs/*.jar (outside the repo)                   51 runtime libraries
-  reconstructed/java-client/src/main/resources          staged assets (byte-equal to dat)
+  reconstructed/java-client/src/main/resources          staged assets (inner-decrypted dat resources)
 
 Output:
   reconstructed/java-client/target-linux/wing-client-java-4.5.12.jar
@@ -35,9 +35,13 @@ Jar policy (BUILD.md, SESSION_2027-01-01_RECONSTRUCTION_S48):
     runtime BLClient-merged.jar (7,227/7,227 trim-equal). A standard JVM
     defineClass rejects the padded form (ClassFormatError: extra bytes), so
     the jar ships the trimmed bytes.
-  * dat resources ship verbatim, byte-equal to the runtime jar (42/42 exact),
-    including the 16 dot-form `assets.minencraft/...` bed textures that the
-    patched MC classes load.
+  * dat resources ship as the staged plaintext tree (src/main/resources):
+    the dat archive's non-class entries are inner-AES-256-CBC ciphertext in
+    the container; the original classloader decrypts resources on the fly,
+    so the reconstruction decrypts them at package time instead. Every
+    staged file is verified byte-equal to the inner-decrypted dat entry
+    (42/42), and every dat ciphertext entry is byte-equal to the runtime
+    jar (42/42), whose loader performs the same decryption at runtime.
   * No MANIFEST: the original archives carry none (custom classloader).
 
 Link audit: every class's constant pool is parsed; each referenced class must
@@ -51,6 +55,8 @@ import json
 import os
 import sys
 import zipfile
+
+from Crypto.Cipher import AES
 
 HERE = os.path.dirname(os.path.abspath(__file__))          # reconstructed/java-client
 ROOT = os.path.abspath(os.path.join(HERE, '..', '..'))     # repo root
@@ -69,6 +75,25 @@ REPORT = os.path.join(TARGET, 'build-report-package.json')
 FIXED_DT = (2027, 1, 1, 0, 0, 0)
 
 JDK_PREFIXES = ('java/', 'javax/', 'sun/', 'com/sun/', 'jdk/')
+
+# Inner payload crypto (reconnaissance/INVENTORY.md section 6): the dat
+# container encrypts every entry with AES-256-CBC (no-padding mode; the
+# packer appends PKCS#7 itself). The decrypted archive's class entries were
+# inner-decrypted by the original analysis tooling; the resource entries
+# were left as ciphertext and are decrypted here.
+INNER_KEY = bytes.fromhex('6266A675CAFEC5ED35759D5930DAF6A827F25B8822E7599A0598CD707DCA4AEE')
+INNER_IV = bytes.fromhex('9A5342C07B2BF0D190CD6FACB137E065')
+
+
+def decrypt_dat_resource(data):
+    """Inner-decrypt a dat resource entry and strip its PKCS#7 tail."""
+    if len(data) % 16 != 0:
+        raise ValueError('not block aligned')
+    out = AES.new(INNER_KEY, AES.MODE_CBC, INNER_IV).decrypt(data)
+    n = out[-1]
+    if not (1 <= n <= 16) or out[-n:] != bytes([n]) * n:
+        raise ValueError('bad PKCS#7 tail (last=%d)' % n)
+    return out[:-n]
 
 
 def zclasses(path):
@@ -300,8 +325,12 @@ def main():
         entries[arc] = ('bytes', trimmed_class_bytes(src, arc))
     with zipfile.ZipFile(DAT) as z:
         dat_res = [n for n in z.namelist() if not n.endswith('.class')]
-        for n in dat_res:
-            entries[n] = ('zip', (DAT, n))
+    for n in dat_res:
+        staged = os.path.join(RES, n)
+        if not os.path.exists(staged):
+            print('FATAL: dat resource has no staged plaintext:', n)
+            sys.exit(1)
+        entries[n] = ('file', staged)
 
     if mzf is not None:
         mzf.close()
@@ -324,29 +353,29 @@ def main():
     size = os.path.getsize(JAR_OUT)
     print('jar written:', JAR_OUT, written, 'entries,', size, 'bytes')
 
-    # ---- resource byte-equality check (staged tree vs dat) ----
+    # ---- resource checks ----
+    # 1. staged plaintext == inner-decrypted dat entry (the runtime form)
+    # 2. dat ciphertext entry == runtime jar entry (loader decrypts at runtime)
     res_equal, res_diff = 0, []
-    with zipfile.ZipFile(DAT) as zd:
-        dat_bytes = {n: zd.read(n) for n in dat_res}
-    for dp, dn, fn in os.walk(RES):
-        for f in fn:
-            full = os.path.join(dp, f)
-            arc = os.path.relpath(full, RES).replace(os.sep, '/')
-            if arc in dat_bytes:
-                if open(full, 'rb').read() == dat_bytes[arc]:
-                    res_equal += 1
-                else:
-                    res_diff.append(arc)
-    print('resources: staged byte-equal to dat:', res_equal, 'differing:', len(res_diff))
-
-    # ---- resource runtime-jar equality (dat resources vs merged jar) ----
-    res_rt_equal = 0
-    if os.path.exists(MERGED):
-        with zipfile.ZipFile(MERGED) as zm:
-            for n in dat_res:
-                if n in zm.namelist() and zm.read(n) == dat_bytes[n]:
-                    res_rt_equal += 1
-        print('resources: byte-equal to runtime jar:', res_rt_equal, '/', len(dat_res))
+    dat_rt_equal = 0
+    with zipfile.ZipFile(DAT) as zd, zipfile.ZipFile(MERGED) as zm:
+        for n in dat_res:
+            try:
+                dec = decrypt_dat_resource(zd.read(n))
+            except Exception as e:
+                print('FATAL: cannot decrypt dat resource %s: %s' % (n, e))
+                sys.exit(1)
+            staged = open(os.path.join(RES, n), 'rb').read()
+            if staged == dec:
+                res_equal += 1
+            else:
+                res_diff.append(n)
+            if n in zm.namelist() and zm.read(n) == zd.read(n):
+                dat_rt_equal += 1
+    print('resources: staged plaintext equal to decrypted dat:', res_equal,
+          'differing:', len(res_diff))
+    print('resources: dat ciphertext byte-equal to runtime jar:', dat_rt_equal,
+          '/', len(dat_res))
 
     # ---- link audit ----
     def bare(names):
@@ -442,9 +471,9 @@ def main():
         'pkcs7_trim': trim_stats,
         'resources': {
             'dat_entries': len(dat_res),
-            'staged_byte_equal': res_equal,
+            'staged_equal_decrypted_dat': res_equal,
             'staged_differing': res_diff,
-            'runtime_jar_equal': res_rt_equal,
+            'dat_runtime_jar_equal_ciphertext': dat_rt_equal,
             'archive_only_added': len([n for n in dat_res
                                        if not os.path.exists(os.path.join(RES, n))]),
         },

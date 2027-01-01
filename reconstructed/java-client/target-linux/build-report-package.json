@@ -3,7 +3,7 @@
   "jar_entries": 7612,
   "jar_classes": 7570,
   "jar_resources": 42,
-  "jar_bytes": 21420809,
+  "jar_bytes": 21420428,
   "compiled_classes": 7550,
   "bytecode_fallback_classes": 20,
   "bytecode_fallback_list": [
@@ -75,10 +75,10 @@
   },
   "resources": {
     "dat_entries": 42,
-    "staged_byte_equal": 26,
+    "staged_equal_decrypted_dat": 42,
     "staged_differing": [],
-    "runtime_jar_equal": 42,
-    "archive_only_added": 16
+    "dat_runtime_jar_equal_ciphertext": 42,
+    "archive_only_added": 0
   },
   "missing_original_after_all_providers": []
 }
