@@ -4,7 +4,7 @@ Wing reconstructs **Badlion Client 4.5.12** into a maintainable, independently b
 
 ## Progress
 
-Java client recompile — current state: **6,380 / 6,381 staged sources compile clean (99.98%)**, 1 left.
+Java client recompile — current state: **6,381 / 6,381 staged sources compile clean (100%)**, 0 failing — independently re-verified in S47.
 
 | Session | Failing sources | Compiler errors |
 |---|---|---|

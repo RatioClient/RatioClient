@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-17",
+  "updated_utc": "2027-01-01",
   "notes": [
     "Component states are evidence-based classifications, never LOC or file-count proxies.",
     "recovery: how much original material is in hand (not-applicable < unknown < discovered < analyzed < recovered).",
@@ -144,6 +144,28 @@
         "reconstructed/launcher/resources/favicon.webp",
         "reconstructed/launcher/resources/index.html"
       ]
+    },
+    {
+      "id": "java-client-analysis",
+      "name": "Java client analysis artifacts",
+      "group": "Reference and reconnaissance",
+      "role": "reference",
+      "summary": "Recovered Badlion 4.5.12 Java client material and the analysis derived from it: decrypted BLClient .dat/.bin archives (authoritative Java 8 bytecode, CRCs valid), the relocated vanilla-1.8.9 jar, javap disassembly truth dumps, decompiler outputs and the staging analysis. The S42-S46 source repairs used this javap output as the single source of truth.",
+      "recovery": "recovered",
+      "implementation": "not-applicable",
+      "verification": "behavior-verified",
+      "confidence": "high",
+      "evidence": [
+        "reconnaissance/INVENTORY.md",
+        "analysis/blclient_json.txt",
+        "analysis/out/client/",
+        "documentation/SESSION_2027-01-01_RECONSTRUCTION_S46.md"
+      ],
+      "outstanding": [],
+      "paths": [
+        "analysis/**"
+      ],
+      "state_updated_utc": "2027-01-01"
     },
     {
       "id": "launch-pipeline-inputs",
@@ -317,6 +339,55 @@
       ]
     },
     {
+      "id": "java-client-sources",
+      "name": "Java client sources",
+      "group": "Java client reconstruction",
+      "role": "engineering",
+      "summary": "Reconstructed Badlion 4.5.12 runtime client: 6,381 staged Java sources recovered from the decrypted archives and recompiled clean under javac 21 (-source 8 -target 8, original 50-jar runtime classpath) - S46 census 6,381/6,381, 0 error lines, javac exit 0, independently reproduced in S47. build.py assembles the final jar from the decrypted archives with case-sensitive identity (1,659 collision groups).",
+      "recovery": "recovered",
+      "implementation": "reconstructed",
+      "verification": "tested",
+      "confidence": "high",
+      "evidence": [
+        "reconstructed/java-client/BUILD.md",
+        "reconstructed/java-client/build.py",
+        "reconstructed/java-client/test/test_build_integrity.py",
+        "reconstructed/java-client/target-linux/build-report-linux.json",
+        "documentation/SESSION_2027-01-01_RECONSTRUCTION_S46.md"
+      ],
+      "outstanding": [
+        "Runtime comparison against the original client (Phase 4) is pending: needs freetype-jni, LWJGL natives, GL display and authentication",
+        "Decompiled sources are derived material; the decrypted archives remain the authoritative bytecode for disputes"
+      ],
+      "paths": [
+        "reconstructed/java-client/**",
+        "reconstructed/java-client-loader/**",
+        "reconstructed/target/**"
+      ],
+      "state_updated_utc": "2027-01-01"
+    },
+    {
+      "id": "client-era-libraries",
+      "name": "Client-era external libraries",
+      "group": "Java client reconstruction",
+      "role": "reference",
+      "summary": "The 51 external jars of the Badlion 4.5.12 / vanilla 1.8.9 runtime classpath (Badlion asset host and libraries.minecraft.net versions), sizes and hashes checked against the pcrun download inventory; the compile classpath of the java-client reconstruction.",
+      "recovery": "recovered",
+      "implementation": "not-applicable",
+      "verification": "tested",
+      "confidence": "high",
+      "evidence": [
+        "third-party/libs/README.md",
+        "analysis/blclient_json.txt",
+        "reconstructed/java-client/BUILD.md"
+      ],
+      "outstanding": [],
+      "paths": [
+        "third-party/**"
+      ],
+      "state_updated_utc": "2027-01-01"
+    },
+    {
       "id": "verify-gate",
       "name": "Integration verify gate",
       "group": "Process and governance",
@@ -428,6 +499,40 @@
       "paths": [
         "documentation/**"
       ]
+    },
+    {
+      "id": "windows-session-scratch",
+      "name": "Windows-side session scratch",
+      "group": "Process and governance",
+      "role": "process",
+      "summary": "One-off probe scripts, captured launcher/client console logs, javac argfiles and status notes from the Windows-side reconstruction sessions, kept for provenance of the recorded findings; superseded by the tracked tooling under scripts/ and tools/.",
+      "recovery": "not-applicable",
+      "implementation": "partial",
+      "verification": "behavior-verified",
+      "confidence": "medium",
+      "evidence": [
+        "PROJECT_STATUS.md",
+        "state.txt",
+        "client_run.txt"
+      ],
+      "outstanding": [
+        "Provenance only; no regression value - do not extend this component with new work"
+      ],
+      "paths": [
+        "reconstruct/**",
+        "*.py",
+        "*.java",
+        "*.txt",
+        "*.bat",
+        "*.ps1",
+        "*.args",
+        "*.json",
+        "*.log",
+        "core",
+        "10",
+        "PROJECT_STATUS.md"
+      ],
+      "state_updated_utc": "2027-01-01"
     }
   ]
 }
