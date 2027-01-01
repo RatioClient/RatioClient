@@ -60,7 +60,7 @@ public class ul extends tX {
       var3.aAo().aAZ();
    }
 
-   private List<ahD> wN() {
+   private List<ahD> wN() throws ul.a {
       He var1 = this.OT.wy();
       List var2 = var1.FF();
       if (var2 != null && var2.size() > 2) {

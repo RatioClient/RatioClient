@@ -6,14 +6,15 @@ import com.google.gson.TypeAdapter;
 import net.badlion.a.Xv.a;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
+import java.io.IOException;
 
 public class aGO extends TypeAdapter<Xv.a> {
-   public a read(JsonReader var1) {
+   public a read(JsonReader var1) throws IOException {
       return this.E(var1);
    }
 
 
-   public void write(JsonWriter var1, Xv.a var2) {
+   public void write(JsonWriter var1, Xv.a var2) throws IOException {
       if (var2 != null) {
          var1.value(var2.name());
       } else {
@@ -21,7 +22,7 @@ public class aGO extends TypeAdapter<Xv.a> {
       }
    }
 
-   public Xv.a E(JsonReader var1) {
+   public Xv.a E(JsonReader var1) throws IOException {
       try {
          int var2;
          try {

@@ -42,6 +42,9 @@ public class cm {
       private a() {
       }
 
+      a(cm$1 var1) {
+      }
+
       public List<T> apply(Object[] var1) {
          return Arrays.asList((T[])var1);
       }

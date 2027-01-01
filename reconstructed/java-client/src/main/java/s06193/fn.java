@@ -63,7 +63,7 @@ public class fn implements ff<fj> {
       this.m = this.l.c();
    }
 
-   public void a(em var1) {
+   public void a(em var1) throws java.io.IOException {
       this.a = var1.e();
       this.b = var1.readByte() & 255;
       this.c = var1.readInt();

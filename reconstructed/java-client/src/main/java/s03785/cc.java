@@ -76,7 +76,7 @@ public class cc {
       }
    }
 
-   public net.badlion.a.axa b(awF var1, cq var2, boolean var3) {
+   public net.badlion.a.axa b(awF var1, cq var2, boolean var3) throws cc.a {
       df var4 = this.a(var2, var1.getWidth(), var1.getHeight(), var1.getLength());
       net.badlion.a.axa var5 = new net.badlion.a.axa(var1.getIcon(), var4.n(), var4.o(), var4.p());
       XH var6 = new XH();
@@ -98,7 +98,7 @@ public class cc {
       return var5;
    }
 
-   private df a(cq var1, int var2, int var3, int var4) {
+   private df a(cq var1, int var2, int var3, int var4) throws cc.a {
       switch (var1) {
          case a:
          case b:
@@ -114,7 +114,7 @@ public class cc {
       }
    }
 
-   private Xk b(Xk var1, cq var2, df var3, XH var4) {
+   private Xk b(Xk var1, cq var2, df var3, XH var4) throws cc.a {
       switch (var2) {
          case a:
             return var4.Q(var1.getZ(), var1.getY(), var3.p() - 1 - var1.getX());
@@ -133,7 +133,7 @@ public class cc {
       }
    }
 
-   private alz b(alz var1, cq var2, boolean var3) {
+   private alz b(alz var1, cq var2, boolean var3) throws cc.a {
       amo var4 = bY.a(var1, "facing");
       if (var4 instanceof aml) {
          Comparable var5 = var1.b(var4);

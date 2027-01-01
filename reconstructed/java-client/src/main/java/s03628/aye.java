@@ -18,7 +18,7 @@ public class aye extends axT {
    }
 
    @Override
-   protected Collection<axS> bmA() {
+   protected Collection<axS> bmA()  throws IOException {
       if (!this.data.startsWith("<Skytils-Waypoint-Data>(V1):")) {
          throw new IOException();
       } else {

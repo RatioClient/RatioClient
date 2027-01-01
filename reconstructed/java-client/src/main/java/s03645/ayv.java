@@ -2,6 +2,7 @@ package net.badlion.a;
 import mc.*;
 
 
+import java.io.IOException;
 import java.util.Map.Entry;
 import java.util.function.Function;
 import org.apache.logging.log4j.LogManager;
@@ -211,11 +212,11 @@ public enum ayv {
       return this.conditionType.ensureCorrectType(var1);
    }
 
-   public void writeVal(net.badlion.a.ayo var1, Object var2) {
+   public void writeVal(net.badlion.a.ayo var1, Object var2) throws IOException {
       this.encoder.encode(var1, var2);
    }
 
-   public Object readVal(axU var1, int var2) {
+   public Object readVal(axU var1, int var2) throws IOException {
       return this.decoder.decode(var1, var2);
    }
 
@@ -246,7 +247,7 @@ public enum ayv {
    }
 
    private interface a {
-      Object decode(axU var1, int var2);
+      Object decode(axU var1, int var2) throws IOException;
    }
 
    private abstract static class b<T> implements net.badlion.a.ayv.e {
@@ -267,7 +268,7 @@ public enum ayv {
    }
 
    private interface c {
-      void encode(net.badlion.a.ayo var1, Object var2);
+      void encode(net.badlion.a.ayo var1, Object var2) throws IOException;
    }
 
    private static class d<T extends Enum<T>> extends net.badlion.a.ayv.b<T> {

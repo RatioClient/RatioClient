@@ -11,7 +11,7 @@ import org.apache.commons.lang3.StringEscapeUtils;
 public class aMx {
    private final List<aMy> cQH = new ArrayList<>();
 
-   public aMx(Map<String, String> var1) {
+   public aMx(Map<String, String> var1) throws Exception {
       for (Entry var3 : var1.entrySet()) {
          this.cQH.add(this.al((String)var3.getKey(), (String)var3.getValue()));
       }
@@ -31,7 +31,7 @@ public class aMx {
       return this.y(var1.aaN());
    }
 
-   private aMy al(String var1, String var2) {
+   private aMy al(String var1, String var2) throws Exception {
       var2 = StringEscapeUtils.unescapeJava(var2);
       boolean var3 = var2.startsWith("!");
       String var4 = var3 ? var2.substring(1) : var2;

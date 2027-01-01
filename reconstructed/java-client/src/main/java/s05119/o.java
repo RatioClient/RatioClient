@@ -8,6 +8,7 @@ import java.awt.image.DataBuffer;
 import java.awt.image.DataBufferByte;
 import java.awt.image.DataBufferInt;
 import java.awt.image.WritableRaster;
+import java.io.IOException;
 import java.io.InputStream;
 import java.nio.Buffer;
 import java.nio.ByteBuffer;
@@ -177,7 +178,7 @@ public class o {
       ((Buffer)var7).clear();
    }
 
-   public static BufferedImage readBufferedImage(InputStream var0) {
+   public static BufferedImage readBufferedImage(InputStream var0) throws IOException {
       BufferedImage var1;
       try {
          var1 = ImageIO.read(var0);

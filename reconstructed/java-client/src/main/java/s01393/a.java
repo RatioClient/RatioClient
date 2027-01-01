@@ -57,6 +57,6 @@ public class a {
    }
 
    public static k<?> cs() {
-      return new k<net.badlion.a.b>().a("box", net.badlion.a.b.class).a("grouped", h.class).a("computed", d.class);
+      return new k<net.badlion.a.f>().a("box", net.badlion.a.b.class).a("grouped", h.class).a("computed", d.class);
    }
 }

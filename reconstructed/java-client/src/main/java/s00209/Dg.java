@@ -61,7 +61,7 @@ public class Dg<T> extends Db<T, Dg<T>> {
    }
 
    protected De<T, ?> j(T var1) {
-      return (De<T, ?>)new DC<>(var1, new Di(this)).s(this.nk().Ky(), this.nl().Ky());
+      return (De<T, ?>)new DC<>(var1, new Di<>(this)).s(this.nk().Ky(), this.nl().Ky());
    }
 
    private void DB() {

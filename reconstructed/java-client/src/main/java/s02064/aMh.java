@@ -35,5 +35,9 @@ public class aMh {
       private a(UK.a var1) {
          this.cQk = var1;
       }
+
+      a(UK.a var1, aMi var2) {
+         this(var1);
+      }
    }
 }

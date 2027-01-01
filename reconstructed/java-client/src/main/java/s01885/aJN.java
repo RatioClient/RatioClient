@@ -12,7 +12,7 @@ public class aJN extends aJX<aJR, aJQ> {
    }
 
    @Override
-   protected List<aJQ> a(aKc<aJR> var1) {
+   protected List<aJQ> a(aKc<aJR> var1) throws aJY {
       ArrayList var2 = new ArrayList();
       List var3 = var1.bDM();
       Stack var4 = new Stack();
@@ -120,7 +120,7 @@ public class aJN extends aJX<aJR, aJQ> {
       return var2;
    }
 
-   private aJQ a(Stack<aJR> var1, aKc.a<aJR> var2, aKc.a<aJR> var3, aKc.a<aJR> var4) {
+   private aJQ a(Stack<aJR> var1, aKc.a<aJR> var2, aKc.a<aJR> var3, aKc.a<aJR> var4) throws aJY {
       if (!var1.isEmpty()) {
          aJR var5 = (aJR)var1.pop();
          aJQ var6 = var5.bDI();

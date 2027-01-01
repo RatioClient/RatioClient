@@ -6,6 +6,7 @@ import com.google.common.collect.Maps;
 import com.google.common.collect.Sets;
 import java.io.FileNotFoundException;
 import java.io.InputStream;
+import java.io.IOException;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
@@ -43,7 +44,7 @@ public class bnn implements bng {
    }
 
    @Override
-   public bnh getResourceImage(jy var1) {
+   public bnh getResourceImage(jy var1) throws IOException {
       bni var2 = this.c.get(var1.b());
       if (var2 != null) {
          return var2.getResourceImage(var1);
@@ -53,19 +54,19 @@ public class bnn implements bng {
    }
 
    @Override
-   public bnh getResourceIfExists(jy var1) {
+   public bnh getResourceIfExists(jy var1) throws IOException {
       bni var2 = this.c.get(var1.b());
       return var2 != null ? var2.getResourceIfExists(var1) : null;
    }
 
    @Override
-   public InputStream openStreamIfExists(jy var1) {
+   public InputStream openStreamIfExists(jy var1) throws IOException {
       bni var2 = this.c.get(var1.b());
       return var2 != null ? var2.openStreamIfExists(var1) : null;
    }
 
    @Override
-   public List<InputStream> getAllStreams(jy var1) {
+   public List<InputStream> getAllStreams(jy var1) throws java.io.IOException {
       bni var2 = this.c.get(var1.b());
       if (var2 != null) {
          return var2.getAllStreams(var1);
@@ -75,7 +76,7 @@ public class bnn implements bng {
    }
 
    @Override
-   public List<bgm> getAllBlockDefinitions(jy var1) {
+   public List<bgm> getAllBlockDefinitions(jy var1) throws IOException {
       bni var2 = this.c.get(var1.b());
       if (var2 != null) {
          return var2.getAllBlockDefinitions(var1);
@@ -85,7 +86,7 @@ public class bnn implements bng {
    }
 
    @Override
-   public bgl getModelBlock(jy var1) {
+   public bgl getModelBlock(jy var1) throws IOException {
       bni var2 = this.c.get(var1.b());
       if (var2 != null) {
          return var2.getModelBlock(var1);
@@ -95,7 +96,7 @@ public class bnn implements bng {
    }
 
    @Override
-   public bnh a(jy var1) {
+   public bnh a(jy var1) throws java.io.FileNotFoundException, java.io.IOException {
       bnh var2 = this.getResourceIfExists(var1);
       if (var2 == null) {
          throw new FileNotFoundException(var1.toString());
@@ -105,7 +106,7 @@ public class bnn implements bng {
    }
 
    @Override
-   public List<bnh> b(jy var1) {
+   public List<bnh> b(jy var1) throws IOException {
       bni var2 = this.c.get(var1.b());
       if (var2 != null) {
          return var2.b(var1);

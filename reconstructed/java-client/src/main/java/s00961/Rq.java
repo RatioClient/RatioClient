@@ -25,7 +25,7 @@ public class Rq extends ST {
          false,
          new Rr(this, var2, var4),
          var6,
-         db.getInstance().fK().q(Rq.a.FAST_RENDER.optionName, false) ? var4 : var5
+         db.getInstance().fK().q(Rq.a.access$000(Rq.a.FAST_RENDER), false) ? var4 : var5
       );
       this.a(
          Rq.a.SMART_ANIMATIONS.toString(),
@@ -33,7 +33,7 @@ public class Rq extends ST {
          false,
          new Ru(this, var4, var2),
          var6,
-         db.getInstance().fK().q(Rq.a.SMART_ANIMATIONS.optionName, false) ? var4 : var5
+         db.getInstance().fK().q(Rq.a.access$000(Rq.a.SMART_ANIMATIONS), false) ? var4 : var5
       );
       this.a(
          Rq.a.FAST_MATH.toString(),
@@ -41,7 +41,7 @@ public class Rq extends ST {
          false,
          new Rv(this, var2, var4),
          var6,
-         db.getInstance().fK().q(Rq.a.FAST_MATH.optionName, false) ? var4 : var5
+         db.getInstance().fK().q(Rq.a.access$000(Rq.a.FAST_MATH), false) ? var4 : var5
       );
       this.a(Rq.a.SMOOTH_FPS.toString(), Rq.a.SMOOTH_FPS.getDescription(), false, var6, var4);
       PY var9 = this.aJB.Tp();
@@ -55,7 +55,7 @@ public class Rq extends ST {
          false,
          new Rw(this, var2, var4),
          var6,
-         var2.q(Rq.a.SMOOTH_WORLD.optionName, false) ? var4 : var5
+         var2.q(Rq.a.access$000(Rq.a.SMOOTH_WORLD), false) ? var4 : var5
       );
       this.a(
          Rq.a.CHUNK_UPDATES.toString(),
@@ -64,7 +64,7 @@ public class Rq extends ST {
          new Rx(this),
          new Ry(this, var2),
          new Integer[]{1, 2, 3, 4, 5},
-         var2.C(Rq.a.CHUNK_UPDATES.optionName, 1)
+         var2.C(Rq.a.access$000(Rq.a.CHUNK_UPDATES), 1)
       );
       this.a(
          Rq.a.DYNAMIC_UPDATES.toString(),
@@ -72,7 +72,7 @@ public class Rq extends ST {
          false,
          new Rz(this, var2, var4),
          var6,
-         var2.q(Rq.a.DYNAMIC_UPDATES.optionName, false) ? var4 : var5
+         var2.q(Rq.a.access$000(Rq.a.DYNAMIC_UPDATES), false) ? var4 : var5
       );
       this.a(
          Rq.a.LAZY_CHUNK_LOADING.toString(),
@@ -80,7 +80,7 @@ public class Rq extends ST {
          false,
          new RA(this, var4, var2),
          var6,
-         var2.q(Rq.a.LAZY_CHUNK_LOADING.optionName, false) ? var4 : var5
+         var2.q(Rq.a.access$000(Rq.a.LAZY_CHUNK_LOADING), false) ? var4 : var5
       );
       String[] var10 = new String[]{
          var3.translate("options.prioritizeChunkUpdates.none"),

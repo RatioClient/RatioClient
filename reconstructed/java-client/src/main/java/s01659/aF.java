@@ -5,22 +5,23 @@ import mc.*;
 import com.google.gson.TypeAdapter;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
+import java.io.IOException;
 
 public class aF extends TypeAdapter<bgr> {
 
-   public bgr read(JsonReader var1) {
+   public bgr read(JsonReader var1) throws IOException {
       return this.j(var1);
    }
 
-   public void write(JsonWriter var1, bgr var2) {
+   public void write(JsonWriter var1, bgr var2) throws IOException {
       throw new UnsupportedOperationException("Not implemented");
    }
 
-   public bgr j(JsonReader var1) {
+   public bgr j(JsonReader var1) throws IOException {
       return k(var1);
    }
 
-   public static bgr k(JsonReader var0) {
+   public static bgr k(JsonReader var0) throws IOException {
       bgq var1 = bgq.a;
       bgq var2 = bgq.a;
       bgq var3 = bgq.a;

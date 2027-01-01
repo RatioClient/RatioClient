@@ -5,11 +5,12 @@ import mc.jy;
 
 
 import java.awt.image.BufferedImage;
+import java.io.IOException;
 import javax.imageio.ImageIO;
 
 public class aQi implements aBq {
    @Override
-   public aBo x(WJ var1) {
+   public aBo x(WJ var1) throws IOException, aBp {
       if (var1.equals(db.getInstance().fb().blv())) {
          return new aBn(db.getInstance().fb().getImage());
       } else {

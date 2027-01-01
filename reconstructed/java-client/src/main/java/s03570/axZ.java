@@ -12,7 +12,7 @@ public class axZ extends axT {
    }
 
    @Override
-   public Collection<axS> bmA() {
+   public Collection<axS> bmA()  throws IOException {
       String[] var1 = this.data.split("\n");
       if (var1.length == 0) {
          throw new IOException();

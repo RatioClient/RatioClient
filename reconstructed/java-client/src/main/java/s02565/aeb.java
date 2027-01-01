@@ -4,6 +4,7 @@ import mc.*;
 
 import java.io.DataInputStream;
 import java.io.DataOutputStream;
+import java.io.IOException;
 import java.util.function.Consumer;
 
 public class aeb {
@@ -67,7 +68,7 @@ public class aeb {
       return ++this.aYe;
    }
 
-   public void a(DataOutputStream var1) {
+   public void a(DataOutputStream var1) throws IOException {
       var1.writeShort(this.y);
       var1.writeInt(this.aYe);
       aej var2 = this.aYb.auX();
@@ -96,7 +97,7 @@ public class aeb {
       }
    }
 
-   public static aeb a(DataInputStream var0, int var1) {
+   public static aeb a(DataInputStream var0, int var1) throws IOException {
       short var2 = var0.readShort();
       aeb var3 = new aeb(var1, var2);
       var3.aYe = var0.readInt();

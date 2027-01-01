@@ -20,7 +20,7 @@ class bn implements bh {
       ahw.a var4 = (ahw.a)var2.b(ahw.a);
 
       for (cq var6 : var1) {
-         if (var4 == ahw.a.a(var6.k())) {
+         if (var4 == ahwHelper.a(var6.k())) {
             var3.add(var6);
          }
       }

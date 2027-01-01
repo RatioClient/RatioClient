@@ -16,12 +16,12 @@ import re
 import subprocess
 import sys
 
-ROOT = '/home/z/work/extract/WingClient'
+ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
 SRC = os.path.join(ROOT, 'reconstructed/java-client/src/main/java')
 ANALYSIS = os.path.join(ROOT, 'analysis')
 TARGET = os.path.join(ROOT, 'reconstructed/java-client/target-linux')
 LIBS = os.path.join(ROOT, 'third-party/libs')
-JAVAC = '/home/z/work/jdk/jdk-21.0.13.1+2/bin/javac'
+JAVAC = os.environ.get('JAVAC') or '/home/z/work/jdk/jdk-21.0.13.1+2/bin/javac'
 
 cp = [
     os.path.join(ANALYSIS, 'work/mc-relocated-dat/mc-1.8.9-dat-relocated.jar'),

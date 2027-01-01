@@ -3,7 +3,7 @@ import mc.*;
 
 
 public class awH {
-   public static UT a(UT var0, int var1, int var2, int var3) {
+   public static UT a(UT var0, int var1, int var2, int var3) throws awG {
       if (var0 == null) {
          return null;
       } else {
@@ -19,7 +19,7 @@ public class awH {
       }
    }
 
-   public static UI a(UI var0, int var1, int var2, int var3) {
+   public static UI a(UI var0, int var1, int var2, int var3) throws awG {
       if (var0 == null) {
          return null;
       } else {

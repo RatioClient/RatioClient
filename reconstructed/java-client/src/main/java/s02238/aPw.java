@@ -27,7 +27,7 @@ public class aPw implements VM {
    }
 
    @Override
-   public VN l(File var1) {
+   public VN l(File var1) throws IOException {
       return new aPx(dx.a(var1));
    }
 

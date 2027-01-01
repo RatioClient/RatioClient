@@ -26,7 +26,7 @@ public class aMM implements Closeable, AutoCloseable {
    private ZipFile beM;
    private boolean closed = false;
 
-   public aMM(aMQ var1) {
+   public aMM(aMQ var1) throws IOException {
       this.cRt = var1;
       if (var1.file != null && var1.file.exists()) {
          if (var1.cRx) {
@@ -92,7 +92,7 @@ public class aMM implements Closeable, AutoCloseable {
    }
 
    @Nullable
-   public List<String> nf(String var1) {
+   public List<String> nf(String var1) throws IOException {
       InputStream var2 = this.nd(var1);
       if (var2 == null) {
          return null;
@@ -111,7 +111,7 @@ public class aMM implements Closeable, AutoCloseable {
    }
 
    @Override
-   public void close() {
+   public void close() throws IOException {
       if (!this.closed) {
          this.closed = true;
          if (this.beM != null) {

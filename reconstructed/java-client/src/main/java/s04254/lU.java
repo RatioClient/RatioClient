@@ -20,7 +20,7 @@ final class lU implements Runnable {
 
    @Override
    public void run() {
-      for (lQ.c var2 : this.Ee) {
+      for (lQ.c var2 : (Iterable<lQ.c>) this.Ee) {
          this.Ef.add(var2.qV());
       }
 

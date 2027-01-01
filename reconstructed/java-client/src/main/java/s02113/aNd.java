@@ -7,7 +7,7 @@ import java.util.List;
 
 public class aNd implements aNe {
    @Override
-   public void a(int var1, aMW var2) {
+   public void a(int var1, aMW var2) throws aMX {
       String var3 = var2.cRW[1];
       if (var3.startsWith("\"") && var3.endsWith("\"")) {
          var3 = var3.replace("\"", "").trim();

@@ -24,7 +24,7 @@ public class adP {
       }
    }
 
-   private static byte[] x(String var0, String var1) {
+   private static byte[] x(String var0, String var1) throws NoSuchAlgorithmException {
       MessageDigest var2 = MessageDigest.getInstance(var1);
       byte[] var3 = var0.getBytes(StandardCharsets.UTF_8);
       return var2.digest(var3);

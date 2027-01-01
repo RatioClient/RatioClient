@@ -2,6 +2,7 @@ package net.badlion.a;
 import mc.*;
 
 
+import java.io.IOException;
 import com.google.gson.stream.JsonReader;
 
 @aBN
@@ -19,7 +20,7 @@ public class ail {
    }
 
    @Deprecated
-   public static ahC C(JsonReader var0) {
+   public static ahC C(JsonReader var0) throws IOException {
       var0.beginObject();
       var0.nextName();
       long var1 = var0.nextLong();

@@ -4,6 +4,7 @@ import mc.*;
 
 import java.io.DataInputStream;
 import java.io.DataOutputStream;
+import java.io.IOException;
 import org.joml.Vector3dc;
 
 public class adV {
@@ -23,11 +24,11 @@ public class adV {
       return new adV(Math.floorDiv(var0, 64), Math.floorDiv(var1, 64));
    }
 
-   public static adV b(DataInputStream var0) {
+   public static adV b(DataInputStream var0) throws IOException {
       return new adV(var0.readInt(), var0.readInt());
    }
 
-   public void write(DataOutputStream var1) {
+   public void write(DataOutputStream var1) throws IOException {
       var1.writeInt(this.x);
       var1.writeInt(this.z);
    }

@@ -29,7 +29,7 @@ public class gz implements ff<fj> {
       }
    }
 
-   public void a(em var1) {
+   public void a(em var1) throws java.io.IOException {
       this.a = (a)var1.a(a.class);
       int var2 = var1.e();
 
@@ -82,7 +82,7 @@ public class gz implements ff<fj> {
       }
    }
 
-   public void b(em var1) {
+   public void b(em var1) throws java.io.IOException {
       var1.a(this.a);
       var1.b(this.b.size());
 

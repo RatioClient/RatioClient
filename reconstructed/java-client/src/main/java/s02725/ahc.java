@@ -24,7 +24,7 @@ public class ahc {
       this.bfe = var1;
    }
 
-   public String m(Map<String, ahH> var1) {
+   public String m(Map<String, ahH> var1) throws IOException {
       StringWriter var2 = new StringWriter();
       JsonWriter var3 = new JsonWriter(var2);
       var3.beginObject();
@@ -98,11 +98,11 @@ public class ahc {
       return var2.toString();
    }
 
-   private static <T> void a(JsonWriter var0, ahD var1, ahL<T> var2) {
+   private static <T> void a(JsonWriter var0, ahD var1, ahL<T> var2) throws IOException {
       var2.a(var0, var1.d(var2).get());
    }
 
-   public Map<String, ahH> gk(String var1) {
+   public Map<String, ahH> gk(String var1) throws IOException {
       JsonReader var2 = new JsonReader(new StringReader(var1));
       LinkedHashMap var3 = new LinkedHashMap();
       var2.beginObject();

@@ -6,20 +6,21 @@ import com.google.gson.TypeAdapter;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonToken;
 import com.google.gson.stream.JsonWriter;
+import java.io.IOException;
 import java.util.List;
 import org.apache.commons.lang3.Validate;
 
 public class cp extends TypeAdapter<bph> {
 
-   public bph read(JsonReader var1) {
+   public bph read(JsonReader var1)  throws IOException {
       return this.s(var1);
    }
 
-   public void write(JsonWriter var1, bph var2) {
+   public void write(JsonWriter var1, bph var2)  throws IOException {
       throw new UnsupportedOperationException("Not implemented");
    }
 
-   public bph s(JsonReader var1) {
+   public bph s(JsonReader var1)  throws IOException {
       bph var2 = new bph();
       List var3 = var2.a();
       var2.a(bpg.a);

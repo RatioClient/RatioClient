@@ -15,7 +15,7 @@ public class bU extends bhs {
       try {
          if (var4.a() == bhn.a.b) {
             cj var5 = this.j();
-            ce var6 = (ce)((bht)this).d;
+            ce var6 = (ce)bht.d(this);
             if (var5.n() < 0 || var5.p() < 0 || var5.n() >= var6.eh().getWidth() || var5.p() >= var6.eh().getLength()) {
                bhx var7 = new bhx();
                var7.a(true);

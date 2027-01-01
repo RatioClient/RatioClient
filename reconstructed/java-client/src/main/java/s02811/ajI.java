@@ -1069,7 +1069,7 @@ public class ajI extends aiP {
       }
    }
 
-   public JsonObject hj(String var1) {
+   public JsonObject hj(String var1) throws IOException {
       CloseableHttpResponse var2 = net.badlion.clientcommon.util.x.bAs()
          .execute(
             RequestBuilder.get().setUri(var1).setConfig(RequestConfig.custom().setConnectTimeout(10000).setConnectionRequestTimeout(10000).build()).build()

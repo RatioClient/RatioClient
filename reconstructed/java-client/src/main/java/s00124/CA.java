@@ -57,7 +57,7 @@ class CA extends Ay<CA> {
       if (var1.getSnapshot() == null) {
          this.y(new Ae(var1.getTexture()).bx(true).bT("preset-button-icon"));
       } else {
-         this.y(this.abf = new CA.a().bT("mod-options-exit-btn").O(4.0F).P(3.0F));
+         this.y(this.abf = new CA.a(this).bT("mod-options-exit-btn").O(4.0F).P(3.0F));
       }
 
       this.f(new CB(this, var3, var1));
@@ -118,21 +118,32 @@ class CA extends Ay<CA> {
       this.abg = var1;
    }
 
-   class a extends Ae<CA.a> {
-      public a() {
+   static class a extends Ae<CA.a> {
+      final CA abi;
+
+      public a(CA var1) {
          super(gP.vq);
+         this.abi = var1;
          aCN var2 = new aCN(1.0F, 0.0F, 0.0F, 0.7F);
          aCN var3 = new aCN(1.0F, 0.0F, 0.0F, 1.0F);
-         this.d(new CE(this, CA.this, var3, var2));
+         this.d(new CE(this, var1, var3, var2));
          this.bx(true);
          this.p(16.0F, 16.0F);
       }
 
       @Override
       public void a(IR var1) {
-         if (CA.this.Yl) {
+         if (CA.h(this.abi)) {
             super.a(var1);
          }
+      }
+
+      static int a(CA.a var0) {
+         return var0.Bm();
+      }
+
+      static int b(CA.a var0) {
+         return var0.Bn();
       }
    }
 }

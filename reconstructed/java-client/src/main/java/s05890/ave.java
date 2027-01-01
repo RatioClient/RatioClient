@@ -2936,4 +2936,12 @@ public class ave implements od, os {
          var3.a();
       }
    }
+
+   static String a(ave var0) {
+      return var0.al;
+   }
+
+   static bns b(ave var0) {
+      return var0.aD;
+   }
 }

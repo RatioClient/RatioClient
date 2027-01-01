@@ -69,7 +69,7 @@ public class aMe<T> {
       return (aMe<R>)this;
    }
 
-   void j(String var1, aMb.a var2) {
+   void j(String var1, aMb.a var2) throws Exception {
       this.value = this.cQi.parse(var1, var2);
       if (this.predicate != null && !this.predicate.apply(this.value)) {
          throw new Exception("Invalid property value '" + var1 + "' (" + var2.toString() + ")");

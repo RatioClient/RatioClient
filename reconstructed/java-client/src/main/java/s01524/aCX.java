@@ -24,6 +24,7 @@ import java.util.Set;
 import java.util.UUID;
 import java.util.Map.Entry;
 import java.util.concurrent.ConcurrentHashMap;
+import java.util.concurrent.ExecutionException;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Future;
 import java.util.concurrent.Semaphore;
@@ -1826,7 +1827,7 @@ public class aCX {
       });
    }
 
-   private void aa(aCU var1) {
+   private void aa(aCU var1) throws Exception {
       this.ac(var1);
       Set var2 = this.csI.get(var1.brK());
       this.ad(var1);
@@ -1851,13 +1852,13 @@ public class aCX {
       db.jp.c(() -> this.Q(var1));
    }
 
-   private void ac(aCU var1) {
+   private void ac(aCU var1) throws InterruptedException, ExecutionException {
       while (!db.jp.c(() -> this.Q(var1)).get()) {
          Thread.sleep(50L);
       }
    }
 
-   private void bsR() {
+   private void bsR() throws InterruptedException, ExecutionException {
       db.jp.c(() -> null).get();
 
       while (db.jl.bAe()) {
@@ -1869,7 +1870,7 @@ public class aCX {
       db.jp.m(() -> this.T(var1));
    }
 
-   private void j(Set<String> var1) {
+   private void j(Set<String> var1) throws Exception {
       this.bsR();
 
       for (String var3 : var1) {
@@ -1879,7 +1880,7 @@ public class aCX {
       }
    }
 
-   private void a(Set<String> var1, aCU var2) {
+   private void a(Set<String> var1, aCU var2) throws Exception {
       this.bsR();
 
       for (String var4 : var1) {

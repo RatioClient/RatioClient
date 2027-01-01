@@ -15,7 +15,7 @@ public class ayk extends axT {
    }
 
    @Override
-   public Collection<axS> bmA() {
+   public Collection<axS> bmA()  throws IOException {
       byte[] var1 = Base64.getDecoder().decode(this.data);
       DataInputStream var2 = new DataInputStream(new ByteArrayInputStream(var1));
       byte var3 = var2.readByte();

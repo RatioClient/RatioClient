@@ -219,7 +219,7 @@ public class bnm {
          this.b = var2;
       }
 
-      public void a() {
+      public void a() throws java.io.IOException {
          this.c = (bnk)(this.b.isDirectory() ? new bnd(this.b) : new bnc(this.b));
          this.d = this.c.a(bnm.this.b, "pack");
          this.b();

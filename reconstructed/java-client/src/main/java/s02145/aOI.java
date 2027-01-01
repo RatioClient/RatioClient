@@ -1,6 +1,8 @@
 package net.badlion.a;
 import mc.*;
 import mc.aag;
+import mc.zw;
+import mc.pf;
 import mc.aai;
 import mc.aap;
 import mc.aaq;

@@ -10,7 +10,7 @@ public class aMO implements aJV {
    }
 
    @Override
-   public Object mJ(String var1) {
+   public Object mJ(String var1) throws aJU {
       aMR var2 = this.aJG.nh(var1);
       if (var2 == null) {
          throw new aJU("Can't resolve shader option '" + var1 + "' (doesnt exist)");
@@ -20,7 +20,7 @@ public class aMO implements aJV {
    }
 
    @Override
-   public Object r(String var1, Object[] var2) {
+   public Object r(String var1, Object[] var2) throws aJU {
       throw new aJU("Shader option resolver doesn't support functions!");
    }
 }

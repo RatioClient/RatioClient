@@ -147,7 +147,7 @@ public interface eu extends Iterable<eu> {
                JsonArray var5 = new JsonArray();
 
                for (eu var7 : var1.a()) {
-                  var5.add(this.deserialize(var7, var7.getClass(), var3));
+                  var5.add(this.serialize(var7, var7.getClass(), var3));
                }
 
                var4.add("extra", var5);

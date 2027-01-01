@@ -4,6 +4,7 @@ import mc.*;
 
 import com.google.gson.JsonSyntaxException;
 import com.google.gson.TypeAdapter;
+import java.io.IOException;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonToken;
 import com.google.gson.stream.JsonWriter;
@@ -14,7 +15,7 @@ import mc.bgm;
 
 public class aH extends TypeAdapter<bgm> {
 
-   public bgm read(JsonReader var1) {
+   public bgm read(JsonReader var1) throws IOException {
       return this.o(var1);
    }
 
@@ -22,7 +23,7 @@ public class aH extends TypeAdapter<bgm> {
       throw new UnsupportedOperationException("Not implemented");
    }
 
-   public bgm o(JsonReader var1) {
+   public bgm o(JsonReader var1) throws IOException {
       ArrayList<bgm.d> var2 = null;
       var1.beginObject();
 

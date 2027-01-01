@@ -31,7 +31,7 @@ public class ava extends net.badlion.clientcommon.mods.render.aO<net.badlion.a.a
       return var1;
    }
 
-   static LinkedList d(ava var0) {
+   static LinkedList<avo> d(ava var0) {
       return var0.childMods;
    }
 

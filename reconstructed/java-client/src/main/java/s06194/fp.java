@@ -31,7 +31,7 @@ public class fp implements ff<fj> {
       this.j = this.i.c();
    }
 
-   public void a(em var1) {
+   public void a(em var1) throws java.io.IOException {
       this.a = var1.e();
       this.b = var1.g();
       this.c = var1.readInt();

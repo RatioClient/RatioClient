@@ -1,4 +1,5 @@
 package net.badlion.a;
+import java.io.IOException;
 import mc.*;
 
 
@@ -37,7 +38,7 @@ public class axR {
       this.a(var1.bmm());
    }
 
-   public void a(net.badlion.a.ayo var1) {
+   public void a(net.badlion.a.ayo var1) throws IOException {
       net.badlion.a.ays.push("Waypoint");
       net.badlion.a.ays.comment("name");
       var1.writeString(this.name);
@@ -86,7 +87,7 @@ public class axR {
       net.badlion.a.ays.pop();
    }
 
-   public static axR b(axU var0, int var1) {
+   public static axR b(axU var0, int var1) throws IOException {
       axR var2 = new axR();
       var2.setName(var0.readString());
       if (var0.bmB()) {

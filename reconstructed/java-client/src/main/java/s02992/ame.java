@@ -1,6 +1,8 @@
 package net.badlion.a;
 import mc.*;
 
+import java.io.IOException;
+
 
 import java.util.HashMap;
 import java.util.Map;
@@ -28,7 +30,7 @@ public class ame {
       this.bxc.clear();
    }
 
-   public Optional<amb> J(String var1, String var2) {
+   public Optional<amb> J(String var1, String var2) throws IOException {
       Optional var3 = Optional.ofNullable(this.bxd);
       if (this.bxd != null) {
          this.bxd.a(this.aML());

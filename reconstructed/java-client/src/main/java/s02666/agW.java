@@ -19,7 +19,7 @@ import org.apache.logging.log4j.Logger;
 import org.jetbrains.annotations.NotNull;
 
 public class agW {
-   static void f(agW var0) {
+   static void f(agW var0) throws IOException {
       var0.aAG();
    }
 
@@ -73,7 +73,7 @@ public class agW {
    private List<agO> ajg;
    private aif bcy;
 
-   public agW() {
+   public agW() throws IOException {
       this.beD = true;
       if (!ben.exists()) {
          ben.mkdir();
@@ -83,7 +83,7 @@ public class agW {
       this.aAG();
    }
 
-   public agW(@NotNull File var1) {
+   public agW(@NotNull File var1) throws IOException {
       if (!ben.exists()) {
          ben.mkdir();
       }
@@ -177,7 +177,7 @@ public class agW {
       }
    }
 
-   private void delete(File var1) {
+   private void delete(File var1) throws IOException {
       File[] var2 = var1.listFiles();
       if (var2 != null) {
          for (File var6 : var2) {
@@ -216,7 +216,7 @@ public class agW {
       }
    }
 
-   private void aAG() {
+   private void aAG() throws IOException {
       if (!this.beD) {
          Files.copy(this.beE.toPath(), this.beF.toPath());
       }

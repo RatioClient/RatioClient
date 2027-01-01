@@ -71,7 +71,7 @@ public class anO {
       }
    }
 
-   public static anO a(anK.b var0, Vg var1) {
+   public static anO a(anK.b var0, Vg var1) throws anH {
       asF var2 = asF.COMMON;
 
       try {

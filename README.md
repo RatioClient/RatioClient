@@ -4,7 +4,7 @@ Wing reconstructs **Badlion Client 4.5.12** into a maintainable, independently b
 
 ## Progress
 
-Java client recompile — current state: **5,787 / 6,360 staged sources compile clean (90.9%)**, 573 left.
+Java client recompile — current state: **6,380 / 6,381 staged sources compile clean (99.98%)**, 1 left.
 
 | Session | Failing sources | Compiler errors |
 |---|---|---|
@@ -29,12 +29,18 @@ Java client recompile — current state: **5,787 / 6,360 staged sources compile 
 | S35 | 229 | 328 |
 | S36 | 214 → 209* | 303 → 405* |
 | S37 | 206 (YC/Yl/auX gate classes compile; long-tail cleared x9 files) | ~390 |
+| S38–S41 | masked-flow/throws restoration lineage (per-commit messages; 206 → 105) | — |
+| S42 | 105 → 52 (recovery recipe v4; obfuscator stripped ALL throws; masked chains 7-deep ×2) | — |
+| S43 | 52 → 26 (auh mis-stage rewrite; XR/CE/CA/bnh/bno/dn/adm throws restorations) | — |
+| S44 | 26 → 10 (ahw/ahu helpers, cr/aLP/aPY/m/as/aln/bdg/bjx/bms, PlayerItemsLayer blb<pr> + bjl.a(U) public) | — |
+| S45 | 10 → 1 (adV/aes/aeb/adZ throws chain; aQD namesake-import cluster; raw-generics rh; phantom bma ctor removed; ff contracts gz/fn/fp/pz; resource contracts bni/bnk/bnh/bnb/bnn/bot/blr; CapeImageBuffer stub implements bfm; xe bytecode-truth restore) | 2 (cm try-with-resources; resource-family chain = S46 entry) |
 
 - Rate: ~30–100 sources per session while error families dominate (S23 −732; S27 −135; S34 −45 incl. the 1,212-namesake-import rules; S35 −30 incl. raw-Object lambda typing and the cq.a constant-vs-nested-class collision).
+- S45 lineage note: a stale S37-era sandbox lineage ran in parallel and produced a redundant throws-sweep commit; it is preserved under tag `s45-local-backup` and superseded — the authoritative line is the remote S38–S44 chain this session rebased onto. The census suppresses checked-exception diagnostics after an early never-thrown-catch error, so the remaining throws gaps surface one layer at a time (canary drain loop).
 - Remaining estimate: **~5–8 sessions** to a clean full recompile of the Java client.
 - After that: packaging the jar, then runtime/behavior verification against the original, then the Wing transformation phase.
 
-Already done: launcher shell, renderer app, gRPC protocol layer, native-core bridge and cross-package contract suite are reconstructed and tested; CI gates every push. Still open: the 665 Java sources above, plus flows that depend on them (token exchange, launch execution, backend transport) — see [LIMITATIONS.md](documentation/LIMITATIONS.md).
+Already done: launcher shell, renderer app, gRPC protocol layer, native-core bridge and cross-package contract suite are reconstructed and tested; CI gates every push. Still open: the 1 Java source above, plus flows that depend on it (token exchange, launch execution, backend transport) — see [LIMITATIONS.md](documentation/LIMITATIONS.md).
 
 Per-session details: [documentation/PROGRESS.md](documentation/PROGRESS.md), session reports in [documentation/](documentation/).
 

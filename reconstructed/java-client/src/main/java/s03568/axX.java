@@ -2,16 +2,18 @@ package net.badlion.a;
 import mc.*;
 
 
+import java.io.IOException;
 import java.nio.ByteBuffer;
 import java.nio.charset.StandardCharsets;
 import java.util.Arrays;
+import java.util.zip.DataFormatException;
 import java.util.zip.Inflater;
 
 public class axX {
    private final axU cnu;
    private final String string;
 
-   public axX(axU var1) {
+   public axX(axU var1) throws IOException, DataFormatException {
       this.cnu = var1;
       boolean var2 = var1.bmB();
       int var3 = var1.readInt();
@@ -35,7 +37,7 @@ public class axX {
       }
    }
 
-   public String readString() {
+   public String readString() throws IOException {
       boolean var1 = this.cnu.bmB();
       long var2 = this.cnu.bmE();
       long var4 = this.cnu.bmE();

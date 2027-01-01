@@ -52,7 +52,7 @@ public class HttpPipelineReceiver extends Thread {
       }
    }
 
-   private HttpResponse readResponse(InputStream var1) {
+   private HttpResponse readResponse(InputStream var1) throws IOException {
       String var2 = this.readLine(var1);
       String[] var3 = Config.tokenize(var2, " ");
       if (var3.length < 3) {
@@ -94,7 +94,7 @@ public class HttpPipelineReceiver extends Thread {
       }
    }
 
-   private byte[] readContentChunked(InputStream var1) {
+   private byte[] readContentChunked(InputStream var1) throws IOException {
       ByteArrayOutputStream var2 = new ByteArrayOutputStream();
 
       int var5;
@@ -111,7 +111,7 @@ public class HttpPipelineReceiver extends Thread {
       return var2.toByteArray();
    }
 
-   private void readFull(byte[] var1, InputStream var2) {
+   private void readFull(byte[] var1, InputStream var2) throws IOException {
       int var4 = 0;
 
       while (var4 < var1.length) {
@@ -124,7 +124,7 @@ public class HttpPipelineReceiver extends Thread {
       }
    }
 
-   private String readLine(InputStream var1) {
+   private String readLine(InputStream var1) throws IOException {
       ByteArrayOutputStream var2 = new ByteArrayOutputStream();
       int var3 = -1;
       boolean var4 = false;

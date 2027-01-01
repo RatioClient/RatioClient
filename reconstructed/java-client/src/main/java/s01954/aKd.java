@@ -3,7 +3,7 @@ import mc.*;
 
 
 public abstract class aKd<V, I> {
-   public V a(aJW<I> var1) {
+   public V a(aJW<I> var1) throws aKe, aKf {
       this.reset();
       int var2 = var1.Uz().size();
 
@@ -16,7 +16,7 @@ public abstract class aKd<V, I> {
 
    protected abstract void reset();
 
-   protected abstract void a(aJW<I> var1, int var2);
+   protected abstract void a(aJW<I> var1, int var2) throws aKe, aKf;
 
-   protected abstract V getResult();
+   protected abstract V getResult() throws aKe, aKf;
 }

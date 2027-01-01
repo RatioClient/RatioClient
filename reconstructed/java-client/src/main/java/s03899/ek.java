@@ -224,7 +224,7 @@ public class ek {
       return this.oW.get(var1.id);
    }
 
-   private static eF.a af(String var0) {
+   private static eF.a af(String var0) throws IOException {
       eF.a var3;
       try (InputStream var1 = net.badlion.clientcommon.util.x.getResourceAsStream(var0)) {
          var3 = eF.c(var1);

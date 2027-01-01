@@ -2,7 +2,7 @@ package net.badlion.clientcommon.util;
 import mc.*;
 
 
-final class aE implements aB<V> {
+final class aE<V> implements aB<V> {
    private final Runnable cFH;
    aE(Runnable var1) {
       this.cFH = var1;

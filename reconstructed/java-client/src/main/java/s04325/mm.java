@@ -19,6 +19,7 @@ public class mm extends mk {
    public mm(String var1, ml var2) {
       super(var1, true, null, false, var2);
       this.EY.bT("quicklaunch-loading-menu-main");
+      this.Fr = new Gw<Gw<Gw<Gw<?>>>>();
       this.EY
          .a(
             1,
@@ -28,17 +29,22 @@ public class mm extends mk {
                   new zu[]{
                      new zt()
                         .bT("quicklaunch-loading-advert-container")
-                        .d(new zu[]{this.Fr = new Gw<Gw<Gw<Gw<?>>>>().bT("quicklaunch-loading-advert-image-container").cp(true).j(() -> {
-                           try {
-                              int var1x = this.Fr.getIndex();
-                              String var2x = this.Ft.get(var1x);
-                              if (var2x != null && !var2x.isEmpty()) {
-                                 db.minecraft.dI(var2x);
-                              }
-                           } catch (Exception var3) {
-                              LOGGER.catching(var3);
+                        .d(
+                           new zu[]{
+                              this.Fr.bT("quicklaunch-loading-advert-image-container").cp(true).j(() -> {
+                                 try {
+                                    int var1x = this.Fr.getIndex();
+                                    String var2x = this.Ft.get(var1x);
+                                    if (var2x != null && !var2x.isEmpty()) {
+                                       db.minecraft.dI(var2x);
+                                    }
+                                 } catch (Exception var3) {
+                                    LOGGER.catching(var3);
+                                 }
+                              }),
+                              this.Fs = new zt().bT("quicklaunch-loading-advert-image-list-container")
                            }
-                        }), this.Fs = new zt().bT("quicklaunch-loading-advert-image-list-container")})
+                        )
                   }
                )
          );
@@ -131,4 +137,5 @@ public class mm extends mk {
          }
       }
    }
+
 }

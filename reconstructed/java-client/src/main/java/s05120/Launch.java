@@ -56,7 +56,7 @@ public class Launch {
    private static Class<?> MODULE_DESCRIPTOR;
 
    @aBP
-   public static void main(String[] var0) {
+   public static void main(String[] var0) throws ClassNotFoundException {
       Class.forName(EncryptionHooks.class.getName());
       ArrayList<String> var1 = new ArrayList<>(Arrays.asList(var0));
       if (var1.contains("--generate-profile")) {

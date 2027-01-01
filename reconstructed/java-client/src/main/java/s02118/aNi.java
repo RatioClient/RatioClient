@@ -1,6 +1,8 @@
 package net.badlion.a;
 import mc.*;
 
+import java.io.IOException;
+
 
 import java.util.HashMap;
 import java.util.List;
@@ -76,7 +78,7 @@ public class aNi extends aMd {
    public final aMe<Map<String, aNm>> cSJ = new aMe<>();
    public final aMe<Map<String, aNm>> cSK = new aMe<>();
 
-   public aNi(String var1, List<String> var2) {
+   public aNi(String var1, List<String> var2) throws IOException {
       this.c(aMb.a.d(var1, var2));
       this.bEC();
       this.bGm();

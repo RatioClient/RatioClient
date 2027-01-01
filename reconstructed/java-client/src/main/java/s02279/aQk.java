@@ -2,6 +2,7 @@ package net.badlion.a;
 import mc.*;
 
 
+import java.io.IOException;
 import java.io.InputStream;
 
 public class aQk implements WI {
@@ -12,7 +13,7 @@ public class aQk implements WI {
    }
 
    @Override
-   public InputStream getInputStream() {
+   public InputStream getInputStream() throws IOException {
       return this.cXa.b();
    }
 

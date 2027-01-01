@@ -3,6 +3,7 @@ import mc.*;
 
 
 import com.google.common.collect.ImmutableList;
+import java.io.IOException;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonToken;
 import com.google.gson.stream.JsonWriter;
@@ -14,7 +15,7 @@ public class agK extends ahI<agu> {
 
 
 
-   public agu x(JsonReader var1) {
+   public agu x(JsonReader var1) throws IOException {
       return this.z(var1);
    }
 
@@ -37,7 +38,7 @@ public class agK extends ahI<agu> {
       }
    }
 
-   public void a(JsonWriter var1, agu var2) {
+   public void a(JsonWriter var1, agu var2) throws IOException {
       if (var2 == null) {
          var1.nullValue();
       } else {
@@ -45,7 +46,7 @@ public class agK extends ahI<agu> {
       }
    }
 
-   public agu z(JsonReader var1) {
+   public agu z(JsonReader var1) throws IOException {
       JsonToken var2 = var1.peek();
       if (var2 == JsonToken.BEGIN_ARRAY) {
          agu var3 = new agu(0.0F, 0.0F, 0.0F);

@@ -46,7 +46,7 @@ public class bC {
    private byte[] cIj;
    private byte[] cIk;
 
-   public bC(InputStream var1) {
+   public bC(InputStream var1) throws IOException {
       this.cId = var1;
       this.crc = new CRC32();
       this.buffer = new byte[4096];
@@ -126,7 +126,7 @@ public class bC {
       }
    }
 
-   public void a(ByteBuffer var1, int var2, bC.a var3) {
+   public void a(ByteBuffer var1, int var2, bC.a var3) throws IOException {
       int var4 = var1.position();
       int var5 = (this.width * this.cIg + 7) / 8 * this.cIi;
       byte[] var6 = new byte[var5 + 1];
@@ -476,7 +476,7 @@ public class bC {
       }
    }
 
-   private void d(byte[] var1, byte[] var2) {
+   private void d(byte[] var1, byte[] var2) throws IOException {
       switch (var1[0]) {
          case 0:
             break;
@@ -566,7 +566,7 @@ public class bC {
       }
    }
 
-   private void bCs() {
+   private void bCs() throws IOException {
       this.iA(13);
       this.b(this.buffer, 0, 13);
       this.width = this.readInt(this.buffer, 0);
@@ -632,7 +632,7 @@ public class bC {
       }
    }
 
-   private void bCt() {
+   private void bCt() throws IOException {
       int var1 = this.chunkLength / 3;
       if (var1 >= 1 && var1 <= 256 && this.chunkLength % 3 == 0) {
          this.palette = new byte[var1 * 3];
@@ -642,7 +642,7 @@ public class bC {
       }
    }
 
-   private void bCu() {
+   private void bCu() throws IOException {
       switch (this.cIh) {
          case 0:
             this.iA(2);
@@ -667,7 +667,7 @@ public class bC {
       }
    }
 
-   private void bCv() {
+   private void bCv() throws IOException {
       if (this.cIf > 0) {
          this.aN(this.cIf + 4);
       } else {
@@ -684,7 +684,7 @@ public class bC {
       this.cIe = 0;
    }
 
-   private void bCw() {
+   private void bCw() throws IOException {
       this.readFully(this.buffer, 0, 8);
       this.chunkLength = this.readInt(this.buffer, 0);
       this.cIe = this.readInt(this.buffer, 4);
@@ -693,20 +693,20 @@ public class bC {
       this.crc.update(this.buffer, 4, 4);
    }
 
-   private void iz(int var1) {
+   private void iz(int var1) throws IOException {
       this.bCw();
       if (this.cIe != var1) {
          throw new IOException("Expected chunk: " + Integer.toHexString(var1));
       }
    }
 
-   private void iA(int var1) {
+   private void iA(int var1) throws IOException {
       if (this.chunkLength != var1) {
          throw new IOException("Chunk has wrong size");
       }
    }
 
-   private int b(byte[] var1, int var2, int var3) {
+   private int b(byte[] var1, int var2, int var3) throws IOException {
       if (var3 > this.cIf) {
          var3 = this.cIf;
       }
@@ -717,7 +717,7 @@ public class bC {
       return var3;
    }
 
-   private void a(Inflater var1) {
+   private void a(Inflater var1) throws IOException {
       while (this.cIf == 0) {
          this.bCv();
          this.iz(1229209940);
@@ -727,7 +727,7 @@ public class bC {
       var1.setInput(this.buffer, 0, var2);
    }
 
-   private void a(Inflater var1, byte[] var2, int var3, int var4) {
+   private void a(Inflater var1, byte[] var2, int var3, int var4) throws IOException {
       try {
          do {
             int var5 = var1.inflate(var2, var3, var4);
@@ -751,7 +751,7 @@ public class bC {
       }
    }
 
-   private void readFully(byte[] var1, int var2, int var3) {
+   private void readFully(byte[] var1, int var2, int var3) throws IOException {
       do {
          int var4 = this.cId.read(var1, var2, var3);
          if (var4 < 0) {
@@ -767,7 +767,7 @@ public class bC {
       return var1[var2] << 24 | (var1[var2 + 1] & 0xFF) << 16 | (var1[var2 + 2] & 0xFF) << 8 | var1[var2 + 3] & 0xFF;
    }
 
-   private void aN(long var1) {
+   private void aN(long var1) throws IOException {
       while (var1 > 0L) {
          long var3 = this.cId.skip(var1);
          if (var3 < 0L) {

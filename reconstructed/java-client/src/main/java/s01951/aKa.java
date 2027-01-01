@@ -18,7 +18,7 @@ public abstract class aKa<T extends aKh<?, ?>> {
 
    protected abstract int d(aJZ<T> var1);
 
-   public aKc<T> aQ(List<T> var1) {
+   public aKc<T> aQ(List<T> var1) throws aKb {
       Stack var2 = new Stack();
       var2.push(new aKc());
       aJZ var3 = new aJZ();

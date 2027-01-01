@@ -3,6 +3,7 @@ import mc.*;
 
 
 import com.google.common.collect.ImmutableList;
+import java.io.IOException;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonToken;
 import com.google.gson.stream.JsonWriter;
@@ -15,7 +16,7 @@ public class agF extends ahI<Vector3d> {
 
 
 
-   public Vector3d x(JsonReader var1) {
+   public Vector3d x(JsonReader var1) throws IOException {
       return this.y(var1);
    }
 
@@ -38,7 +39,7 @@ public class agF extends ahI<Vector3d> {
       }
    }
 
-   public void a(JsonWriter var1, Vector3d var2) {
+   public void a(JsonWriter var1, Vector3d var2) throws IOException {
       if (var2 == null) {
          var1.nullValue();
       } else {
@@ -46,7 +47,7 @@ public class agF extends ahI<Vector3d> {
       }
    }
 
-   public Vector3d y(JsonReader var1) {
+   public Vector3d y(JsonReader var1) throws IOException {
       JsonToken var2 = var1.peek();
       if (var2 == JsonToken.BEGIN_ARRAY) {
          Vector3d var3 = new Vector3d(0.0, 0.0, 0.0);

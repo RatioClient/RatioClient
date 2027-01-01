@@ -2,6 +2,7 @@ package net.badlion.a;
 import mc.*;
 
 
+import java.io.IOException;
 import java.io.InputStream;
 import java.io.InputStreamReader;
 import java.net.URL;
@@ -132,7 +133,7 @@ public class LD {
 
    public static class a extends Control {
       @Override
-      public ResourceBundle newBundle(String var1, Locale var2, String var3, ClassLoader var4, boolean var5) {
+      public ResourceBundle newBundle(String var1, Locale var2, String var3, ClassLoader var4, boolean var5) throws IOException {
          String var6 = this.toBundleName(var1, var2);
          String var7 = this.toResourceName(var6, "properties");
          PropertyResourceBundle var8 = null;

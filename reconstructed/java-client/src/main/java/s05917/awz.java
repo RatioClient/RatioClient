@@ -26,6 +26,7 @@ public class awz extends axu {
    private boolean connecting;
    private cJ worker;
    private axu screenError;
+   private ave j;
 
    public awz(axu var1, ave var2, bde var3) {
       lastServer = var3;
@@ -173,15 +174,15 @@ public class awz extends axu {
    }
 
    static ave access$200(awz var0) {
-      return ave.A();
+      return var0.j;
    }
 
    static ave access$300(awz var0) {
-      return ave.A();
+      return var0.j;
    }
 
-   static axu access$400(awz var0) {
-      return var0.screenError != null ? var0.screenError : (axu)var0;
+   static ave access$400(awz var0) {
+      return var0.j;
    }
 
    static org.apache.logging.log4j.Logger access$500() {

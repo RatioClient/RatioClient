@@ -15,7 +15,7 @@ import java.util.zip.GZIPInputStream;
 import java.util.zip.GZIPOutputStream;
 
 public class dx {
-   public static dn a(InputStream var0) {
+   public static dn a(InputStream var0) throws IOException {
       DataInputStream var1 = new DataInputStream(new BufferedInputStream(new GZIPInputStream(var0)));
 
       dn var2;
@@ -28,7 +28,7 @@ public class dx {
       return var2;
    }
 
-   public static void a(dn var0, OutputStream var1) {
+   public static void a(dn var0, OutputStream var1) throws IOException {
       DataOutputStream var2 = new DataOutputStream(new BufferedOutputStream(new GZIPOutputStream(var1)));
 
       try {
@@ -38,7 +38,7 @@ public class dx {
       }
    }
 
-   public static void a(dn var0, File var1) {
+   public static void a(dn var0, File var1) throws IOException {
       File var2 = new File(var1.getAbsolutePath() + "_tmp");
       if (var2.exists()) {
          var2.delete();
@@ -56,7 +56,7 @@ public class dx {
       }
    }
 
-   public static void b(dn var0, File var1) {
+   public static void b(dn var0, File var1) throws IOException {
       DataOutputStream var2 = new DataOutputStream(new FileOutputStream(var1));
 
       try {
@@ -66,7 +66,7 @@ public class dx {
       }
    }
 
-   public static dn a(File var0) {
+   public static dn a(File var0) throws IOException {
       if (!var0.exists()) {
          return null;
       } else {
@@ -83,11 +83,11 @@ public class dx {
       }
    }
 
-   public static dn a(DataInputStream var0) {
+   public static dn a(DataInputStream var0) throws IOException {
       return a(var0, new dw(104857600L));
    }
 
-   public static dn a(DataInput var0, dw var1) {
+   public static dn a(DataInput var0, dw var1) throws IOException {
       eb var2 = a(var0, 0, var1);
       if (var2 instanceof dn) {
          return (dn)var2;
@@ -96,11 +96,11 @@ public class dx {
       }
    }
 
-   public static void a(dn var0, DataOutput var1) {
+   public static void a(dn var0, DataOutput var1) throws IOException {
       a((eb)var0, var1);
    }
 
-   private static void a(eb var0, DataOutput var1) {
+   private static void a(eb var0, DataOutput var1) throws IOException {
       var1.writeByte(var0.a());
       if (var0.a() != 0) {
          var1.writeUTF("");
@@ -108,7 +108,7 @@ public class dx {
       }
    }
 
-   private static eb a(DataInput var0, int var1, dw var2) {
+   private static eb a(DataInput var0, int var1, dw var2) throws IOException {
       byte var3 = var0.readByte();
       if (var3 == 0) {
          return new dq();

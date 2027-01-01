@@ -2,11 +2,12 @@ package net.badlion.a;
 import mc.*;
 
 
+import java.io.IOException;
 import java.io.InputStream;
 import java.io.OutputStream;
 
 public class aip {
-   public static int readInt(InputStream var0) {
+   public static int readInt(InputStream var0) throws IOException {
       int var1 = var0.read();
       int var2 = var0.read();
       int var3 = var0.read();
@@ -14,7 +15,7 @@ public class aip {
       return (var1 | var2 | var3 | var4) < 0 ? -1 : var1 << 24 | var2 << 16 | var3 << 8 | var4;
    }
 
-   public static void a(OutputStream var0, int var1) {
+   public static void a(OutputStream var0, int var1) throws IOException {
       var0.write(var1 >>> 24 & 0xFF);
       var0.write(var1 >>> 16 & 0xFF);
       var0.write(var1 >>> 8 & 0xFF);
@@ -43,7 +44,7 @@ public class aip {
       return new aiq(var0);
    }
 
-   public static void a(InputStream var0, OutputStream var1) {
+   public static void a(InputStream var0, OutputStream var1) throws IOException {
       byte[] var2 = new byte[1024];
 
       int var3;

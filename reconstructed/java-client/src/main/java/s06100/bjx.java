@@ -8,7 +8,10 @@ public class bjx extends bje<wa> {
       this.a(new bjx$1(this, this));
    }
 
-   protected void a(wa var1, float var2) {
+   // Public per javac: the parent bjo.a(T,float) is public (obfuscator left the
+   // subclass method protected in the class file — legal in bytecode, illegal in
+   // source). Dispatch is identical; javac regenerates the override pair.
+   public void a(wa var1, float var2) {
       if (var1.cm() == 1) {
          bfl.a(1.2F, 1.2F, 1.2F);
       }

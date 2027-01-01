@@ -17,7 +17,7 @@ public class bme extends bly {
       this.f = var1;
    }
 
-   public void a(bni var1) {
+   public void a(bni var1) throws java.io.IOException {
       this.c();
       bnh var2 = var1.getResourceImage(this.f);
       int[] var3 = null;

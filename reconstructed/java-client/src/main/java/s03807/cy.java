@@ -12,6 +12,7 @@ import com.google.common.collect.Sets;
 import com.google.gson.JsonParseException;
 import java.awt.image.BufferedImage;
 import java.io.FileNotFoundException;
+import java.io.IOException;
 import java.io.InputStreamReader;
 import java.io.Reader;
 import java.io.StringReader;
@@ -185,7 +186,7 @@ public class cy {
       return null;
    }
 
-   private static void b(bni var0, jy var1) {
+   private static void b(bni var0, jy var1) throws IOException {
       String var2 = var1.a();
       switch (var2) {
          case "builtin/generated":

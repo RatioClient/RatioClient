@@ -14,7 +14,7 @@ public class aJT implements aKg<aJR> {
    private static final Pattern cKg = Pattern.compile("[a-zA-Z]");
 
    @Override
-   public List<aJR> mI(String var1) {
+   public List<aJR> mI(String var1) throws aKi {
       ArrayList var2 = new ArrayList();
       String var3 = null;
       int var4 = 0;
@@ -175,13 +175,13 @@ public class aJT implements aKg<aJR> {
       return var2;
    }
 
-   private void a(String var1, int var2, int var3, aJR var4) {
+   private void a(String var1, int var2, int var3, aJR var4) throws aKi {
       if (var4 == null || var4.bDG() != aJR.a.NUMBER && var4.bDG() != aJR.a.IDENTIFIER && var4.bDG() != aJR.a.CLOSE_PARENTHESIS) {
          throw aKi.a(var1, var2, var3, "Unexpected token");
       }
    }
 
-   private aJR J(String var1, int var2) {
+   private aJR J(String var1, int var2) throws aKi {
       boolean var3 = false;
       String var4 = this.K(var1, var2);
       if (var4 == null) {
@@ -192,7 +192,7 @@ public class aJT implements aKg<aJR> {
       return var4 == null ? null : new aJR(var4, var3 ? aJR.a.IDENTIFIER : aJR.a.NUMBER);
    }
 
-   private String K(String var1, int var2) {
+   private String K(String var1, int var2) throws aKi {
       StringBuilder var3 = new StringBuilder();
       boolean var4 = false;
       int var5 = var2;
@@ -230,7 +230,7 @@ public class aJT implements aKg<aJR> {
       }
    }
 
-   private String L(String var1, int var2) {
+   private String L(String var1, int var2) throws aKi {
       StringBuilder var3 = new StringBuilder();
 
       for (int var4 = var2; var4 < var1.length(); var4++) {

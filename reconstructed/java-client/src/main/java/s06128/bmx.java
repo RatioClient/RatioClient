@@ -7,6 +7,7 @@ import java.awt.image.BufferedImage;
 import java.io.BufferedReader;
 import java.io.File;
 import java.io.FileNotFoundException;
+import java.io.IOException;
 import java.io.InputStream;
 import java.io.InputStreamReader;
 import net.badlion.clientcommon.hooks.m;
@@ -34,12 +35,12 @@ public abstract class bmx implements bnk {
    }
 
    @Override
-   public InputStream getInputStreamIfExists(jy var1) {
+   public InputStream getInputStreamIfExists(jy var1) throws IOException {
       return this.getInputStreamByNameIfExists(c(var1));
    }
 
    @Override
-   public bgm getBlockDefinitionIfExists(jy var1) {
+   public bgm getBlockDefinitionIfExists(jy var1) throws IOException {
       InputStream var2 = this.getInputStreamIfExists(var1);
       if (var2 != null) {
          bgm var5;
@@ -56,7 +57,7 @@ public abstract class bmx implements bnk {
    }
 
    @Override
-   public bgl getModelBlockIfExists(jy var1) {
+   public bgl getModelBlockIfExists(jy var1) throws IOException {
       InputStream var2 = this.getInputStreamIfExists(var1);
       if (var2 != null) {
          bgl var5;
@@ -73,7 +74,7 @@ public abstract class bmx implements bnk {
    }
 
    @Override
-   public aT getImageDataIfExists(jy var1) {
+   public aT getImageDataIfExists(jy var1) throws IOException {
       InputStream var2 = this.getInputStreamIfExists(var1);
       if (var2 != null) {
          BufferedImage var3 = o.readBufferedImage(var2);
@@ -86,7 +87,7 @@ public abstract class bmx implements bnk {
    }
 
    @Override
-   public InputStream a(jy var1) {
+   public InputStream a(jy var1) throws FileNotFoundException, IOException {
       InputStream var2 = this.getInputStreamIfExists(var1);
       if (var2 == null) {
          throw new FileNotFoundException(var1.toString());
@@ -100,9 +101,9 @@ public abstract class bmx implements bnk {
       return this.b(c(var1));
    }
 
-   protected abstract InputStream getInputStreamByNameIfExists(String var1);
+   protected abstract InputStream getInputStreamByNameIfExists(String var1) throws IOException;
 
-   protected abstract InputStream a(String var1);
+   protected abstract InputStream a(String var1) throws IOException;
 
    protected abstract boolean b(String var1);
 
@@ -111,7 +112,7 @@ public abstract class bmx implements bnk {
    }
 
    @Override
-   public <T extends bnw> T a(bny var1, String var2) {
+   public <T extends bnw> T a(bny var1, String var2) throws java.io.IOException {
       return a(var1, this.a("pack.mcmeta"), var2);
    }
 
@@ -132,7 +133,7 @@ public abstract class bmx implements bnk {
    }
 
    @Override
-   public BufferedImage a() {
+   public BufferedImage a() throws java.io.IOException {
       BufferedImage var3;
       try (InputStream var1 = this.a("pack.png")) {
          var3 = m.g(bml.a(var1));

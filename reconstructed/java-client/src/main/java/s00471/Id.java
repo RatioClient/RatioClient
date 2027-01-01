@@ -10,18 +10,28 @@ public class Id extends AM<Id> {
    protected final BW BO;
    protected final BW akg;
    protected final xa akh;
-   protected final At.a aki = () -> {
+   protected final At.a aki;
+   protected final At.a akj;
+   protected final At.a akk;
+   protected final At.a akl;
+   protected zt akm;
+
+   public Id(BW var1, aAn var2, xa var3) {
+      this.akg = var1;
+      this.akf = var2;
+      this.akh = var3;
+      this.aki = () -> {
       boolean var1x = this.akf.isFavorite();
       this.akf.bpb().setValue(!var1x);
       if (var1x) {
          this.akh.a(this.akf, false);
       }
    };
-   protected final At.a akj = () -> {
+      this.akj = () -> {
       qk var1x = new qk(xa.RK, LC.b("Are you sure you want to remove this Skin"), LC.b("Yes"), LC.b("No"), new Ie(this));
       db.getInstance().fI().a(var1x, true);
    };
-   protected final At.a akk = () -> {
+      this.akk = () -> {
       aAo var1x = db.getInstance().fb();
       Runnable var2x = () -> {
          aAn var2xx = this.akf;
@@ -67,13 +77,6 @@ public class Id extends AM<Id> {
          db.jp.l(var2x);
       }
    };
-   protected final At.a akl;
-   protected zt akm;
-
-   public Id(BW var1, aAn var2, xa var3) {
-      this.akg = var1;
-      this.akf = var2;
-      this.akh = var3;
       this.akl = this.akh::ye;
       WJ var4 = var2.blv();
       this.BO = this.a(var2.bpa()).bT("cosmetics-menu-cosmetic-image");

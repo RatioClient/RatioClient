@@ -7,6 +7,7 @@ import java.io.BufferedReader;
 import java.io.File;
 import java.io.InputStreamReader;
 import java.lang.ProcessBuilder.Redirect;
+import java.net.MalformedURLException;
 import java.net.URL;
 import java.util.ArrayList;
 import java.util.Collections;
@@ -126,7 +127,7 @@ public class AWTUtils {
       }
    }
 
-   private static String bzS() {
+   private static String bzS() throws MalformedURLException {
       URL var0 = AWTUtils.class.getProtectionDomain().getCodeSource().getLocation();
       String var1 = new URL(var0.toExternalForm()).getPath();
       if (var1.startsWith("file:/")) {

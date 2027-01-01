@@ -1,4 +1,5 @@
 package mc;
+import java.io.IOException;
 import java.io.InputStream;
 import java.net.URL;
 import java.net.URLConnection;
@@ -15,7 +16,7 @@ class bpx$2$1 extends URLConnection {
    }
 
    @Override
-   public InputStream getInputStream() {
+   public InputStream getInputStream() throws IOException {
       return ave.A().Q().a(this.this$0.val$localvar_getURLForSoundResource_0).b();
    }
 }

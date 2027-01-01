@@ -18,7 +18,7 @@ public class amn {
    private final amp meta;
    private final List<amq> sectionMetas;
 
-   public amn(amb var1) {
+   public amn(amb var1) throws IOException {
       this.requirements = var1.aMl();
       this.meta = var1.aMo();
       this.sectionMetas = var1.aMp();
@@ -28,7 +28,7 @@ public class amn {
       this.rawData = Base64.getEncoder().encodeToString(var2.toByteArray());
    }
 
-   public amb hM(String var1) {
+   public amb hM(String var1) throws IOException {
       if (this.dataVersion != 1 && this.dataVersion != 2) {
          throw new IOException("Unknown route data version!");
       } else {

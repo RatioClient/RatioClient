@@ -1,5 +1,6 @@
 package mc;
 import java.awt.image.BufferedImage;
+import java.io.IOException;
 import java.io.InputStream;
 import java.nio.Buffer;
 import java.nio.IntBuffer;
@@ -190,11 +191,11 @@ public class bml {
       bfl.i(var0);
    }
 
-   public static int[] a(bni var0, jy var1) {
+   public static int[] a(bni var0, jy var1) throws IOException {
       return var0.getResourceImage(var1).readImageData().bBL();
    }
 
-   public static BufferedImage a(InputStream var0) {
+   public static BufferedImage a(InputStream var0) throws IOException {
       return o.readBufferedImage(var0);
    }
 

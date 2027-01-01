@@ -2,6 +2,7 @@ package net.optifine.http;
 import mc.*;
 
 
+import java.io.IOException;
 import java.io.OutputStream;
 import java.net.InetSocketAddress;
 import java.net.Proxy;
@@ -54,7 +55,7 @@ public class HttpPipelineSender extends Thread {
       }
    }
 
-   private void connect() {
+   private void connect() throws IOException {
       String var1 = this.httpPipelineConnection.getHost();
       int var2 = this.httpPipelineConnection.getPort();
       Proxy var3 = this.httpPipelineConnection.getProxy();
@@ -70,7 +71,7 @@ public class HttpPipelineSender extends Thread {
       this.httpPipelineConnection.setSocket(var4);
    }
 
-   private void writeRequest(HttpRequest var1, OutputStream var2) {
+   private void writeRequest(HttpRequest var1, OutputStream var2) throws IOException {
       this.write(var2, var1.getMethod() + " " + var1.getFile() + " " + var1.getHttp() + "\r\n");
       Map var3 = (Map) var1.getHeaders();
 
@@ -82,7 +83,7 @@ public class HttpPipelineSender extends Thread {
       this.write(var2, "\r\n");
    }
 
-   private void write(OutputStream var1, String var2) {
+   private void write(OutputStream var1, String var2) throws IOException {
       byte[] var3 = var2.getBytes(ASCII);
       var1.write(var3);
    }

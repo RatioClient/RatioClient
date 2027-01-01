@@ -13,6 +13,10 @@ public class aLO extends aMd {
       return var0.cPn;
    }
 
+   static aLS.b[] a(aLO var0, aLS.a var1) {
+      return var0.a(var1);
+   }
+
    static Map a(aLO var0, aMb.a var1) {
       return var0.b(var1);
    }

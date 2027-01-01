@@ -23,7 +23,7 @@ public class bnc extends bmx implements Closeable {
       super(var1);
    }
 
-   private ZipFile d() {
+   private ZipFile d() throws IOException {
       if (this.c == null) {
          this.c = new ZipFile(this.a);
       }
@@ -32,14 +32,14 @@ public class bnc extends bmx implements Closeable {
    }
 
    @Override
-   protected InputStream getInputStreamByNameIfExists(String var1) {
+   protected InputStream getInputStreamByNameIfExists(String var1) throws IOException {
       ZipFile var2 = this.d();
       ZipEntry var3 = var2.getEntry(var1);
       return var3 != null ? var2.getInputStream(var3) : null;
    }
 
    @Override
-   protected InputStream a(String var1) {
+   protected InputStream a(String var1) throws IOException {
       InputStream var2 = this.getInputStreamByNameIfExists(var1);
       if (var2 == null) {
          throw new bnl(this.a, var1);
@@ -95,13 +95,13 @@ public class bnc extends bmx implements Closeable {
    }
 
    @Override
-   protected void finalize() {
+   protected void finalize() throws Throwable {
       this.close();
       super.finalize();
    }
 
    @Override
-   public void close() {
+   public void close() throws IOException {
       if (this.c != null) {
          this.c.close();
          this.c = null;

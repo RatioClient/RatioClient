@@ -3,6 +3,7 @@ import mc.*;
 
 
 import java.io.File;
+import java.io.IOException;
 import java.io.OutputStreamWriter;
 import java.io.PrintWriter;
 import java.nio.charset.StandardCharsets;
@@ -53,7 +54,7 @@ public class aMQ {
       this.cRF = new azW(this.cRE, true, "=").gY(false);
    }
 
-   public aMM bGD() {
+   public aMM bGD() throws IOException {
       if (this.cRC == null || this.cRC.isClosed()) {
          this.cRC = new aMM(this);
       }
@@ -61,14 +62,14 @@ public class aMQ {
       return this.cRC;
    }
 
-   public void close() {
+   public void close() throws IOException {
       if (this.cRC != null) {
          this.cRC.close();
          this.cRC = null;
       }
    }
 
-   private void bGE() {
+   private void bGE() throws IOException, aMX {
       try (aMM var1 = this.bGD()) {
          String var3 = "shaders/shaders.properties";
          if (var1.ne(var3)) {
@@ -128,7 +129,7 @@ public class aMQ {
       }
    }
 
-   private List<String> a(aMM var1, String var2) {
+   private List<String> a(aMM var1, String var2) throws IOException, aMX {
       List var3 = var1.nf(var2);
       aMW var4 = new aMW(this.file, var1, var2, new aMV(var3), null);
       var4.cRT = true;
@@ -137,7 +138,7 @@ public class aMQ {
       return var3;
    }
 
-   public void bGF() {
+   public void bGF() throws IOException, aMX {
       if (this.file != null) {
          if (this.cRE.exists()) {
             this.cRF.load();

@@ -40,7 +40,7 @@ public class Dz<T> extends Db<T, Dz<T>> {
       int var1 = 0;
 
       for (Object var5 : this.values) {
-         DE var6 = new DE(var5, new DB(this)).s(this.nk().Ky(), this.nl().Ky());
+         DE var6 = (DE)new DE(var5, new DB(this)).s(this.nk().Ky(), this.nl().Ky());
          if (var5 instanceof Df) {
             var6.y(((Ae)new Ae(((Df)var5).getTexture()).bT("dropdown-segment-icon")).bx(true).a(Ae.a.BOTH));
          }

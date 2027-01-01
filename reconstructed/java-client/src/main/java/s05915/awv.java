@@ -203,7 +203,7 @@ public class awv extends axu {
          }
 
          cj var4 = null;
-         if (this.j.s != null && this.j.s.a == a.b) {
+         if (this.j.s != null && this.j.s.a == auhHelper.b()) {
             var4 = this.j.s.a();
          }
 

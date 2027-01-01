@@ -293,7 +293,7 @@ public class o extends aiP {
       private final String type = "ITEM_CACHE";
       private final byte[] data;
 
-      public b(Vg var1) {
+      public b(Vg var1) throws IOException {
          VN var2 = var1.aaN();
          ByteArrayOutputStream var3 = new ByteArrayOutputStream();
          DataOutputStream var4 = new DataOutputStream(new GZIPOutputStream(var3));

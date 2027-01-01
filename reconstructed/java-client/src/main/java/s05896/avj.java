@@ -3,6 +3,7 @@ import mc.et.a;
 import java.awt.image.BufferedImage;
 import java.io.File;
 import java.lang.reflect.Field;
+import java.lang.reflect.InvocationTargetException;
 import java.lang.reflect.Method;
 import java.nio.Buffer;
 import java.nio.IntBuffer;
@@ -148,13 +149,13 @@ public class avj {
       }
    }
 
-   private static int getOptifineGuiScale() {
+   private static int getOptifineGuiScale() throws NoSuchMethodException, IllegalAccessException, NoSuchFieldException, InvocationTargetException {
       Method var0 = configClass.getDeclaredMethod("getGameSettings");
       Object var1 = var0.invoke(null);
       return (Integer)var1.getClass().getDeclaredField("aL").get(var1);
    }
 
-   private static void setOptifineGuiScale(int var0) {
+   private static void setOptifineGuiScale(int var0) throws NoSuchMethodException, IllegalAccessException, NoSuchFieldException, InvocationTargetException {
       Method var1 = configClass.getDeclaredMethod("getGameSettings");
       Object var2 = var1.invoke(null);
       Field var3 = var2.getClass().getDeclaredField("aL");

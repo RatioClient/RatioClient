@@ -7,6 +7,7 @@ import java.io.ByteArrayOutputStream;
 import java.io.File;
 import java.io.FileInputStream;
 import java.io.FileOutputStream;
+import java.io.FileNotFoundException;
 import java.io.IOException;
 import java.io.InputStream;
 import java.io.InputStreamReader;
@@ -781,16 +782,16 @@ public class Config {
       return minecraft.Q();
    }
 
-   public static InputStream getResourceStream(jy var0) {
+   public static InputStream getResourceStream(jy var0) throws FileNotFoundException, IOException {
       return getResourceStream(minecraft.Q(), var0);
    }
 
-   public static InputStream getResourceStream(bni var0, jy var1) {
+   public static InputStream getResourceStream(bni var0, jy var1) throws FileNotFoundException, IOException {
       bnh var2 = var0.a(var1);
       return var2 == null ? null : var2.b();
    }
 
-   public static bnh getResource(jy var0) {
+   public static bnh getResource(jy var0) throws FileNotFoundException, IOException {
       return minecraft.Q().a(var0);
    }
 
@@ -1278,12 +1279,12 @@ public class Config {
       return Shaders.shaderPackLoaded;
    }
 
-   public static String[] readLines(File var0) {
+   public static String[] readLines(File var0) throws IOException, FileNotFoundException {
       FileInputStream var1 = new FileInputStream(var0);
       return readLines(var1);
    }
 
-   public static String[] readLines(InputStream var0) {
+   public static String[] readLines(InputStream var0) throws IOException {
       ArrayList var1 = new ArrayList();
       InputStreamReader var2 = new InputStreamReader(var0, "ASCII");
       BufferedReader var3 = new BufferedReader(var2);
@@ -1298,16 +1299,16 @@ public class Config {
       }
    }
 
-   public static String readFile(File var0) {
+   public static String readFile(File var0) throws IOException, FileNotFoundException {
       FileInputStream var1 = new FileInputStream(var0);
       return readInputStream(var1, "ASCII");
    }
 
-   public static String readInputStream(InputStream var0) {
+   public static String readInputStream(InputStream var0) throws IOException {
       return readInputStream(var0, "ASCII");
    }
 
-   public static String readInputStream(InputStream var0, String var1) {
+   public static String readInputStream(InputStream var0, String var1) throws IOException {
       InputStreamReader var2 = new InputStreamReader(var0, var1);
       BufferedReader var3 = new BufferedReader(var2);
       StringBuffer var4 = new StringBuffer();
@@ -1323,7 +1324,7 @@ public class Config {
       }
    }
 
-   public static byte[] readAll(InputStream var0) {
+   public static byte[] readAll(InputStream var0) throws IOException {
       ByteArrayOutputStream var1 = new ByteArrayOutputStream();
       byte[] var2 = new byte[1024];
 
@@ -1557,7 +1558,7 @@ public class Config {
       }
    }
 
-   private static ByteBuffer readIconImage(InputStream var0) {
+   private static ByteBuffer readIconImage(InputStream var0) throws IOException {
       BufferedImage var1 = ImageIO.read(var0);
       int[] var2 = o.getPixelData(var1);
       ByteBuffer var3 = ByteBuffer.allocate(4 * var2.length);
@@ -1836,7 +1837,7 @@ public class Config {
       }
    }
 
-   public static void writeFile(File var0, String var1) {
+   public static void writeFile(File var0, String var1) throws IOException, FileNotFoundException {
       FileOutputStream var2 = new FileOutputStream(var0);
       byte[] var3 = var1.getBytes("ASCII");
       var2.write(var3);

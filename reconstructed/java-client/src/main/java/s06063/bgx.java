@@ -23,7 +23,7 @@ public class bgx extends bgu {
       if (this.a == null) {
          var3 = var1.c().getLocationAsString();
       } else {
-         var3 = this.a.a((Comparable)var2.get(this.a));
+         var3 = ((amo)this.a).a((Comparable)var2.get(this.a));
          var4 = this.a;
       }
 

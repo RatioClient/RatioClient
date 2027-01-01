@@ -36,7 +36,7 @@ public class blq {
    private final blt s;
    private final blt t;
 
-   public blq(bni var1, String var2) {
+   public blq(bni var1, String var2) throws kc {
       JsonParser var3 = new JsonParser();
       jy var4 = new jy("shaders/program/" + var2 + ".json");
       this.m = var2;
@@ -249,7 +249,7 @@ public class blq {
       this.d();
    }
 
-   private void b(JsonElement var1) {
+   private void b(JsonElement var1) throws kc {
       JsonObject var2 = ni.l(var1, "uniform");
       String var3 = ni.h(var2, "name");
       int var4 = blv.a(ni.h(var2, "type"));

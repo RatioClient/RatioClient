@@ -5,6 +5,7 @@ import io.netty.bootstrap.Bootstrap;
 import io.netty.channel.EventLoopGroup;
 import io.netty.channel.socket.nio.NioSocketChannel;
 import java.net.InetAddress;
+import java.net.UnknownHostException;
 import java.util.Collections;
 import java.util.Iterator;
 import java.util.List;
@@ -27,7 +28,7 @@ public class bdg {
    private static final Logger b = LogManager.getLogger();
    private final List<ek> c = Collections.synchronizedList(Lists.newArrayList());
 
-   public void a(bde var1) {
+   public void a(bde var1) throws UnknownHostException {
       bdd var2 = bdd.a(var1.b);
       InetAddress var3 = InetAddress.getByName(var2.a());
       ek var4 = ek.a(var3, var2.b(), false);
@@ -47,6 +48,10 @@ public class bdg {
       var1.bacEnabled = var5.isEnabled();
       var1.bacName = var5.getServerName();
       H.a(var1, var5);
+   }
+
+   static void a(bdg var0, bde var1) {
+      var0.b(var1);
    }
 
    private void b(bde var1) {

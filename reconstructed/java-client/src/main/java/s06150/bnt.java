@@ -58,7 +58,7 @@ public class bnt {
       this.d = var7 > 0.1;
    }
 
-   private void loadLocales(List<InputStream> var1) {
+   private void loadLocales(List<InputStream> var1) throws java.io.IOException {
       for (InputStream var3 : var1) {
          try {
             this.a(var3);
@@ -68,7 +68,7 @@ public class bnt {
       }
    }
 
-   private void a(List<bnh> var1) {
+   private void a(List<bnh> var1) throws java.io.IOException {
       for (bnh var3 : var1) {
          InputStream var4 = var3.b();
 
@@ -80,7 +80,7 @@ public class bnt {
       }
    }
 
-   private void a(InputStream var1) {
+   private void a(InputStream var1) throws java.io.IOException {
       for (String var3 : IOUtils.readLines(var1, Charsets.UTF_8)) {
          if (!var3.isEmpty() && var3.charAt(0) != '#') {
             String[] var4 = (String[])Iterables.toArray(b.split(var3), String.class);

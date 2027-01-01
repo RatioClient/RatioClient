@@ -641,7 +641,7 @@ public class le extends adm implements od {
       return this.t.h();
    }
 
-   public void a(boolean var1, nu var2) {
+   public void a(boolean var1, nu var2) throws adn {
       if (this.v.e()) {
          if (var2 != null) {
             var2.a("Saving level");
@@ -668,7 +668,7 @@ public class le extends adm implements od {
       }
    }
 
-   protected void a() {
+   protected void a() throws adn {
       this.I();
       this.x.a(this.af().h());
       this.x.d(this.af().f());

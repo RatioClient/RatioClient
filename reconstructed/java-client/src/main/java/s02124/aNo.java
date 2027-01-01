@@ -5,10 +5,10 @@ import mc.*;
 import java.util.Map;
 
 final class aNo implements aMo<aNn> {
-   public aNn parse(String var1, net.badlion.a.aMb.a var2) {
+   public aNn parse(String var1, net.badlion.a.aMb.a var2) throws Exception {
       return this.F(var1, var2);
    }
-   public aNn F(String var1, aMb.a var2) {
+   public aNn F(String var1, aMb.a var2)  throws Exception {
       Map var3 = var2.getProperties();
       aNn var4 = new aNn();
       boolean var5 = false;

@@ -2,6 +2,7 @@ package net.badlion.a;
 import mc.*;
 
 
+import java.io.IOException;
 import java.util.EnumMap;
 import java.util.HashMap;
 import java.util.Map;
@@ -17,7 +18,7 @@ public class axP {
    private transient boolean cni = false;
    private transient long cnj = 0L;
 
-   public void a(net.badlion.a.ayo var1) {
+   public void a(net.badlion.a.ayo var1) throws IOException {
       int var2 = 0;
 
       for (net.badlion.a.ayv var6 : net.badlion.a.ayv.values()) {
@@ -48,7 +49,7 @@ public class axP {
       }
    }
 
-   public static axP a(axU var0, int var1) {
+   public static axP a(axU var0, int var1) throws IOException {
       axP var2 = new axP();
       long var3 = var0.bmE();
 

@@ -4,6 +4,7 @@ import java.io.ByteArrayOutputStream;
 import java.io.FileNotFoundException;
 import java.io.InputStream;
 import java.io.PrintStream;
+import java.io.IOException;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Set;
@@ -29,7 +30,7 @@ public class bnb implements bni {
    }
 
    @Override
-   public bnh getResourceIfExists(jy var1) {
+   public bnh getResourceIfExists(jy var1) throws IOException {
       jy var2 = c(var1);
       InputStream var3 = null;
 
@@ -52,7 +53,7 @@ public class bnb implements bni {
    }
 
    @Override
-   public bnh a(jy var1) {
+   public bnh a(jy var1) throws java.io.FileNotFoundException, java.io.IOException {
       bnh var2 = this.getResourceIfExists(var1);
       if (var2 == null) {
          throw new FileNotFoundException(var1.toString());
@@ -62,7 +63,7 @@ public class bnb implements bni {
    }
 
    @Override
-   public bnh getResourceImage(jy var1) {
+   public bnh getResourceImage(jy var1) throws IOException {
       jy var2 = c(var1);
       InputStream var3 = null;
 
@@ -84,7 +85,7 @@ public class bnb implements bni {
    }
 
    @Override
-   public InputStream openStreamIfExists(jy var1) {
+   public InputStream openStreamIfExists(jy var1) throws IOException {
       List var2 = this.a;
 
       for (int var3 = var2.size() - 1; var3 >= 0; var3--) {
@@ -99,7 +100,7 @@ public class bnb implements bni {
    }
 
    @Override
-   public List<InputStream> getAllStreams(jy var1) {
+   public List<InputStream> getAllStreams(jy var1) throws java.io.IOException {
       ArrayList var2 = new ArrayList(this.a.size());
       int var3 = 0;
 
@@ -119,7 +120,7 @@ public class bnb implements bni {
    }
 
    @Override
-   public List<bgm> getAllBlockDefinitions(jy var1) {
+   public List<bgm> getAllBlockDefinitions(jy var1) throws IOException {
       ArrayList var2 = Lists.newArrayList();
 
       for (int var3 = 0; var3 < this.a.size(); var3++) {
@@ -138,7 +139,7 @@ public class bnb implements bni {
    }
 
    @Override
-   public bgl getModelBlock(jy var1) {
+   public bgl getModelBlock(jy var1) throws IOException {
       List var2 = this.a;
 
       for (int var3 = var2.size() - 1; var3 >= 0; var3--) {
@@ -152,13 +153,13 @@ public class bnb implements bni {
       throw new FileNotFoundException(var1.toString());
    }
 
-   protected InputStream a(jy var1, bnk var2) {
+   protected InputStream a(jy var1, bnk var2) throws IOException {
       InputStream var3 = var2.a(var1);
       return (InputStream)(b.isDebugEnabled() ? new bnb.a(var3, var1, var2.b()) : var3);
    }
 
    @Override
-   public List<bnh> b(jy var1) {
+   public List<bnh> b(jy var1) throws IOException {
       ArrayList var2 = Lists.newArrayList();
       jy var3 = c(var1);
 
@@ -198,13 +199,13 @@ public class bnb implements bni {
       }
 
       @Override
-      public void close() {
+      public void close() throws IOException {
          this.a.close();
          this.c = true;
       }
 
       @Override
-      protected void finalize() {
+      protected void finalize() throws Throwable {
          if (!this.c) {
             bnb.b.warn(this.b);
          }
@@ -213,7 +214,7 @@ public class bnb implements bni {
       }
 
       @Override
-      public int read() {
+      public int read() throws IOException {
          return this.a.read();
       }
    }

@@ -14,7 +14,7 @@ public class aMP implements aJV {
    }
 
    @Override
-   public Object mJ(String var1) {
+   public Object mJ(String var1) throws aJU {
       if (Objects.equals(this.cRv, var1)) {
          throw new aJU(var1 + " references itself");
       } else {
@@ -55,7 +55,7 @@ public class aMP implements aJV {
    }
 
    @Override
-   public Object r(String var1, Object[] var2) {
+   public Object r(String var1, Object[] var2) throws aJU {
       switch (var1) {
          case "sin":
             return (float)Math.sin(((Float)var2[0]).floatValue());

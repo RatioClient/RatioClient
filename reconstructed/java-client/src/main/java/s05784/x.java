@@ -8,6 +8,7 @@ import java.io.BufferedWriter;
 import java.io.Closeable;
 import java.io.File;
 import java.io.FileInputStream;
+import java.io.FileNotFoundException;
 import java.io.FileOutputStream;
 import java.io.IOException;
 import java.io.InputStream;
@@ -66,11 +67,11 @@ public class x {
       return b(var0, 8192);
    }
 
-   public static BufferedWriter a(File var0, int var1) {
+   public static BufferedWriter a(File var0, int var1) throws FileNotFoundException {
       return b(new FileOutputStream(var0), var1);
    }
 
-   public static BufferedWriter v(File var0) {
+   public static BufferedWriter v(File var0) throws FileNotFoundException {
       return a(var0, 8192);
    }
 
@@ -90,15 +91,15 @@ public class x {
       return a(var0, 8192);
    }
 
-   public static BufferedReader b(File var0, int var1) {
+   public static BufferedReader b(File var0, int var1) throws FileNotFoundException {
       return a(new FileInputStream(var0), var1);
    }
 
-   public static BufferedReader w(File var0) {
+   public static BufferedReader w(File var0) throws FileNotFoundException {
       return b(var0, 8192);
    }
 
-   public static BufferedReader a(File var0, long var1) {
+   public static BufferedReader a(File var0, long var1) throws FileNotFoundException {
       return a(new FileInputStream(var0), var1);
    }
 
@@ -110,7 +111,7 @@ public class x {
       return new BufferedReader(new InputStreamReader(new BoundedInputStream(var0, var2), StandardCharsets.UTF_8), var1);
    }
 
-   public static long b(InputStream var0, OutputStream var1) {
+   public static long b(InputStream var0, OutputStream var1) throws IOException {
       byte[] var2 = new byte[8192];
       long var3 = 0L;
 
@@ -123,7 +124,7 @@ public class x {
       return var3;
    }
 
-   public static long a(InputStream var0, Path var1) {
+   public static long a(InputStream var0, Path var1) throws IOException {
       long var4;
       try (OutputStream var2 = Files.newOutputStream(var1)) {
          var4 = b(var0, var2);
@@ -132,7 +133,7 @@ public class x {
       return var4;
    }
 
-   public static long a(InputStream var0, File var1) {
+   public static long a(InputStream var0, File var1) throws IOException {
       return a(var0, var1.toPath());
    }
 
@@ -149,7 +150,7 @@ public class x {
       return cDr.get();
    }
 
-   public static long x(File var0) {
+   public static long x(File var0) throws IOException {
       Path var1 = var0.exists() ? var0.toPath() : new File(".").toPath();
       return Files.getFileStore(var1).getUsableSpace() / 1024L;
    }
@@ -249,7 +250,7 @@ public class x {
    }
 
 
-   public static BufferedImage b(URL var0) {
+   public static BufferedImage b(URL var0) throws IOException {
       CloseableHttpResponse var1 = bAs().execute(new HttpGet(var0.toExternalForm()));
       Throwable var2 = null;
 

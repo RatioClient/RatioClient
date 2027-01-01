@@ -53,6 +53,11 @@ public abstract class tX extends tU {
       this.Fk = var1;
    }
 
+   static boolean a(tX var0, boolean var1) {
+      var0.Fk = var1;
+      return var1;
+   }
+
    public boolean wM() {
       return this.Fk;
    }

@@ -18,6 +18,6 @@ public final class bO {
    }
 
    private static <T extends Throwable> T c(Throwable var0) throws T {
-      throw var0;
+      throw (T)var0;
    }
 }

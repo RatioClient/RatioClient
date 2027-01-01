@@ -27,7 +27,7 @@ public class pa extends ph {
    }
 
    public static List<? extends zu<?>> b(aIR var0) {
-      return Arrays.asList(
+      return Arrays.<zu<?>>asList(
          ((Ab)new Ab().bT("sba-profile-viewer-overall-stats-column")).d(new zu[]{c(var0), d(var0)}),
          ((Ab)new Ab().bT("sba-profile-viewer-overall-stats-column")).d(new zu[]{e(var0), f(var0)}),
          g(var0)

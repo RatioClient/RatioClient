@@ -2,6 +2,7 @@ package net.badlion.a;
 import mc.*;
 
 
+import java.io.IOException;
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.List;
@@ -39,7 +40,7 @@ public class axS {
       this.renderMode = var1.renderMode;
    }
 
-   public void a(net.badlion.a.ayo var1) {
+   public void a(net.badlion.a.ayo var1) throws IOException {
       net.badlion.a.ays.push("Group");
       net.badlion.a.ays.comment("name");
       var1.writeString(this.name);
@@ -70,7 +71,7 @@ public class axS {
       net.badlion.a.ays.pop();
    }
 
-   public static axS c(axU var0, int var1) {
+   public static axS c(axU var0, int var1) throws IOException {
       axS var2 = new axS();
       var2.lc(var0.readString());
       var2.getEnabled().setValue(var0.bmB());

@@ -6,17 +6,18 @@ import com.google.gson.JsonParseException;
 import com.google.gson.TypeAdapter;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
+import java.io.IOException;
 
 public class aC extends TypeAdapter<bgk> {
-   public void write(JsonWriter var1, bgk var2) {
+   public void write(JsonWriter var1, bgk var2) throws IOException {
       throw new UnsupportedOperationException("Not implemented");
    }
 
-   public bgk read(JsonReader var1) {
+   public bgk read(JsonReader var1) throws IOException {
       return b(var1);
    }
 
-   public static bgk b(JsonReader var0) {
+   public static bgk b(JsonReader var0) throws IOException {
       float[] var1 = null;
       int var2 = 0;
       var0.beginObject();
@@ -36,7 +37,7 @@ public class aC extends TypeAdapter<bgk> {
       return new bgk(var1, var2);
    }
 
-   static float[] c(JsonReader var0) {
+   static float[] c(JsonReader var0) throws IOException {
       var0.beginArray();
       float[] var1 = new float[]{
          Float.parseFloat(var0.nextString()), Float.parseFloat(var0.nextString()), Float.parseFloat(var0.nextString()), Float.parseFloat(var0.nextString())
@@ -45,7 +46,7 @@ public class aC extends TypeAdapter<bgk> {
       return var1;
    }
 
-   static int d(JsonReader var0) {
+   static int d(JsonReader var0) throws IOException {
       int var1 = var0.nextInt();
       if (var1 >= 0 && var1 % 90 == 0 && var1 / 90 <= 3) {
          return var1;

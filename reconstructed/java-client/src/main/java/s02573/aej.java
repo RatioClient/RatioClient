@@ -3,6 +3,7 @@ import mc.*;
 
 
 import java.io.DataInputStream;
+import java.io.IOException;
 import java.io.DataOutputStream;
 import java.nio.ByteBuffer;
 
@@ -40,15 +41,15 @@ public enum aej {
       }
    }
 
-   public static aej read(DataInputStream var0) {
+   public static aej read(DataInputStream var0) throws IOException {
       return VALUES[var0.readByte()];
    }
 
-   public void write(DataOutputStream var1) {
+   public void write(DataOutputStream var1) throws IOException {
       var1.writeByte(this.ordinal());
    }
 
-   public void writeTo(int var1, DataOutputStream var2) {
+   public void writeTo(int var1, DataOutputStream var2) throws IOException {
       switch (this) {
          case BYTE:
             var2.writeByte(var1);
@@ -64,7 +65,7 @@ public enum aej {
       }
    }
 
-   public int readFrom(DataInputStream var1) {
+   public int readFrom(DataInputStream var1) throws IOException {
       switch (this) {
          case BYTE:
             return var1.readByte();
@@ -77,7 +78,7 @@ public enum aej {
       }
    }
 
-   public void writeToUnsigned(int var1, DataOutputStream var2) {
+   public void writeToUnsigned(int var1, DataOutputStream var2) throws IOException {
       switch (this) {
          case BYTE:
             var2.writeByte(var1 + this.unsignedOffset);
@@ -93,7 +94,7 @@ public enum aej {
       }
    }
 
-   public int readFromUnsigned(DataInputStream var1) {
+   public int readFromUnsigned(DataInputStream var1) throws IOException {
       switch (this) {
          case BYTE:
             return var1.readByte() - this.unsignedOffset;

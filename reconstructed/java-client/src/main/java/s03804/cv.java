@@ -4,6 +4,7 @@ import mc.jy;
 import mc.*;
 
 
+import java.io.IOException;
 import java.io.InputStream;
 import java.nio.Buffer;
 import java.nio.ByteBuffer;
@@ -27,7 +28,7 @@ public class cv {
       this.hF = var1;
    }
 
-   public void c(bni var1) {
+   public void c(bni var1) throws IOException {
       InputStream var2 = null;
 
       try {

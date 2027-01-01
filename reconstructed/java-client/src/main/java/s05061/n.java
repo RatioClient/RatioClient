@@ -70,7 +70,7 @@ public class n {
       return new dD(true);
    }
 
-   private static void a(Object var0, String var1, Object var2) {
+   private static void a(Object var0, String var1, Object var2) throws NoSuchFieldException, IllegalAccessException {
       String[] var3 = var1.split("\\.");
       Class<Yl> var4 = Yl.class;
       Object var5 = var0;

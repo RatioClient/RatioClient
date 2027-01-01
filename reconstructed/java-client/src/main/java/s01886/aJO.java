@@ -6,7 +6,7 @@ import java.util.Objects;
 import java.util.Stack;
 
 public class aJO extends aKd<aJO.a, aJQ> {
-   protected aJO.a getResult() {
+   protected aJO.a getResult() throws aKe, aKf {
       return this.bDD();
    }
 
@@ -24,7 +24,7 @@ public class aJO extends aKd<aJO.a, aJQ> {
    }
 
    @Override
-   protected void a(aJW<aJQ> var1, int var2) {
+   protected void a(aJW<aJQ> var1, int var2) throws aKe, aKf {
       aJQ var3 = (aJQ)var1.Uz().get(var2);
       switch (var3.bDE()) {
          case MULTIPLY:
@@ -114,7 +114,7 @@ public class aJO extends aKd<aJO.a, aJQ> {
       }
    }
 
-   private void a(aJQ var1) {
+   private void a(aJQ var1) throws aKe {
       String var2 = (String)var1.bDF()[0];
       int var3 = (Integer)var1.bDF()[1];
       Object[] var4 = new Object[var3];
@@ -149,7 +149,7 @@ public class aJO extends aKd<aJO.a, aJQ> {
       }
    }
 
-   private float b(aJQ var1) {
+   private float b(aJQ var1) throws aKe {
       Object var2 = this.d(var1);
       if (!(var2 instanceof Float)) {
          throw this.a(var1, "Invalid value on stack, expected float, got " + var2.getClass().getName() + "(" + var2 + ")", true);
@@ -158,7 +158,7 @@ public class aJO extends aKd<aJO.a, aJQ> {
       }
    }
 
-   private boolean c(aJQ var1) {
+   private boolean c(aJQ var1) throws aKe {
       Object var2 = this.d(var1);
       if (!(var2 instanceof Boolean)) {
          throw this.a(var1, "Invalid value on stack, expected boolean, got " + var2.getClass().getName() + "(" + var2 + ")", true);
@@ -167,7 +167,7 @@ public class aJO extends aKd<aJO.a, aJQ> {
       }
    }
 
-   private Object d(aJQ var1) {
+   private Object d(aJQ var1) throws aKe {
       if (this.stack.isEmpty()) {
          throw this.a(var1, "Empty stack", false);
       } else {
@@ -201,7 +201,7 @@ public class aJO extends aKd<aJO.a, aJQ> {
       return new aKe(var4.toString());
    }
 
-   protected aJO.a bDD() {
+   protected aJO.a bDD() throws aKe, aKf {
       if (this.stack.isEmpty()) {
          throw new aKe("Stack is empty at end of evaluation");
       } else {

@@ -3,6 +3,7 @@ import mc.*;
 
 
 import java.awt.Color;
+import java.net.URISyntaxException;
 import java.util.Locale;
 
 @aBN
@@ -70,7 +71,7 @@ public class ye {
       return this.urlRedirect;
    }
 
-   public String bC(String var1) {
+   public String bC(String var1) throws URISyntaxException {
       return XR.a(this.urlRedirect, "announcements", "minecraft", var1);
    }
 
