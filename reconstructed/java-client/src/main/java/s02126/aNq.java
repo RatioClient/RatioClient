@@ -3,10 +3,10 @@ import mc.*;
 
 
 final class aNq implements aMo<aNp> {
-   public aNp parse(String var1, net.badlion.a.aMb.a var2) {
+   public aNp parse(String var1, net.badlion.a.aMb.a var2) throws Exception {
       return this.G(var1, var2);
    }
-   public aNp G(String var1, aMb.a var2) {
+   public aNp G(String var1, aMb.a var2)  throws Exception {
       var1 = var1.trim();
       String[] var3 = var1.split("[:=]");
       if (var3.length != 1) {

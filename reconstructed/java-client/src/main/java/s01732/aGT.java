@@ -6,6 +6,7 @@ import com.google.gson.TypeAdapter;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonToken;
 import com.google.gson.stream.JsonWriter;
+import java.io.IOException;
 import org.apache.commons.lang3.mutable.MutableDouble;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
@@ -16,20 +17,20 @@ public class aGT extends TypeAdapter<MutableDouble> {
 
 
 
-   public MutableDouble read(JsonReader var1) {
+   public MutableDouble read(JsonReader var1)  throws IOException {
       return this.H(var1);
    }
 
    private static final Logger LOGGER = LogManager.getLogger(aGT.class);
 
-   public void write(JsonWriter var1, MutableDouble var2) {
+   public void write(JsonWriter var1, MutableDouble var2)  throws IOException {
       var1.beginObject();
       var1.name("value");
       var1.value(var2.doubleValue());
       var1.endObject();
    }
 
-   public MutableDouble H(JsonReader var1) {
+   public MutableDouble H(JsonReader var1)  throws IOException {
       MutableDouble var2 = new MutableDouble();
       String var3 = "";
       boolean var4 = false;

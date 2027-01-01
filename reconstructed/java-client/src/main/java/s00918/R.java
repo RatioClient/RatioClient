@@ -793,7 +793,7 @@ public class R {
          }
 
          if (var4 != -1 && var5 != -1) {
-            var6 = var4;
+            int var6x = var4;
             BitSet[][] var19 = new BitSet[aBr.crB.length][];
             int var20 = 0;
 
@@ -811,7 +811,7 @@ public class R {
                for (int var13 = 0; var13 < var12.k(); var13++) {
                   BitSet var14 = new BitSet(var12.c() * var12.d());
                   int var15 = var13;
-                  aBr.a var16 = (var3x, var4x) -> (var12.a(var15)[0][var4x * var6 + var3x] & 0xFF000000) == 0;
+                  aBr.a var16 = (var3x, var4x) -> (var12.a(var15)[0][var4x * var6x + var3x] & 0xFF000000) == 0;
                   aBr.a(var16, var12.c(), var12.d(), var14);
                   var19[var20][var13] = var14;
                }

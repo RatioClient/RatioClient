@@ -6,7 +6,7 @@ public class aNb implements aNe {
    private static final aJN cSc = new aJN();
 
    @Override
-   public void a(int var1, aMW var2) {
+   public void a(int var1, aMW var2) throws aMX {
       String var3 = var2.cRW[0];
       boolean var4;
       if (!"ifdef".equals(var3) && !"ifndef".equals(var3)) {
@@ -23,7 +23,7 @@ public class aNb implements aNe {
       this.a(var2, var1, var4);
    }
 
-   private void a(aMW var1, int var2, boolean var3) {
+   private void a(aMW var1, int var2, boolean var3) throws aMX {
       int var4 = this.a(var2, var1, false);
       String var5 = var1.cRU.get(var4).trim();
       if (var5.startsWith("#endif")) {
@@ -68,7 +68,7 @@ public class aNb implements aNe {
       }
    }
 
-   private int a(int var1, aMW var2, boolean var3) {
+   private int a(int var1, aMW var2, boolean var3) throws aMX {
       int var4 = 1;
 
       for (int var5 = var1 + 1; var5 < var2.cRU.size(); var5++) {
@@ -120,7 +120,7 @@ public class aNb implements aNe {
       throw new aMX(var2, "No valid matching #endif found");
    }
 
-   private boolean a(String var1, aMW var2) {
+   private boolean a(String var1, aMW var2) throws aMX {
       String var3 = var1.replaceAll("\\s+", " ").trim();
       var3 = var3.substring(var3.indexOf(" ")).trim();
       int var4 = var3.indexOf("//");

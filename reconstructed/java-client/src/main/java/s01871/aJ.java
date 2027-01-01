@@ -7,6 +7,7 @@ import com.google.gson.JsonParseException;
 import com.google.gson.TypeAdapter;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
+import java.io.IOException;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.HashMap;
@@ -16,15 +17,15 @@ import org.apache.commons.lang3.StringUtils;
 
 public class aJ extends TypeAdapter<bgl> {
 
-   public bgl read(JsonReader var1) {
+   public bgl read(JsonReader var1)  throws IOException {
       return this.r(var1);
    }
 
-   public void write(JsonWriter var1, bgl var2) {
+   public void write(JsonWriter var1, bgl var2)  throws IOException {
       throw new UnsupportedOperationException("Not implemented");
    }
 
-   public bgl r(JsonReader var1) {
+   public bgl r(JsonReader var1)  throws IOException {
       Object var2 = Collections.emptyList();
       String var3 = "";
       Object var4 = Collections.emptyMap();

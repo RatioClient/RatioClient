@@ -69,7 +69,7 @@ public class aMQ {
       }
    }
 
-   private void bGE() throws IOException {
+   private void bGE() throws IOException, aMX {
       try (aMM var1 = this.bGD()) {
          String var3 = "shaders/shaders.properties";
          if (var1.ne(var3)) {
@@ -129,7 +129,7 @@ public class aMQ {
       }
    }
 
-   private List<String> a(aMM var1, String var2) throws IOException {
+   private List<String> a(aMM var1, String var2) throws IOException, aMX {
       List var3 = var1.nf(var2);
       aMW var4 = new aMW(this.file, var1, var2, new aMV(var3), null);
       var4.cRT = true;
@@ -138,7 +138,7 @@ public class aMQ {
       return var3;
    }
 
-   public void bGF() throws IOException {
+   public void bGF() throws IOException, aMX {
       if (this.file != null) {
          if (this.cRE.exists()) {
             this.cRF.load();

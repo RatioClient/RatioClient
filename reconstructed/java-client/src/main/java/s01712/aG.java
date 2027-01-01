@@ -6,11 +6,12 @@ import mc.ns;
 import com.google.gson.TypeAdapter;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
+import java.io.IOException;
 import org.lwjgl.util.vector.Vector3f;
 
 public class aG extends TypeAdapter<bgq> {
 
-   public bgq read(JsonReader var1) {
+   public bgq read(JsonReader var1) throws IOException {
       return this.l(var1);
    }
 
@@ -18,15 +19,15 @@ public class aG extends TypeAdapter<bgq> {
    private static final Vector3f eW = new Vector3f(0.0F, 0.0F, 0.0F);
    private static final Vector3f eX = new Vector3f(1.0F, 1.0F, 1.0F);
 
-   public void write(JsonWriter var1, bgq var2) {
+   public void write(JsonWriter var1, bgq var2) throws IOException {
       throw new UnsupportedOperationException("Not implemented");
    }
 
-   public bgq l(JsonReader var1) {
+   public bgq l(JsonReader var1) throws IOException {
       return m(var1);
    }
 
-   public static bgq m(JsonReader var0) {
+   public static bgq m(JsonReader var0) throws IOException {
       Vector3f var1 = eV;
       Vector3f var2 = eW;
       Vector3f var3 = eX;
@@ -56,7 +57,7 @@ public class aG extends TypeAdapter<bgq> {
       return new bgq(var1, var2, var3);
    }
 
-   private static Vector3f n(JsonReader var0) {
+   private static Vector3f n(JsonReader var0) throws IOException {
       var0.beginArray();
       Vector3f var1 = new Vector3f(Float.parseFloat(var0.nextString()), Float.parseFloat(var0.nextString()), Float.parseFloat(var0.nextString()));
       var0.endArray();

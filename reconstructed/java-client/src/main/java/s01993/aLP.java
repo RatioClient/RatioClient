@@ -6,7 +6,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 class aLP implements aMo<List<aLS.b>> {
-   public List parse(String var1, net.badlion.a.aMb.a var2) {
+   public List parse(String var1, net.badlion.a.aMb.a var2) throws Exception {
       return this.h(var1, var2);
    }
    private final aLO cPA;
@@ -14,7 +14,7 @@ class aLP implements aMo<List<aLS.b>> {
       this.cPA = var1;
    }
 
-   public List<aLS.b> h(String var1, aMb.a var2) {
+   public List<aLS.b> h(String var1, aMb.a var2) throws Exception {
       String[] var3 = var1.split("[ ,]+");
       ArrayList var4 = new ArrayList();
       aLS.b[] var5 = aLO.a(this.cPA, (aLS.a)aLO.a(this.cPA).get());

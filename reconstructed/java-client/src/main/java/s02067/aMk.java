@@ -5,10 +5,10 @@ import mc.*;
 import net.badlion.clientcommon.util.Pair;
 
 final class aMk implements aMo<aMj> {
-   public aMj parse(String var1, net.badlion.a.aMb.a var2) {
+   public aMj parse(String var1, net.badlion.a.aMb.a var2) throws Exception {
       return this.m(var1, var2);
    }
-   public aMj m(String var1, aMb.a var2) {
+   public aMj m(String var1, aMb.a var2)  throws Exception {
       aMj var3 = new aMj();
 
       for (String var7 : var1.split(", +|, |,|\\s+")) {

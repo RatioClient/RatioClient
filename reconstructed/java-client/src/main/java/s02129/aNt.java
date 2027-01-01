@@ -3,10 +3,10 @@ import mc.*;
 
 
 final class aNt implements aMo<aNs> {
-   public aNs parse(String var1, net.badlion.a.aMb.a var2) {
+   public aNs parse(String var1, net.badlion.a.aMb.a var2) throws Exception {
       return this.H(var1, var2);
    }
-   public aNs H(String var1, aMb.a var2) {
+   public aNs H(String var1, aMb.a var2)  throws Exception {
       var1 = var1.trim();
       if (var1.startsWith("[") && var1.endsWith("]")) {
          return new aNs(var1.replace("[", "").replace("]", ""), aNs.a.SCREEN);

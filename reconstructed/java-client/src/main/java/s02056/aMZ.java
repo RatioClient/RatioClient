@@ -13,7 +13,7 @@ public class aMZ {
    private static final Logger LOGGER = LogManager.getLogger(aMZ.class);
    public final Map<String, List<String>> cSb = new HashMap<>();
 
-   public void a(aMW var1) {
+   public void a(aMW var1) throws aMX {
       var1.cRO = this;
       this.b(var1);
       this.c(var1);
@@ -55,7 +55,7 @@ public class aMZ {
       var1.cRU.bGS();
    }
 
-   public void b(aMW var1) {
+   public void b(aMW var1) throws aMX {
       aMV var2 = var1.cRU;
       boolean var3 = false;
       String var4 = null;
@@ -141,7 +141,7 @@ public class aMZ {
       }
    }
 
-   public void c(aMW var1) {
+   public void c(aMW var1) throws aMX {
       for (int var2 = 0; var2 < var1.cRU.size(); var2++) {
          String var3 = var1.cRU.get(var2);
          if (var3 != null) {
@@ -153,7 +153,7 @@ public class aMZ {
       }
    }
 
-   private void a(String var1, int var2, aMW var3) {
+   private void a(String var1, int var2, aMW var3) throws aMX {
       var3.cRO = this;
       var1 = var1.substring(1);
       String[] var4 = var1.split("\\s+");

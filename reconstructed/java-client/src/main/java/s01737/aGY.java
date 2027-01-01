@@ -10,6 +10,7 @@ import com.google.gson.internal.bind.JsonTreeWriter;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 import com.google.gson.stream.MalformedJsonException;
+import java.io.IOException;
 
 class aGY<T> extends TypeAdapter<T> {
    private final aGX czO;
@@ -19,7 +20,7 @@ class aGY<T> extends TypeAdapter<T> {
       this.czK = var2;
    }
 
-   public void write(JsonWriter var1, T var2) {
+   public void write(JsonWriter var1, T var2)  throws IOException {
       if (var2 != null) {
          JsonTreeWriter var3 = new JsonTreeWriter();
          this.czK.write(var3, var2);
@@ -27,7 +28,7 @@ class aGY<T> extends TypeAdapter<T> {
       }
    }
 
-   public T read(JsonReader var1) {
+   public T read(JsonReader var1)  throws IOException {
       JsonElement var2 = Streams.parse(var1);
 
       try {
