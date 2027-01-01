@@ -153,7 +153,7 @@ public class bnb implements bni {
       throw new FileNotFoundException(var1.toString());
    }
 
-   protected InputStream a(jy var1, bnk var2) {
+   protected InputStream a(jy var1, bnk var2) throws FileNotFoundException {
       InputStream var3 = var2.a(var1);
       return (InputStream)(b.isDebugEnabled() ? new bnb.a(var3, var1, var2.b()) : var3);
    }
@@ -199,13 +199,13 @@ public class bnb implements bni {
       }
 
       @Override
-      public void close() {
+      public void close() throws IOException {
          this.a.close();
          this.c = true;
       }
 
       @Override
-      protected void finalize() {
+      protected void finalize() throws Throwable {
          if (!this.c) {
             bnb.b.warn(this.b);
          }
@@ -214,7 +214,7 @@ public class bnb implements bni {
       }
 
       @Override
-      public int read() {
+      public int read() throws IOException {
          return this.a.read();
       }
    }

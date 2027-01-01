@@ -4,6 +4,7 @@ import io.netty.channel.ChannelHandlerContext;
 import io.netty.handler.codec.ByteToMessageDecoder;
 import java.io.IOException;
 import java.net.InetAddress;
+import java.net.UnknownHostException;
 import java.util.List;
 import net.badlion.a.aN;
 import net.badlion.a.afR;
@@ -28,7 +29,7 @@ public class en extends ByteToMessageDecoder {
       this.c = var1;
    }
 
-   protected void decode(ChannelHandlerContext var1, ByteBuf var2, List<Object> var3) {
+   protected void decode(ChannelHandlerContext var1, ByteBuf var2, List<Object> var3) throws IOException, UnknownHostException {
       if (var2.readableBytes() != 0) {
          em var4 = new em(var2);
          boolean var5 = true;

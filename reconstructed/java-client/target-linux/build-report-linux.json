@@ -2,10 +2,10 @@
   "java_sources": 6381,
   "source_files_with_errors": 1,
   "source_files_clean": 6380,
-  "classpath_entries": 55,
+  "classpath_entries": 57,
   "javac_exit": 1,
-  "error_lines": 1,
+  "error_lines": 5,
   "failed_files": {
-    "s05120/Launch.java": 1
+    "s06278/HttpPipelineReceiver.java": 5
   }
 }

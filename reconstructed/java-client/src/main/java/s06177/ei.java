@@ -4,6 +4,7 @@ import io.netty.channel.ChannelHandlerContext;
 import io.netty.handler.codec.ByteToMessageDecoder;
 import io.netty.handler.codec.DecoderException;
 import java.util.List;
+import java.util.zip.DataFormatException;
 import java.util.zip.Inflater;
 import net.badlion.clientcommon.util.bt;
 
@@ -17,7 +18,7 @@ public class ei extends ByteToMessageDecoder {
       this.a = new Inflater();
    }
 
-   protected void decode(ChannelHandlerContext var1, ByteBuf var2, List<Object> var3) {
+   protected void decode(ChannelHandlerContext var1, ByteBuf var2, List<Object> var3) throws DataFormatException {
       if (var2.readableBytes() != 0) {
          int var4 = bt.b(var2);
          if (var4 == 0) {

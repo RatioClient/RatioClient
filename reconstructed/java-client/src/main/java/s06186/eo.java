@@ -4,6 +4,7 @@ import io.netty.channel.ChannelHandlerContext;
 import io.netty.handler.codec.MessageToByteEncoder;
 import java.io.IOException;
 import java.net.InetAddress;
+import java.net.UnknownHostException;
 import net.badlion.a.aN;
 import net.badlion.a.afR;
 import net.badlion.a.db;
@@ -27,11 +28,11 @@ public class eo extends MessageToByteEncoder<ff> {
       this.c = var1;
    }
 
-   protected void encode(ChannelHandlerContext var1, ff var2, ByteBuf var3) {
+   protected void encode(ChannelHandlerContext var1, ff var2, ByteBuf var3) throws IOException, UnknownHostException {
       this.a(var1, var2, var3);
    }
 
-   protected void a(ChannelHandlerContext var1, ff var2, ByteBuf var3) {
+   protected void a(ChannelHandlerContext var1, ff var2, ByteBuf var3) throws IOException, UnknownHostException {
       Integer var4 = ((el)var1.channel().attr(ek.c).get()).a(this.c, var2);
       if (a.isDebugEnabled()) {
          a.debug(b, "OUT: [{}:{}] {}", new Object[]{var1.channel().attr(ek.c).get(), var4, var2.getClass().getName()});
