@@ -1,1 +1,18 @@
-”êö™	&_‰ÛèQ;iC"?‡»tTHÕ5µÍ|ZÌí&0¯³ç‘C¡Ix(¢Hnê÷+zqÆÉÇ^I’•g$ùÑÉ:š5ëä>qeS‡øc"c·,½¹ \I”y–ñ¯…µcC’knwEñÄ"^nî–%«¶‡ñJ;9`l¸&ï¥Â•å•=ñ-^L'fÛB}ı9ªæØâa«3jâ¿7¥T>C-ÍÁ Z÷pT¬¯î)Óod§xC±¸PÀ;7‹/È=²UÕ­`CzC…ñ|Ş[G&ë?ôïmÂQ¸{œTSvÑö•22C		a¾¹aEšÊMÄ‰ÕùõÕ¤ËÕZí¡dÌz£_~Ö¡ 1X¹"€·¾Ü[nQÌŠ—øfRØªô‰ƒ.8àÅ”ü!VFŸñnˆcÇ±gkQhn£æ÷C+›kÑ ª©`«)JÙO„(ş\ã©QÓ£e8=s4Ğf!ÅQËcÍ*LzõÏq\%­º€ÀñÙUûİÇ¦o9èD	ß·hU	€Ã°ßä”ØQ:š–§`Ú&'üÀ9-HuúXÏj…
+{
+    "parent": "builtin/generated",
+    "textures": {
+        "layer0": "items/bow_pulling_2"
+    },
+    "display": {
+        "thirdperson": {
+            "rotation": [ 5, 80, -45 ],
+            "translation": [ 0.75, 0, 0.25 ],
+            "scale": [ 1, 1, 1 ]
+        },
+        "firstperson": {
+            "rotation": [ 0, -135, 25 ],
+            "translation": [ 0, 5.5, 1.05 ],
+            "scale": [ 1.8, 1.8, 1.8 ]
+        }
+    }
+}

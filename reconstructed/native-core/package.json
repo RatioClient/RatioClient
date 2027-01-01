@@ -10,7 +10,7 @@
     "setup:grpc": "npm --prefix ../grpc install --no-audit --no-fund && npm --prefix ../grpc run build -- --declaration",
     "typecheck": "npm run --silent setup:grpc && tsc --noEmit",
     "build": "tsc",
-    "test": "npm run --silent setup:grpc && npm run --silent build && node --test dist/test/integration.test.js dist/test/streams-auth.test.js dist/test/broker.test.js dist/test/e2e-skeleton.test.js dist/test/callback-schemas.test.js dist/test/launchapp-surface.test.js"
+    "test": "npm run --silent setup:grpc && npm run --silent build && node --test dist/test/integration.test.js dist/test/streams-auth.test.js dist/test/broker.test.js dist/test/e2e-skeleton.test.js dist/test/callback-schemas.test.js dist/test/callback-schema-lane.test.js dist/test/launchapp-surface.test.js"
   },
   "dependencies": {
     "wing-grpc": "file:../grpc"

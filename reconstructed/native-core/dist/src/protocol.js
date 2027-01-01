@@ -30,7 +30,7 @@
 // error payload; the skeleton rejects with new Error(String(msg.error)) and
 // forwards the payload. This host targets the skeleton behavior.
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.REJECTED_CALLBACK_PAYLOADS = exports.CALLBACK_PAYLOAD_SCHEMAS = void 0;
+exports.RETURN_VALUE_SHAPES = exports.CHECK_FOR_JAVA_VERSION_PROGRESS_STATES = exports.INSTALL_OPTIFINE_PROGRESS_STATES = exports.LAUNCH_CLIENT_PROGRESS_STATES = exports.LAUNCH_CLIENT_STATUS_CODES = exports.REGISTER_ACCOUNT_ERROR_STRINGS = exports.REJECTED_CALLBACK_PAYLOADS = exports.CALLBACK_PAYLOAD_SCHEMAS = void 0;
 // Every callback payload schema recovered from the 4.5.12 bundle, per method
 // and callback position. Renderer-side consumers were mined from the renderer
 // bundles (byte offsets), main-side consumers from background.js (lines).
@@ -343,4 +343,214 @@ exports.REJECTED_CALLBACK_PAYLOADS = [
         ],
     },
 ];
+// ---------------------------------------------------------------------------
+// Typed protocol constants from the native-callbacks callback-schema lane
+// (branch tip 240469a0, "reconcile both implementations, fix renderer callback
+// indexes, port -27 and switch-only label findings").
+//
+// The lane carried a second schema model (CallbackSchemaEntry /
+// CALL_PAYLOAD_SCHEMAS) alongside these machine-readable enumerations; that
+// model stays on the lane, and the canonical catalog above remains the
+// pinning surface here. The literals below are preserved additively because
+// they capture values the catalog only quotes in prose: the launchClient
+// status-code enum (including the -27 JAVA_NOT_VERIFIED code the round
+// ported), the exact progress-switch case labels, the registerAccount error
+// enum, and the consumed return-value shapes. Interfaces that collide with
+// this module's shapes (GetAltsPayload, AltResultPayload,
+// CustomJarVersionResultPayload, AvailableVersionsPayload,
+// JavaVersionProgressPayload) were not ported - the existing definitions
+// stay authoritative.
+// --- Enumerations recovered with the bundle's own identifier names ----------
+// registerAccount's second callback argument: dispatched only when the first
+// argument (integer code) hits the renderer's default branch. 7 string values
+// + default ("An unknown error occurred..."):
+// main.a563641a.js @2095164 (registerAccount switch on r).
+exports.REGISTER_ACCOUNT_ERROR_STRINGS = [
+    'INVALID_DATA',
+    'INVALID_EMAIL',
+    'BLOCKED_EMAIL',
+    'EMAIL_ALREADY_IN_USE',
+    'ALREADY_ACTIVATED',
+    'EMAIL_SENDING_FAILED',
+    'ALREADY_REGISTERED',
+];
+// launchClient's done-callback status code (callback index 6): the bundle's
+// own numeric enum, module 51401 (main.a563641a.js @1639918). The renderer
+// maps codes to UI actions in module 4236 (@1645100) - e.g.
+// OPTIFINE_NOT_INSTALLED -> OPTIFINE_SCAN, PROFILE_PARSING_ERROR/MISSING_TOKEN
+// -> SHOW_LOGIN_MODAL, NO_MAC_OS_X_BETA_ACCESS -> SHOW_BETA_ACCESS_BOX,
+// JAVA_NOT_VERIFIED -> SHOW_RESTART_MODAL, NO_GRAPHICS_DRIVER -> DO_NOTHING.
+exports.LAUNCH_CLIENT_STATUS_CODES = {
+    SUCCESS: 0,
+    CANT_CREATE_NATIVE_FOLDER: -1,
+    CANT_PARSE_AND_DOWNLOAD_JSON: -2,
+    CANT_MOVE_FILES: -3,
+    CANT_BUILD_ARGUMENTS: -4,
+    MC_ALREADY_RUNNING: -5,
+    CANT_CREATE_BLCLIENT_FOLDER: -6,
+    UNKNOWN_ERROR: -7,
+    PARA_CHECK_FAIL: -8,
+    LAUNCH_FAIL: -9,
+    CANT_CONTACT_OPTIFINE: -10,
+    BAC_RUNNING: -11,
+    OPTIFINE_NOT_INSTALLED: -12,
+    USER_NEEDS_TO_RUN_MINECRAFT_ONCE: -13,
+    INVALID_MC_VERSION: -14,
+    PROFILE_PARSING_ERROR: -15,
+    NO_CLOSED_BETA_ACCESS: -16,
+    BANNED: -17,
+    BADLION_SERVERS_DOWN: -18,
+    INTERNAL_1: -19,
+    PATCHING_ERROR: -20,
+    MISSING_TOKEN: -21,
+    NOT_ENOUGH_MEMORY: -22,
+    FAILED_TO_START_GRPC_SERVER: -23,
+    DOWNLOAD_DEPENDENCY_ISSUE: -24,
+    DELETE_DEPENDENCY_ISSUE: -25,
+    NO_MAC_OS_X_BETA_ACCESS: -26,
+    JAVA_NOT_VERIFIED: -27,
+    PROCESS_UNSUPPORTED_OS: -30,
+    NO_GRAPHICS_DRIVER: -31,
+    JS_COULDNT_CALL_C: -100,
+};
+// launchClient progress callback (index 5): every `case"<state>"` label of
+// module 63016's progress switch (main.a563641a.js @1651300 region), verbatim.
+exports.LAUNCH_CLIENT_PROGRESS_STATES = [
+    'assetsUpdateFound',
+    'readingBadlionAssetsJson',
+    'downloadBadlionAssetsJson',
+    'downloadBadlionAssetsJsonDownloadReceiveRate',
+    'downloadBadlionAssetsJsonDownloadPercentComplete',
+    'readingCache',
+    'loadingCache',
+    'cleanupOldFiles',
+    'checkingCache',
+    'downloadBadlionAssets',
+    'downloadBadlionAssetsDownloadReceiveRate',
+    'downloadBadlionAssetsDownloadPercentComplete',
+    'downloadBadlionAssetPatch',
+    'downloadBadlionAssetPatchDownloadReceiveRate',
+    'downloadBadlionAssetPatchDownloadPercentComplete',
+    'patchBadlionAssetFile',
+    'buildingCache',
+];
+// installOptifine progress callback (index 4): the case labels of the switch
+// consuming its JSON progress payload (main.a563641a.js @1652732 region).
+exports.INSTALL_OPTIFINE_PROGRESS_STATES = [
+    'optifineDownloadPercentComplete',
+    'mojangJarDownloadPercentComplete',
+    'mojangJSONDownloadPercentComplete',
+    'optifineDownloadReceiveRate',
+    'mojangJarDownloadReceiveRate',
+    'mojangJSONDownloadReceiveRate',
+    'checkingOptifineUrl',
+    'parsingOptifineWebsite',
+    'checkingVanillaVersion',
+    'installingOptifine',
+];
+// checkForJavaVersion progress callback (index 1): the state names of the
+// renderer's updatedMessage handler (main.ce9e20dd.js @1959104 region; the
+// handler reads type, percent and extra_data.java with values
+// "backup" | "alpha" | "alpha21").
+exports.CHECK_FOR_JAVA_VERSION_PROGRESS_STATES = [
+    'checkingJavaFiles',
+    'creatingPath',
+    'installingJava',
+    'verifyingJava',
+    'buildCache',
+];
+exports.RETURN_VALUE_SHAPES = [
+    {
+        functionName: 'setStreamsCallback',
+        kind: 'integer',
+        fields: [],
+        evidence: 'background.js:198-218 (=== SUCCESS_CODE 0 registers; else error log) + :227-229 (requests blocked until registered)',
+    },
+    {
+        functionName: 'sendStreamsMessage',
+        kind: 'integer',
+        fields: [],
+        evidence: 'background.js:264-289 (0 / SEND_MESSAGE_ERROR_CODES -1..-6, UNKNOWN_ERROR fallback)',
+    },
+    {
+        functionName: 'closeClient',
+        kind: 'integer',
+        fields: [],
+        evidence: 'main.a563641a.js @11215 (promise value compared === 0 to dispatch client-open state)',
+    },
+    {
+        functionName: 'getOperatingSystemInfo',
+        kind: 'object',
+        fields: ['64bit', 'operating_system'],
+        evidence: 'main.a563641a.js module 80344 @2166060 ({"64bit":!1,operating_system:""} reducer shape; substring-matched)',
+    },
+    {
+        functionName: 'openPathSelector',
+        kind: 'object',
+        fields: ['errorcode', 'path', 'javaPath'],
+        evidence: 'main.a563641a.js @1690083 + @1690652 (e.errorcode 0/1/2; e.javaPath override; e.path)',
+    },
+    {
+        functionName: 'getDesktopDimensions',
+        kind: 'object',
+        fields: ['width', 'height'],
+        evidence: 'main.a563641a.js @2058651 (fallback {width:1200,height:1e3})',
+    },
+    {
+        functionName: 'getMaxMemory',
+        kind: 'number',
+        fields: [],
+        evidence: 'main.a563641a.js @2058107 (fallback ||9999)',
+    },
+    {
+        functionName: 'getDefaultMemory',
+        kind: 'number',
+        fields: [],
+        evidence: 'main.a563641a.js @2058107 region (fallback ||1024)',
+    },
+    {
+        functionName: 'getMinecraftDir',
+        kind: 'string',
+        fields: [],
+        evidence: 'main.a563641a.js @2058107 region (fallback || jsonStorage client_mc_path || "")',
+    },
+    {
+        functionName: 'getJavaDir',
+        kind: 'string',
+        fields: [],
+        evidence: 'main.a563641a.js @2058107 region (fallback || jsonStorage client_java_path || "")',
+    },
+    {
+        functionName: 'getDefaultMinecraftDir',
+        kind: 'string',
+        fields: [],
+        evidence: 'main.a563641a.js @2058107 region (fallback || "")',
+    },
+    {
+        functionName: 'getDefaultJavaDir',
+        kind: 'string',
+        fields: [],
+        evidence: 'main.a563641a.js @2058107 region (fallback || "")',
+    },
+    {
+        functionName: 'isClientOpen',
+        kind: 'boolean',
+        fields: [],
+        evidence: 'main.a563641a.js @1652043 region (awaited in if)',
+    },
+    {
+        functionName: 'isBLCLaunchedOnBoot',
+        kind: 'boolean',
+        fields: [],
+        evidence: 'main.a563641a.js @2059739 (fallback ||!1)',
+    },
+    {
+        functionName: 'launchClient',
+        kind: 'opaque',
+        fields: [],
+        evidence: 'REJECTION: the promise resolution value is never consumed in the shipped renderer; the launch status code travels on the done callback (index 6). Do not type the promise value as the statusCode.',
+    },
+];
+// installOptifine progress payload (percent/bytesPerSec read per state).
+// launchClient progress payload (same shape family as the jar-update events).
 //# sourceMappingURL=protocol.js.map

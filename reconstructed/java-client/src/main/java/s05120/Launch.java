@@ -90,7 +90,7 @@ public class Launch {
          try {
             Class var2 = Class.forName("net.minecraft.client.main.Main");
             Method var3 = var2.getMethod("main", String[].class);
-            var3.invoke(null, var0);
+            var3.invoke(null, new Object[]{var0});
          } catch (Exception var8) {
             var8.printStackTrace();
          }
