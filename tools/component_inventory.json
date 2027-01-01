@@ -367,7 +367,8 @@
       "paths": [
         "reconstructed/java-client/**",
         "reconstructed/java-client-loader/**",
-        "reconstructed/target/**"
+        "reconstructed/target/**",
+        "verification/**"
       ],
       "state_updated_utc": "2027-01-02"
     },
