@@ -1,4 +1,5 @@
 package mc;
+import java.io.FileNotFoundException;
 import java.io.IOException;
 import java.io.InputStream;
 import net.badlion.a.aBP;
@@ -20,5 +21,5 @@ public interface bnh {
 
    bnk getResourcePack();
 
-   aT readImageData() throws IOException;
+   aT readImageData() throws FileNotFoundException, IOException;
 }

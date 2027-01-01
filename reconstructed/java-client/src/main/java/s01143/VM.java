@@ -9,7 +9,7 @@ import java.io.InputStream;
 public interface VM {
    VN f(InputStream var1) throws IOException;
 
-   VN l(File var1);
+   VN l(File var1) throws IOException;
 
    VN adw();
 

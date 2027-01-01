@@ -92,7 +92,7 @@ public class bno implements bnh {
    }
 
    @Override
-   public aT readImageData() throws IOException {
+   public aT readImageData() throws FileNotFoundException, IOException {
       bnk var1 = this.resourcePack;
       if (var1 != null) {
          aT var3 = var1.getImageDataIfExists(this.c);

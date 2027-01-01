@@ -67,7 +67,7 @@ public class axv extends axu implements awx {
       this.t.p();
    }
 
-   private void f() {
+   private void f() throws atq {
       atr var1 = this.j.f();
       this.s = var1.b();
       Collections.sort(this.s);

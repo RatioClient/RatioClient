@@ -2,6 +2,7 @@ package mc;
 import io.netty.buffer.ByteBuf;
 import io.netty.channel.ChannelHandlerContext;
 import javax.crypto.Cipher;
+import javax.crypto.ShortBufferException;
 import net.badlion.a.db;
 
 public class ef {
@@ -23,7 +24,7 @@ public class ef {
       return this.b;
    }
 
-   protected ByteBuf a(ChannelHandlerContext var1, ByteBuf var2) {
+   protected ByteBuf a(ChannelHandlerContext var1, ByteBuf var2) throws ShortBufferException {
       int var3 = var2.readableBytes();
       if (var2.hasArray() && db.iT) {
          ByteBuf var6 = var1.alloc().buffer(this.a.getOutputSize(var3));
@@ -38,7 +39,7 @@ public class ef {
       }
    }
 
-   protected void a(ByteBuf var1, ByteBuf var2) {
+   protected void a(ByteBuf var1, ByteBuf var2) throws ShortBufferException {
       int var3 = var1.readableBytes();
       if (var1.hasArray() && var2.hasArray() && db.iT) {
          var2.writerIndex(

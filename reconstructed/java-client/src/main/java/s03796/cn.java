@@ -4,6 +4,7 @@ import mc.jy;
 
 
 import java.io.FileNotFoundException;
+import java.io.IOException;
 import java.io.InputStream;
 import java.io.Reader;
 
@@ -14,7 +15,7 @@ public class cn {
       this.hg = var1;
    }
 
-   public InputStream e(Object var1) throws FileNotFoundException {
+   public InputStream e(Object var1) throws IOException {
       return this.hg.getInputStreamIfExists((jy)var1);
    }
 

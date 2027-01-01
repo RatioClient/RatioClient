@@ -29,7 +29,7 @@ public class en extends ByteToMessageDecoder {
       this.c = var1;
    }
 
-   protected void decode(ChannelHandlerContext var1, ByteBuf var2, List<Object> var3) throws IOException, UnknownHostException {
+   protected void decode(ChannelHandlerContext var1, ByteBuf var2, List<Object> var3) throws IOException, UnknownHostException, IllegalAccessException, InstantiationException {
       if (var2.readableBytes() != 0) {
          em var4 = new em(var2);
          boolean var5 = true;

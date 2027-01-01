@@ -4,6 +4,7 @@ import mc.*;
 
 import java.io.File;
 import java.io.FileInputStream;
+import java.io.IOException;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
@@ -11,7 +12,7 @@ public class awY {
    private static final Logger LOGGER = LogManager.getLogger(awY.class);
    public static final Vg cls = db.minecraft.UW().b(db.getInstance().fr().ordinal() > aBS.v1_12.ordinal() ? UX.GRASS_BLOCK : UX.GRASS);
 
-   public static VN t(File var0) {
+   public static VN t(File var0) throws IOException {
       try {
          return db.minecraft.Vp().f(new FileInputStream(var0));
       } catch (Exception var2) {

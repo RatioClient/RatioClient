@@ -3,6 +3,7 @@ import com.google.common.collect.Sets;
 import java.io.BufferedInputStream;
 import java.io.File;
 import java.io.FileInputStream;
+import java.io.FileNotFoundException;
 import java.io.InputStream;
 import java.util.HashSet;
 import java.util.Set;
@@ -14,13 +15,13 @@ public class bnd extends bmx {
    }
 
    @Override
-   protected InputStream getInputStreamByNameIfExists(String var1) {
+   protected InputStream getInputStreamByNameIfExists(String var1) throws FileNotFoundException {
       File var2 = new File(this.a, var1);
       return var2.isFile() ? new BufferedInputStream(new FileInputStream(var2)) : null;
    }
 
    @Override
-   protected InputStream a(String var1) {
+   protected InputStream a(String var1) throws FileNotFoundException {
       return new BufferedInputStream(new FileInputStream(new File(this.a, var1)));
    }
 

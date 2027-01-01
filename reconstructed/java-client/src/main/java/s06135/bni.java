@@ -8,15 +8,15 @@ import java.util.Set;
 public interface bni {
    Set<String> a();
 
-   bnh a(jy var1) throws FileNotFoundException;
+   bnh a(jy var1) throws FileNotFoundException, IOException;
 
-   List<bnh> b(jy var1) throws FileNotFoundException;
+   List<bnh> b(jy var1) throws IOException;
 
-   bnh getResourceImage(jy var1) throws FileNotFoundException;
+   bnh getResourceImage(jy var1) throws IOException;
 
-   bnh getResourceIfExists(jy var1) throws FileNotFoundException;
+   bnh getResourceIfExists(jy var1) throws IOException;
 
-   InputStream openStreamIfExists(jy var1) throws FileNotFoundException;
+   InputStream openStreamIfExists(jy var1) throws IOException;
 
    List<InputStream> getAllStreams(jy var1) throws IOException;
 

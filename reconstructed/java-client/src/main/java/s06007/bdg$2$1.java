@@ -13,7 +13,7 @@ class bdg$2$1 extends SimpleChannelInboundHandler<ByteBuf> {
       this.this$1 = var1;
    }
 
-   public void channelActive(ChannelHandlerContext var1) {
+   public void channelActive(ChannelHandlerContext var1) throws Exception {
       super.channelActive(var1);
       ByteBuf var2 = Unpooled.buffer();
 

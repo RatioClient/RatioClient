@@ -28,21 +28,6 @@ class e implements FwDispatcher {
 /home/z/my-project/work/WingClient/reconstructed/java-client/src/main/java/s05049/b.java:85: warning: FwDispatcher is internal proprietary API and may be removed in a future release
          Method var17 = EventQueue.class.getDeclaredMethod("setFwDispatcher", FwDispatcher.class);
                                                                               ^
-/home/z/my-project/work/WingClient/reconstructed/java-client/src/main/java/s06278/HttpPipelineReceiver.java:59: error: unreported exception IOException; must be caught or declared to be thrown
-         throw new IOException("Invalid status line: " + var2);
-         ^
-/home/z/my-project/work/WingClient/reconstructed/java-client/src/main/java/s06278/HttpPipelineReceiver.java:107: error: unreported exception IOException; must be caught or declared to be thrown
-         var2.write(var6);
-                   ^
-/home/z/my-project/work/WingClient/reconstructed/java-client/src/main/java/s06278/HttpPipelineReceiver.java:118: error: unreported exception IOException; must be caught or declared to be thrown
-         int var3 = var2.read(var1, var4, var1.length - var4);
-                             ^
-/home/z/my-project/work/WingClient/reconstructed/java-client/src/main/java/s06278/HttpPipelineReceiver.java:120: error: unreported exception EOFException; must be caught or declared to be thrown
-            throw new EOFException();
-            ^
-/home/z/my-project/work/WingClient/reconstructed/java-client/src/main/java/s06278/HttpPipelineReceiver.java:133: error: unreported exception IOException; must be caught or declared to be thrown
-         int var5 = var1.read();
-                             ^
 /home/z/my-project/work/WingClient/reconstructed/java-client/src/main/java/s05120/Launch.java:256: warning: Unsafe is internal proprietary API and may be removed in a future release
          Field var0 = Unsafe.class.getDeclaredField("theUnsafe");
                       ^
@@ -61,5 +46,4 @@ Note: Some input files use or override a deprecated API that is marked for remov
 Note: Recompile with -Xlint:removal for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
-5 errors
 14 warnings

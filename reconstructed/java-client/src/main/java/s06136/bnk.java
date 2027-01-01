@@ -7,7 +7,7 @@ import java.util.Set;
 import net.badlion.clientcommon.util.aT;
 
 public interface bnk {
-   InputStream a(jy var1) throws FileNotFoundException;
+   InputStream a(jy var1) throws FileNotFoundException, IOException;
 
    boolean b(jy var1);
 
@@ -19,7 +19,7 @@ public interface bnk {
 
    String b();
 
-   InputStream getInputStreamIfExists(jy var1) throws FileNotFoundException;
+   InputStream getInputStreamIfExists(jy var1) throws IOException;
 
    bgm getBlockDefinitionIfExists(jy var1) throws IOException;
 
