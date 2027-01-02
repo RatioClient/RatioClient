@@ -117,17 +117,49 @@ padding and are byte-equal to the runtime jar (42/42).
 ### JVM load verification
 
 `test/SmokeLoad.java` loads every class of the packaged jar (initialization
-skipped) over the runtime classpath — relocated MC jar + the 51 runtime
-libraries, no decrypted archives, no compile-time stubs:
+skipped) over the runtime classpath — relocated MC jar + vanilla client jar
++ the runtime libraries, no decrypted archives, no compile-time stubs:
 
     java test/SmokeLoad.java target-linux/wing-client-java-4.5.12.jar \
         analysis/work/mc-relocated-dat/mc-1.8.9-dat-relocated.jar \
+        <libs dir>/minecraft-client-1.8.9.jar \
         <libs dir>/*.jar
 
 Result (JDK 21, S49): 7,569/7,570 load. The single failure,
 `net.badlion.clientcommon.cef.e`, is JDK 9+ module encapsulation of
 `sun.awt.FwDispatcher` — the Java 8 target runtime allows the access; with
 `--add-exports java.desktop/sun.awt=ALL-UNNAMED` all 7,570 load (exit 0).
+Re-verified 7,570/7,570 (exit 0) in S51 with the vanilla client jar inserted
+into the classpath — no client class resolves differently with the vanilla
+root world present (the packaged jar and the relocated jar precede it).
+
+### Runtime classpath (Phase 4 launch)
+
+The Phase 4 launcher assembles the original launch order
+(`analysis/work/launch/classpath.txt`, plus the launcher's own
+`downloads.client` artifact from the recorded `BLClient.json`):
+
+1. `wing-client-java-4.5.12.jar` — the reconstructed client;
+2. `mc-1.8.9-dat-relocated.jar` — the relocated MC world the client classes
+   compile against (mc/* namespace, plus the 33 net/minecraft
+   launch-infrastructure classes kept at original names);
+3. `minecraft-client-1.8.9.jar` — the vanilla 1.8.9 client jar, restoring the
+   root-name world the original launcher places on the classpath. Provenance:
+   downloaded from the recorded `BLClient.json` URL (sha1
+   `3870888a6c3d349d3771a3e9d16c9bf5e076b908`, 8,461,484 bytes — the same
+   sha1 `reconnaissance/INVENTORY.md` records as byte-identical to the 2,507
+   non-stub `BLClient.jar` classes); the runtime copy is re-packaged without
+   META-INF (sha1 `1aa8ba435acdf3ca45b388077dc27a851d67b455`) to match the
+   unsigned runtime-jar shape of the original and to avoid the
+   default-package signer conflict with the unsigned OptiFine jar. This entry
+   is what lets `Launch.recordOptifineVersion` reflect over the OptiFine
+   jar's root `Config` (`OF RELEASE` read: `M5`);
+4. `OptiFine-1.8.9_HD_U_M5.jar` — root `Config` + `net/optifine/**`;
+5. the library jars in the recorded order.
+
+The reconstructed jar and the relocated jar precede the vanilla jar, so their
+launch-infrastructure entries (`net.minecraft.client.main.Main` et al.) keep
+precedence exactly as in the original order.
 
 ## Relationship to reconstruction
 
