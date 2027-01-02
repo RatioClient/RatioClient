@@ -4,7 +4,7 @@ Wing reconstructs **Badlion Client 4.5.12** into a maintainable, independently b
 
 ## Progress
 
-Java client recompile — current state: **6,381 / 6,381 staged sources compile clean (100%)**, 0 failing — independently re-verified in S47 and S48 (S48 with the complete 51-jar library set). Phase 3 packaging complete (S49) and Phase 4 runtime comparison executed (S50): `wing-client-java-4.5.12.jar` — 7,247/7,247 original classes covered, 0 unresolved references, PKCS#7 container padding stripped, resources inner-decrypted (42/42), 7,570/7,570 classes JVM-load on the runtime classpath; the Linux launch reproduces the recorded original startup marker sequence up to the `badlion_electron` native boundary (no Linux build exists in the reference set) — see `verification/COMPARISON.md`.
+Java client recompile — current state: **6,381 / 6,381 staged sources compile clean (100%)**, 0 failing — independently re-verified in S47 and S48 (S48 with the complete 51-jar library set). Phase 3 packaging complete (S49) and Phase 4 runtime comparison executed (S50): `wing-client-java-4.5.12.jar` — 7,247/7,247 original classes covered, 0 unresolved references, PKCS#7 container padding stripped, resources inner-decrypted (42/42), 7,570/7,570 classes JVM-load on the runtime classpath; the Linux launch reproduces the recorded original startup marker sequence up to the `badlion_electron` native boundary (no Linux build exists in the reference set), and reads `OF VER: M5` like the original since S51 (the vanilla client jar — the launcher's own `downloads.client` artifact — restored to the runtime classpath) — see `verification/COMPARISON.md`.
 
 | Session | Failing sources | Compiler errors |
 |---|---|---|

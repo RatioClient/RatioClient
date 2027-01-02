@@ -15,10 +15,13 @@ was modular but pre-JDK-12 — the recorded run's module-open markers executed
 and the static-final `modifiers` reflection worked, which JDK 12+ filters),
 Xvfb 1280x720x24 + Mesa software GL, LWJGL 2.9.4-nightly-20150209 Linux
 natives + jinput 2.0.5 Linux natives extracted from the classifier jars, the
-faithful runtime classpath (the reconstructed jar, the relocated MC jar, then
-the original library order from `classpath.txt`). Runner:
+faithful runtime classpath (the reconstructed jar, the relocated MC jar, the
+vanilla 1.8.9 client jar, then the OptiFine jar and the original library
+order from `classpath.txt`). Runner:
 `reconstructed/java-client/test/runtime_launch_linux.sh`; full log:
-`verification/runtime-launch-linux-jdk11.log` (2,317 lines).
+`verification/runtime-launch-linux-jdk11.log` (2,317 lines). The S51 rerun
+after the OptiFine boundary fix is recorded in
+`verification/runtime-launch-linux-jdk11-ofix.log`.
 
 ### Marker comparison against the original `client-run.log`
 
@@ -32,6 +35,7 @@ the original library order from `classpath.txt`). Runner:
 | `---------[ Badlion Client Loading Start ]---------` | yes | yes |
 | `MC Version: 1.8` | yes | yes |
 | `BLC Version` | `v4.4.4-d239cc2-PRODUCTION4` (older capture) | **`v4.5.12-PRODUCTION`** (the reconstruction target) |
+| `OF VER` | `M5` | **`M5`** (S51; the run before the vanilla-classpath fix printed it empty) |
 | `Width/Height/FullScreen` echo | yes | yes (1280x720 passed through) |
 | `-- Start Memory Debug --WRAPPER_PRE_INIT` + Max/Total/Free | yes | yes |
 | `STARTUP: blc-debug` | yes | yes |
@@ -99,20 +103,29 @@ window dimensions pass-through.
    fails earlier, at the native load) and reproduces the module-open markers
    exactly. Faithful execution therefore requires a pre-JDK-12 runtime.
 
-3. **OptiFine boundary under the relocation world** (Known limitation, caught
-   and non-fatal). `Launch.recordOptifineVersion` reflects
-   `Class.forName("Config").getField("OF_RELEASE")` (bytecode truth). In the
-   original all-root world that resolved to the archive's patched Config; in
-   the relocated reconstruction world the root name resolves to the OptiFine
-   jar's own Config, whose field types point at root-name OptiFine-patch
-   classes (`bnk` family) that the reconstruction provides only under `mc/`.
-   The reflection throws `NoClassDefFoundError: bnk`, which the truth-faithful
-   catch prints; `OPTIFINE_VERSION` stays empty (the run continues; the banner
-   shows `OF VER:` empty where the original shows `M5`). Resolving this
-   properly means extending the root-name bridge layer (the relocated jar's
-   33 root-name launch-infrastructure classes) with the OptiFine interface
-   family, or mirroring the original shadowing arrangement — tracked as a
-   follow-up, out of this session's scope.
+3. **OptiFine boundary under the relocation world** (resolved, S51).
+   `Launch.recordOptifineVersion` reflects
+   `Class.forName("Config", false, cl).getField("OF_RELEASE")` (bytecode
+   truth). In the original runtime the app classloader carries the vanilla
+   1.8.9 client jar at root names (the recorded `BLClient.json`
+   `downloads.client`, sha1 `3870888a6c3d349d3771a3e9d16c9bf5e076b908`), so
+   the reflection walk over the OptiFine jar's root `Config` resolves its
+   field descriptors (`avh`/`ave`/`bna`) and verifier constraints
+   (`fa`-is-a-`eu`, reached through `checkGlError`) against the vanilla root
+   world, and `OF_RELEASE` — a compile-time `ConstantValue` readable without
+   `<clinit>` — returns `M5`. The S50 run omitted the vanilla classpath entry
+   (the relocated jar replaced the vanilla jar for the client's `mc/*`
+   compiled world), so `getDeclaredFields0` threw `NoClassDefFoundError: bnk`
+   (caught, non-fatal) and the banner showed `OF VER:` empty. Fix: the runner
+   inserts the vanilla client jar between the relocated jar and the OptiFine
+   jar. The runtime copy carries no META-INF (pristine sha1 recorded above;
+   stripped copy sha1 `1aa8ba435acdf3ca45b388077dc27a851d67b455`) to match the
+   unsigned runtime-jar shape of the original (`BLClient-merged.jar` and the
+   4.5.12 `client.jar` carry no MANIFEST) and to avoid the default-package
+   signer conflict between the Mojang-signed vanilla jar and the unsigned
+   OptiFine jar. The rerun (ofix log) reproduces every S50 marker identically
+   plus `OF VERSION: M5` / `OF VER: M5`, with the `NoClassDefFoundError: bnk`
+   stack gone; SmokeLoad re-verified 7,570/7,570 on the updated classpath.
 
 4. **`Kj.KC` clone path** (faithful to 4.5.12 truth, not a defect). The run
    logs 102 caught `CloneNotSupportedException: net.badlion.a.Kp` events
@@ -143,8 +156,26 @@ window dimensions pass-through.
 ### Reproduction
 
 `test/runtime_launch_linux.sh <seconds> [logfile]` assembles the classpath
-from `analysis/work/launch/classpath.txt` order, starts Xvfb, and launches
+from `analysis/work/launch/classpath.txt` order plus the vanilla client jar
+(the original launcher's own `downloads.client` artifact) between the
+relocated jar and the OptiFine jar, starts Xvfb, and launches
 `net.badlion.clientcommon.main.Launch` with the recorded argument shape.
-Prerequisites outside the repo: a pre-JDK-12 JRE (Temurin 11 used), the
-LWJGL/jinput Linux natives (classifier jars from the Mojang CDN) and libXtst
-(debian `libxtst6`) on `java.library.path` / `LD_LIBRARY_PATH`.
+The launch defines `-DlogLocation=$GAME/logs` (the packaged log4j2.xml
+appenders write under it) and puts `NATIVES_DIR` on `LD_LIBRARY_PATH`
+(`libawt_xawt.so` resolves its `libXtst.so.6` dependency through the system
+loader, not `-Djava.library.path`). Prerequisites outside the repo: a
+pre-JDK-12 JRE (Temurin 11 used), the LWJGL/jinput Linux natives (classifier
+jars from the Mojang CDN) and libXtst (debian `libxtst6` or the
+`NATIVES_DIR` copy) on the loader path.
+
+### The vanilla client jar runtime copy
+
+`work/libs/minecraft-client-1.8.9.jar` (outside the repo, like the rest of
+the library set): downloaded from the recorded `BLClient.json` URL
+(`https://launcher.mojang.com/v1/objects/3870888a6c3d349d3771a3e9d16c9bf5e076b908/client.jar`,
+sha1 `3870888a6c3d349d3771a3e9d16c9bf5e076b908`, 8,461,484 bytes) and
+re-packaged without META-INF (signature + manifest stripped, 5,594 entries,
+sha1 `1aa8ba435acdf3ca45b388077dc27a851d67b455`). The pristine jar is the
+reference artifact; the stripped copy matches the runtime-jar shape the
+original used (no MANIFEST, unsigned) and avoids the default-package signer
+conflict with the unsigned OptiFine jar.

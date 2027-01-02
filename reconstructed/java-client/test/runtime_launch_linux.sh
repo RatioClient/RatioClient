@@ -10,22 +10,38 @@
 #   NATIVES_DIR  directory holding liblwjgl64.so/libopenal64.so (from the
 #                lwjgl-platform-2.9.4-nightly-20150209-natives-linux.jar),
 #                libjinput-linux64.so, and libXtst.so.6 (debian libxtst6).
-#   LIBS_DIR     the 51-jar runtime library set (default: /home/z/my-project/work/libs).
+#   LIBS_DIR     the runtime library set including the vanilla client jar
+#                (default: /home/z/my-project/work/libs).
 set -u
 SECS=${1:-90}
 LOG=${2:-/tmp/wing-runtime-launch.log}
-REPO=$(cd "$(dirname "$0")/../.." && pwd)          # reconstructed/java-client/../.. = repo root
+REPO=$(cd "$(dirname "$0")/../../.." && pwd)       # reconstructed/java-client/test/../../.. = repo root
 GAME=${GAME_DIR:-/tmp/wing-phase4-game}
 BLC=${BLC_DIR:-/tmp/wing-phase4-blc}
 JAVA_BIN=${JAVA_BIN:-java}
 LIBS_DIR=${LIBS_DIR:-/home/z/my-project/work/libs}
 JAR=$REPO/reconstructed/java-client/target-linux/wing-client-java-4.5.12.jar
 REL=$REPO/analysis/work/mc-relocated-dat/mc-1.8.9-dat-relocated.jar
-mkdir -p "$GAME/assets" "$BLC"
+# The vanilla client jar restores the root-name Minecraft world the original
+# launcher assembles (recorded BLClient.json downloads.client, sha1
+# 3870888a6c3d349d3771a3e9d16c9bf5e076b908). Launch.recordOptifineVersion
+# reflects over the OptiFine jar's root Config (getField("OF_RELEASE")), whose
+# field descriptors and verifier constraints resolve against those root
+# classes; without the vanilla entry the walk throws NoClassDefFoundError: bnk
+# (caught, non-fatal) and the banner shows an empty OF VER. The runtime copy
+# carries no META-INF (signature/manifest stripped, sha1
+# 1aa8ba435acdf3ca45b388077dc27a851d67b455) to match the unsigned runtime-jar
+# shape of the original (BLClient-merged.jar / client.jar carry no META-INF)
+# and to avoid the default-package signer conflict with the unsigned OptiFine
+# jar. The reconstructed jar and the relocated jar precede it, so their
+# launch-infrastructure entries (net/minecraft/client/main/Main et al.) keep
+# precedence exactly as in the original order.
+mkdir -p "$GAME/assets" "$GAME/logs" "$GAME/chat" "$BLC"
 
 CP=$(cat <<EOF
 $JAR
 $REL
+$LIBS_DIR/minecraft-client-1.8.9.jar
 $LIBS_DIR/OptiFine-1.8.9_HD_U_M5.jar
 $LIBS_DIR/odinwrapper-0.1.2.jar
 $LIBS_DIR/jcefmaven-jcef-3583e1f%2Bcef-127.3.1%2Bg6cbb30e%2Bchromium-127.0.6533.100.jar
@@ -73,6 +89,11 @@ CP=$(echo "$CP" | tr '\n' ':')
 CP=${CP%:}
 
 cd "$GAME"
+# libawt_xawt.so (JDK AWT) depends on libXtst.so.6; dlopen resolves that
+# dependency through the system loader (LD_LIBRARY_PATH), not
+# -Djava.library.path. NATIVES_DIR carries the libXtst.so.6 copy (the debian
+# runtime may not install libxtst6), so put it on LD_LIBRARY_PATH.
+export LD_LIBRARY_PATH=${NATIVES_DIR:+$NATIVES_DIR}${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}
 Xvfb :99 -screen 0 1280x720x24 -nolisten tcp >/dev/null 2>&1 &
 XVFB_PID=$!
 sleep 2
@@ -80,6 +101,7 @@ DISPLAY=${DISPLAY:-:99} "$JAVA_BIN" \
   -Xmx1024M \
   ${NATIVES_DIR:+-Djava.library.path=$NATIVES_DIR} \
   -Dwing.offline=true \
+  -DlogLocation="$GAME/logs" \
   -cp "$CP" \
   net.badlion.clientcommon.main.Launch \
   --badlionToken null \
