@@ -1,0 +1,787 @@
+{
+ "Unlock": {
+  "addr": "0x1800fe710",
+  "defaults": [],
+  "logs": [
+   "[Unlock] Called",
+   "[Unlock] Legacy format detected",
+   "[Unlock] Unlock failed",
+   "[Unlock] GRPC Client setup",
+   "[Unlock] Unlock successful",
+   "[Unlock] Caching JNI information",
+   "[CJI] JNIComm was nullptr, returning false",
+   "[Unlock] New format detected",
+   "[Unlock] Failed 1"
+  ],
+  "gated": false,
+  "newstr_count": 0
+ },
+ "CacheJNIInformation": {
+  "addr": "0x1800feb60",
+  "defaults": [],
+  "logs": [
+   "[CacheJNIInformation] Called"
+  ],
+  "gated": false,
+  "newstr_count": 0
+ },
+ "updateConnectionStatus": {
+  "addr": "0x1800febb0",
+  "defaults": [],
+  "logs": [
+   "[updateConnectionStatus] Called.",
+   "[updateConnectionStatus] Not unlocked",
+   "[updateConnectionStatus] null status",
+   "[updateConnectionStatus] Failed to cast",
+   "[updateConnectionStatus] Updating connection status to: "
+  ],
+  "gated": true,
+  "newstr_count": 0
+ },
+ "getAvailableProfiles": {
+  "addr": "0x1800fede0",
+  "defaults": [
+   "Fail",
+   "Fail"
+  ],
+  "logs": [
+   "[getAvailableProfiles] Called.",
+   "[getAvailableProfiles] Not unlocked",
+   "[getAvailableProfiles] null gameDir",
+   "[getAvailableProfiles] Got nullptr from gameDir",
+   "[getAvailableProfiles] Result : ",
+   "[getAvailableProfiles] Got back bad JSON",
+   "[getAvailableProfiles] GetAllProfiles found nothing"
+  ],
+  "gated": true,
+  "newstr_count": 2
+ },
+ "refreshProfile": {
+  "addr": "0x1800ff230",
+  "defaults": [
+   "Fail",
+   "Fail"
+  ],
+  "logs": [
+   "[refreshProfile] Called.",
+   "[refreshProfile] Not unlocked",
+   "[refreshProfile] null gameDir",
+   "[refreshProfile] null uuid",
+   "[refreshProfile] Got nullptr from gameDir",
+   "[refreshProfile] GetAllProfiles found nothing",
+   "[refreshProfile] Failed to refresh token with result ",
+   "[refreshProfile] Could not locate the correct profile matching uuid ",
+   "[refreshProfile] GetAllProfiles result : "
+  ],
+  "gated": true,
+  "newstr_count": 2
+ },
+ "loginProfile": {
+  "addr": "0x180100730",
+  "defaults": [],
+  "logs": [
+   "[loginProfile] Called.",
+   "[loginProfile] Not unlocked",
+   "[loginProfile] null gameDir",
+   "[loginProfile] null username",
+   "[loginProfile] null password",
+   "[loginProfile] Got nullptr from gameDir",
+   "[loginProfile] Got nullptr from username",
+   "[loginProfile] Got nullptr from password",
+   "[loginProfile] GetAllProfiles found nothing",
+   "[loginProfile] Missing information from SendMojangAuthenticationRequest call. displayName: ",
+   "[loginProfile] Failed to refresh token with result ",
+   "[loginProfile] GetAllProfiles result : "
+  ],
+  "gated": true,
+  "newstr_count": 3
+ },
+ "loginMicrosoftProfile": {
+  "addr": "0x180101a70",
+  "defaults": [
+   "{\"error\":\"failed\"}",
+   "{\"error\":\"failed\"}"
+  ],
+  "logs": [
+   "[loginMicrosoftProfile] Called.",
+   "[loginMicrosoftProfile] Not unlocked",
+   "[loginMicrosoftProfile] Got null data back"
+  ],
+  "gated": true,
+  "newstr_count": 2
+ },
+ "cancelLoginMicrosoftProfile": {
+  "addr": "0x180101c30",
+  "defaults": [],
+  "logs": [
+   "[cancelLoginMicrosoftProfile] Called.",
+   "[cancelLoginMicrosoftProfile] Not unlocked"
+  ],
+  "gated": true,
+  "newstr_count": 0
+ },
+ "saveProfile": {
+  "addr": "0x180101cf0",
+  "defaults": [
+   "",
+   "false"
+  ],
+  "logs": [
+   "[saveProfile] Called.",
+   "[saveProfile] Not unlocked",
+   "[saveProfile] null gameDir",
+   "[saveProfile] null userId",
+   "[saveProfile] null uuid",
+   "[saveProfile] null displayName",
+   "[saveProfile] null accessToken",
+   "[saveProfile] Got nullptr from userId",
+   "[saveProfile] Got nullptr from uuid",
+   "[saveProfile] Got nullptr from displayName",
+   "[saveProfile] Got nullptr from accessToken",
+   "[saveProfile] Failed to save new active profile ",
+   "[saveProfile] Got nullptr from gameDir"
+  ],
+  "gated": true,
+  "newstr_count": 7
+ },
+ "deleteProfile": {
+  "addr": "0x180102620",
+  "defaults": [
+   ""
+  ],
+  "logs": [
+   "[deleteProfile] Called.",
+   "[deleteProfile] Not unlocked",
+   "[deleteProfile] null gameDir",
+   "[deleteProfile] null uuid",
+   "[deleteProfile] Got nullptr from gameDir",
+   "[deleteProfile] Got nullptr from uuid",
+   "[deleteProfile] Result: ",
+   "[deleteProfile] Failed to get response"
+  ],
+  "gated": true,
+  "newstr_count": 4
+ },
+ "disableCosmetic": {
+  "addr": "0x180102b10",
+  "defaults": [
+   "{\"error\":\"failed\"}",
+   "{\"error\":\"rate_limited\"}",
+   "{\"error\":\"failed\"}"
+  ],
+  "logs": [
+   "[disableCosmetic] Called.",
+   "[disableCosmetic] Not unlocked",
+   "[disableCosmetic] Rate Limited",
+   "[disableCosmetic] Got null data back"
+  ],
+  "gated": true,
+  "newstr_count": 3
+ },
+ "enableCosmetic": {
+  "addr": "0x180102d80",
+  "defaults": [
+   "{\"error\":\"failed\"}",
+   "{\"error\":\"rate_limited\"}",
+   "{\"error\":\"failed\"}"
+  ],
+  "logs": [
+   "[enableCosmetic] Called.",
+   "[enableCosmetic] Not unlocked",
+   "[enableCosmetic] Rate Limited",
+   "[enableCosmetic] Got null data back"
+  ],
+  "gated": true,
+  "newstr_count": 3
+ },
+ "disableCosmeticBulk": {
+  "addr": "0x180102ff0",
+  "defaults": [
+   "{\"error\":\"failed\"}",
+   "{\"error\":\"rate_limited\"}",
+   "{\"error\":\"failed\"}"
+  ],
+  "logs": [
+   "[disableCosmeticBulk] Called.",
+   "[disableCosmeticBulk] Not unlocked",
+   "[disableCosmeticBulk] Rate Limited",
+   "[disableCosmeticBulk] Got null data back"
+  ],
+  "gated": true,
+  "newstr_count": 3
+ },
+ "enableCosmeticsBulk": {
+  "addr": "0x180103260",
+  "defaults": [
+   "{\"error\":\"failed\"}",
+   "{\"error\":\"rate_limited\"}",
+   "{\"error\":\"failed\"}"
+  ],
+  "logs": [
+   "[enableCosmeticsBulk] Called.",
+   "[enableCosmeticsBulk] Not unlocked",
+   "[enableCosmeticsBulk] Rate Limited",
+   "[enableCosmeticsBulk] Got null data back"
+  ],
+  "gated": true,
+  "newstr_count": 3
+ },
+ "getSkins": {
+  "addr": "0x1801034d0",
+  "defaults": [
+   "{\"error\":\"failed\"}",
+   "{\"error\":\"rate_limited\"}",
+   "{\"error\":\"failed\"}"
+  ],
+  "logs": [
+   "[getSkins] Called.",
+   "[getSkins] Not unlocked",
+   "[getSkins] Rate Limited",
+   "[getSkins] Got null data back"
+  ],
+  "gated": true,
+  "newstr_count": 3
+ },
+ "getAvailableCosmetics": {
+  "addr": "0x180103740",
+  "defaults": [
+   "{\"error\":\"failed\"}",
+   "{\"error\":\"rate_limited\"}",
+   "{\"error\":\"failed\"}"
+  ],
+  "logs": [
+   "[getAvailableCosmetics] Called.",
+   "[getAvailableCosmetics] Not unlocked",
+   "[getAvailableCosmetics] Rate Limited",
+   "[getAvailableCosmetics] Got null data back"
+  ],
+  "gated": true,
+  "newstr_count": 3
+ },
+ "checkCosmeticsBulk": {
+  "addr": "0x1801039b0",
+  "defaults": [
+   "{\"error\":\"failed\"}",
+   "{\"error\":\"rate_limited\"}",
+   "{\"error\":\"failed\"}"
+  ],
+  "logs": [
+   "[checkCosmeticsBulk] Called.",
+   "[checkCosmeticsBulk] Not unlocked",
+   "[checkCosmeticsBulk] Rate Limited",
+   "[checkCosmeticsBulk] Got null data back"
+  ],
+  "gated": true,
+  "newstr_count": 3
+ },
+ "updateCosmetic": {
+  "addr": "0x180103c10",
+  "defaults": [
+   "{\"error\":\"failed\"}",
+   "{\"error\":\"rate_limited\"}",
+   "{\"error\":\"failed\"}"
+  ],
+  "logs": [
+   "[updateCosmetic] Called.",
+   "[updateCosmetic] Not unlocked",
+   "[updateCosmetic] Rate Limited",
+   "[updateCosmetic] Got null data back"
+  ],
+  "gated": true,
+  "newstr_count": 3
+ },
+ "playCosmetic": {
+  "addr": "0x180103e80",
+  "defaults": [
+   "{\"error\":\"failed\"}",
+   "{\"error\":\"rate_limited\"}",
+   "{\"error\":\"failed\"}"
+  ],
+  "logs": [
+   "[playCosmetic] Called.",
+   "[playCosmetic] Not unlocked",
+   "[playCosmetic] Rate Limited",
+   "[playCosmetic] Got null data back"
+  ],
+  "gated": true,
+  "newstr_count": 3
+ },
+ "submitHash": {
+  "addr": "0x1801040f0",
+  "defaults": [],
+  "logs": [
+   "[submitHash] Called.",
+   "[submitHash] Not unlocked",
+   "[submitHash] null jsonString",
+   "[submitHash] null hashString"
+  ],
+  "gated": true,
+  "newstr_count": 0
+ },
+ "uploadImage": {
+  "addr": "0x1801042f0",
+  "defaults": [
+   "{\"code\": -100}",
+   "{\"error\":\"failed\"}",
+   "{\"code\": -101}",
+   "\u00fe\u007f\u00bep\u0085\u00ed\b2\u00de\u0007\u00d9)\n\u0089\u00b5v",
+   "\u00fe\u007f\u00bep\u0085\u00ed\b2\u00de\u0007\u00d9)\u000f\u0089\u00b5v",
+   "{\"error\":\"failed\"}",
+   "{\"error\":\"failed\"}",
+   "{\"error\":\"failed\"}"
+  ],
+  "logs": [
+   "[uploadImage] Called.",
+   "[uploadImage] Not unlocked",
+   "[uploadImage] null pathString",
+   "[uploadImage] data provided ",
+   "[uploadImage] Missing uuid to send",
+   "[uploadImage] Using uuid to upload image: ",
+   "[uploadImage] Missing mc uuid to send",
+   "[uploadImage] Missing jwt to send"
+  ],
+  "gated": true,
+  "newstr_count": 8
+ },
+ "getStoreItems": {
+  "addr": "0x180104d10",
+  "defaults": [
+   "{\"code\": -100}",
+   "{\"error\":\"rate_limited\"}",
+   "{\"error\": -1}",
+   "{\"code\": -3}"
+  ],
+  "logs": [
+   "[getStoreItems] Called.",
+   "[getStoreItems] Not unlocked",
+   "[getStoreItems] Rate Limited",
+   "[getStoreItems] Failed store lookup",
+   "[getStoreItems] Got null data back",
+   "[getStoreItems] response: "
+  ],
+  "gated": true,
+  "newstr_count": 4
+ },
+ "getRankInfo": {
+  "addr": "0x180105030",
+  "defaults": [
+   "{\"code\": -100}",
+   "{\"error\":\"rate_limited\"}",
+   "{\"error\": -1}",
+   "{\"code\": -3}"
+  ],
+  "logs": [
+   "[getRankInfo] Called.",
+   "[getRankInfo] Not unlocked",
+   "[getRankInfo] Rate Limited",
+   "[getRankInfo] Failed store lookup",
+   "[getRankInfo] Got null data back",
+   "[getRankInfo] response: "
+  ],
+  "gated": true,
+  "newstr_count": 4
+ },
+ "getWebPermissions": {
+  "addr": "0x180105310",
+  "defaults": [
+   "{\"error\":\"failed\"}",
+   "{\"error\":\"rate_limited\"}",
+   "{\"error\":\"failed\"}",
+   "{\"error\":\"failed\"}",
+   "{\"error\":\"failed\"}"
+  ],
+  "logs": [
+   "[getWebPermissions] Called.",
+   "[getWebPermissions] Not unlocked",
+   "[getWebPermissions] Rate Limited",
+   "[getWebPermissions] Missing uuid to send",
+   "[getWebPermissions] Got null data back",
+   "[getWebPermissions] response: ",
+   "[getWebPermissions] Missing jwt to send"
+  ],
+  "gated": true,
+  "newstr_count": 5
+ },
+ "verifyLogin": {
+  "addr": "0x1801056c0",
+  "defaults": [],
+  "logs": [
+   "[verifyLogin] Called."
+  ],
+  "gated": false,
+  "newstr_count": 0
+ },
+ "getMenu": {
+  "addr": "0x180105710",
+  "defaults": [
+   "{\"error\":\"failed\"}",
+   "{\"error\":\"rate_limited\"}",
+   "{\"error\":\"failed\"}"
+  ],
+  "logs": [
+   "[getMenu] Called.",
+   "[getMenu] Not unlocked",
+   "[getMenu] Rate Limited",
+   "[getMenu] Got null data back"
+  ],
+  "gated": true,
+  "newstr_count": 3
+ },
+ "getBACServers": {
+  "addr": "0x180105970",
+  "defaults": [
+   "{\"error\":\"failed\"}"
+  ],
+  "logs": [],
+  "gated": false,
+  "newstr_count": 1
+ },
+ "getLevelHeadBulk": {
+  "addr": "0x1801059c0",
+  "defaults": [
+   "{\"error\":\"failed\"}",
+   "{\"error\":\"rate_limited\"}",
+   "{\"error\":\"failed\"}"
+  ],
+  "logs": [
+   "[getLevelHeadBulk] Called.",
+   "[getLevelHeadBulk] Not unlocked",
+   "[getLevelHeadBulk] Rate Limited",
+   "[getLevelHeadBulk] Got null data back"
+  ],
+  "gated": true,
+  "newstr_count": 3
+ },
+ "getHypixelData": {
+  "addr": "0x180105c20",
+  "defaults": [
+   "{\"error\":\"failed\"}",
+   "{\"error\":\"rate_limited\"}",
+   "{\"error\":\"failed\"}"
+  ],
+  "logs": [
+   "[getHypixelData] Called.",
+   "[getHypixelData] Not unlocked",
+   "[getHypixelData] Rate Limited",
+   "[getHypixelData] Got null data back"
+  ],
+  "gated": true,
+  "newstr_count": 3
+ },
+ "sendPlayerUpdate": {
+  "addr": "0x180105e80",
+  "defaults": [
+   "{\"error\":\"rate_limited\"}",
+   "{\"error\":\"failed\"}",
+   "{\"success\":\"passed\"}",
+   "{\"error\":\"failed\"}"
+  ],
+  "logs": [
+   "[sendPlayerUpdate] Called.",
+   "[sendPlayerUpdate] Not unlocked",
+   "[sendPlayerUpdate] Rate Limited",
+   "[sendPlayerUpdate] Something bad happened"
+  ],
+  "gated": true,
+  "newstr_count": 4
+ },
+ "getPendingPlayerUpdate": {
+  "addr": "0x180106460",
+  "defaults": [
+   "\u00fe\u007f\u00b8m\u0093\u00e7X*\u00c4\b\u008exU\u0098\u00d0\u0012E\u00abP\u00da\u001fV\u00f1\u00b4\u00f0kd2\u00a2nt\u0098",
+   "{\"error\":\"failed\"}"
+  ],
+  "logs": [
+   "[getPendingPlayerUpdate] Not unlocked",
+   "[getPendingPlayerUpdate] Got null response back",
+   "[getPendingPlayerUpdate] Got null data back"
+  ],
+  "gated": true,
+  "newstr_count": 2
+ },
+ "initMumble": {
+  "addr": "0x180106620",
+  "defaults": [],
+  "logs": [
+   "[initMumble] Not unlocked"
+  ],
+  "gated": true,
+  "newstr_count": 0
+ },
+ "updateMumbleContext": {
+  "addr": "0x1801066a0",
+  "defaults": [],
+  "logs": [
+   "[updateMumbleContext] Called.",
+   "[updateMumbleContext] Not unlocked",
+   "[updateMumbleContext] null identity",
+   "[updateMumbleContext] null context",
+   "[updateMumbleContext] Failed to get identity",
+   "[updateMumbleContext] Failed to get context"
+  ],
+  "gated": true,
+  "newstr_count": 0
+ },
+ "updateMumblePosition": {
+  "addr": "0x180106960",
+  "defaults": [],
+  "logs": [
+   "[updateMumblePosition] Not unlocked"
+  ],
+  "gated": true,
+  "newstr_count": 0
+ },
+ "sendClientAnalytics": {
+  "addr": "0x180106b00",
+  "defaults": [],
+  "logs": [
+   "[sendClientAnalytics] Not unlocked",
+   "[sendClientAnalytics] Rate Limited",
+   "[sendClientAnalytics] Invalid JSON provided"
+  ],
+  "gated": true,
+  "newstr_count": 0
+ },
+ "contactOnlineResourcePacks": {
+  "addr": "0x180106d00",
+  "defaults": [
+   "{\"error\":\"failed\"}",
+   "{\"error\":\"rate_limited\"}",
+   "{\"error\":\"failed\"}"
+  ],
+  "logs": [
+   "[contactOnlineResourcePacks] Called.",
+   "[contactOnlineResourcePacks] Not unlocked",
+   "[contactOnlineResourcePacks] Rate Limited",
+   "[contactOnlineResourcePacks] Got null data back"
+  ],
+  "gated": true,
+  "newstr_count": 3
+ },
+ "openFileSelector": {
+  "addr": "0x180106f60",
+  "defaults": [
+   "{\"error\":\"failed\"}",
+   "{\"error\":\"declined\"}",
+   "{\"error\":\"declined\"}",
+   "{\"error\":\"failed\"}"
+  ],
+  "logs": [
+   "[openFileSelector] Called.",
+   "[openFileSelector] Not unlocked",
+   "[openFileSelector] Declined File Prompt",
+   "[openFileSelector] Error"
+  ],
+  "gated": true,
+  "newstr_count": 4
+ },
+ "createOrUpdateModProfile": {
+  "addr": "0x180107320",
+  "defaults": [
+   "{\"error\":\"failed\"}",
+   "{\"error\":\"rate_limited\"}",
+   "{\"error\":\"failed\"}"
+  ],
+  "logs": [
+   "[createOrUpdateModProfile] Called.",
+   "[createOrUpdateModProfile] Not unlocked",
+   "[createOrUpdateModProfile] Rate Limited",
+   "[createOrUpdateModProfile] Got null data back"
+  ],
+  "gated": true,
+  "newstr_count": 3
+ },
+ "getModProfiles": {
+  "addr": "0x180107580",
+  "defaults": [
+   "{\"error\":\"failed\"}",
+   "{\"error\":\"rate_limited\"}",
+   "{\"error\":\"failed\"}"
+  ],
+  "logs": [
+   "[getModProfiles] Called.",
+   "[getModProfiles] Not unlocked",
+   "[getModProfiles] Rate Limited",
+   "[getModProfiles] Got null data back"
+  ],
+  "gated": true,
+  "newstr_count": 3
+ },
+ "browseModProfiles": {
+  "addr": "0x1801077e0",
+  "defaults": [
+   "{\"error\":\"failed\"}",
+   "{\"error\":\"rate_limited\"}",
+   "{\"error\":\"failed\"}"
+  ],
+  "logs": [
+   "[browseModProfiles] Called.",
+   "[browseModProfiles] Not unlocked",
+   "[browseModProfiles] Rate Limited",
+   "[browseModProfiles] Got null data back"
+  ],
+  "gated": true,
+  "newstr_count": 3
+ },
+ "trackModProfileDownload": {
+  "addr": "0x180107a40",
+  "defaults": [
+   "{\"error\":\"failed\"}",
+   "{\"error\":\"rate_limited\"}",
+   "{\"error\":\"failed\"}"
+  ],
+  "logs": [
+   "[trackModProfileDownload] Called.",
+   "[trackModProfileDownload] Not unlocked",
+   "[trackModProfileDownload] Rate Limited",
+   "[trackModProfileDownload] Got null data back"
+  ],
+  "gated": true,
+  "newstr_count": 3
+ },
+ "setCursor": {
+  "addr": "0x180107ca0",
+  "defaults": [
+   "{\"error\":\"failed\"}",
+   "{\"error\":\"failed\"}",
+   "{\"error\":\"failed\"}"
+  ],
+  "logs": [
+   "[setCursor] Not unlocked",
+   "[setCursor] Missing cursorType",
+   "[setCursor] Got null data back"
+  ],
+  "gated": true,
+  "newstr_count": 3
+ },
+ "copyImage": {
+  "addr": "0x180107f90",
+  "defaults": [
+   "{\"error\":\"failed\"}",
+   "{\"error\":\"failed\"}",
+   "{\"error\":\"failed\"}",
+   "{\"error\":\"failed\"}"
+  ],
+  "logs": [
+   "[copyImage] Called.",
+   "[copyImage] Not unlocked",
+   "[copyImage] Missing path",
+   "[copyImage] Got null data back"
+  ],
+  "gated": true,
+  "newstr_count": 4
+ },
+ "crashData": {
+  "addr": "0x1801083d0",
+  "defaults": [],
+  "logs": [
+   "[crashData] Called.",
+   "[crashData] Not unlocked",
+   "[crashData] Missing Data"
+  ],
+  "gated": true,
+  "newstr_count": 0
+ },
+ "searchDataPacks": {
+  "addr": "0x180108640",
+  "defaults": [
+   "{\"error\":\"failed\"}",
+   "{\"error\":\"rate_limited\"}",
+   "{\"error\":\"failed\"}",
+   "{\"error\":\"failed\"}"
+  ],
+  "logs": [
+   "[searchDataPacks] Called.",
+   "[searchDataPacks] Not unlocked",
+   "[searchDataPacks] Rate Limited",
+   "[searchDataPacks] Got null data back"
+  ],
+  "gated": true,
+  "newstr_count": 4
+ },
+ "incrementPackStat": {
+  "addr": "0x180108a50",
+  "defaults": [
+   "{\"error\":\"failed\"}",
+   "{\"error\":\"rate_limited\"}",
+   "{\"error\":\"failed\"}",
+   "{\"error\":\"failed\"}"
+  ],
+  "logs": [
+   "[incrementPackStat] Called.",
+   "[incrementPackStat] Not unlocked",
+   "[incrementPackStat] Rate Limited",
+   "[incrementPackStat] Got null data back"
+  ],
+  "gated": true,
+  "newstr_count": 4
+ },
+ "sendStreamsMessage": {
+  "addr": "0x180108e60",
+  "defaults": [
+   "{\"error\":\"rate_limited\"}",
+   "{\"error\":\"failed\"}",
+   "{\"success\":\"passed\"}",
+   "{\"error\":\"failed\"}"
+  ],
+  "logs": [
+   "[sendStreamsMessage] Called.",
+   "[sendStreamsMessage] Not unlocked",
+   "[sendStreamsMessage] Rate Limited",
+   "[sendStreamsMessage] Something bad happened"
+  ],
+  "gated": true,
+  "newstr_count": 4
+ },
+ "getStreamsMessage": {
+  "addr": "0x180109440",
+  "defaults": [
+   "\u00fe\u007f\u00b8m\u0093\u00e7X*\u00c4\b\u008exU\u0098\u00d0\u0012E\u00abP\u00da\u001fV\u00f1\u00b4\u00f0kd2\u00a2nt\u0098",
+   "{\"error\":\"failed\"}"
+  ],
+  "logs": [
+   "[getStreamsMessage] Not unlocked",
+   "[getStreamsMessage] Got null response back",
+   "[getStreamsMessage] Got null data back"
+  ],
+  "gated": true,
+  "newstr_count": 2
+ },
+ "loadResource": {
+  "addr": "0x180109600",
+  "defaults": [],
+  "logs": [
+   "[loadResource] Not unlocked",
+   "[loadResource] bad decoder",
+   "[loadResource] Failed to get avifInfoClass",
+   "[loadResource] Failed to get widthField",
+   "[loadResource] Failed to get heightField",
+   "[loadResource] Failed to get ByteBuffer",
+   "[loadResource] Failed to get arr",
+   "[loadResource] Conversion from YUV to RGB failed",
+   "[loadResource] Failed to decode image",
+   "[loadResource] Cannot read input buffer"
+  ],
+  "gated": true,
+  "newstr_count": 0
+ },
+ "deleteResource": {
+  "addr": "0x180109aa0",
+  "defaults": [],
+  "logs": [
+   "[deleteResource] Not unlocked"
+  ],
+  "gated": true,
+  "newstr_count": 0
+ },
+ "deleteResources": {
+  "addr": "0x180109b40",
+  "defaults": [],
+  "logs": [
+   "[deleteResources] Not unlocked",
+   "[deleteResources] Delete Buffer "
+  ],
+  "gated": true,
+  "newstr_count": 0
+ }
+}

@@ -3,6 +3,10 @@ name: Verify
 on:
   push:
   pull_request:
+  # The progress-snapshot commits carry [skip ci] by convention, which consumes
+  # the push event of a combined content+snapshot push; dispatch lets a head be
+  # re-validated explicitly.
+  workflow_dispatch:
 
 permissions:
   contents: read

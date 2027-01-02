@@ -297,6 +297,26 @@ def main():
     mz_names = zclasses(MERGED) if os.path.exists(MERGED) else set()
     mzf = zipfile.ZipFile(MERGED) if os.path.exists(MERGED) else None
 
+    # ---- bin OptiFine-integrated variant swap ----
+    # The runtime world the compiled client talks to is the patched (merged)
+    # world: OptiFine-integrated vanilla variants win for every class the bin
+    # archive carries (avh of*-fields, bfd.isMultiTexture, ...). The compiled
+    # mc/<Name> classes whose source was staged from the dat archive carry the
+    # vanilla variants and shadow the relocated jar's bin-derivative entries,
+    # breaking binary compatibility at runtime (NoSuchMethodError
+    # mc.bfd.isMultiTexture, reproduced in the first natives run). For those
+    # names the packaged jar ships the relocated (bin-derived, mc-renamed)
+    # bytes instead of the compiled class.
+    bin_mc_names = {}
+    with zipfile.ZipFile(BIN) as zb:
+        for n in zb.namelist():
+            if n.endswith('.class') and '/' not in n:
+                arc = 'mc/' + n
+                if arc in compiled:
+                    bin_mc_names[arc] = n
+    swap_stats = {'bin_variant_swapped': sorted(bin_mc_names)}
+    relzf = zipfile.ZipFile(REL)
+
     def trimmed_class_bytes(src_zip, name):
         with zipfile.ZipFile(src_zip) as iz:
             data = iz.read(name)
@@ -319,7 +339,12 @@ def main():
 
     entries = {}          # arcname -> (kind, payload)
     for arc, full in compiled.items():
-        entries[arc] = ('file', full)
+        if arc in bin_mc_names:
+            # OptiFine-integrated variant wins: relocated bin-derived bytes
+            # (the relocated jar stores the bin root class at mc/<Name>)
+            entries[arc] = ('relbytes', (REL, arc))
+        else:
+            entries[arc] = ('file', full)
     for arc in fallback:
         src = DAT if arc in dat_cls else BIN
         entries[arc] = ('bytes', trimmed_class_bytes(src, arc))
@@ -469,6 +494,10 @@ def main():
             'expected_external_forge_refs': forge_lazy,
         },
         'pkcs7_trim': trim_stats,
+        'bin_optifine_variant_swap': {
+            'swapped_count': len(swap_stats['bin_variant_swapped']),
+            'swapped': swap_stats['bin_variant_swapped'],
+        },
         'resources': {
             'dat_entries': len(dat_res),
             'staged_equal_decrypted_dat': res_equal,

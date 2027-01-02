@@ -22,6 +22,7 @@ JAVA_BIN=${JAVA_BIN:-java}
 LIBS_DIR=${LIBS_DIR:-/home/z/my-project/work/libs}
 JAR=$REPO/reconstructed/java-client/target-linux/wing-client-java-4.5.12.jar
 REL=$REPO/analysis/work/mc-relocated-dat/mc-1.8.9-dat-relocated.jar
+OFREL=$REPO/analysis/work/mc-relocated-dat/optifine-mc-relocated.jar
 # The vanilla client jar restores the root-name Minecraft world the original
 # launcher assembles (recorded BLClient.json downloads.client, sha1
 # 3870888a6c3d349d3771a3e9d16c9bf5e076b908). Launch.recordOptifineVersion
@@ -36,11 +37,28 @@ REL=$REPO/analysis/work/mc-relocated-dat/mc-1.8.9-dat-relocated.jar
 # jar. The reconstructed jar and the relocated jar precede it, so their
 # launch-infrastructure entries (net/minecraft/client/main/Main et al.) keep
 # precedence exactly as in the original order.
+#
+# The OptiFine-mc-relocated jar (RelocateMcJar over the OptiFine jar's
+# net/optifine/** tree, vanilla-name refs rewritten to mc.*, root Config
+# entry dropped — dat's mc.Config wins) sits between the relocated jar and
+# the vanilla jar: the compile world models the OptiFine gui/config classes
+# as mc-world members (javac-trial stub net.optifine.gui.GuiMessage extends
+# mc.axu), so the compiled mc.Config.showGuiMessage bakes an
+# invokespecial net/optifine/gui/GuiMessage.<init>(mc/axu...) and
+# mc/ave.a:(mc/axu). Without the relocated provider the OptiFine jar's root
+# GuiMessage (extends root axu) resolves first and the JVM VerifyErrors on
+# the assignability mismatch (reproduced in the first natives run: crash at
+# mc.avh$a.<clinit> → mc.Config.showGuiMessage). The relocated tree keeps
+# the net/optifine package names the compiled world references and pairs
+# every OptiFine gui/config class with the mc/ vanilla world. The OptiFine
+# jar itself stays on the classpath behind it for the root Config reflection
+# (Launch.recordOptifineVersion) and the patch/*.xdelta provenance.
 mkdir -p "$GAME/assets" "$GAME/logs" "$GAME/chat" "$BLC"
 
 CP=$(cat <<EOF
 $JAR
 $REL
+$OFREL
 $LIBS_DIR/minecraft-client-1.8.9.jar
 $LIBS_DIR/OptiFine-1.8.9_HD_U_M5.jar
 $LIBS_DIR/odinwrapper-0.1.2.jar
@@ -94,6 +112,22 @@ cd "$GAME"
 # -Djava.library.path. NATIVES_DIR carries the libXtst.so.6 copy (the debian
 # runtime may not install libxtst6), so put it on LD_LIBRARY_PATH.
 export LD_LIBRARY_PATH=${NATIVES_DIR:+$NATIVES_DIR}${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}
+# The runner kills the Xvfb with SIGKILL, which leaves /tmp/.X99-lock and the
+# X99 socket behind; a later Xvfb then refuses to start ("lock file already
+# exists") and LWJGL's LinuxDisplay sees a display with zero modes
+# (ArrayIndexOutOfBoundsException in getAvailableDisplayModes). Remove the
+# stale lock/socket only when no Xvfb is actually running on that display.
+if ! pgrep -f "Xvfb :99" >/dev/null 2>&1; then
+  rm -f /tmp/.X99-lock /tmp/.X99-auth
+  rm -f /tmp/.X11-unix/X99
+fi
+# LWJGL 2's LinuxDisplay resolves display modes by parsing the xrandr CLI's
+# output (org.lwjgl.opengl.XRandR execs the binary); a missing xrandr yields
+# an empty screen list and ArrayIndexOutOfBoundsException in
+# LinuxDisplay.getAvailableDisplayModes (first hit at Display.<clinit> from
+# mc.Config.getDisplayModes in the avh$a clinit). The sandbox has no root, so
+# x11-xserver-utils is extracted user-space at work/xutils/extracted.
+export PATH="/home/z/my-project/work/xutils/extracted/usr/bin:$PATH"
 Xvfb :99 -screen 0 1280x720x24 -nolisten tcp >/dev/null 2>&1 &
 XVFB_PID=$!
 sleep 2

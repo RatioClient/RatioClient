@@ -142,24 +142,66 @@ The Phase 4 launcher assembles the original launch order
 1. `wing-client-java-4.5.12.jar` — the reconstructed client;
 2. `mc-1.8.9-dat-relocated.jar` — the relocated MC world the client classes
    compile against (mc/* namespace, plus the 33 net/minecraft
-   launch-infrastructure classes kept at original names);
-3. `minecraft-client-1.8.9.jar` — the vanilla 1.8.9 client jar, restoring the
+   launch-infrastructure classes kept at original names). Since S52 the
+   relocated jar carries the bin archive as the winning overlay
+   (vanilla base -> dat -> bin): the 150 bin root classes land as the mc
+   world's OptiFine-integrated variants (avh of*-fields, bfd.isMultiTexture,
+   ...). The dat archive alone carries mismatched pairs (integrated bfe
+   calling bfd.isMultiTexture, vanilla bfd lacking it) — the original runtime
+   resolved those classes from the patched merged jar;
+3. `optifine-mc-relocated.jar` — the OptiFine jar's net/optifine/** tree with
+   vanilla-name refs rewritten to mc.* (names kept), produced by
+   `RelocateMcJar` from the OptiFine jar; also carries the root-name `Config`
+   alias (the relocated dat mc/Config renamed to this_class Config via
+   `RenameClassRoot`) so `Launch.checkOptifineLoaded` /
+   `recordOptifineVersion` resolve the dat-derived M5 Config and verify it
+   against the mc world (`OF RELEASE` read: `M5`);
+4. `minecraft-client-1.8.9.jar` — the vanilla 1.8.9 client jar, restoring the
    root-name world the original launcher places on the classpath. Provenance:
    downloaded from the recorded `BLClient.json` URL (sha1
    `3870888a6c3d349d3771a3e9d16c9bf5e076b908`, 8,461,484 bytes — the same
    sha1 `reconnaissance/INVENTORY.md` records as byte-identical to the 2,507
    non-stub `BLClient.jar` classes); the runtime copy is re-packaged without
-   META-INF (sha1 `1aa8ba435acdf3ca45b388077dc27a851d67b455`) to match the
-   unsigned runtime-jar shape of the original and to avoid the
-   default-package signer conflict with the unsigned OptiFine jar. This entry
-   is what lets `Launch.recordOptifineVersion` reflect over the OptiFine
-   jar's root `Config` (`OF RELEASE` read: `M5`);
-4. `OptiFine-1.8.9_HD_U_M5.jar` — root `Config` + `net/optifine/**`;
-5. the library jars in the recorded order.
+   META-INF to match the unsigned runtime-jar shape of the original and to
+   avoid the default-package signer conflict with the unsigned OptiFine jar;
+5. `OptiFine-1.8.9_HD_U_M5.jar` — root `Config` + `net/optifine/**` (behind
+   the relocated tree; serves the patch/*.xdelta provenance and any root-name
+   fallback);
+6. the library jars in the recorded order.
 
 The reconstructed jar and the relocated jar precede the vanilla jar, so their
 launch-infrastructure entries (`net.minecraft.client.main.Main` et al.) keep
 precedence exactly as in the original order.
+
+### Linux compatibility natives
+
+The runtime loads two JNI libraries the recovered set only ships as Windows
+DLLs: `badlion_electron` (`Wrapper.load:392`, 68 natives) and `freetype-jni`
+(`FreeType.java:171`, 81 natives). `native-linux/` holds the compatibility
+implementations (AGENTS.md section 6 category 3): the behavior contract,
+default return values and log lines decoded from the recorded DLL
+decompilation (`native_spec.json`), the not-unlocked paths reproduced
+literally, the offline development profile (`-Dwing.offline=true`) bypassing
+the launcher unlock handshake. `native-linux/build_native_linux.sh` compiles
+both against the JDK JNI headers (gcc, byte-identical reruns verified) into
+the runtime `NATIVES_DIR` next to the extracted LWJGL/jinput natives.
+
+### Environment prerequisites beyond the repo
+
+- a pre-JDK-12 JRE (Temurin 11 used) — the Java 8/9/10/11-era bytecode
+  relies on the static-final `modifiers` reflection trick;
+- the user-space `xrandr` binary on `PATH` (LWJGL 2's
+  `org.lwjgl.opengl.XRandR` parses the CLI output; a missing xrandr yields an
+  empty screen list and `ArrayIndexOutOfBoundsException` in
+  `LinuxDisplay.getAvailableDisplayModes`);
+- Xvfb lock hygiene: the runner's SIGKILL shutdown leaves `/tmp/.X99-lock`
+  and the X99 socket behind; a later Xvfb refuses to start and LWJGL sees
+  zero modes (the runner cleans them when no Xvfb runs on the display);
+- the launcher-provisioned Badlion assets are still missing (see
+  `verification/COMPARISON.md`): the font renderer init reads
+  `blc/font/badlion-font-data-{0,1,2}.json` through the resource manager;
+  these came from the launcher's asset provisioning on the recorded machine
+  and are not part of the installer or the recorded download inventory.
 
 ## Relationship to reconstruction
 
